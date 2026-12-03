@@ -1,0 +1,7 @@
+From,To,Status,Corners
+WatcherPoint_01,WatcherPoint_02,PathComplete,2
+WatcherPoint_02,WatcherPoint_03,PathComplete,2
+WatcherPoint_03,WatcherPoint_04,PathComplete,2
+WatcherPoint_04,WatcherPoint_05,PathComplete,2
+WatcherPoint_05,WatcherPoint_06,PathComplete,2
+WatcherPoint_06,WatcherPoint_01,PathComplete,3

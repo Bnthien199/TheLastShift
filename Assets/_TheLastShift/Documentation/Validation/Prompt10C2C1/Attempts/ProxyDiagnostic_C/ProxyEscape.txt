@@ -1,0 +1,1 @@
+vertex=427 local=(0.7406196, 0.5594645, 0.6286128) root=(10.50, 8.01, 0.00) stage=Settling phase=0.4998914 bone=UpperArm.R_42 clip=FastCrawl

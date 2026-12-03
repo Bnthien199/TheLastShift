@@ -1,0 +1,23 @@
+{
+  "scene": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+  "dirty": false,
+  "gameObjects": 1560,
+  "components": 4724,
+  "renderers": 1105,
+  "colliders": 551,
+  "missingScripts": 0,
+  "subject017Instances": 0,
+  "agents": 1,
+  "lights": 33,
+  "powerCircuits": 30,
+  "audioListeners": 1,
+  "revealPosition": [
+    10.5,
+    8.3,
+    9.0
+  ],
+  "timeScale": 1.0,
+  "captureFramerate": 0,
+  "rootMotion": false,
+  "enterPlayOptions": "None"
+}

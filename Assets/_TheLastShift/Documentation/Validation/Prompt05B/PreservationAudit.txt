@@ -1,0 +1,4 @@
+Original objects preserved=988/988; total=997
+Object differences=
+Existing source/test differences=Assets/_TheLastShift/Scripts\AI\WatcherAI.cs,Assets/_TheLastShift/Scripts\AI\WatcherPerception.cs,Assets/_TheLastShift/Scripts\UI\UIStateManager.cs,Assets/_TheLastShift/Tests/EditMode\WatcherFoundationTests.cs
+Doors=6 Watchers=1 Canvas=2 EventSystems=1

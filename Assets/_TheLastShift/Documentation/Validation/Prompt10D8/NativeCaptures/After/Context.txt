@@ -1,0 +1,6 @@
+EditorPID=28568
+InteractiveEditors=1
+Quality=PC
+GPU=NVIDIA GeForce RTX 4050 Laptop GPU
+API=Direct3D12
+FrameTiming=True

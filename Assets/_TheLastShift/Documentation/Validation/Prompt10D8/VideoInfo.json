@@ -1,0 +1,13 @@
+{
+  "width": 1366,
+  "height": 768,
+  "encodedFrames": 44,
+  "fps": 20,
+  "seconds": 2.2,
+  "states": [
+    "Alert",
+    "Chase",
+    "Patrol"
+  ],
+  "audio": false
+}

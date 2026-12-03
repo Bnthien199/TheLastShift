@@ -1,0 +1,12 @@
+Derivative,Source,GridMetres,BeforeTriangles,AfterTriangles,MaxVertexShiftMetres
+HospitalBed_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/HospitalBed.asset,0.015,5696,2876,0.01177543
+MedicalCart_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/MedicalCart.asset,0.025,2256,1160,0.01885711
+Monitor_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/Monitor.asset,0.015,2928,600,0.0149905318
+IVStand_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/IVStand.asset,0.015,784,560,0.008115669
+OxygenCylinder_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/OxygenCylinder.asset,0.015,1056,472,0.007917106
+SteelRack_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/SteelRack.asset,0.025,9056,1088,0.0247623473
+ArchiveBox_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/ArchiveBox.asset,0.025,640,146,0.0136343269
+BreakerCabinet_Floor03,Assets/_TheLastShift/Art/Prompt10B3B/Meshes/BreakerCabinet.asset,0.025,1760,288,0.0149376513
+MetalOfficeDesk_Combined_Floor03,Assets/_TheLastShift/Art/Prompt09B/MetalOfficeDesk/Models/MetalOfficeDesk_Combined.asset,0.015,6898,2196,0.0133862477
+painted_wooden_bench_AxisFixed_Floor03,Assets/_TheLastShift/Art/Prompt10B2/Meshes/painted_wooden_bench_AxisFixed.asset,0.015,630,514,0.0102132037
+OperatorChair_Floor03,Assets/_TheLastShift/Art/Prompt10B2/Meshes/SchoolChair_01_AxisFixed.asset,0.04,5072,1076,0.0343782566

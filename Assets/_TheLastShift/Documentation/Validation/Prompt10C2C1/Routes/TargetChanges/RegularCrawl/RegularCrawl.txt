@@ -1,0 +1,1 @@
+PASS actual agent with original regular Crawl state and normal clearance profile; no doorway forced, source clip unchanged.

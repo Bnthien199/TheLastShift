@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97c1ce5575cfc3a48b4d1a97e4a01516, type: 3}
+  m_Name: HospitalAudioLibrary
+  m_EditorClassIdentifier: TheLastShift.Audio::TheLastShift.Audio.HospitalAudioLibrary
+  hospitalAmbience: {fileID: 8300000, guid: 4638b4b368f02244285edbe69644ac6d, type: 3}
+  electrical: {fileID: 8300000, guid: d8656b8c5f93c164991734fde7d39967, type: 3}
+  generatorLoop: {fileID: 8300000, guid: c59ffd4a54da96b448f142b495223d20, type: 3}
+  generatorStart: {fileID: 8300000, guid: 4f42d6f66127f4340bf3e736bce5a888, type: 3}
+  doorOpen: {fileID: 8300000, guid: 218f83da0bd98e543860ca1894f01c1b, type: 3}
+  doorClose: {fileID: 8300000, guid: 97d491b8402296148a6fe6452ae531d0, type: 3}
+  fuseInstall: {fileID: 8300000, guid: 1d716591a00f4af4fb2cb63e1269b38a, type: 3}
+  keypadSuccess: {fileID: 8300000, guid: 5ac842743f183704395beb4cb60a86c3, type: 3}
+  keypadFailure: {fileID: 8300000, guid: 0c25e3d82431d1640be70e19397bd9d4, type: 3}
+  watcherAlert: {fileID: 8300000, guid: d3f7e6ab4249cb94d9281b34c4a8977e, type: 3}
+  watcherChase: {fileID: 8300000, guid: bbce0e120f689134e8fce748cd9cc558, type: 3}
+  gameOver: {fileID: 8300000, guid: fc79180f458f663458803b61ea5721f3, type: 3}
+  breath: {fileID: 8300000, guid: 7e56e5ff68970e642b0b992a78262f2c, type: 3}
+  memoryTransition: {fileID: 8300000, guid: bddbe2c323a9cff49a0c2edff49a3748, type: 3}
+  endingTransition: {fileID: 8300000, guid: 446be168856533649a9fd421efeb27dc, type: 3}
+  footsteps:
+  - {fileID: 8300000, guid: 421ab64852612c442824877a2a99d43f, type: 3}
+  - {fileID: 8300000, guid: f22aadbafe6ea904ebecf8b8ae4b3573, type: 3}
+  - {fileID: 8300000, guid: b88f0ba9dd0e2f644a4c6f208739ef9e, type: 3}
+  - {fileID: 8300000, guid: c04f09e21ee10124c955f1bb233fc439, type: 3}
+  - {fileID: 8300000, guid: 9c6ecc437d26c3c46a00b91248e5e91c, type: 3}

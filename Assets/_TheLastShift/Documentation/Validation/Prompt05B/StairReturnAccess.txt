@@ -1,0 +1,2 @@
+StairPowerGate_West requested=True state=Open unlocked=True
+StairPowerGate_East requested=True state=Open unlocked=True

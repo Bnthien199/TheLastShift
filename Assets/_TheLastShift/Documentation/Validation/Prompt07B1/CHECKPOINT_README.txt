@@ -1,0 +1,1 @@
+Checkpoint before07B1:51 files; scene/UI/source/test baseline under Backup. Preserve these snapshots. See report section12 for rollback order; move newly added sources/tests outside Assets before restoring old UIStateManager, to avoid compile errors. Difficulty-only rollback is serialized values in the scene.

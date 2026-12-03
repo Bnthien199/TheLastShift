@@ -1,0 +1,18 @@
+{
+    "label": "FullRouteMatrix_I",
+    "state": "Passed",
+    "utc": "2026-10-28T07:35:45.4336346Z",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 766.9813755,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017RouteMatrix10C2C1PlayTests.AllFourContinuousRouteVariantsHaveNoWarpsOrVerifiedSkinPenetration",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 766.882422
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+Hospital: volume=0.1,blend=0,clip=PsychologicalDrone,playing=True
+Floor01Zone: target=0.075,actual=0.075,3D=1,range=2..15,listener distance=32.2721
+Floor02Zone: target=0.075,actual=0,3D=1,range=2..15,listener distance=21.05346
+EngineeringZone: target=0.2,actual=0,3D=1,range=2..15,listener distance=42.5314
+Room202Zone: target=0.2,actual=0,3D=1,range=2..15,listener distance=21.97703

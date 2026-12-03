@@ -1,0 +1,26 @@
+# THE LAST SHIFT — Trạng thái dự án
+Ngày: 16/10/2026 (Asia/Bangkok).
+Mốc: Prompt 04A — Door System & Access Control.
+Trạng thái: **PASS** trong scope.
+
+## Hoàn thành
+- Một DoorController thực ở GameplayRoot/Doors/EngineeringDoor_104, tái dùng IInteractable/PlayerInteraction/E và UIStateManager.
+- DoorAccessCondition: Unlocked / RequiresItem / RequiresGameFlag; IGameFlagProvider nhận dependency trực tiếp, không global framework.
+- Cửa 104 yêu cầu security_keycard từ 102, không consume; hinge mở vào phòng -90°, 180°/s; đóng/mở, chặn spam, giữ unlock/state trong session.
+- Collider motor kiểm tra static solids/player trước bước, margin 0.12 m cho CharacterController, dừng/resume khi có vật cản.
+- GameplayHUD dùng chung notification API cho pickup và cửa.
+- Data tương lai POWER_RESTORED, KEYPAD_SOLVED, ISOLATION_UNLOCKED, escape_key đã có; chưa kích hoạt khóa các tuyến đó.
+
+## Kiểm chứng cuối
+- **95/95 EditMode PASS** =80 cũ +15 mới, 0 fail/skip; không sửa test cũ.
+- **30 Play Mode assertions PASS** với Input System Keyboard ảo: E thiếu thẻ/nhặt thẻ/mở/đóng, feedback, keycard retention, spam, collider closed/open traversal, player obstruction không đẩy và resume, Inventory/Inspect blocking.
+- 879/879 object cũ giữ identity/transform/activation; 887 objects, 1 player/camera/EventSystem, 1 DoorController.
+- Validator 0 missing script/broken prefab/issues. Không compile/gameplay error quan sát được; 1 warning WebSocket transport MCP sau Stop, query tiếp vẫn hoạt động.
+- Scene lưu, Play dừng. Authoring leaf mở để giữ architectural-clearance contract; Awake luôn áp startsOpen=false và khóa 104 trước gameplay frame đầu.
+- FPS/Player prefab/Input/generator và toàn bộ code/test cũ khác giữ nguyên; chỉ GameplayHUD có notification API được mở rộng.
+
+## Handoff
+Xem PROMPT_04A_REPORT.md cho exact files, future mapping, validation và manual QA.
+Checkpoint/evidence: Documentation/Validation/Prompt04A/.
+04B có thể inject IGameFlagProvider sau Awake hoặc qua serialized MonoBehaviour, gán các condition assets khi triển khai progression thật.
+Chưa fuse/generator/keypad/objective/AI/checkpoint/cutscene/full pause/game completion/save đĩa. Chưa physical keyboard/Windows build QA.

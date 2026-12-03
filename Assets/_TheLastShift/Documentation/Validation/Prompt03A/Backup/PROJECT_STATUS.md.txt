@@ -1,0 +1,37 @@
+# THE LAST SHIFT — Trạng thái dự án
+Ngày: 16/10/2026 (Asia/Bangkok).
+Mốc: Prompt 02.1 — Production Architectural Refinement.
+Trạng thái: PASS trong phạm vi architectural prototype.
+
+## Đã hoàn thành
+- Giữ đúng 2 tầng, 10 phòng, central-south staircase, spawn và mọi marker.
+- In-place refinement; 513/513 GlobalObjectId gốc giữ nguyên, không rebuild hospital từ đầu.
+- Façade/grid/fascia/foundation, entrance canopy và glass-door proxies đang mở.
+- 17 ceiling panels và 7 roof panels; ô thang không bị trần thấp phủ.
+- Reception counter top 1.13 m, staff surface, storage/chair, khu chờ và wayfinding.
+- Baseboards/protection rails, light housings, compact room signs, hạn chế đỏ tại 205.
+- Handrails/nosing, tỷ lệ giường/bàn mổ và props y tế được tinh chỉnh.
+- Marker GameObjects vẫn active; debug graphics không render runtime, có Editor Gizmos.
+- Scene Visibility cutaway + Restore không đổi activation/collision hoặc làm scene dirty.
+
+## Kiểm chứng cuối
+- Baseline độc lập: 22/22 test cũ đạt trước sửa.
+- Final: 38/38 EditMode cases, 0 fail/skip; không sửa/loại bỏ 22 test cũ.
+- Real CharacterController: 48 điểm ở 3 m/s và 48 ở 5 m/s, lên/xuống và từ 205 về 101.
+- Temporary NavMesh: 16/16 PathComplete gồm patrol loop và đường về reception.
+- Scene validator: 0 missing script/broken prefab/issues; compile/shader không lỗi quan sát được.
+- Play Mode: player grounded, 1 active AudioListener, ceiling raycast đúng, debug Renderer enabled=0.
+- Không mô phỏng keyboard/mouse; ảnh 04 lấy từ PlayerCamera khi Play Mode.
+- Scene đã lưu, Play Mode dừng, forceRenderingOff=0, Scene Visibility hidden=0.
+- 778 objects / 344 collider tổng / 337 hoạt động / 22 material / 10 lights; chưa đo FPS/draw calls/build exe.
+
+## An toàn
+Backup và baseline: Documentation/Validation/Prompt02_1/Backup.
+Giữ Player prefab, FPS controller, Input Actions, MainMenu, SampleScene, Packages, ProjectSettings và bộ test cũ.
+Menu Build cũ nay gọi refinement không phá identity; thiếu reviewed Hospital sẽ dừng.
+Các báo cáo Prompt 01/02 giữ nguyên để lưu lịch sử.
+
+## Còn lại
+Prompt 03: interaction/pickup/inventory/doors/locks/puzzle và các hệ thống gameplay được duyệt tiếp.
+Chưa AI, final art/lighting/âm thanh/UI/cutscene, kính thực, exterior landscape, production NavMesh hoặc Windows build.
+Manual QA khuyến nghị trong PROMPT_02_1_REPORT.md; không có blocker kỹ thuật quan trọng còn lại.

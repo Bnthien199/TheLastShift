@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Failed(Child)" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:24:32Z" duration="154.5190998">
+  <test-suite type="TestSuite" id="1161" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="119" result="Failed" site="Child" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:24:32Z" duration="154.519100" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1155" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="119" result="Failed" site="Child" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:24:32Z" duration="154.506912" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25668" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1156" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="119" result="Failed" site="Child" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:24:32Z" duration="154.503118" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1157" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="119" result="Failed" site="Child" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:24:32Z" duration="154.499594" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1042" name="Subject017Attack10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" testcasecount="12" result="Failed" site="Child" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:24:32Z" duration="154.495389" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1054" name="Room304BackAisleCatchesOnPhysicalContact" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Room304BackAisleCatchesOnPhysicalContact" methodname="Room304BackAisleCatchesOnPhysicalContact" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="2142300672" result="Failed" start-time="2026-11-05 16:21:57Z" end-time="2026-11-05 16:23:17Z" duration="79.079140" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: -5.0f +/- 0.170000002f
+  But was:  -5.4992671f
+]]></message>
+                <stack-trace><![CDATA[at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<VerifyArchiveContact>d__90.MoveNext () [0x000b4] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Room30410C2E3PlayTests.cs:31
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+              </failure>
+            </test-case>
+            <test-case id="1053" name="Room304HistoricalPositionCatchesOnPhysicalContact" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Room304HistoricalPositionCatchesOnPhysicalContact" methodname="Room304HistoricalPositionCatchesOnPhysicalContact" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="1531721612" result="Passed" start-time="2026-11-05 16:23:17Z" end-time="2026-11-05 16:24:32Z" duration="75.394123" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,1 @@
+Floor03 enabled MeshFilter triangle instances=23854; sign atlas=512x512; 12 shadowless spotlights; additional-light rendering mask=2; original renderer masks exclude bit 2. No standalone frame-time measured.

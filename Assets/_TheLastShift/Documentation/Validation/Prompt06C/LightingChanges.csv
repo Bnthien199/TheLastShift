@@ -1,0 +1,8 @@
+Light,EmergencyBefore,EmergencyAfter,PoweredBefore,PoweredAfter,RangeBefore,RangeAfter
+Corridor1_0,0.62,0.47,1.85,1.35,8,6.8
+Corridor1_1,0.62,0.5,1.85,1.45,8,7.2
+Corridor1_2,0.62,0.47,1.85,1.35,8,6.8
+Corridor2_0,0.62,0.43,1.85,1.28,8,7
+Corridor2_1,0.62,0.35,1.85,1.05,8,6.2
+Corridor2_2,0.62,0.42,1.85,1.22,8,6.8
+Corridor2_3,0.62,0.37,1.85,1.1,8,6.4

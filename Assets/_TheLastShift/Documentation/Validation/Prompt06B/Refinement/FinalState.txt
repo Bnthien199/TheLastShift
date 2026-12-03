@@ -1,0 +1,4 @@
+HospitalLevel saved/clean; Play=False
+EditMode186/186 PASS; Behavior45/45 PASS; Retry27/27 PASS
+Console0errors/1 MCP transport warning after Stop; scene validator0issues
+Current art status PARTIAL;14audio clips pending

@@ -1,0 +1,1 @@
+Full patrol while player legitimately leaves wing state=Patrol motor=Settling root=(10.50, 8.01, 9.00) player=(5.00, 7.63, -5.91) sight=False age=1295.318

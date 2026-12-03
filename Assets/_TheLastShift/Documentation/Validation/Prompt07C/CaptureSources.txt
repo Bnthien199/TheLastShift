@@ -1,0 +1,4 @@
+Primary01..09: final isolated presentation fixture, actual PickupItem acquisition and player E/raycast exit; no ExitReady/flag injection. NativeEnding.txt records real70s, no QA clock advance.
+01_ExitSuccess_FullRoute and06_ReceptionMemoryShot_FullRoute: first native112step full route, before panel border/primary-ink-only polish; original cameras unchanged. NativeEnding_FullRouteBeforePanelPolish.txt keeps first70s evidence.
+FullRoute_NativeChase: real activeAI during route. Primary10: actual final credits Menu return.
+Three resolution folders: isolated scheduler-controlled presentation snapshots, no new gameplay or victory. UIResolutions.txt logs15checks. All images actual GameView ScreenCapture, not conceptual assets.

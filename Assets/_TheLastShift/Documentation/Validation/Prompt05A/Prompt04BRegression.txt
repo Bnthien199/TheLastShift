@@ -1,0 +1,134 @@
+PASS; 133 assertions; 58 CC waypoints; feet 0.02999978..4.03
+PASS fresh session inventory
+PASS fresh session flags
+PASS initial denied EngineeringDoor_104
+PASS initial denied StairPowerGate_West
+PASS initial denied StairPowerGate_East
+PASS initial denied ControlDoor_204
+PASS initial denied IsolationDoor_205
+PASS initial denied MainExitDoor_101
+PASS CC waypoint (-20.00, 0.00, 0.00) actual (-20.06, 0.03, -0.08)
+PASS CC waypoint (1.00, 0.00, 0.00) actual (0.94, 0.03, 0.00)
+PASS CC waypoint (1.00, 0.00, -1.30) actual (1.00, 0.03, -1.25)
+PASS unpowered stair collider blocks capsule
+PASS CC waypoint (1.00, 0.00, 0.00) actual (1.00, 0.03, -0.07)
+PASS CC waypoint (-6.00, 0.00, 0.00) actual (-5.95, 0.03, 0.00)
+PASS CC waypoint (-6.00, 0.00, 6.50) actual (-6.00, 0.03, 6.45)
+PASS ray target reachable security keycard102
+PASS nearest solid resolves security keycard102
+PASS interact security keycard102
+PASS keycard owned
+PASS CC waypoint (-6.00, 0.00, 0.00) actual (-6.00, 0.03, 0.10)
+PASS CC waypoint (6.00, 0.00, 0.00) actual (5.95, 0.03, 0.00)
+PASS CC waypoint (6.00, 0.00, 6.80) actual (6.00, 0.03, 6.70)
+PASS ray target reachable fuse01
+PASS nearest solid resolves fuse01
+PASS interact fuse01
+PASS CC waypoint (6.00, 0.00, 0.00) actual (6.00, 0.03, 0.05)
+PASS CC waypoint (18.00, 0.00, 0.80) actual (17.93, 0.03, 0.80)
+PASS ray target reachable 104 keycard door
+PASS nearest solid resolves 104 keycard door
+PASS interact 104 keycard door
+PASS motor fully open EngineeringDoor_104
+PASS CC waypoint (18.00, 0.00, 5.00) actual (18.00, 0.03, 4.94)
+PASS CC waypoint (15.00, 0.00, 5.00) actual (15.10, 0.03, 5.00)
+PASS CC waypoint (15.00, 0.00, 6.80) actual (15.00, 0.03, 6.75)
+PASS ray target reachable fuse02
+PASS nearest solid resolves fuse02
+PASS interact fuse02
+PASS CC waypoint (15.00, 0.00, 5.00) actual (15.00, 0.03, 5.10)
+PASS CC waypoint (20.70, 0.00, 5.00) actual (20.65, 0.03, 5.00)
+PASS ray target reachable fuse box
+PASS nearest solid resolves fuse box
+PASS interact fuse box
+PASS puzzle gameplay blocks
+PASS puzzle rejects overlay stack
+PASS UI independently installs both fuses
+PASS fuses retained
+PASS Escape handler restores gameplay
+PASS CC waypoint (19.00, 0.00, 6.70) actual (19.05, 0.03, 6.65)
+PASS ray target reachable generator
+PASS nearest solid resolves generator
+PASS interact generator
+PASS power flag set
+PASS generator visible power light
+PASS CC waypoint (18.00, 0.00, 5.00) actual (18.03, 0.03, 5.05)
+PASS CC waypoint (18.00, 0.00, 0.00) actual (18.00, 0.03, 0.10)
+PASS CC waypoint (1.00, 0.00, 0.00) actual (1.05, 0.03, 0.00)
+PASS CC waypoint (0.60, 0.00, -0.80) actual (0.63, 0.03, -0.74)
+PASS ray target reachable west stair leaf
+PASS nearest solid resolves west stair leaf
+PASS interact west stair leaf
+PASS motor fully open StairPowerGate_West
+PASS east stair leaf interaction
+PASS motor fully open StairPowerGate_East
+PASS CC waypoint (1.00, 0.00, -4.00) actual (0.99, 0.22, -3.92)
+PASS CC waypoint (1.00, 2.00, -13.00) actual (1.00, 2.03, -12.92)
+PASS CC waypoint (5.00, 2.00, -13.00) actual (4.95, 2.03, -13.00)
+PASS CC waypoint (5.00, 4.00, -3.20) actual (5.00, 4.03, -3.30)
+PASS CC waypoint (5.00, 4.00, 0.00) actual (5.00, 4.03, -0.10)
+PASS CC waypoint (-15.50, 4.00, 0.00) actual (-15.45, 4.03, 0.00)
+PASS CC waypoint (-15.50, 4.00, 10.50) actual (-15.50, 4.03, 10.45)
+PASS ray target reachable patient record201
+PASS nearest solid resolves patient record201
+PASS interact patient record201
+PASS readable incident clue
+PASS actual inspect document
+PASS CC waypoint (-15.50, 4.00, 0.00) actual (-15.50, 4.03, 0.10)
+PASS CC waypoint (-5.50, 4.00, 0.00) actual (-5.55, 4.03, 0.00)
+PASS CC waypoint (-5.50, 4.00, 5.00) actual (-5.50, 4.03, 4.90)
+PASS CC waypoint (-5.50, 4.00, 0.00) actual (-5.50, 4.03, 0.05)
+PASS CC waypoint (5.50, 4.00, 0.00) actual (5.45, 4.03, 0.00)
+PASS CC waypoint (5.50, 4.00, 4.50) actual (5.50, 4.03, 4.45)
+PASS CC waypoint (3.00, 4.00, 4.50) actual (3.10, 4.03, 4.50)
+PASS ray target reachable keypad203
+PASS nearest solid resolves keypad203
+PASS interact keypad203
+PASS wrong button code denied
+PASS 1408 button code accepted
+PASS CC waypoint (5.50, 4.00, 4.50) actual (5.45, 4.03, 4.50)
+PASS CC waypoint (5.50, 4.00, 0.00) actual (5.50, 4.03, 0.05)
+PASS CC waypoint (15.50, 4.00, 0.80) actual (15.42, 4.03, 0.79)
+PASS ray target reachable 204 keypad door
+PASS nearest solid resolves 204 keypad door
+PASS interact 204 keypad door
+PASS motor fully open ControlDoor_204
+PASS CC waypoint (15.50, 4.00, 5.00) actual (15.50, 4.03, 4.94)
+PASS CC waypoint (15.50, 4.00, 10.30) actual (15.50, 4.03, 10.24)
+PASS ray target reachable isolation control204
+PASS nearest solid resolves isolation control204
+PASS interact isolation control204
+PASS console unlocks isolation
+PASS CC waypoint (15.50, 4.00, 5.00) actual (15.50, 4.03, 5.09)
+PASS CC waypoint (15.50, 4.00, 0.00) actual (15.50, 4.03, 0.09)
+PASS CC waypoint (25.50, 4.00, 0.80) actual (25.43, 4.03, 0.79)
+PASS ray target reachable 205 isolation door
+PASS nearest solid resolves 205 isolation door
+PASS interact 205 isolation door
+PASS motor fully open IsolationDoor_205
+PASS CC waypoint (25.50, 4.00, 4.50) actual (25.50, 4.03, 4.44)
+PASS CC waypoint (23.00, 4.00, 6.00) actual (23.08, 4.03, 5.95)
+PASS CC waypoint (23.00, 4.00, 10.40) actual (23.00, 4.03, 10.35)
+PASS ray target reachable escape key205
+PASS nearest solid resolves escape key205
+PASS interact escape key205
+PASS owned key alone cannot complete
+PASS CC waypoint (23.00, 4.00, 6.00) actual (23.00, 4.03, 6.10)
+PASS CC waypoint (25.50, 4.00, 4.50) actual (25.44, 4.03, 4.54)
+PASS CC waypoint (25.50, 4.00, 0.00) actual (25.50, 4.03, 0.09)
+PASS CC waypoint (5.00, 4.00, 0.00) actual (5.10, 4.03, 0.00)
+PASS CC waypoint (5.00, 4.00, -3.20) actual (5.00, 4.03, -3.15)
+PASS CC waypoint (5.00, 2.00, -13.00) actual (5.00, 2.03, -12.95)
+PASS CC waypoint (1.00, 2.00, -13.00) actual (1.05, 2.03, -13.00)
+PASS CC waypoint (1.00, 0.00, -3.20) actual (1.00, 0.03, -3.30)
+PASS CC waypoint (1.00, 0.00, 0.00) actual (1.00, 0.03, -0.10)
+PASS CC waypoint (-20.00, 0.00, 0.00) actual (-19.95, 0.03, 0.00)
+PASS CC waypoint (-23.80, 0.00, 0.00) actual (-23.75, 0.03, 0.00)
+PASS ray target reachable main exit101
+PASS nearest solid resolves main exit101
+PASS interact main exit101
+PASS exit event waits for physical open
+PASS motor fully open MainExitDoor_101
+PASS ExitReady after gated open, key retained
+PASS CC waypoint (-26.50, 0.00, 0.00) actual (-26.45, 0.03, 0.00)
+PASS physical exit passage

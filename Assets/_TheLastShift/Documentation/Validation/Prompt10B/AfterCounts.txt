@@ -1,0 +1,2 @@
+Scene objects=1158; renderer components=838; enabled renderers=677; lights=33; circuits=30
+Floor03 objects=159; renderer components=132; enabled renderers=102

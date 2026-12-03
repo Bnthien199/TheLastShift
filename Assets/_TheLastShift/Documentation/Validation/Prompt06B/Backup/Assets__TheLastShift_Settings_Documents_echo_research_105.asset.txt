@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7136bf6565b2f342befde621446cf96, type: 3}
+  m_Name: echo_research_105
+  m_EditorClassIdentifier: TheLastShift.Runtime::TheLastShift.Inspect.DocumentDefinition
+  documentId: echo_research_105
+  title: "H\u1ED2 S\u01A0 NGHI\xCAN C\u1EE8U ECHO"
+  body: "D\u1EF1 \xE1n ECHO \u0111\u01B0\u1EE3c tri\u1EC3n khai v\u1EDBi m\u1EE5c
+    \u0111\xEDch ph\u1EE5c h\u1ED3i k\xFD \u1EE9c b\u1EB1ng k\xEDch th\xEDch th\u1EA7n
+    kinh.\n\n\u0110\u1ED1i t\u01B0\u1EE3ng th\u1EED nghi\u1EC7m 017 \u0111\xE3 xu\u1EA5t
+    hi\u1EC7n nh\u1EEFng ph\u1EA3n \u1EE9ng b\u1EA5t th\u01B0\u1EDDng.\n\nC\xE1c
+    th\u1EED nghi\u1EC7m sau ng\xE0y 14/08/2014 ph\u1EA3i \u0111\u01B0\u1EE3c gi\u1EEF
+    b\xED m\u1EADt."
+  documentType: 1
+  illustration: {fileID: 0}
+  relatedItem: {fileID: 0}

@@ -1,0 +1,43 @@
+{
+  "beforeSHA256": "93c2c8a94b890e1ea62ec7c8288a5e0afd6127bb5c654bd08c93718b750a7f07",
+  "afterSHA256": "4c560d64c2db18a900b86db3921c62fa5cc4a2354978e28a594282ed0b4c0f25",
+  "liveSHA256": "4c560d64c2db18a900b86db3921c62fa5cc4a2354978e28a594282ed0b4c0f25",
+  "totalBlocks": 5294,
+  "changedBlocks": {
+    "803802722": {
+      "class": 114,
+      "lines": [
+        "-    poweredIntensity: 13",
+        "+    poweredIntensity: 19"
+      ]
+    },
+    "1806461113": {
+      "class": 108,
+      "lines": [
+        "-  m_Range: 10.5",
+        "+  m_Range: 15.5",
+        "-  m_InnerSpotAngle: 104",
+        "+  m_InnerSpotAngle: 116"
+      ]
+    },
+    "2043264404": {
+      "class": 4,
+      "lines": [
+        "-  m_LocalRotation: {x: -0.77765274, y: -0.3656792, z: -0.21762064, w: -0.4627917}",
+        "+  m_LocalRotation: {x: -0.93511516, y: -0.10279828, z: -0.037054956, w: -0.33707452}"
+      ]
+    },
+    "2043264405": {
+      "class": 108,
+      "lines": [
+        "-  m_Range: 6.35",
+        "-  m_SpotAngle: 140",
+        "-  m_InnerSpotAngle: 106",
+        "+  m_Range: 7.4",
+        "+  m_SpotAngle: 150",
+        "+  m_InnerSpotAngle: 128"
+      ]
+    }
+  },
+  "outsideScope": 0
+}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbffc8f212ad75549beb95b90a1fbb4f, type: 3}
+  m_Name: Subject017AttackEnvelope
+  m_EditorClassIdentifier: TheLastShift.Runtime::TheLastShift.Navigation.Subject017ClearanceProfile
+  narrow:
+  - center: {x: -0.09522349, y: 0.80990225, z: 0.79231715}
+    half: {x: 1.1268717, y: 0.8194906, z: 1.5020088}
+  normal:
+  - center: {x: -0.09522349, y: 0.80990225, z: 0.79231715}
+    half: {x: 1.1268717, y: 0.8194906, z: 1.5020088}
+  phaseController: {fileID: 0}
+  sourceMesh: {fileID: 4300000, guid: 6d2ddbb546e3a5e43ac9c44ce2fb124e, type: 2}
+  sampledPoses: 745
+  padding: 0.015

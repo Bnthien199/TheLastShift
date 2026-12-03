@@ -1,0 +1,127 @@
+PASS 18 authoritative circuits, powered=False
+PASS Corridor1_0 configured state
+PASS Corridor1_1 configured state
+PASS Corridor1_2 configured state
+PASS Corridor2_0 configured state
+PASS Corridor2_1 configured state
+PASS Corridor2_2 configured state
+PASS Corridor2_3 configured state
+PASS Reception configured state
+PASS Stairwell configured state
+PASS FixtureRoom_102_Diffuser configured state
+PASS FixtureRoom_103_Diffuser configured state
+PASS FixtureRoom_104_Diffuser configured state
+PASS FixtureRoom_105_Diffuser configured state
+PASS FixtureRoom_201_Diffuser configured state
+PASS FixtureRoom_202_Diffuser configured state
+PASS FixtureRoom_203_Diffuser configured state
+PASS FixtureRoom_204_Diffuser configured state
+PASS FixtureRoom_205_Diffuser configured state
+PASS four isolated corridor flicker sources
+CAPTURE BeforePower_Corridor camera=(-10.00, 1.68, 0.00) power=False
+CAPTURE 01_Reception_Darker camera=(-23.00, 1.68, -4.00) power=False
+CAPTURE Item101_Raw camera=(-18.00, 1.68, -7.35) power=False
+PASS real raycast Pickup_FlashlightPickup_101
+PASS handheld flashlight owned
+CAPTURE Item102_Raw camera=(-6.00, 1.68, 6.55) power=False
+PASS real raycast Pickup_SecurityKeycard_102
+PASS card-sized security card owned
+CAPTURE Item103_Raw camera=(6.00, 1.68, 7.05) power=False
+PASS real raycast Pickup_Fuse01_103
+PASS archive fuse owned
+CAPTURE Item104_Raw camera=(15.00, 1.68, 7.05) power=False
+PASS real raycast Pickup_Fuse02_104
+PASS toolbox fuse owned
+PASS real raycast FuseBox_104_Interaction
+PASS fuse panel accessible
+PASS real raycast Generator_104_Interaction
+PASS 18 authoritative circuits, powered=True
+PASS Corridor1_0 configured state
+PASS Corridor1_1 configured state
+PASS Corridor1_2 configured state
+PASS Corridor2_0 configured state
+PASS Corridor2_1 configured state
+PASS Corridor2_2 configured state
+PASS Corridor2_3 configured state
+PASS Reception configured state
+PASS Stairwell configured state
+PASS FixtureRoom_102_Diffuser configured state
+PASS FixtureRoom_103_Diffuser configured state
+PASS FixtureRoom_104_Diffuser configured state
+PASS FixtureRoom_105_Diffuser configured state
+PASS FixtureRoom_201_Diffuser configured state
+PASS FixtureRoom_202_Diffuser configured state
+PASS FixtureRoom_203_Diffuser configured state
+PASS FixtureRoom_204_Diffuser configured state
+PASS FixtureRoom_205_Diffuser configured state
+CAPTURE 02_Floor01_Corridor_Darker camera=(-10.00, 1.68, 0.00) power=True
+CAPTURE 03_Floor02_Corridor_Darker camera=(-17.00, 5.68, 0.00) power=True
+PASS existing202 reveal activates
+CAPTURE 06_Operating202_Darker camera=(-3.00, 5.68, 5.90) power=True
+PASS 202 event exactly once
+PASS 18 authoritative circuits, powered=True
+PASS Corridor1_0 configured state
+PASS Corridor1_1 configured state
+PASS Corridor1_2 configured state
+PASS Corridor2_0 configured state
+PASS Corridor2_1 configured state
+PASS Corridor2_2 configured state
+PASS Corridor2_3 configured state
+PASS Reception configured state
+PASS Stairwell configured state
+PASS FixtureRoom_102_Diffuser configured state
+PASS FixtureRoom_103_Diffuser configured state
+PASS FixtureRoom_104_Diffuser configured state
+PASS FixtureRoom_105_Diffuser configured state
+PASS FixtureRoom_201_Diffuser configured state
+PASS FixtureRoom_202_Diffuser configured state
+PASS FixtureRoom_203_Diffuser configured state
+PASS FixtureRoom_204_Diffuser configured state
+PASS FixtureRoom_205_Diffuser configured state
+PASS real raycast Keypad_203_Interaction
+PASS keypad reachable
+PASS existing keypad code1408 progresses
+PASS real raycast IsolationConsole_204_Interaction
+PASS existing console unlocks205
+CAPTURE 07_Isolation205_Darker camera=(25.50, 5.68, 5.00) power=True
+PASS event finished exactly once 0
+PASS event finished exactly once 1
+PASS event finished exactly once 2
+PASS 18 authoritative circuits, powered=True
+PASS Corridor1_0 configured state
+PASS Corridor1_1 configured state
+PASS Corridor1_2 configured state
+PASS Corridor2_0 configured state
+PASS Corridor2_1 configured state
+PASS Corridor2_2 configured state
+PASS Corridor2_3 configured state
+PASS Reception configured state
+PASS Stairwell configured state
+PASS FixtureRoom_102_Diffuser configured state
+PASS FixtureRoom_103_Diffuser configured state
+PASS FixtureRoom_104_Diffuser configured state
+PASS FixtureRoom_105_Diffuser configured state
+PASS FixtureRoom_201_Diffuser configured state
+PASS FixtureRoom_202_Diffuser configured state
+PASS FixtureRoom_203_Diffuser configured state
+PASS FixtureRoom_204_Diffuser configured state
+PASS FixtureRoom_205_Diffuser configured state
+PASS QA Watcher corridor pose on NavMesh
+CAPTURE WatcherCorridor_Visibility camera=(-10.00, 5.68, 0.00) power=True
+PASS stairwell safety fill preserved
+CAPTURE Staircase_Visibility camera=(5.00, 5.68, -3.20) power=True
+PASS real raycast Document_echo_research_105
+PASS Inspect echo_research_105
+PASS real raycast Document_patient_echo_017
+PASS Inspect patient_echo_017
+PASS real raycast Document_photograph_017
+PASS Inspect photograph_017
+PASS real raycast Pickup_EscapeKey_205
+PASS escape key remains reachable
+PASS real raycast MainExitDoor_101
+PASS main exit access preserved after native motor completes
+PASS flicker remains lit Corridor1_2
+PASS flicker remains lit Corridor2_0
+PASS flicker remains lit Corridor2_1
+PASS flicker remains lit Corridor2_3
+RESULT PASS focused interaction/light/events QA; teleported player and controlled AI poses, no native full-route claim

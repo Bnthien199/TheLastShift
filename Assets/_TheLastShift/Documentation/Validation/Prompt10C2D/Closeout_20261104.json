@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-04",
+  "timezone": "Asia/Bangkok",
+  "currentNativeRecheck": "NOT RUN — Unity/MCP unavailable",
+  "testedOriginalFileHashes": [
+    {
+      "path": "Assets/_TheLastShift/Resources/EndingCredits.json",
+      "matchesTestedAudit": true,
+      "sha256": "f05d86383c8749e97c2153597ff62b6fd2891fd437db235fcd2c598d16ee3f48"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+      "matchesTestedAudit": true,
+      "sha256": "66fc4a1ae07e90578d38975f9a596e1805cf50287c267a0de8fbde978bb2de41"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs",
+      "matchesTestedAudit": true,
+      "sha256": "f9a8b08654a9adf0973d8b253397e6a16679820a996d4cc615950048e2b58b61"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/UI/EchoEndingSequence.cs",
+      "matchesTestedAudit": true,
+      "sha256": "82ebb4f59310d3f4c37107ed838312f816475bc318f867ec17afeb68f3077d9d"
+    }
+  ],
+  "savedTestResults": [
+    {
+      "name": "LiveFinal10C2D",
+      "status": "succeeded",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 253.5657656,
+      "resultState": "Passed"
+    },
+    {
+      "name": "SpeedAndUI10C2D",
+      "status": "succeeded",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 224.6211947,
+      "resultState": "Passed"
+    },
+    {
+      "name": "EditFinal10C2D",
+      "status": "succeeded",
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 60.5064574,
+      "resultState": "Passed"
+    },
+    {
+      "name": "RegressionFinal10C2D",
+      "status": "succeeded",
+      "total": 12,
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 456.6890832,
+      "resultState": "Passed"
+    },
+    {
+      "name": "DynamicNoise10C2D",
+      "status": "succeeded",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 65.7583222,
+      "resultState": "Passed"
+    }
+  ],
+  "reportBytes": 10695
+}

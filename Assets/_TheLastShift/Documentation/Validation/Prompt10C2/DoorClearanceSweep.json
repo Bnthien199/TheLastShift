@@ -1,0 +1,3667 @@
+{
+  "method": "Unity-baked skin, 48 poses/gait; 8 entry phases; 0.05 m route samples; both directions; 2 mm interior threshold against exact BoxCollider transforms; unit scale and original clips unchanged. A collision proves this gait/route unsafe; CLEAR here would not prove arbitrary-route navigation.",
+  "measurements": [
+    {
+      "clip": "Crawl",
+      "group": "coreBodyIncludingHead",
+      "min": [
+        -0.9091185331344604,
+        0.4451911449432373,
+        -0.175606831908226
+      ],
+      "max": [
+        0.29308420419692993,
+        1.4680595397949219,
+        1.989267349243164
+      ],
+      "size": [
+        1.2022027969360352,
+        1.0228683948516846,
+        2.1648740768432617
+      ]
+    },
+    {
+      "clip": "Crawl",
+      "group": "wholeVisibleSkin",
+      "min": [
+        -1.188664197921753,
+        0.005411643069237471,
+        -0.6655577421188354
+      ],
+      "max": [
+        1.016739010810852,
+        1.4680595397949219,
+        1.989267349243164
+      ],
+      "size": [
+        2.2054033279418945,
+        1.4626479148864746,
+        2.654825210571289
+      ]
+    },
+    {
+      "clip": "FastCrawl",
+      "group": "coreBodyIncludingHead",
+      "min": [
+        -0.9082691669464111,
+        0.4417889416217804,
+        -0.15984772145748138
+      ],
+      "max": [
+        0.29349589347839355,
+        1.3892141580581665,
+        2.02522611618042
+      ],
+      "size": [
+        1.2017650604248047,
+        0.9474252462387085,
+        2.1850738525390625
+      ]
+    },
+    {
+      "clip": "FastCrawl",
+      "group": "wholeVisibleSkin",
+      "min": [
+        -1.2246941328048706,
+        0.005411613266915083,
+        -0.7215791344642639
+      ],
+      "max": [
+        1.0249300003051758,
+        1.3892141580581665,
+        2.02522611618042
+      ],
+      "size": [
+        2.249624252319336,
+        1.3838025331497192,
+        2.746805191040039
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -5.611090898513794,
+          8.799880216121673,
+          1.367747390270233
+        ],
+        "penetrationMetres": 0.007747318146680727,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.75
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -5.64601743221283,
+          8.841081509590149,
+          1.4470884799957275
+        ],
+        "penetrationMetres": 0.046017422743818905,
+        "verticesInside": 49,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.62787139415741,
+          8.704545447826385,
+          1.4373541593551638
+        ],
+        "penetrationMetres": 0.027871385740869403,
+        "verticesInside": 30,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.625474691390991,
+          8.70986879825592,
+          1.4211386680603026
+        ],
+        "penetrationMetres": 0.021138668060302734,
+        "verticesInside": 8,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.6000000000000001
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 5842,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.609220504760742,
+          8.722706387042999,
+          1.4045984506607057
+        ],
+        "penetrationMetres": 0.004598450660705566,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.615111589431763,
+          8.683758447170257,
+          1.3751523375511172
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 5560,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -5.610542058944702,
+          8.706530997753143,
+          1.4063935756683352
+        ],
+        "penetrationMetres": 0.006393575668335316,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -5.605849504470825,
+          8.718610773086548,
+          1.3688642263412478
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -3.388909101486206,
+          8.799880216121673,
+          1.632252609729767
+        ],
+        "penetrationMetres": 0.00774744694668069,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.25
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -3.3539825677871704,
+          8.841081509590149,
+          1.5529115200042725
+        ],
+        "penetrationMetres": 0.046017590025224916,
+        "verticesInside": 49,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.3721286058425903,
+          8.704545447826385,
+          1.5626458406448362
+        ],
+        "penetrationMetres": 0.02787155239079304,
+        "verticesInside": 30,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.374525308609009,
+          8.70986879825592,
+          1.5788613319396974
+        ],
+        "penetrationMetres": 0.021138668060302734,
+        "verticesInside": 8,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.4
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 5842,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.390779495239258,
+          8.722706387042999,
+          1.5954015493392943
+        ],
+        "penetrationMetres": 0.004598450660705566,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.3848884105682373,
+          8.683758447170257,
+          1.6248476624488828
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 5560,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -3.389457941055298,
+          8.706530997753143,
+          1.5936064243316648
+        ],
+        "penetrationMetres": 0.006393575668335316,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -3.394150495529175,
+          8.718610773086548,
+          1.6311357736587522
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.613990426063538,
+          8.708422193527221,
+          1.4126734018325808
+        ],
+        "penetrationMetres": 0.012673401832580922,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 5564,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.6131614446640015,
+          8.634250769615173,
+          1.4109209775924683
+        ],
+        "penetrationMetres": 0.010920977592468262,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.4500000000000002
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.609031796455383,
+          8.591675589084625,
+          1.3824883222579958
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.606487274169922,
+          8.603660712242126,
+          1.366112232208252
+        ],
+        "penetrationMetres": 0.00611215998920649,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.609151601791382,
+          8.697482714653015,
+          1.373125743865967
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -5.610337495803833,
+          8.846380362510681,
+          1.3684762239456179
+        ],
+        "penetrationMetres": 0.008476151864629316,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway301_Jamb-1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.604631543159485,
+          8.737509260177612,
+          1.3666192531585692
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          0.6000000000000001
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Wall03_301_Front_0",
+        "vertex": 7660,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -5.602958559989929,
+          8.711027929782867,
+          1.4049572706222535
+        ],
+        "penetrationMetres": 0.0029585530183333653,
+        "verticesInside": 1,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.3860095739364624,
+          8.708422193527221,
+          1.5873265981674192
+        ],
+        "penetrationMetres": 0.012673401832580922,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 5564,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.3868385553359985,
+          8.634250769615173,
+          1.5890790224075317
+        ],
+        "penetrationMetres": 0.010920977592468262,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.55
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.3909682035446167,
+          8.591675589084625,
+          1.6175116777420042
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.393512725830078,
+          8.603660712242126,
+          1.633887767791748
+        ],
+        "penetrationMetres": 0.006112288789206204,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.390848398208618,
+          8.697482714653015,
+          1.626874256134033
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -3.389662504196167,
+          8.846380362510681,
+          1.6315237760543821
+        ],
+        "penetrationMetres": 0.00847628066462928,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway301_Jamb1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.395368456840515,
+          8.737509260177612,
+          1.6333807468414308
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "301",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -4.5,
+          8.01,
+          2.4
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Wall03_301_Front_1",
+        "vertex": 7660,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.397041440010071,
+          8.711027929782867,
+          1.5950427293777465
+        ],
+        "penetrationMetres": 0.0029587188012904163,
+        "verticesInside": 1,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          1.388909101486206,
+          8.799880216121673,
+          1.367747390270233
+        ],
+        "penetrationMetres": 0.007747318146680727,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.75
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          1.3539825677871704,
+          8.841081509590149,
+          1.4470884799957275
+        ],
+        "penetrationMetres": 0.04601745562522525,
+        "verticesInside": 49,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3721286058425903,
+          8.704545447826385,
+          1.4373541593551638
+        ],
+        "penetrationMetres": 0.027871417990793377,
+        "verticesInside": 30,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3745253086090088,
+          8.70986879825592,
+          1.4211386680603026
+        ],
+        "penetrationMetres": 0.021138668060302734,
+        "verticesInside": 8,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.6000000000000001
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 5842,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3907794952392578,
+          8.722706387042999,
+          1.4045984506607057
+        ],
+        "penetrationMetres": 0.004598450660705566,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3848884105682373,
+          8.683758447170257,
+          1.3751523375511172
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 5560,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          1.3894579410552979,
+          8.706530997753143,
+          1.4063935756683352
+        ],
+        "penetrationMetres": 0.006393575668335316,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          1.3941504955291748,
+          8.718610773086548,
+          1.3688642263412478
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          3.611090898513794,
+          8.799880216121673,
+          1.632252609729767
+        ],
+        "penetrationMetres": 0.00774744694668069,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.25
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          3.6460174322128296,
+          8.841081509590149,
+          1.5529115200042725
+        ],
+        "penetrationMetres": 0.046017347625225115,
+        "verticesInside": 49,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.6278713941574097,
+          8.704545447826385,
+          1.5626458406448362
+        ],
+        "penetrationMetres": 0.027871309990793236,
+        "verticesInside": 30,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.625474691390991,
+          8.70986879825592,
+          1.5788613319396974
+        ],
+        "penetrationMetres": 0.021138668060302734,
+        "verticesInside": 8,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.4
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 5842,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.609220504760742,
+          8.722706387042999,
+          1.5954015493392943
+        ],
+        "penetrationMetres": 0.004598450660705566,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.6151115894317627,
+          8.683758447170257,
+          1.6248476624488828
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 5560,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          3.610542058944702,
+          8.706530997753143,
+          1.5936064243316648
+        ],
+        "penetrationMetres": 0.006393575668335316,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          3.605849504470825,
+          8.718610773086548,
+          1.6311357736587522
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3860095739364624,
+          8.708422193527221,
+          1.4126734018325808
+        ],
+        "penetrationMetres": 0.012673401832580922,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 5564,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3868385553359985,
+          8.634250769615173,
+          1.4109209775924683
+        ],
+        "penetrationMetres": 0.010920977592468262,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.4500000000000002
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3909682035446167,
+          8.591675589084625,
+          1.3824883222579958
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3935127258300781,
+          8.603660712242126,
+          1.366112232208252
+        ],
+        "penetrationMetres": 0.00611215998920649,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3908483982086182,
+          8.697482714653015,
+          1.373125743865967
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          1.389662504196167,
+          8.846380362510681,
+          1.3684762239456179
+        ],
+        "penetrationMetres": 0.008476151864629316,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway302_Jamb-1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3953684568405151,
+          8.737509260177612,
+          1.3666192531585692
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          0.6000000000000001
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Wall03_302_Front_0",
+        "vertex": 7660,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          1.3970414400100708,
+          8.711027929782867,
+          1.4049572706222535
+        ],
+        "penetrationMetres": 0.002958584401290487,
+        "verticesInside": 1,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.6139904260635376,
+          8.708422193527221,
+          1.5873265981674192
+        ],
+        "penetrationMetres": 0.012673401832580922,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 5564,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.6131614446640015,
+          8.634250769615173,
+          1.5890790224075317
+        ],
+        "penetrationMetres": 0.010920977592468262,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.55
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.6090317964553833,
+          8.591675589084625,
+          1.6175116777420042
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.606487274169922,
+          8.603660712242126,
+          1.633887767791748
+        ],
+        "penetrationMetres": 0.006112288789206204,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.609151601791382,
+          8.697482714653015,
+          1.626874256134033
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          3.610337495803833,
+          8.846380362510681,
+          1.6315237760543821
+        ],
+        "penetrationMetres": 0.00847628066462928,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway302_Jamb1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.604631543159485,
+          8.737509260177612,
+          1.6333807468414308
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "302",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          2.5,
+          8.01,
+          2.4
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Wall03_302_Front_1",
+        "vertex": 7660,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          3.602958559989929,
+          8.711027929782867,
+          1.5950427293777465
+        ],
+        "penetrationMetres": 0.0029584764012906104,
+        "verticesInside": 1,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          9.388909101486206,
+          8.799880216121673,
+          1.367747390270233
+        ],
+        "penetrationMetres": 0.007747318146680727,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.75
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7656,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          9.349019646644592,
+          8.752148518562317,
+          1.4281748533248901
+        ],
+        "penetrationMetres": 0.04901964664459229,
+        "verticesInside": 90,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 5562,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.349813103675842,
+          8.733817646503448,
+          1.4113585472106935
+        ],
+        "penetrationMetres": 0.04981310367584229,
+        "verticesInside": 58,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7654,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          9.35992681980133,
+          8.82317275762558,
+          1.3951610565185546
+        ],
+        "penetrationMetres": 0.03516098599596049,
+        "verticesInside": 40,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.6000000000000001
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.376363635063171,
+          8.686984667778015,
+          1.3903923988342286
+        ],
+        "penetrationMetres": 0.023636364936828615,
+        "verticesInside": 18,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.384888410568237,
+          8.683758447170257,
+          1.3751523375511172
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 5599,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          9.376445651054382,
+          8.709574589729309,
+          1.3892266035079959
+        ],
+        "penetrationMetres": 0.023554348945617677,
+        "verticesInside": 14,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          9.394150495529175,
+          8.718610773086548,
+          1.3688642263412478
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          11.611090898513794,
+          8.799880216121673,
+          1.632252609729767
+        ],
+        "penetrationMetres": 0.00774744694668069,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.25
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7656,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          11.650980353355408,
+          8.752148518562317,
+          1.5718251466751099
+        ],
+        "penetrationMetres": 0.04901964664459229,
+        "verticesInside": 90,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 5562,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.650186896324158,
+          8.733817646503448,
+          1.5886414527893065
+        ],
+        "penetrationMetres": 0.04981310367584229,
+        "verticesInside": 58,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7654,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          11.64007318019867,
+          8.82317275762558,
+          1.6048389434814454
+        ],
+        "penetrationMetres": 0.03516111479596021,
+        "verticesInside": 40,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.4
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.623636364936829,
+          8.686984667778015,
+          1.6096076011657714
+        ],
+        "penetrationMetres": 0.023636364936828615,
+        "verticesInside": 18,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.615111589431763,
+          8.683758447170257,
+          1.6248476624488828
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 5599,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          11.623554348945618,
+          8.709574589729309,
+          1.6107733964920041
+        ],
+        "penetrationMetres": 0.023554348945617677,
+        "verticesInside": 14,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          11.605849504470825,
+          8.718610773086548,
+          1.6311357736587522
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.5500000000000003
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7613,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.372015476226807,
+          8.664797792434692,
+          1.3985740423202517
+        ],
+        "penetrationMetres": 0.02798452377319336,
+        "verticesInside": 15,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.369529008865356,
+          8.669237027168274,
+          1.3841646909713745
+        ],
+        "penetrationMetres": 0.024164619806592607,
+        "verticesInside": 9,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.4500000000000002
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.390968203544617,
+          8.591675589084625,
+          1.3824883222579958
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.393512725830078,
+          8.603660712242126,
+          1.366112232208252
+        ],
+        "penetrationMetres": 0.00611215998920649,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.390848398208618,
+          8.697482714653015,
+          1.373125743865967
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.7000000000000002
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          9.389662504196167,
+          8.846380362510681,
+          1.3684762239456179
+        ],
+        "penetrationMetres": 0.008476151864629316,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.6499999999999999
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.395368456840515,
+          8.737509260177612,
+          1.3666192531585692
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          0.6000000000000001
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Doorway303_Jamb-1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          9.38171648979187,
+          8.747205743789673,
+          1.378409242630005
+        ],
+        "penetrationMetres": 0.018283510208129884,
+        "verticesInside": 7,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.4499999999999997
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7613,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.627984523773193,
+          8.664797792434692,
+          1.6014259576797483
+        ],
+        "penetrationMetres": 0.02798452377319336,
+        "verticesInside": 15,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.630470991134644,
+          8.669237027168274,
+          1.6158353090286255
+        ],
+        "penetrationMetres": 0.02416474860659232,
+        "verticesInside": 9,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.55
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.609031796455383,
+          8.591675589084625,
+          1.6175116777420042
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.606487274169922,
+          8.603660712242126,
+          1.633887767791748
+        ],
+        "penetrationMetres": 0.006112288789206204,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.609151601791382,
+          8.697482714653015,
+          1.626874256134033
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.3
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          11.610337495803833,
+          8.846380362510681,
+          1.6315237760543821
+        ],
+        "penetrationMetres": 0.00847628066462928,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.35
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.604631543159485,
+          8.737509260177612,
+          1.6333807468414308
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "303",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          10.5,
+          8.01,
+          2.4
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Doorway303_Jamb1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          11.61828351020813,
+          8.747205743789673,
+          1.621590757369995
+        ],
+        "penetrationMetres": 0.018283510208129884,
+        "verticesInside": 7,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.35
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -6.111090898513794,
+          8.799880216121673,
+          -2.632252609729767
+        ],
+        "penetrationMetres": 0.007747396546680748,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.25
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -6.14601743221283,
+          8.841081509590149,
+          -2.5529115200042725
+        ],
+        "penetrationMetres": 0.04601734705352651,
+        "verticesInside": 49,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.3
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.12787139415741,
+          8.704545447826385,
+          -2.5626458406448362
+        ],
+        "penetrationMetres": 0.027871308272265114,
+        "verticesInside": 30,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.35
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.125474691390991,
+          8.70986879825592,
+          -2.5788613319396974
+        ],
+        "penetrationMetres": 0.021138668060302734,
+        "verticesInside": 8,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.4
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 5842,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.109220504760742,
+          8.722706387042999,
+          -2.5954015493392943
+        ],
+        "penetrationMetres": 0.004598450660705566,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.4499999999999997
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.115111589431763,
+          8.683758447170257,
+          -2.624847662448883
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.4499999999999997
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 5560,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -6.110542058944702,
+          8.706530997753143,
+          -2.5936064243316648
+        ],
+        "penetrationMetres": 0.006393575668335316,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.4499999999999997
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -6.105849504470825,
+          8.718610773086548,
+          -2.631135773658752
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.65
+        ],
+        "phase": 0.47916666666666696,
+        "sample": 23,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -3.888909101486206,
+          8.799880216121673,
+          -2.367747390270233
+        ],
+        "penetrationMetres": 0.007747368546680421,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.75
+        ],
+        "phase": 0.8125,
+        "sample": 39,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 5559,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -3.8539825677871704,
+          8.841081509590149,
+          -2.4470884799957275
+        ],
+        "penetrationMetres": 0.04601721989422374,
+        "verticesInside": 49,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.7000000000000002
+        ],
+        "phase": 0.8333333333333339,
+        "sample": 40,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.8721286058425903,
+          8.704545447826385,
+          -2.4373541593551638
+        ],
+        "penetrationMetres": 0.027871180387120775,
+        "verticesInside": 30,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.65
+        ],
+        "phase": 0.854166666666667,
+        "sample": 41,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.874525308609009,
+          8.70986879825592,
+          -2.4211386680603026
+        ],
+        "penetrationMetres": 0.021138668060302734,
+        "verticesInside": 8,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.6
+        ],
+        "phase": 0.875,
+        "sample": 42,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 5842,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.890779495239258,
+          8.722706387042999,
+          -2.4045984506607057
+        ],
+        "penetrationMetres": 0.004598450660705566,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.5500000000000003
+        ],
+        "phase": 0.8958333333333339,
+        "sample": 43,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 5563,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.8848884105682373,
+          8.683758447170257,
+          -2.375152337551117
+        ],
+        "penetrationMetres": 0.015111589431762697,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.5500000000000003
+        ],
+        "phase": 0.020833333333333925,
+        "sample": 1,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 5560,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -3.889457941055298,
+          8.706530997753143,
+          -2.4063935756683352
+        ],
+        "penetrationMetres": 0.006393575668335316,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "Crawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.5500000000000003
+        ],
+        "phase": 0.14583333333333393,
+        "sample": 7,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 7655,
+        "primaryBone": "Elbow.L_23",
+        "point": [
+          -3.894150495529175,
+          8.718610773086548,
+          -2.368864226341248
+        ],
+        "penetrationMetres": 0.005849504470825196,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.4499999999999997
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.113990426063538,
+          8.708422193527221,
+          -2.587326598167419
+        ],
+        "penetrationMetres": 0.012673401832580922,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 5564,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.1131614446640015,
+          8.634250769615173,
+          -2.5890790224075317
+        ],
+        "penetrationMetres": 0.010920977592468262,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.55
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.109031796455383,
+          8.591675589084625,
+          -2.617511677742004
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.106487274169922,
+          8.603660712242126,
+          -2.633887767791748
+        ],
+        "penetrationMetres": 0.006112238389206511,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.3
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.109151601791382,
+          8.697482714653015,
+          -2.626874256134033
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.3
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -6.110337495803833,
+          8.846380362510681,
+          -2.631523776054382
+        ],
+        "penetrationMetres": 0.008476230264629337,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.35
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway304_Jamb-1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.104631543159485,
+          8.737509260177612,
+          -2.6333807468414308
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 0,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -3.4
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Wall03_CorridorSouth_0",
+        "vertex": 7660,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -6.102958559989929,
+          8.711027929782867,
+          -2.5950427293777465
+        ],
+        "penetrationMetres": 0.0029584731082710645,
+        "verticesInside": 1,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.0,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.5500000000000003
+        ],
+        "phase": 0.8472222222222228,
+        "sample": 41,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.8860095739364624,
+          8.708422193527221,
+          -2.412673401832581
+        ],
+        "penetrationMetres": 0.012673401832580922,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.125,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.5
+        ],
+        "phase": 0.9027777777777777,
+        "sample": 43,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 5564,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.8868385553359985,
+          8.634250769615173,
+          -2.4109209775924683
+        ],
+        "penetrationMetres": 0.010920977592468262,
+        "verticesInside": 3,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.25,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.4500000000000002
+        ],
+        "phase": 0.9583333333333335,
+        "sample": 46,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.8909682035446167,
+          8.591675589084625,
+          -2.382488322257996
+        ],
+        "penetrationMetres": 0.0090317964553833,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.375,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.5
+        ],
+        "phase": 0.15277777777777768,
+        "sample": 7,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 7612,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.893512725830078,
+          8.603660712242126,
+          -2.366112232208252
+        ],
+        "penetrationMetres": 0.006112210389206184,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.5,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.7000000000000002
+        ],
+        "phase": 0.5555555555555558,
+        "sample": 27,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 7658,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.890848398208618,
+          8.697482714653015,
+          -2.373125743865967
+        ],
+        "penetrationMetres": 0.009151601791381836,
+        "verticesInside": 4,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.625,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.7000000000000002
+        ],
+        "phase": 0.6805555555555558,
+        "sample": 33,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 7653,
+        "primaryBone": "UpperArm.L_24",
+        "point": [
+          -3.889662504196167,
+          8.846380362510681,
+          -2.368476223945618
+        ],
+        "penetrationMetres": 0.00847620226462901,
+        "verticesInside": 6,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.75,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.65
+        ],
+        "phase": 0.7361111111111112,
+        "sample": 35,
+        "collider": "Doorway304_Jamb1",
+        "vertex": 5841,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.895368456840515,
+          8.737509260177612,
+          -2.3666192531585692
+        ],
+        "penetrationMetres": 0.004631543159484864,
+        "verticesInside": 2,
+        "coreVerticesInside": 0
+      }
+    },
+    {
+      "portal": "304",
+      "clip": "FastCrawl",
+      "yaw": 180,
+      "startPhase": 0.875,
+      "openingWidth": 2.2,
+      "result": "BLOCKED",
+      "firstHit": {
+        "root": [
+          -5.0,
+          8.01,
+          -1.6
+        ],
+        "phase": 0.791666666666667,
+        "sample": 38,
+        "collider": "Wall03_CorridorSouth_1",
+        "vertex": 7660,
+        "primaryBone": "ForeArm.L_22",
+        "point": [
+          -3.897041440010071,
+          8.711027929782867,
+          -2.4049572706222535
+        ],
+        "penetrationMetres": 0.002958344226614207,
+        "verticesInside": 1,
+        "coreVerticesInside": 0
+      }
+    }
+  ]
+}

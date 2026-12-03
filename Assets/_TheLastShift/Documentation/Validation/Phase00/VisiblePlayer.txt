@@ -1,0 +1,14 @@
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=184.99 low1=102.19 maxMs=11.952 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234888984
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=182.52 low1=103.57 maxMs=12.178 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234815047
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=180.62 low1=96.66 maxMs=11.435 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=233559997
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=184.35 low1=88.30 maxMs=18.638 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=235105643
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=182.92 low1=106.80 maxMs=9.914 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=235195254
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=178.81 low1=100.51 maxMs=10.418 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=235090950
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=179.77 low1=90.34 maxMs=15.868 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=235196072
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=182.01 low1=107.66 maxMs=9.794 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234894675
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=186.61 low1=100.31 maxMs=13.658 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234901977
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=182.22 low1=96.38 maxMs=10.983 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=146 usedBytes=234705659
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=184.17 low1=98.21 maxMs=11.700 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234855375
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=190.97 low1=109.85 maxMs=9.600 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=235011564
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=192.05 low1=107.23 maxMs=10.191 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234632785
+TLS_FRAME_AUDIT scene=HospitalLevel resolution=1920x1080 n=600 fps=188.74 low1=105.08 maxMs=10.886 gpuMs=-1.000 gcBytes=-1 draws=-1 setPass=145 usedBytes=234818231

@@ -1,0 +1,4 @@
+ForwardFast PASS 17/17 303 return marker root=(10.50, 8.01, 9.00) stage=Idle frames=46320
+ReverseFast PASS 17/17 303 return marker root=(10.50, 8.01, 9.00) stage=Idle frames=46320
+ForwardCrawl  16/17 303 return marker root=(10.50, 8.01, 8.96) stage=Moving frames=46320
+ReverseCrawl PASS 17/17 303 return marker root=(10.50, 8.01, 8.99) stage=Idle frames=46320

@@ -1,0 +1,24 @@
+CAPTURE 01_Watcher_Dormant native=Dormant velocity=0 phase=0 root=(-7.50, 4.01, 7.00) arm=(-0.31, 0.40, 0.25) foot=(-0.16, 0.09, 0.16) CpuMs=1.2467
+IDLE torso vertex delta=0.002142398 cycle=0 footfalls=0
+NATIVE STATE Patrol time=5.222192
+CAPTURE 02_Watcher_Patrol native=Patrol velocity=1.11729 phase=0.4714388 root=(-7.50, 4.01, 6.87) arm=(-0.32, 0.41, 0.11) foot=(-0.16, 0.12, 0.26) CpuMs=1.19
+CAPTURE 02B_Watcher_Patrol_PhaseB native=Patrol velocity=1.152673 phase=0.9083945 root=(-7.50, 4.01, 6.57) arm=(-0.31, 0.43, 0.00) foot=(-0.16, 0.15, 0.35) CpuMs=1.2078
+PATROL visible arm delta=0.1146573 leg delta=0.09846261
+NATIVE STATE Alert time=5.97231
+CAPTURE 03_Watcher_Alert native=Alert velocity=0.642472 phase=0.9083945 root=(-7.50, 4.01, 6.05) arm=(-0.32, 0.40, 0.19) foot=(-0.16, 0.10, 0.19) CpuMs=1.2017
+NATIVE STATE Chase time=6.772466
+CAPTURE 04_Watcher_Chase native=Chase velocity=2.71453 phase=3.617462 root=(-7.05, 4.01, 5.27) arm=(-0.33, 0.42, 0.45) foot=(-0.16, 0.10, -0.03) CpuMs=1.1866
+CAPTURE 04B_Watcher_Chase_PhaseB native=Chase velocity=2.745648 phase=4.504781 root=(-6.72, 4.01, 4.69) arm=(-0.33, 0.52, 0.78) foot=(-0.16, 0.14, -0.23) CpuMs=1.2081
+CHASE visible arm delta=0.3428077 leg delta=0.2066387
+NATIVE STATE Search time=10.39381
+CAPTURE 05_Watcher_Search native=Search velocity=2.300886 phase=5.722887 root=(2.63, 4.01, -0.46) arm=(-0.31, 0.43, 0.39) foot=(-0.16, 0.09, 0.05) CpuMs=1.2156
+NATIVE STATE Patrol time=16.39481
+NATIVE STATE Alert time=19.98862
+NATIVE STATE Chase time=20.7902
+NATIVE STATE Search time=22.67334
+NATIVE STATE Chase time=23.34254
+NATIVE STATE Caught time=23.34932
+CAPTURE 06_Watcher_Caught native=Caught velocity=0 phase=1.579811 root=(-3.00, 4.01, 0.00) arm=(-0.39, 1.18, 1.39) foot=(-0.16, 0.09, 0.16) CpuMs=1.1845
+PERF sampled pose CPU meanMs=1.21897343346253 maxMs=1.5964 samples=6192 capped30Hz
+AUDIO logical footfalls=30 requested=30 played=0 all silent=True
+RESULT PASS native state evidence and distinct moving arm/leg phases; camera follows actor for QA only

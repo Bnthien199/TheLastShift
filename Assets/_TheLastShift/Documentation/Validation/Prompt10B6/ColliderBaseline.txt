@@ -1,0 +1,1 @@
+Box colliders inspected=542; exact AABB candidates=0. AABB match alone is not sufficient evidence to remove collision. No collider modifications applied.

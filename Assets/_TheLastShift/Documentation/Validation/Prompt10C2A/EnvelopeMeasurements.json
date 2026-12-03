@@ -1,0 +1,75 @@
+{
+  "method": "Original: 48 Unity baked skin samples/clip from preserved 10C2 evidence. Variant: 96 Unity baked samples/clip; actual vertex positions (9964), not conservative renderer.bounds. Dense 240-phase envelope is independently tested in EditMode. Width alone is NOT native doorway validation.",
+  "measurements": [
+    {
+      "clip": "Crawl",
+      "originalWidth": 2.2054033279418945,
+      "doorwayWidth": 2.0034408569335938,
+      "min": [
+        -0.99527907371521,
+        0.005411612335592508,
+        -0.6668483018875122
+      ],
+      "max": [
+        1.0081616640090942,
+        1.4680595397949219,
+        1.989267349243164
+      ],
+      "yaw": [
+        {
+          "yaw": -5,
+          "minX": -1.0515534649655929,
+          "maxX": 1.0183133314221156,
+          "sideReserve": 0.04844653503440721
+        },
+        {
+          "yaw": 0,
+          "minX": -0.99527907371521,
+          "maxX": 1.0081616640090942,
+          "sideReserve": 0.09183833599090585
+        },
+        {
+          "yaw": 5,
+          "minX": -1.0034265267162594,
+          "maxX": 0.9919717402888588,
+          "sideReserve": 0.09657347328374066
+        }
+      ]
+    },
+    {
+      "clip": "FastCrawl",
+      "originalWidth": 2.249624252319336,
+      "doorwayWidth": 2.0377907752990723,
+      "min": [
+        -1.0148289203643799,
+        0.005411612335592508,
+        -0.7225797176361084
+      ],
+      "max": [
+        1.0229617357254028,
+        1.3892139196395874,
+        2.025225877761841
+      ],
+      "yaw": [
+        {
+          "yaw": -5,
+          "minX": -1.0534167592391863,
+          "maxX": 1.032351513559362,
+          "sideReserve": 0.04658324076081377
+        },
+        {
+          "yaw": 0,
+          "minX": -1.0148289203643799,
+          "maxX": 1.0229617357254028,
+          "sideReserve": 0.07703826427459726
+        },
+        {
+          "yaw": 5,
+          "minX": -1.0243228065775145,
+          "maxX": 1.008774170346857,
+          "sideReserve": 0.07567719342248558
+        }
+      ]
+    }
+  ]
+}

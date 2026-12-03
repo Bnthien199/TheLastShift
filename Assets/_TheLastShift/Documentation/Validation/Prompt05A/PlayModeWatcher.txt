@@ -1,0 +1,36 @@
+PASS saved prefab agent starts on baked NavMesh
+PASS dormant startup without destinations
+PASS exactly one active Watcher
+PASS waypoint sampled 0
+PASS complete path to waypoint 0
+PASS waypoint sampled 1
+PASS complete path to waypoint 1
+PASS waypoint sampled 2
+PASS complete path to waypoint 2
+PASS waypoint sampled 3
+PASS complete path to waypoint 3
+PASS waypoint sampled 4
+PASS complete path to waypoint 4
+PASS waypoint sampled 5
+PASS complete path to waypoint 5
+PASS actual trigger entry without power remains dormant
+PASS dormant remains still with perception idle
+PASS power alone outside Room202 cannot activate
+STATE Patrol at 4.599998
+PASS actual powered Room202 trigger activates Watcher
+PASS repeat activation is idempotent
+STATE Alert at 5.308781
+PASS natural in-range FOV line of sight confirms Alert
+PASS Alert stops agent after bounded braking without chase
+STATE Patrol at 8.255186
+PASS floor blocks sight after player returns downstairs
+PASS losing sight returns Alert to Patrol
+PASS patrol uses configured 1.4m/s
+PASS agent reaches all six serialized waypoints
+PASS patrol loops with waypoint waits
+PASS agent stays grounded on Floor2
+PASS agent stays outside stairs and locked204/205
+PASS no per-frame destination spam
+PASS no unresolved navigation diagnostic
+PASS locked doors remain physically closed during patrol
+RESULT PASS; reached=7 requests=8 stateEvents=3; patrol phase timeScale=2, speed unchanged

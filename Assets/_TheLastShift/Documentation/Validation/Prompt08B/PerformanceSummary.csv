@@ -1,0 +1,4 @@
+﻿Scenario,Environment,Seconds,Samples,FPS,MedianFrameMs,P95FrameMs,P99FrameMs,GPUTimeMs,ProcessCPUSeconds,AverageCPUPercent16Logical,WorkingSetMinMiB,WorkingSetMaxMiB,PrivateMaxMiB,Status
+MainMenu768_ProcessMetrics,Actual non-Development Windows executable,30.465,30,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,50.969,10.46,500.19,500.25,742.68,PROCESS METRICS ONLY; not frame-time target validation
+Reception1080_ProcessMetrics,Actual non-Development Windows executable,30.432,30,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,82.016,16.84,583.2,583.21,869.29,PROCESS METRICS ONLY; not frame-time target validation
+Reception768_ProcessMetrics,Actual non-Development Windows executable,30.433,30,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,UNAVAILABLE,91.719,18.84,548.46,572.74,817.15,PROCESS METRICS ONLY; not frame-time target validation

@@ -1,0 +1,42 @@
+{
+  "rooms": [
+    {
+      "room": "OldWard105",
+      "renderers": 18,
+      "colliders": 12
+    },
+    {
+      "room": "Archive103",
+      "renderers": 87,
+      "colliders": 11
+    },
+    {
+      "room": "Security102",
+      "renderers": 25,
+      "colliders": 11
+    },
+    {
+      "room": "Reception101",
+      "renderers": 34,
+      "colliders": 14
+    },
+    {
+      "room": "Engineering104",
+      "renderers": 15,
+      "colliders": 7
+    },
+    {
+      "room": "Corridor01",
+      "renderers": 2,
+      "colliders": 2
+    }
+  ],
+  "scene": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+  "dirty": false,
+  "playing": false,
+  "timeScale": 1.0,
+  "renderers": 181,
+  "colliders": 72,
+  "sceneValidationSummary": "0 issue / 0 missing script / 0 broken prefab",
+  "consoleSummary": "native PlayMode: 0 error / 0 warning (không Clear Console). Sau compile công cụ chụp ảnh: 0 error, hai CS0618 cũ ở Floor03Blockout10A.cs và HospitalPolish06CR.cs, cùng một cảnh báo MCP WebSocket chưa khởi tạo. MCP vẫn đọc/lưu scene thành công; không sửa runtime để dập cảnh báo"
+}

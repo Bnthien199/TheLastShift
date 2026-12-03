@@ -1,0 +1,7 @@
+RESULT PASS
+RetainedObjects=997/997 CurrentObjects=998
+Unexpected=
+Expected art-only changes=EMITTER PIVOT FixtureRoom_102_Diffuser; EMITTER PIVOT FixtureRoom_103_Diffuser; EMITTER PIVOT FixtureRoom_104_Diffuser; EMITTER PIVOT FixtureRoom_105_Diffuser; EMITTER PIVOT FixtureRoom_201_Diffuser; EMITTER PIVOT FixtureRoom_202_Diffuser; EMITTER PIVOT FixtureRoom_203_Diffuser; EMITTER PIVOT FixtureRoom_204_Diffuser; EMITTER PIVOT FixtureRoom_205_Diffuser; VISUALROOT BODY mesh pivot
+Renderers=705 Lights=21 AudioSources=15 Camera=1 Listener=1 EventSystem=1 Canvas=2
+Doors=6 Watchers=1 NavVertices=349 NavTriangles=153 MissingScripts=0
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity Dirty=False Playing=False

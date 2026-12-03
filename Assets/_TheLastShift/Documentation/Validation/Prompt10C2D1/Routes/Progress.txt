@@ -1,0 +1,2 @@
+ForwardFast  16/17 303 return marker root=(10.50, 8.01, 9.00) stage=Moving frames=18240
+ReverseFast PASS 17/17 303 return marker root=(10.50, 8.01, 9.00) stage=Idle frames=18240

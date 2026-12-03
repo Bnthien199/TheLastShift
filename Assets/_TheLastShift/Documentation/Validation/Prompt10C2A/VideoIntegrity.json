@@ -1,0 +1,13 @@
+{
+  "frames": 745,
+  "fps": 24,
+  "durationSeconds": 31.041666666666668,
+  "width": 960,
+  "height": 600,
+  "codec": "MPEG-4 Part 2 / mp4v",
+  "bytes": 2310407,
+  "sha256": "3885883eefc425fc79b117d1d6dc252b81d7a13196ddb9a0b414229ea7fc4b9b",
+  "decodedEveryFrame": true,
+  "source": "Native Unity PlayerLoop/Animator + actual root travel. Raw PNG frames, only documentary letterbox captions added. No generated animation/interpolation; no audio; not realtime performance evidence.",
+  "rawFrames": "C:\\Users\\Admin\\Documents\\Codex\\Subject017Doorway10C2AFrames"
+}

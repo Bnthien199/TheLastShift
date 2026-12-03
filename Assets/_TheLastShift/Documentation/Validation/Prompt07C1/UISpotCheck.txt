@@ -1,0 +1,2 @@
+Inventory Resolution=1366x768 texts=9 buttons=1 issues=0 
+Inspect Resolution=1366x768 texts=5 buttons=1 issues=0 

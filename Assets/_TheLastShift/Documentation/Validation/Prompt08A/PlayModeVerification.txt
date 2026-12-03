@@ -1,0 +1,1 @@
+Official Unity TestResults.xml:14/14Passed,0failed/skip,duration22.9447628s. Includes2AudioLifecycle08A+12baseline. MCP callback reported stale EditMode results/then orphaned job; not used as PlayMode evidence. XML copied after actual PlayMode completion while Editor idle.

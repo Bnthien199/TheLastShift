@@ -1,0 +1,1 @@
+preferredHeight=478.0083 panelHeight=570 font=23 team/audio/character attribution present

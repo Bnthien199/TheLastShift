@@ -1,0 +1,1 @@
+{"source":"Unity MCP read_console error/warning after final compile and capture","errors":0,"warnings":2,"entries":["Floor03Blockout10A.cs:23 CS0618 EntityId implicit int conversion obsolete","HospitalPolish06CR.cs:86 CS0618 FindFirstObjectByType obsolete"],"navMeshWarningInFinalConsole":false,"historicalNavMeshCauseNotClaimedFixed":true}

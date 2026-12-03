@@ -1,0 +1,1 @@
+Editor native PlayMode; 60 warm-up + 600 explicit Animator.Update calls on one Generic creature; mean=0.012484 ms/call. CPU microbenchmark includes call overhead, excludes rendering/GPU skinning. Not standalone frame-time or FPS certification.

@@ -1,0 +1,98 @@
+{
+  "mode": "PlayMode programmatic API and real camera Physics.Raycast; no physical keyboard simulation",
+  "pickups": [
+    {
+      "item": "flashlight",
+      "pass": true,
+      "standingPosition": [
+        -18.0,
+        0.03,
+        -10.6
+      ],
+      "prompt": "[E] Nhặt đèn pin",
+      "promptVisible": true,
+      "lookAwayHides": true,
+      "collected": true,
+      "owned": true,
+      "duplicateRejected": true,
+      "consumed": true
+    },
+    {
+      "item": "security_keycard",
+      "pass": true,
+      "standingPosition": [
+        -6.0,
+        0.03,
+        6.4
+      ],
+      "prompt": "[E] Nhặt thẻ bảo vệ",
+      "promptVisible": true,
+      "lookAwayHides": true,
+      "collected": true,
+      "owned": true,
+      "duplicateRejected": true,
+      "consumed": true
+    },
+    {
+      "item": "fuse_01",
+      "pass": true,
+      "standingPosition": [
+        6.0,
+        0.03,
+        7.4
+      ],
+      "prompt": "[E] Nhặt cầu chì",
+      "promptVisible": true,
+      "lookAwayHides": true,
+      "collected": true,
+      "owned": true,
+      "duplicateRejected": true,
+      "consumed": true
+    },
+    {
+      "item": "fuse_02",
+      "pass": true,
+      "standingPosition": [
+        15.0,
+        0.03,
+        7.4
+      ],
+      "prompt": "[E] Nhặt cầu chì",
+      "promptVisible": true,
+      "lookAwayHides": true,
+      "collected": true,
+      "owned": true,
+      "duplicateRejected": true,
+      "consumed": true
+    },
+    {
+      "item": "escape_key",
+      "pass": true,
+      "standingPosition": [
+        23.0,
+        4.03,
+        10.4
+      ],
+      "prompt": "[E] Nhặt chìa khóa thoát hiểm",
+      "promptVisible": true,
+      "lookAwayHides": true,
+      "collected": true,
+      "owned": true,
+      "duplicateRejected": true,
+      "consumed": true
+    }
+  ],
+  "inventory": [
+    "flashlight",
+    "security_keycard",
+    "fuse_01",
+    "fuse_02",
+    "escape_key"
+  ],
+  "events": 5,
+  "flashlightOn": true,
+  "flashlightOff": true,
+  "interactionSuspended": true,
+  "flashlightSuspended": true,
+  "inventoryRetained": true
+}

@@ -1,0 +1,18 @@
+{
+    "label": "CorrectedFast_A",
+    "state": "Failed(Child)",
+    "utc": "2026-10-28T06:39:30.0015453Z",
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "seconds": 115.463371,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017ContinuousRoute10C2CPlayTests.Continuous303To302To301To304To303WithoutWarps",
+            "state": "Failed",
+            "message": "  Corridor03 to 302 approach: Agent path cuts planned lane; two bounded replans exhausted\r\n  Expected: not equal to Blocked\r\n  But was:  Blocked\r\n",
+            "stack": "at TheLastShift.Tests.Subject017ContinuousRoute10C2CPlayTests+<Wait>d__20.MoveNext () [0x0005c] in F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Assets\\_TheLastShift\\Tests\\PlayMode\\Subject017ContinuousRoute10C2CPlayTests.cs:66\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n",
+            "seconds": 115.3745805
+        }
+    ]
+}

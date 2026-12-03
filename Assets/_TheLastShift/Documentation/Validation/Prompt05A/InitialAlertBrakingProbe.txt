@@ -1,0 +1,26 @@
+PASS saved prefab agent starts on baked NavMesh
+PASS dormant startup without destinations
+PASS exactly one active Watcher
+PASS waypoint sampled 0
+PASS complete path to waypoint 0
+PASS waypoint sampled 1
+PASS complete path to waypoint 1
+PASS waypoint sampled 2
+PASS complete path to waypoint 2
+PASS waypoint sampled 3
+PASS complete path to waypoint 3
+PASS waypoint sampled 4
+PASS complete path to waypoint 4
+PASS waypoint sampled 5
+PASS complete path to waypoint 5
+PASS actual trigger entry without power remains dormant
+PASS dormant remains still with perception idle
+PASS power alone outside Room202 cannot activate
+STATE Patrol at 4.179998
+PASS actual powered Room202 trigger activates Watcher
+PASS repeat activation is idempotent
+STATE Alert at 4.89012
+PASS natural in-range FOV line of sight confirms Alert
+RESULT FAIL System.Exception: Alert stops agent without chase
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__1 (System.Boolean ok, System.String msg) [0x00006] in <c5dd820b3c9544ab91e74c3092caf2d1>:0 
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__3 () [0x00650] in <c5dd820b3c9544ab91e74c3092caf2d1>:0 

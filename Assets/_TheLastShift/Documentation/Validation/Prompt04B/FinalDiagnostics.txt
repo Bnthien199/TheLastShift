@@ -1,0 +1,2 @@
+HospitalLevel saved; isDirty=false; Play=false; compiling=false; objects=968. Scene validation 0 missing script/broken prefab/issues. Final read_console session disconnected once; subsequent execute_code and console retry succeeded.
+Console retry returned 1 MCP WebSocket transport warning: WebSocket is not initialised; no project compile/runtime error observed.

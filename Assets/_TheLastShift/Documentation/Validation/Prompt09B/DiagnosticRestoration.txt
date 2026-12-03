@@ -1,0 +1,1 @@
+10 genuine Unity camera renders 1920x1080. Baseline only; no after-art claim. Temporary white directional fills 1.6 and 0.6, no shadows; no exposure/global settings changed. Temporary camera/labels/lights destroyed in finally. Original 21 light components unchanged: True

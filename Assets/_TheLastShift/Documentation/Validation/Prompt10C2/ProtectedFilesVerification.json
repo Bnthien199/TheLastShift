@@ -1,0 +1,13 @@
+{
+  "baselineFiles": 5903,
+  "unchanged": 5903,
+  "changed": [],
+  "restoredTestWrittenEvidence": [
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10B6/TraversalRegression/01_ExitSuccess.png",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10B6/TraversalRegression/FullRoute_NativeChase.png",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10B6/TraversalRegression/LiveCriticalPath.txt",
+    "ProjectSettings/EditorSettings.asset"
+  ],
+  "newEvidenceLocation": "Validation/Prompt10C2/Regression/Traversal/",
+  "result": "All pre-existing source/assets/settings and evidence byte-identical to full checkpoint. New test script and Prompt10C2 documentation/evidence only."
+}

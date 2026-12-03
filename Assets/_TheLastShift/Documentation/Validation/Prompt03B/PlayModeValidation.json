@@ -1,0 +1,555 @@
+{
+  "status": "succeeded",
+  "physicalKeyboardUsed": false,
+  "virtualInputSystemDevices": true,
+  "inputSettingsRestored": true,
+  "checks": [
+    {
+      "name": "Initial empty inventory and flashlight ownership gate",
+      "pass": true,
+      "frame": 40
+    },
+    {
+      "name": "Actual Tab opens Inventory",
+      "pass": true,
+      "frame": 43
+    },
+    {
+      "name": "layout 1920x1080 empty",
+      "width": 1920,
+      "height": 1080,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at 1920x1080 empty",
+      "pass": true,
+      "frame": 43
+    },
+    {
+      "name": "Accessible button CloseButton 1920x1080 empty",
+      "pass": true,
+      "frame": 43
+    },
+    {
+      "name": "Game View screenshot 01_Inventory_Empty.png",
+      "pass": true,
+      "frame": 48
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 48
+    },
+    {
+      "name": "Actual Tab closes Inventory",
+      "pass": true,
+      "frame": 51
+    },
+    {
+      "name": "Reach pickup flashlight",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Collect actual pickup flashlight",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Reach pickup security_keycard",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Collect actual pickup security_keycard",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Reach pickup fuse_01",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Collect actual pickup fuse_01",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Reach pickup fuse_02",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Collect actual pickup fuse_02",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Reach pickup escape_key",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Collect actual pickup escape_key",
+      "pass": true,
+      "frame": 53
+    },
+    {
+      "name": "Existing five pickups preserved",
+      "pass": true,
+      "frame": 56
+    },
+    {
+      "name": "Inventory shows actual acquired items",
+      "pass": true,
+      "frame": 59
+    },
+    {
+      "name": "Game View screenshot 02_Inventory_WithItems.png",
+      "pass": true,
+      "frame": 64
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 64
+    },
+    {
+      "name": "Actual pointer click selects item",
+      "pass": true,
+      "frame": 69
+    },
+    {
+      "name": "Game View screenshot 03_Inventory_ItemSelected.png",
+      "pass": true,
+      "frame": 74
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 74
+    },
+    {
+      "name": "Overlay blocks actual WASD/sprint/mouse delta",
+      "pass": true,
+      "frame": 78
+    },
+    {
+      "name": "Overlay blocks E/F without changing inventory",
+      "pass": true,
+      "frame": 78
+    },
+    {
+      "name": "Actual Escape closes Inventory",
+      "pass": true,
+      "frame": 83
+    },
+    {
+      "name": "Overlay Escape does not also release gameplay cursor",
+      "pass": true,
+      "frame": 83
+    },
+    {
+      "name": "Reach document echo_research_105",
+      "pass": true,
+      "frame": 85
+    },
+    {
+      "name": "Actual E opens echo_research_105",
+      "pass": true,
+      "frame": 91
+    },
+    {
+      "name": "layout echo_research_105 1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at echo_research_105 1920x1080",
+      "pass": true,
+      "frame": 91
+    },
+    {
+      "name": "Accessible button CloseButton echo_research_105 1920x1080",
+      "pass": true,
+      "frame": 91
+    },
+    {
+      "name": "Game View screenshot 05_Inspect_ECHO105.png",
+      "pass": true,
+      "frame": 96
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 96
+    },
+    {
+      "name": "Actual Tab ignored during Inspect",
+      "pass": true,
+      "frame": 99
+    },
+    {
+      "name": "Actual Escape closes Inspect",
+      "pass": true,
+      "frame": 104
+    },
+    {
+      "name": "Read document stays available",
+      "pass": true,
+      "frame": 106
+    },
+    {
+      "name": "Repeat document inspection echo_research_105",
+      "pass": true,
+      "frame": 106
+    },
+    {
+      "name": "Reach document patient_echo_017",
+      "pass": true,
+      "frame": 106
+    },
+    {
+      "name": "Actual E opens patient_echo_017",
+      "pass": true,
+      "frame": 112
+    },
+    {
+      "name": "layout patient_echo_017 1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at patient_echo_017 1920x1080",
+      "pass": true,
+      "frame": 112
+    },
+    {
+      "name": "Accessible button CloseButton patient_echo_017 1920x1080",
+      "pass": true,
+      "frame": 112
+    },
+    {
+      "name": "Game View screenshot 06_Inspect_Patient017.png",
+      "pass": true,
+      "frame": 117
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 117
+    },
+    {
+      "name": "Actual Tab ignored during Inspect",
+      "pass": true,
+      "frame": 120
+    },
+    {
+      "name": "Actual Escape closes Inspect",
+      "pass": true,
+      "frame": 125
+    },
+    {
+      "name": "Read document stays available",
+      "pass": true,
+      "frame": 127
+    },
+    {
+      "name": "Repeat document inspection patient_echo_017",
+      "pass": true,
+      "frame": 127
+    },
+    {
+      "name": "Reach document photograph_017",
+      "pass": true,
+      "frame": 127
+    },
+    {
+      "name": "Actual E opens photograph_017",
+      "pass": true,
+      "frame": 133
+    },
+    {
+      "name": "layout photograph_017 1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at photograph_017 1920x1080",
+      "pass": true,
+      "frame": 133
+    },
+    {
+      "name": "Accessible button CloseButton photograph_017 1920x1080",
+      "pass": true,
+      "frame": 133
+    },
+    {
+      "name": "Game View screenshot 07_Inspect_Photograph205.png",
+      "pass": true,
+      "frame": 138
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 138
+    },
+    {
+      "name": "Actual Tab ignored during Inspect",
+      "pass": true,
+      "frame": 141
+    },
+    {
+      "name": "Actual Escape closes Inspect",
+      "pass": true,
+      "frame": 146
+    },
+    {
+      "name": "Read document stays available",
+      "pass": true,
+      "frame": 148
+    },
+    {
+      "name": "Repeat document inspection photograph_017",
+      "pass": true,
+      "frame": 148
+    },
+    {
+      "name": "Reach document security_shift_101",
+      "pass": true,
+      "frame": 148
+    },
+    {
+      "name": "Actual E opens security_shift_101",
+      "pass": true,
+      "frame": 154
+    },
+    {
+      "name": "layout security_shift_101 1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at security_shift_101 1920x1080",
+      "pass": true,
+      "frame": 154
+    },
+    {
+      "name": "Accessible button CloseButton security_shift_101 1920x1080",
+      "pass": true,
+      "frame": 154
+    },
+    {
+      "name": "Game View screenshot 04_Inspect_Notice101.png",
+      "pass": true,
+      "frame": 159
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 159
+    },
+    {
+      "name": "Actual Tab ignored during Inspect",
+      "pass": true,
+      "frame": 162
+    },
+    {
+      "name": "Actual Escape closes Inspect",
+      "pass": true,
+      "frame": 167
+    },
+    {
+      "name": "Read document stays available",
+      "pass": true,
+      "frame": 169
+    },
+    {
+      "name": "Repeat document inspection security_shift_101",
+      "pass": true,
+      "frame": 169
+    },
+    {
+      "name": "Patient document grants unique sixth item only once",
+      "pass": true,
+      "frame": 169
+    },
+    {
+      "name": "Gameplay prompt target",
+      "pass": true,
+      "frame": 169
+    },
+    {
+      "name": "Gameplay prompt refresh after closing overlays",
+      "pass": true,
+      "frame": 172
+    },
+    {
+      "name": "Game View screenshot 08_Gameplay_InteractionPrompt.png",
+      "pass": true,
+      "frame": 177
+    },
+    {
+      "name": "Screenshot native resolution 1920x1080",
+      "pass": true,
+      "frame": 177
+    },
+    {
+      "name": "Gameplay Escape preserves cursor-release behavior",
+      "pass": true,
+      "frame": 180
+    },
+    {
+      "name": "layout 1600x900 owned inventory",
+      "width": 1600,
+      "height": 900,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button CloseButton 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button Slot_0 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button Slot_1 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button Slot_2 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button Slot_3 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button Slot_4 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Accessible button Slot_5 1600x900 owned inventory",
+      "pass": true,
+      "frame": 188
+    },
+    {
+      "name": "Game View screenshot 09_Inventory_1600x900.png",
+      "pass": true,
+      "frame": 193
+    },
+    {
+      "name": "Screenshot native resolution 1600x900",
+      "pass": true,
+      "frame": 193
+    },
+    {
+      "name": "layout 1280x720 patient document",
+      "width": 1280,
+      "height": 720,
+      "clippedText": []
+    },
+    {
+      "name": "No clipped UI text at 1280x720 patient document",
+      "pass": true,
+      "frame": 199
+    },
+    {
+      "name": "Accessible button CloseButton 1280x720 patient document",
+      "pass": true,
+      "frame": 199
+    },
+    {
+      "name": "Game View screenshot 10_Inspect_1280x720.png",
+      "pass": true,
+      "frame": 204
+    },
+    {
+      "name": "Screenshot native resolution 1280x720",
+      "pass": true,
+      "frame": 204
+    },
+    {
+      "name": "Long document expands within ScrollRect",
+      "pass": true,
+      "frame": 209
+    },
+    {
+      "name": "Long document scrolls to bottom",
+      "pass": true,
+      "frame": 212
+    },
+    {
+      "name": "Game View screenshot 11_Typography_Scroll_1280x720.png",
+      "pass": true,
+      "frame": 217
+    },
+    {
+      "name": "Screenshot native resolution 1280x720",
+      "pass": true,
+      "frame": 217
+    },
+    {
+      "name": "Vietnamese glyph coverage",
+      "pass": true,
+      "frame": 217
+    },
+    {
+      "name": "Focus-loss callback releases cursor",
+      "pass": true,
+      "frame": 217
+    },
+    {
+      "name": "Actual click recaptures cursor after focus loss",
+      "pass": true,
+      "frame": 222
+    },
+    {
+      "name": "Actual W resumes movement after overlays",
+      "pass": true,
+      "frame": 227
+    },
+    {
+      "name": "Actual mouse delta resumes look after overlays",
+      "pass": true,
+      "frame": 227
+    },
+    {
+      "name": "Actual F turns owned flashlight on",
+      "pass": true,
+      "frame": 232
+    },
+    {
+      "name": "Actual F turns owned flashlight off",
+      "pass": true,
+      "frame": 237
+    },
+    {
+      "name": "Inventory opens for pointer close test",
+      "pass": true,
+      "frame": 242
+    },
+    {
+      "name": "Actual pointer close button restores Gameplay",
+      "pass": true,
+      "frame": 247
+    }
+  ]
+}

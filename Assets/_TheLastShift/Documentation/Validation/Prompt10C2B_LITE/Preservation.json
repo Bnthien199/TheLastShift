@@ -1,0 +1,17 @@
+{
+  "checkpoint": "F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Checkpoints\\Prompt10C2B_LITE_20261028_Before",
+  "originalSourceFiles": 6073,
+  "byteIdenticalFiles": 6070,
+  "intendedModifiedFiles": [
+    "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+    "Assets/_TheLastShift/Scripts/Presentation/Subject017DoorwayAnimator.cs",
+    "ProjectSettings/NavMeshAreas.asset"
+  ],
+  "unexpectedModifiedFiles": [],
+  "originalSceneDocuments": 4877,
+  "unchangedOriginalSceneDocuments": 4876,
+  "modifiedOriginalSceneDocuments": "SceneRoots list only: append independent owner; all original objects/components/geometry/Watcher serialized blocks unchanged",
+  "newSceneDocuments": 8,
+  "oldAgentSettingsPreserved": true,
+  "watcherNavMeshSha256": "84f281d4dbe665cd20ea4bc194cf87223a56298eb65e58baddb39b1098571f88"
+}

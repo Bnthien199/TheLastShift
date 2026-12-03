@@ -1,0 +1,15 @@
+{
+  "baselineObjects": 879,
+  "retainedObjects": 879,
+  "transformOrActivationDifferences": [],
+  "changedPreexistingFiles": [
+    "Assets/_TheLastShift/Scripts\\UI\\GameplayHUD.cs"
+  ],
+  "totalObjects": 887,
+  "doorControllers": 1,
+  "players": 1,
+  "cameras": 1,
+  "eventSystems": 1,
+  "missingScripts": 0,
+  "sceneSaved": true
+}

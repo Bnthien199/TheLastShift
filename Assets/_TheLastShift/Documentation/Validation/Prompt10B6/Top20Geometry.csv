@@ -1,0 +1,21 @@
+Path,Mesh,Triangles,Importance,ProposedAction
+"EnvironmentArt_10B4/Operating202/OperatingTable_Source_CC_BY",OperatingTable_UV,45868,hero preserve,lossless audit only
+"EnvironmentArt_10B2/Reception101/PatientTransferWheelchair",wheelchair_01_AxisFixed,40252,inspect,lossless audit only
+"EnvironmentArt_10B3B/OldWard105/TransferWheelchair",wheelchair_01_AxisFixed,40252,inspect,lossless audit only
+"EnvironmentArt_10B2/Reception101/ArchiveCabinet",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/OldWard105/BedsideStorage_A",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/OldWard105/BedsideStorage_B",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/OldWard105/NarrativeBedsideCabinet",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/Archive103/IndexCabinet",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/Archive103/ReturnsCabinet",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/Security102/SecurityFiles",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/Security102/BackupLocker",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/Reception101/RecordsCabinet",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B3B/Reception101/LobbySuppliesCabinet",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B4/Operating202/MedicalStorage",drawer_cabinet,26406,inspect,lossless audit only
+"EnvironmentArt_10B4/Isolation205/EscapeKeyCabinet_Detailed",drawer_cabinet,26406,inspect,lossless audit only
+"GameplayRoot/Enemies/TheWatcher/VisualRoot/Body",WatcherPresentation,23232,hero preserve,lossless audit only
+"EnvironmentArt_09A",Interiors09A_Floor2Replaced10B4,21110,inspect,lossless audit only
+"EnvironmentArt_10B2/Reception101/StaffComputer_ClassicLaptop",classic_laptop,14448,inspect,lossless audit only
+"EnvironmentArt_10B3B/Security102/WallDeskTerminal",classic_laptop,14448,inspect,lossless audit only
+"EnvironmentArt_10B2/Reception101/CounterLedger",binder_notebook,9056,inspect,lossless audit only

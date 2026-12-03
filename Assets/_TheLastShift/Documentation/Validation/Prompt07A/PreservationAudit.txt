@@ -1,0 +1,6 @@
+ProtectedSources=45 Changed=
+OriginalWatcherMeshByteIdentical=True
+Objects=998 Renderers=705 Lights=21 AudioSources=16 Listener=1
+AnimatorOwners=1 MovementAudioOwners=1
+SavedBodyMesh=Assets/_TheLastShift/Art/Prompt06B/Meshes/WatcherPresentation.asset
+Dirty=False Playing=False

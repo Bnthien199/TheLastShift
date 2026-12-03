@@ -1,0 +1,27 @@
+# THE LAST SHIFT — Trạng thái dự án
+Ngày: 16/10/2026 (Asia/Bangkok).
+Mốc: Prompt 03B — Transparent Inventory / Inspect / Central UI State.
+Trạng thái: **PASS** trong phạm vi milestone.
+
+## Hoàn thành
+- Inventory bán trong suốt, owned-only, sáu slot dùng lại, chọn item/tên/mô tả/fallback icon/empty state.
+- UIStateManager Gameplay/Inventory/Inspect; Tab/Escape ưu tiên đúng, cursor tập trung qua FPS API.
+- Khóa move/look/interaction/flashlight input trong overlay; CharacterController/gravity còn chạy; khôi phục input sau đóng.
+- Inspect tái sử dụng IInteractable; bốn tài liệu tại marker 101/105/201/205. Patient record cấp unique item một lần; document đọc lại được.
+- Một HUD prompt, crosshair, pickup notification; một EventSystem InputSystemUIInputModule; hai CanvasScaler.
+- Sửa tối thiểu raycast bỏ qua collider chính player, vẫn chặn wall và giới hạn 2,5 m.
+
+## Kiểm chứng
+- **80/80 EditMode PASS**: 58 cũ +22 mới, 0 fail/skip.
+- Play Mode: **101 assertions PASS** bằng thiết bị Input System ảo, gồm Tab/Escape/E/F, pointer selection/close, chặn/resume movement/look, bốn documents, năm pickup và unique patient grant.
+- 11 ảnh Game View thật; kiểm tra 1920×1080, 1600×900, 1280×720, glyph Việt và nội dung dài cuộn được.
+- 802/802 objects trước 03B giữ identity; không thay transform/activation ngoài UI. Gameplay map cũ nguyên nội dung; Player prefab/generator/tests cũ nguyên hash.
+- Scene 879 objects /1 player/camera/listener/EventSystem /2 canvases /5 active pickups /4 documents.
+- 0 missing script/broken prefab/issues; 0 compile/gameplay errors; kiểm tra cuối có 1 warning WebSocket transport từ package MCP, các truy vấn tiếp vẫn thành công. Scene lưu; Play dừng; UI về Gameplay và input settings phục hồi.
+
+## Handoff / giới hạn
+Xem PROMPT_03B_REPORT.md cho file paths, mappings, input/cursor, test và manual QA.
+Evidence/checkpoint: Documentation/Validation/Prompt03B/.
+Inventory pool hiện sáu item đã duyệt; session state chưa save/scene persistence. Portrait/icon fallback có chủ ý.
+Cần manual OS Alt+Tab/keyboard feel; chưa Windows build/performance profiling. Chưa full pause/puzzles/doors/AI. Nền UI sẵn sàng Prompt 04.
+Các báo cáo trước giữ nguyên lịch sử; PROMPT_03A_REPORT.md ghi baseline 58 cases.

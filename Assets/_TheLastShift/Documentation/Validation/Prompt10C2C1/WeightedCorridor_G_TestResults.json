@@ -1,0 +1,18 @@
+{
+    "label": "WeightedCorridor_G",
+    "state": "Passed",
+    "utc": "2026-10-28T07:16:45.1159769Z",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 75.5616193,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.CorridorReturn303AvoidsSearchExplosion",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 75.477052
+        }
+    ]
+}

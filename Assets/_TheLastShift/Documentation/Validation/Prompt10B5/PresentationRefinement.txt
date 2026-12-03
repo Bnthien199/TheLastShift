@@ -1,0 +1,1 @@
+Fixed monitor faces toward operator; CC0 SchoolChair replaces wooden bench; static lit ECHO-017 label and monitor trace graphics. No new light or gameplay component.

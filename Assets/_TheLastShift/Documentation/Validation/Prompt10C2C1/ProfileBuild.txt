@@ -1,0 +1,1 @@
+Profile baked from 9072 sampled poses including joint-space blends, all triangles covered by Y/Z cells, 15 mm horizontal margin. normal=213 narrow=212. Shared original clips; signed distance phase supports forward/reverse without negative Animator.speed.

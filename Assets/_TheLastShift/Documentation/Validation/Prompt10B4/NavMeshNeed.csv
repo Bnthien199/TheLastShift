@@ -1,0 +1,19 @@
+Owner,WorldBounds,SafetySamplesOnExistingNavMesh,LocalCarvingAdded
+OperatingTable,"Center: (-5.500, 4.580, 9.000), Extents: (0.775, 0.580, 1.020)",17,True
+MedicalStorage,"Center: (-1.550, 4.941, 12.000), Extents: (0.244, 0.941, 0.571)",15,True
+PatientMonitorCart,"Center: (-2.300, 4.527, 9.800), Extents: (0.425, 0.527, 0.295)",20,True
+ExistingInstrumentCart,"Center: (-8.700, 4.550, 12.700), Extents: (0.390, 0.550, 0.295)",20,True
+ExistingOperatingOxygen,"Center: (-1.650, 4.640, 12.900), Extents: (0.190, 0.640, 0.180)",15,True
+ExistingOperatingIV,"Center: (-2.200, 4.980, 10.700), Extents: (0.050, 0.980, 0.050)",25,True
+ObservationUtilityCabinet,"Center: (21.677, 4.950, 7.500), Extents: (0.237, 0.950, 0.450)",0,False
+ExistingIsolationCart,"Center: (22.000, 4.530, 14.900), Extents: (0.395, 0.530, 0.295)",0,False
+ExistingIsolationOxygen,"Center: (29.350, 4.640, 14.850), Extents: (0.190, 0.640, 0.180)",0,False
+ExistingIsolationIV,"Center: (28.000, 4.980, 11.500), Extents: (0.050, 0.980, 0.050)",0,False
+OverflowBed,"Center: (-17.500, 4.505, 4.500), Extents: (1.120, 0.505, 0.556)",23,True
+WardCareCart,"Center: (-12.000, 4.527, 12.700), Extents: (0.425, 0.527, 0.295)",20,True
+BedsideIV_B,"Center: (-12.073, 5.003, 10.900), Extents: (0.290, 1.003, 0.303)",12,True
+ExistingWardIV,"Center: (-19.000, 4.980, 11.400), Extents: (0.050, 0.980, 0.050)",13,True
+ControlElectricalRack,"Center: (19.223, 4.950, 6.500), Extents: (0.237, 0.950, 0.450)",0,False
+ControlBackupSupplies,"Center: (12.000, 4.178, 12.893), Extents: (0.265, 0.178, 0.182)",0,False
+ParkedMedicalCart,"Center: (-10.500, 4.527, 2.150), Extents: (0.425, 0.527, 0.295)",15,True
+HospitalBench,"Center: (12.000, 4.534, -2.050), Extents: (0.699, 0.534, 0.298)",0,False

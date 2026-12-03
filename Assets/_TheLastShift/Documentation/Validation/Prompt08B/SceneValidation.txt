@@ -1,0 +1,14 @@
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity
+Dirty=False
+AuthoredObjects=998
+MissingScripts=0
+Renderers=705
+Lights=21
+AudioSources=16
+AudioListeners=1
+Quality=PC
+VSync=0
+TargetFrameRate=-1
+CPU=AMD Ryzen 7 7735HS with Radeon Graphics 
+GPU=NVIDIA GeForce RTX 4050 Laptop GPU
+RAM_MB=31994

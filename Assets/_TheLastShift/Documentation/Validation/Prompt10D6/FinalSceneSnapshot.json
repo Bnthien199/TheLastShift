@@ -1,0 +1,207 @@
+{
+  "baseline": {
+    "renderers": 836,
+    "triangles": 1420265,
+    "materials": 75,
+    "lights": 33,
+    "circuits": 30
+  },
+  "final": {
+    "path": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+    "isDirty": false,
+    "renderers": 857,
+    "materials": 80,
+    "triangles": 1451885,
+    "lights": 33,
+    "circuits": 30,
+    "actor": 1,
+    "missing": 0,
+    "listeners": 1,
+    "newColliders": [
+      {
+        "name": "Solid_SurgicalServicesDock",
+        "center": "(-6.100, 5.770, 13.550)",
+        "size": "(5.490, 1.650, 0.380)"
+      },
+      {
+        "name": "Solid_OperatingCeilingRail",
+        "center": "(-5.530, 7.280, 9.070)",
+        "size": "(3.650, 0.230, 0.360)"
+      },
+      {
+        "name": "Solid_CeilingPendant",
+        "center": "(-7.130, 6.950, 9.080)",
+        "size": "(0.290, 0.720, 0.280)"
+      },
+      {
+        "name": "Solid_CeilingPendant",
+        "center": "(-3.930, 6.950, 9.080)",
+        "size": "(0.290, 0.720, 0.280)"
+      },
+      {
+        "name": "Solid_MedicalCaseOnCart",
+        "center": "(-8.080, 5.115, 11.000)",
+        "size": "(0.460, 0.160, 0.320)"
+      },
+      {
+        "name": "Solid_ContainmentCrossRail",
+        "center": "(13.060, 10.430, 5.510)",
+        "size": "(3.490, 0.310, 0.270)"
+      },
+      {
+        "name": "Solid_ContainmentCrossRail",
+        "center": "(13.060, 10.430, 7.520)",
+        "size": "(3.490, 0.310, 0.270)"
+      },
+      {
+        "name": "Solid_ContainmentSideRail",
+        "center": "(11.640, 10.430, 6.520)",
+        "size": "(0.240, 0.310, 2.180)"
+      },
+      {
+        "name": "Solid_ContainmentSideRail",
+        "center": "(14.270, 10.430, 6.520)",
+        "size": "(0.240, 0.310, 2.180)"
+      },
+      {
+        "name": "Solid_AssayHead",
+        "center": "(12.520, 10.340, 6.440)",
+        "size": "(0.940, 0.310, 0.670)"
+      },
+      {
+        "name": "Solid_AssayWallCabinet",
+        "center": "(14.620, 10.690, 6.470)",
+        "size": "(0.520, 1.220, 2.320)"
+      }
+    ]
+  },
+  "importedModelMeshes": [
+    {
+      "p": "Assets/_TheLastShift/Art/Prompt10D6/Imported/MedicalBox/medical_box_1k.fbx",
+      "meshes": [
+        {
+          "name": "medical_box",
+          "mesh": "medical_box",
+          "tri": 1290,
+          "size": "(0.005, 0.003, 0.001)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.00, 0.00, 0.00)",
+          "material": "medical_box"
+        },
+        {
+          "name": "medical_box_handle",
+          "mesh": "medical_box_handle",
+          "tri": 216,
+          "size": "(0.002, 0.000, 0.000)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.00, 0.04, 0.17)",
+          "material": "medical_box"
+        },
+        {
+          "name": "medical_box_latch",
+          "mesh": "medical_box_latch",
+          "tri": 840,
+          "size": "(0.003, 0.000, 0.000)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.00, 0.06, 0.17)",
+          "material": "medical_box"
+        },
+        {
+          "name": "medical_box_latch_rings",
+          "mesh": "medical_box_latch_rings",
+          "tri": 432,
+          "size": "(0.004, 0.000, 0.000)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.00, 0.04, 0.17)",
+          "material": "medical_box"
+        },
+        {
+          "name": "medical_box_lid",
+          "mesh": "medical_box_lid",
+          "tri": 940,
+          "size": "(0.005, 0.003, 0.000)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.00, 0.07, -0.17)",
+          "material": "medical_box"
+        }
+      ]
+    },
+    {
+      "p": "Assets/_TheLastShift/Art/Prompt10D6/Imported/Pipes/modular_industrial_pipes_01_1k.fbx",
+      "meshes": [
+        {
+          "name": "modular_industrial_pipes_01_pipe01",
+          "mesh": "modular_industrial_pipes_01_pipe01",
+          "tri": 600,
+          "size": "(0.002, 0.002, 0.009)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(-0.40, -0.53, -0.03)",
+          "material": "modular_industrial_pipes_01_group01"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe02",
+          "mesh": "modular_industrial_pipes_01_pipe02",
+          "tri": 648,
+          "size": "(0.002, 0.002, 0.020)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.60, -0.03, -0.03)",
+          "material": "modular_industrial_pipes_01_group01"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe03",
+          "mesh": "modular_industrial_pipes_01_pipe03",
+          "tri": 984,
+          "size": "(0.006, 0.002, 0.013)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.20, -0.33, -0.03)",
+          "material": "modular_industrial_pipes_01_group01"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe04",
+          "mesh": "modular_industrial_pipes_01_pipe04",
+          "tri": 840,
+          "size": "(0.004, 0.002, 0.004)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.10, 0.68, -0.02)",
+          "material": "modular_industrial_pipes_01_group01"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe05",
+          "mesh": "modular_industrial_pipes_01_pipe05",
+          "tri": 984,
+          "size": "(0.006, 0.002, 0.004)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(-0.40, 0.68, -0.02)",
+          "material": "modular_industrial_pipes_01_group02"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe06",
+          "mesh": "modular_industrial_pipes_01_pipe06",
+          "tri": 1088,
+          "size": "(0.003, 0.002, 0.004)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(-0.40, 0.18, -0.02)",
+          "material": "modular_industrial_pipes_01_group02"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe07",
+          "mesh": "modular_industrial_pipes_01_pipe07",
+          "tri": 1408,
+          "size": "(0.004, 0.002, 0.004)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.00, 0.08, -0.03)",
+          "material": "modular_industrial_pipes_01_group02"
+        },
+        {
+          "name": "modular_industrial_pipes_01_pipe08",
+          "mesh": "modular_industrial_pipes_01_pipe08",
+          "tri": 5788,
+          "size": "(0.003, 0.003, 0.004)",
+          "rs": "(100.000, 100.000, 100.000)",
+          "pos": "(0.30, -0.73, -0.03)",
+          "material": "modular_industrial_pipes_01_group02"
+        }
+      ]
+    }
+  ]
+}

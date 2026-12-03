@@ -1,0 +1,38 @@
+{
+  "changedExistingFiles": [
+    "Assets/_TheLastShift/Scenes/HospitalLevel.unity"
+  ],
+  "changedOriginalBlocks": [
+    [
+      "23",
+      "104466933"
+    ],
+    [
+      "23",
+      "406652967"
+    ],
+    [
+      "23",
+      "952047682"
+    ],
+    [
+      "23",
+      "960889021"
+    ],
+    [
+      "23",
+      "998320086"
+    ],
+    [
+      "33",
+      "1612957668"
+    ],
+    [
+      "1660057539",
+      "9223372036854775807"
+    ]
+  ],
+  "originalBlocks": 4945,
+  "finalBlocks": 5020,
+  "originalColliderLightTransformScriptAndNavBlocksUnchanged": true
+}

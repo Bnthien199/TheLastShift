@@ -1,0 +1,554 @@
+{
+  "assetCounts": {
+    ".unity": 42,
+    ".meta": 4598,
+    ".inputactions": 2,
+    ".zip": 3,
+    ".asset": 548,
+    ".fbx": 18,
+    ".jpg": 110,
+    ".exr": 6,
+    ".png": 939,
+    ".txt": 1204,
+    ".ttf": 6,
+    ".TTF": 1,
+    ".mat": 147,
+    ".prefab": 19,
+    ".cs": 213,
+    ".psd": 6,
+    ".hlsl": 1,
+    ".cginc": 4,
+    ".shader": 19,
+    ".shadergraph": 4,
+    ".wlt": 1,
+    ".md": 87,
+    ".anim": 8,
+    ".controller": 3,
+    ".bin": 55,
+    ".gltf": 1,
+    ".wav": 20,
+    ".csv": 216,
+    ".json": 392,
+    ".xml": 109,
+    ".mp4": 5,
+    ".webp": 1,
+    ".asmdef": 6,
+    ".asmref": 1
+  },
+  "unknownGUID": [
+    [
+      "Assets\\Settings\\DefaultVolumeProfile.asset",
+      "0fd9ee276a1023e439cf7a9c393195fa"
+    ],
+    [
+      "Assets\\Settings\\DefaultVolumeProfile.asset",
+      "5a00a63fdd6bd2a45ab1f2d869305ffd"
+    ],
+    [
+      "Assets\\Settings\\DefaultVolumeProfile.asset",
+      "74955a4b0b4243bc87231e8b59ed9140"
+    ],
+    [
+      "Assets\\Settings\\DefaultVolumeProfile.asset",
+      "60f3b30c03e6ba64d9a27dc9dba8f28d"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "24ec0e140fb444a44ab96ee80844e18e"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "8f96cd657dc40064aa21efcc7e50a2e7"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "53a11f4ebaebf4049b3638ef78dc9664"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "03cfc4915c15d504a9ed85ecc404e607"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "e5c6678ed2aaa91408dd3df699057aae"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "57d7c4c16e2765b47a4d2069b311bffe"
+    ],
+    [
+      "Assets\\Settings\\PC_Renderer.asset",
+      "b9a23f869c4fd45f19c5ada54dd82176"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Materials\\Ground - Logo Scene.mat",
+      "8b8c8a10edf94ddc8cc4cc4fcd5696a9"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Materials\\Ground - Surface Shader Scene.mat",
+      "c45cd05946364f32aba704f0853a975b"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Materials\\Ground - URP.mat",
+      "c45cd05946364f32aba704f0853a975b"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Prefabs\\Text Popup.prefab",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Prefabs\\Text Popup.prefab",
+      "316f956b856b45c448987b5018ec3ef4"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Bangers SDF Logo - URP.mat",
+      "8b8c8a10edf94ddc8cc4cc4fcd5696a9"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Bangers SDF Logo - URP.mat",
+      "f8caea216d5e7af42872b30cd96a235f"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Bangers SDF Logo.mat",
+      "8b8c8a10edf94ddc8cc4cc4fcd5696a9"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Bangers SDF Logo.mat",
+      "f8caea216d5e7af42872b30cd96a235f"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Roboto-Bold SDF - HDRP Unlit.mat",
+      "da692e001514ec24dbc4cca1949ff7e8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Unity SDF - HDRP LIT - Bloom.mat",
+      "da692e001514ec24dbc4cca1949ff7e8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Resources\\Fonts & Materials\\Unity SDF - HDRP LIT - Outline.mat",
+      "da692e001514ec24dbc4cca1949ff7e8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\01-  Single Line TextMesh Pro.unity",
+      "5cb611ed8508d904ebba194afcee9c98"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\02 - Multi-line TextMesh Pro.unity",
+      "2bf015e748557a84c8fa6bfc44e4d685"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\03 - Line Justification.unity",
+      "56510bd4b3627c840a063bd270324c89"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\04 - Word Wrapping.unity",
+      "088d960ecbf7a1d4a8f94993c066a0ff"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\05 - Style Tags.unity",
+      "6a9165d4abc743c469f4e1f2ee39605c"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\05 - Style Tags.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\06 - Extra Rich Text Examples.unity",
+      "6a9165d4abc743c469f4e1f2ee39605c"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\06 - Extra Rich Text Examples.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\07 - Superscript & Subscript Example.unity",
+      "955cc2a4737565a4293837beb489fb59"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\08 - Improved Text Alignment.unity",
+      "6a9165d4abc743c469f4e1f2ee39605c"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\08 - Improved Text Alignment.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\09 - Margin Tag Example.unity",
+      "6a9165d4abc743c469f4e1f2ee39605c"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\09 - Margin Tag Example.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\10 - Bullets & Numbered List Example.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\11 - The Style Tag.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\12 - Link Example.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\12a - Text Interactions.unity",
+      "500878462c972a14d87cb770d2b59923"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\13 - Soft Hyphenation.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\14 - Multi Font & Sprites.unity",
+      "6b9a46634d3f3f0498640b1a019d5853"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\14 - Multi Font & Sprites.unity",
+      "c41005c129ba4d66911b75229fd70b45"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\15 - Inline Graphics & Sprites.unity",
+      "a9df86876be30af4e9b5f5975d8ee7d8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\15 - Inline Graphics & Sprites.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\16 - Linked text overflow mode example.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\17 - Old Computer Terminal.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\17 - Old Computer Terminal.unity",
+      "0b4bdfba56924184bbe7c948f934fb70"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\18 - ScrollRect & Masking & Layout.unity",
+      "c41005c129ba4d66911b75229fd70b45"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\18 - ScrollRect & Masking & Layout.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\18 - ScrollRect & Masking & Layout.unity",
+      "316f956b856b45c448987b5018ec3ef4"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\19 - Masking Texture & Soft Mask.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\20 - Input Field with Scrollbar.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\22 - Basic Scripting Example.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\23 - Animating Vertex Attributes.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\24 - Surface Shader Example URP.unity",
+      "92bb8874fcf329247bea65570fd7532a"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\24 - Surface Shader Example.unity",
+      "92bb8874fcf329247bea65570fd7532a"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\25 - Sunny Days Example.unity",
+      "f5f67c52d1564df4a8936ccd202a3bd8"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\26 - Dropdown Placeholder Example.unity",
+      "f70555f144d8491a825f0804e09c671c"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\28 - HDRP Shader Example.unity",
+      "7a68c43fe1f2a47cfa234b5eeaa98012"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\28 - HDRP Shader Example.unity",
+      "73c176f402d2c2f4d929aa5da7585d17"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\28 - HDRP Shader Example.unity",
+      "23c1ce4fb46143f46bc5cb5224c934f6"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\28 - HDRP Shader Example.unity",
+      "e31164aa529c1144b9f1820dbd4d2aca"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\28 - HDRP Shader Example\\Sky and Fog Volume Profile.asset",
+      "0d7593b3a9277ac4696b20006c21dde2"
+    ],
+    [
+      "Assets\\TextMesh Pro\\Resources\\TMP Settings.asset",
+      "c41005c129ba4d66911b75229fd70b45"
+    ]
+  ],
+  "scenes": [
+    {
+      "scene": "Assets\\InitTestScene988da449-713c-4425-bcd3-04de355c7c72.unity",
+      "lights": 0,
+      "camera": 0,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\Scenes\\SampleScene.unity",
+      "lights": 1,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\01-  Single Line TextMesh Pro.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\02 - Multi-line TextMesh Pro.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\03 - Line Justification.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\04 - Word Wrapping.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\05 - Style Tags.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\06 - Extra Rich Text Examples.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\07 - Superscript & Subscript Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\08 - Improved Text Alignment.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\09 - Margin Tag Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\10 - Bullets & Numbered List Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\11 - The Style Tag.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\12 - Link Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\12a - Text Interactions.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\13 - Soft Hyphenation.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\14 - Multi Font & Sprites.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\15 - Inline Graphics & Sprites.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\16 - Linked text overflow mode example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\17 - Old Computer Terminal.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\18 - ScrollRect & Masking & Layout.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\19 - Masking Texture & Soft Mask.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\20 - Input Field with Scrollbar.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\21 - Script Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\22 - Basic Scripting Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\23 - Animating Vertex Attributes.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\24 - Surface Shader Example URP.unity",
+      "lights": 9,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\24 - Surface Shader Example.unity",
+      "lights": 9,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\25 - Sunny Days Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\26 - Dropdown Placeholder Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\27 - Double Pass Shader Example.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\28 - HDRP Shader Example.unity",
+      "lights": 4,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\TextMesh Pro\\Examples & Extras\\Scenes\\Benchmark (Floating Text).unity",
+      "lights": 1,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\_Recovery\\0 (1).unity",
+      "lights": 0,
+      "camera": 0,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_Recovery\\0.unity",
+      "lights": 11,
+      "camera": 1,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Documentation\\Validation\\Prompt02_1\\Backup\\HospitalLevel_Pre02_1.unity",
+      "lights": 1,
+      "camera": 0,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Documentation\\Validation\\Prompt06B\\Backup\\HospitalLevel_Pre06B.unity",
+      "lights": 21,
+      "camera": 1,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Documentation\\Validation\\Prompt06C\\Backup\\HospitalLevel_Pre06C.unity",
+      "lights": 21,
+      "camera": 1,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Documentation\\Validation\\Prompt06C_R\\Backup\\HospitalLevel_Pre06CR.unity",
+      "lights": 21,
+      "camera": 1,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Scenes\\HospitalLevel.unity",
+      "lights": 33,
+      "camera": 1,
+      "listeners": 0
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Scenes\\MainMenu.unity",
+      "lights": 0,
+      "camera": 1,
+      "listeners": 1
+    },
+    {
+      "scene": "Assets\\_TheLastShift\\Scenes\\Subject017Preview.unity",
+      "lights": 3,
+      "camera": 1,
+      "listeners": 0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Native regression109ec9ed2ce84aa4b3ab2a77a5bbe487: scene load broken GameObject reference after restoring checkpoint AI block. Found 24 CRCRLF sequences in copied block. No results from this run count as validation.

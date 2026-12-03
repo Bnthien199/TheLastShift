@@ -1,0 +1,66 @@
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherAI.cs
+CHANGED Assets/_TheLastShift/Scripts\AI\WatcherAudioController.cs
+NEW Assets/_TheLastShift/Scripts\AI\WatcherContactAnimator.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherPerception.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherRevealTrigger.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherVisualAnimator.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\CorridorLightInstability.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\EnvironmentAudioController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\HospitalHorrorEvents.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\LightingStateController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inspect\DocumentDefinition.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inspect\DocumentInteractable.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\DoorAccessCondition.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\DoorController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\IGameFlagProvider.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\IInteractable.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\PickupItem.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\PlayerInteraction.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inventory\ItemDefinition.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inventory\PlayerInventory.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Player\FirstPersonController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Player\FlashlightController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\FuseBoxController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\GameProgressionManager.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\GeneratorController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\IsolationConsole.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\KeypadController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\PuzzlePanel.cs
+NEW Assets/_TheLastShift/Scripts\UI\EchoPanelGradient.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\GameplayHUD.cs
+NEW Assets/_TheLastShift/Scripts\UI\HospitalUIStyle.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InspectPanel.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InteractionPromptView.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InventoryPanel.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InventorySlotView.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\LevelCompletionView.cs
+NEW Assets/_TheLastShift/Scripts\UI\MainMenuView.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\UIStateManager.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\WatcherGameOverView.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\ArchitectureRefinementTests.cs
+NEW Assets/_TheLastShift/Tests\EditMode\ContactAndUI07B2Tests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\DoorAccessTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\EnvironmentFoundationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\FoundationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\GameplayRepair07B1Tests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\HorrorPolish06CRTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\HospitalGreyboxTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\HospitalPresentationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\InteractionInventoryTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\PlayerSelfOcclusionTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\ProgressionPuzzleTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\UIInventoryInspectTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\WatcherChaseTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\WatcherFoundationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\WatcherPresentation07ATests.cs
+UNCHANGED Assets/_TheLastShift/Tests\PlayMode\CriticalGameplay07B1PlayTests.cs
+NEW Assets/_TheLastShift/Tests\PlayMode\MenuFlow07B2PlayTests.cs
+RenderSettings block unchanged=True
+LightingStateController serialized scene block unchanged=True
+CorridorLightInstability serialized scene block unchanged=True
+FlashlightController serialized scene block unchanged=True
+Watcher mesh byte-identical=True
+NavMesh equals06B=True
+Source/test files unchanged=50 changed=1 added=6 baseline test source files byte-identical=16
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity dirty=False playing=False GO=998 renderers=705 lights=21 audio=16 canvas=2 ES=1
+AI patrol/chase/search=1.4/3.8/1.6 searchDuration=8

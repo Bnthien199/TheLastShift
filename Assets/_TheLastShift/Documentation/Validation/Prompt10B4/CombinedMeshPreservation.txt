@@ -1,0 +1,2 @@
+EnvironmentArt_06B PASS original vertices/UV/normals identical; all non-Floor02 triangles retained=2810; removed Floor02 obsolete visual triangles=21911
+EnvironmentArt_09A PASS original vertices/UV/normals identical; all non-Floor02 triangles retained=1966; removed Floor02 obsolete visual triangles=128

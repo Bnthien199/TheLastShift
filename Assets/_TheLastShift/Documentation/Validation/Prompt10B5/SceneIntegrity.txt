@@ -1,0 +1,10 @@
+EnvironmentRoot/Hospital/Floor03/Room301_EchoResearchLab/ResearchDesk_PolyHaven_09B UnityEngine.MeshFilter
+EnvironmentRoot/Hospital/Floor03/Room302_Observation/Landmark302_ControlLedge UnityEngine.BoxCollider
+EnvironmentRoot/Hospital/Floor03/Room302_Observation/Landmark302_ControlLedge UnityEngine.MeshRenderer
+EnvironmentRoot/Hospital/Floor03/Room303_ExperimentChamber/Landmark303_EmptyContainmentPlinth UnityEngine.BoxCollider
+EnvironmentRoot/Hospital/Floor03/Room303_ExperimentChamber/Landmark303_EmptyContainmentPlinth UnityEngine.MeshRenderer
+EnvironmentRoot/Hospital/Floor03/Room304_RestrictedArchive/Landmark304_FileStorage_-7.25 UnityEngine.BoxCollider
+EnvironmentRoot/Hospital/Floor03/Room304_RestrictedArchive/Landmark304_FileStorage_-7.25 UnityEngine.MeshRenderer
+EnvironmentRoot/Hospital/Floor03/Room304_RestrictedArchive/Landmark304_FileStorage_-2.75 UnityEngine.BoxCollider
+EnvironmentRoot/Hospital/Floor03/Room304_RestrictedArchive/Landmark304_FileStorage_-2.75 UnityEngine.MeshRenderer
+PASS original components=4700; original transforms/markers/lighting/power30/AI/NavMesh/Floors1-2/UI/audio/ending retained. Only Floor03 four proxy renderers/colliders and local research desk mesh changed; child appended to Floor03.

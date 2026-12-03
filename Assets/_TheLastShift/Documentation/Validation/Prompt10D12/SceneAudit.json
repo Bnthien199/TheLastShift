@@ -1,0 +1,18 @@
+{
+  "before": "4c560d64c2db18a900b86db3921c62fa5cc4a2354978e28a594282ed0b4c0f25",
+  "final": "2633bdb502ab84403946dbc6230708653df1967b6dd031fc65df4682c9028d1e",
+  "sceneBlocksAdded": {
+    "33": 38,
+    "1": 41,
+    "4": 41,
+    "23": 38
+  },
+  "existingBlocksEdited": {
+    "1001": 92,
+    "23": 43,
+    "4": 5,
+    "1660057539": 1
+  },
+  "newArtAssets": 53,
+  "artBytes": 8392145
+}

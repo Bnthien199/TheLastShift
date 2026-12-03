@@ -1,0 +1,15 @@
+﻿UTC,Job,Result,Passed,Failed,Skipped,WallSeconds,Failure
+2026-10-28T06:25:54.4952350Z,Reproduction,Failed(Child),0,1,0,26.6345675,NAVIGATION STOP: Corridor03 to 302 approach; Wall03_CorridorSouth_1; vertex=5032 Head_30; depth=2.379mm; yaw=260.7701; phase=11.5951
+2026-10-28T06:39:30.0015453Z,CorrectedFast_A,Failed(Child),0,1,0,115.463371,"Corridor03 to 302 approach: Agent path cuts planned lane; two bounded replans exhausted   Expected: not equal to Blocked   But was:  Blocked"
+2026-10-28T06:41:53.3205293Z,CorrectedFast_B,Failed(Child),0,1,0,19.2244067,"Actual blended skin escaped conservative proxy union   Expected: True   But was:  False"
+2026-10-28T06:46:40.0202570Z,ProxyDiagnostic_C,Failed(Child),0,1,0,17.8688524,"Actual blended skin escaped conservative proxy union: vertex=427 local=(0.7406196, 0.5594645, 0.6286128) root=(10.50, 8.01, 0.00) stage=Settling phase=0.4998914 bone=UpperArm.R_42 clip=FastCrawl"
+2026-10-28T06:58:25.7052239Z,CorrectedFast_D,Failed(Child),0,1,0,169.1109139,"304 room-side approach: No proxy-safe pose route; zone=304 root=(-5.00, 8.01, -4.00) goal=(-5.00, 8.01, -5.30) nodes=34   Expected: not equal to Blocked   But was:  Blocked"
+2026-10-28T07:03:44.5500192Z,FineSteering304_E,Failed(Child),0,1,0,24.5419332,"304 turnaround to room-side approach: Unsafe rotation after planning; two bounded replans exhausted   Expected: not equal to Blocked   But was:  Blocked"
+2026-10-28T07:07:04.5400248Z,FineSteering304_F,Passed,1,0,0,34.5229654,
+2026-10-28T07:12:33.5752944Z,OriginalContinuous_Final,Failed(Child),0,1,0,281.8446204,"Corridor03 to 303 approach: Pose planning expansion limit (32000); zone=0 root=(-5.00, 8.01, -1.00) goal=(10.50, 8.01, -1.30) nodes=32000   Expected: not equal to Blocked   But was:  Blocked"
+2026-10-28T07:16:45.1159769Z,WeightedCorridor_G,Passed,1,0,0,75.5616193,
+2026-10-28T07:20:58.4718220Z,DirectLane_H,Passed,1,0,0,27.4704415,
+2026-10-28T07:35:45.4336346Z,FullRouteMatrix_I,Passed,1,0,0,766.9813755,
+2026-10-28T07:42:34.4625044Z,OriginalContinuous_Final2,Passed,1,0,0,214.9128593,
+2026-10-28T07:45:37.2633355Z,FocusedEdit_Final,Passed,9,0,0,60.6396438,
+2026-10-28T07:49:56.2080731Z,FocusedNative_Final,Passed,14,0,0,169.6616387,

@@ -1,0 +1,12 @@
+{
+  "name": "TheLastShift.Editor",
+  "rootNamespace": "TheLastShift.Editor",
+  "references": [
+    "TheLastShift.Runtime",
+    "Unity.InputSystem",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "primaryState": "Power ON, flashlight OFF",
+  "roiPixels1920x1080": {
+    "12_Below": [
+      700,
+      465,
+      1290,
+      890
+    ],
+    "23_Below": [
+      700,
+      465,
+      1290,
+      890
+    ],
+    "12_Above": [
+      735,
+      465,
+      1195,
+      905
+    ],
+    "23_Above": [
+      735,
+      465,
+      1195,
+      905
+    ],
+    "12_Mid": [
+      600,
+      670,
+      1430,
+      935
+    ],
+    "23_Mid": [
+      600,
+      670,
+      1430,
+      935
+    ]
+  },
+  "matchedCaptures": 32,
+  "image": {
+    "Before": {
+      "12_Below_P1_F0": {
+        "mean": 0.1159,
+        "p50": 0.1255,
+        "percentAbovePointOne": 73.45,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Below_P0_F0": {
+        "mean": 0.0232,
+        "p50": 0.0149,
+        "percentAbovePointOne": 0.33,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Below_P0_F1": {
+        "mean": 0.1447,
+        "p50": 0.1222,
+        "percentAbovePointOne": 64.04,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Below_P1_F0": {
+        "mean": 0.1158,
+        "p50": 0.0804,
+        "percentAbovePointOne": 46.75,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Below_P0_F0": {
+        "mean": 0.0189,
+        "p50": 0.0112,
+        "percentAbovePointOne": 0.02,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Below_P0_F1": {
+        "mean": 0.1412,
+        "p50": 0.1146,
+        "percentAbovePointOne": 59.82,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Above_P1_F0": {
+        "mean": 0.0659,
+        "p50": 0.0373,
+        "percentAbovePointOne": 20.56,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Above_P0_F0": {
+        "mean": 0.0291,
+        "p50": 0.0219,
+        "percentAbovePointOne": 2.86,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Above_P0_F1": {
+        "mean": 0.102,
+        "p50": 0.1,
+        "percentAbovePointOne": 50.1,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Above_P1_F0": {
+        "mean": 0.1497,
+        "p50": 0.1067,
+        "percentAbovePointOne": 52.72,
+        "percentAbovePointNine": 0.535
+      },
+      "23_Above_P0_F0": {
+        "mean": 0.0182,
+        "p50": 0.0154,
+        "percentAbovePointOne": 0.11,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Above_P0_F1": {
+        "mean": 0.0943,
+        "p50": 0.0919,
+        "percentAbovePointOne": 43.12,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Mid_P1_F0": {
+        "mean": 0.0927,
+        "p50": 0.0885,
+        "percentAbovePointOne": 46.46,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Mid_P0_F0": {
+        "mean": 0.0318,
+        "p50": 0.0289,
+        "percentAbovePointOne": 0.0,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Mid_P0_F1": {
+        "mean": 0.0585,
+        "p50": 0.0459,
+        "percentAbovePointOne": 19.52,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Mid_P1_F0": {
+        "mean": 0.0216,
+        "p50": 0.0154,
+        "percentAbovePointOne": 0.15,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Mid_P0_F0": {
+        "mean": 0.0139,
+        "p50": 0.012,
+        "percentAbovePointOne": 0.0,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Mid_P0_F1": {
+        "mean": 0.0431,
+        "p50": 0.0188,
+        "percentAbovePointOne": 16.71,
+        "percentAbovePointNine": 0.0
+      }
+    },
+    "After": {
+      "12_Below_P1_F0": {
+        "mean": 0.1385,
+        "p50": 0.1384,
+        "percentAbovePointOne": 77.12,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Below_P0_F0": {
+        "mean": 0.0287,
+        "p50": 0.0179,
+        "percentAbovePointOne": 0.86,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Below_P0_F1": {
+        "mean": 0.1484,
+        "p50": 0.1291,
+        "percentAbovePointOne": 67.38,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Below_P1_F0": {
+        "mean": 0.1195,
+        "p50": 0.0841,
+        "percentAbovePointOne": 47.68,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Below_P0_F0": {
+        "mean": 0.0194,
+        "p50": 0.0112,
+        "percentAbovePointOne": 0.02,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Below_P0_F1": {
+        "mean": 0.1415,
+        "p50": 0.1154,
+        "percentAbovePointOne": 60.37,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Above_P1_F0": {
+        "mean": 0.0979,
+        "p50": 0.0636,
+        "percentAbovePointOne": 31.81,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Above_P0_F0": {
+        "mean": 0.0325,
+        "p50": 0.0227,
+        "percentAbovePointOne": 3.9,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Above_P0_F1": {
+        "mean": 0.104,
+        "p50": 0.1008,
+        "percentAbovePointOne": 51.22,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Above_P1_F0": {
+        "mean": 0.171,
+        "p50": 0.1266,
+        "percentAbovePointOne": 62.82,
+        "percentAbovePointNine": 0.636
+      },
+      "23_Above_P0_F0": {
+        "mean": 0.0188,
+        "p50": 0.0154,
+        "percentAbovePointOne": 0.96,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Above_P0_F1": {
+        "mean": 0.0947,
+        "p50": 0.0921,
+        "percentAbovePointOne": 43.29,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Mid_P1_F0": {
+        "mean": 0.1222,
+        "p50": 0.1126,
+        "percentAbovePointOne": 52.85,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Mid_P0_F0": {
+        "mean": 0.0331,
+        "p50": 0.0303,
+        "percentAbovePointOne": 0.05,
+        "percentAbovePointNine": 0.0
+      },
+      "12_Mid_P0_F1": {
+        "mean": 0.0598,
+        "p50": 0.0479,
+        "percentAbovePointOne": 19.69,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Mid_P1_F0": {
+        "mean": 0.0863,
+        "p50": 0.0692,
+        "percentAbovePointOne": 25.48,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Mid_P0_F0": {
+        "mean": 0.0147,
+        "p50": 0.0149,
+        "percentAbovePointOne": 0.0,
+        "percentAbovePointNine": 0.0
+      },
+      "23_Mid_P0_F1": {
+        "mean": 0.0438,
+        "p50": 0.0193,
+        "percentAbovePointOne": 16.83,
+        "percentAbovePointNine": 0.0
+      }
+    }
+  },
+  "meshContext": {
+    "Before": {
+      "EditorPID": "15812",
+      "UnityProcesses": "4",
+      "Quality": "PC",
+      "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "API": "Direct3D12",
+      "FrameTiming": "True",
+      "ActiveRenderers": "865",
+      "TriangleInstances": "18673866",
+      "DistinctMaterials": "87"
+    },
+    "After": {
+      "EditorPID": "15812",
+      "UnityProcesses": "4",
+      "Quality": "PC",
+      "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "API": "Direct3D12",
+      "FrameTiming": "True",
+      "ActiveRenderers": "865",
+      "TriangleInstances": "18673866",
+      "DistinctMaterials": "87"
+    }
+  },
+  "editorMeans": {
+    "Before": {
+      "Triangles": 603644.0,
+      "DrawCalls": 653.5,
+      "SetPass": 69.5,
+      "CpuFrameMs": 5.534,
+      "GpuFrameMs": 1.902
+    },
+    "After": {
+      "Triangles": 603644.0,
+      "DrawCalls": 653.5,
+      "SetPass": 69.167,
+      "CpuFrameMs": 5.479,
+      "GpuFrameMs": 1.908
+    }
+  }
+}

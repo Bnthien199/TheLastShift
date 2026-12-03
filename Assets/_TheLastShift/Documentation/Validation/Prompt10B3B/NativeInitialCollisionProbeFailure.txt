@@ -1,0 +1,95 @@
+PASS actual generator power state Native_PowerOff
+PASS actual circuit follows generator: Corridor1_0 / Native_PowerOff
+PASS isolated shadowless source Corridor1_0
+PASS actual circuit follows generator: Corridor1_1 / Native_PowerOff
+PASS isolated shadowless source Corridor1_1
+PASS actual circuit follows generator: Corridor1_2 / Native_PowerOff
+PASS isolated shadowless source Corridor1_2
+PASS actual circuit follows generator: Corridor2_0 / Native_PowerOff
+PASS isolated shadowless source Corridor2_0
+PASS actual circuit follows generator: Corridor2_1 / Native_PowerOff
+PASS isolated shadowless source Corridor2_1
+PASS actual circuit follows generator: Corridor2_2 / Native_PowerOff
+PASS isolated shadowless source Corridor2_2
+PASS actual circuit follows generator: Corridor2_3 / Native_PowerOff
+PASS isolated shadowless source Corridor2_3
+PASS actual circuit follows generator: Reception / Native_PowerOff
+PASS isolated shadowless source Reception
+PASS actual circuit follows generator: Stairwell / Native_PowerOff
+PASS isolated shadowless source Stairwell
+PASS actual circuit follows generator: FixtureRoom_102_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_102_Diffuser
+PASS actual circuit follows generator: FixtureRoom_103_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_103_Diffuser
+PASS actual circuit follows generator: FixtureRoom_104_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_104_Diffuser
+PASS actual circuit follows generator: FixtureRoom_105_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_105_Diffuser
+PASS actual circuit follows generator: FixtureRoom_201_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_201_Diffuser
+PASS actual circuit follows generator: FixtureRoom_202_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_202_Diffuser
+PASS actual circuit follows generator: FixtureRoom_203_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_203_Diffuser
+PASS actual circuit follows generator: FixtureRoom_204_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_204_Diffuser
+PASS actual circuit follows generator: FixtureRoom_205_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_205_Diffuser
+PASS actual circuit follows generator: F3_StairWest_Light / Native_PowerOff
+PASS isolated shadowless source F3_StairWest_Light
+PASS actual circuit follows generator: F3_StairEast_Light / Native_PowerOff
+PASS isolated shadowless source F3_StairEast_Light
+PASS actual circuit follows generator: F3_StairSoffitWash_Light / Native_PowerOff
+PASS isolated shadowless source F3_StairSoffitWash_Light
+PASS actual circuit follows generator: F3_Corridor_-6.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_-6.5_Light
+PASS actual circuit follows generator: F3_Corridor_-0.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_-0.5_Light
+PASS actual circuit follows generator: F3_Corridor_5.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_5.5_Light
+PASS actual circuit follows generator: F3_Corridor_11.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_11.5_Light
+PASS actual circuit follows generator: F3_Room301_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room301_Light
+PASS actual circuit follows generator: F3_Room302_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room302_Light
+PASS actual circuit follows generator: F3_Room303_Front_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room303_Front_Light
+PASS actual circuit follows generator: F3_Room303_Rear_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room303_Rear_Light
+PASS actual circuit follows generator: F3_Room304_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room304_Light
+PASS fresh live critical path session
+PASS initial emergency lighting
+PASS flashlight cannot turn on before pickup
+STEP PASS 0 06A emergency light and flashlight ownership
+STEP PASS 1 CC (-23.00, 0.00, -7.95)
+STEP PASS 2 CC (-23.00, 0.00, -11.50)
+STEP PASS 3 CC (-21.20, 0.00, -11.50)
+PASS actual player blocked by 101 staff desk start=(-21.28, 0.03, -11.50) end=(-20.53, 0.03, -11.50)
+STEP PASS 4 Solid push 101 staff desk
+STEP PASS 5 CC (-23.00, 0.00, -11.50)
+STEP PASS 6 CC (-23.00, 0.00, -7.95)
+STEP PASS 7 CC (-18.00, 0.00, -7.95)
+PASS raycast interaction Pickup_FlashlightPickup_101
+STEP PASS 8 E Pickup_FlashlightPickup_101
+PASS picked-up flashlight illuminates
+PASS inventory suspends F input and preserves beam
+PASS closing overlay restores flashlight toggle
+PASS flashlight used during dark critical route
+STEP PASS 9 06A flashlight and inventory overlay gates
+STEP PASS 10 CC (-16.00, 0.00, -7.95)
+PASS raycast interaction Document_security_shift_101
+STEP PASS 11 E Document_security_shift_101
+STEP PASS 12 Escape overlay
+STEP PASS 13 CC (-16.00, 0.00, -7.95)
+STEP PASS 14 CC (-23.00, 0.00, -7.95)
+STEP PASS 15 CC (-23.00, 0.00, -4.00)
+STEP PASS 16 CC (-23.00, 0.00, 0.00)
+STEP PASS 17 CC (-20.00, 0.00, 0.00)
+STEP PASS 18 CC (-6.00, 0.00, 0.00)
+STEP PASS 19 CC (-6.00, 0.00, 6.50)
+RESULT FAIL System.Exception: actual player blocked by 102 duty chair start=(-6.00, 0.03, 6.41) end=(-8.03, 0.03, 6.06)
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__1 (System.Boolean ok, System.String msg) [0x00006] in <14607ff7ddbf4239a345632c506f46c7>:0 
+  at MCPDynamicCode+<Execute>c__AnonStorey0+<Execute>c__AnonStorey2.<>m__0 () [0x00119] in <14607ff7ddbf4239a345632c506f46c7>:0 
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__18 () [0x00115] in <14607ff7ddbf4239a345632c506f46c7>:0 

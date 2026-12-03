@@ -1,0 +1,16 @@
+{
+  "checkpoint": "F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Checkpoints\\Prompt10C2C1_20261028_Before",
+  "originalEvidenceRestoredExactly": true,
+  "filesVerified": 24,
+  "latestRun": "OriginalContinuous_Final2",
+  "copiedFreshFiles": [
+    "01_Spawn303.png",
+    "02_Exit303.png",
+    "03_Entry302.png",
+    "04_Entry304.png",
+    "05_Return303.png",
+    "ContinuousRoute.json",
+    "ContinuousRoute.csv",
+    "RouteProgress.txt"
+  ]
+}

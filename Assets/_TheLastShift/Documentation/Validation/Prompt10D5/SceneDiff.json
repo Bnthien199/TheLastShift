@@ -1,0 +1,40 @@
+{
+  "comparison": "Canonical LF YAML data comparison; byte hashes for original code and resources",
+  "originalBlocks": 5020,
+  "finalBlocks": 5136,
+  "changedOriginalBlocks": [
+    [
+      "33",
+      "139957142"
+    ],
+    [
+      "33",
+      "1245449343"
+    ],
+    [
+      "1001",
+      "1282071338"
+    ],
+    [
+      "1001",
+      "1395558839"
+    ],
+    [
+      "23",
+      "1787303217"
+    ],
+    [
+      "1001",
+      "2070219316"
+    ],
+    [
+      "1660057539",
+      "9223372036854775807"
+    ]
+  ],
+  "changedExistingFiles": [
+    "Assets/_TheLastShift/Scenes/HospitalLevel.unity"
+  ],
+  "originalAITransformsCollidersLightsAndGameplayDataUnchanged": true,
+  "onlyPrefabChanges": "Three MeshRenderer m_Enabled=0 overrides on UnitProp renderer 741320311298016131"
+}

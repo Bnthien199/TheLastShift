@@ -1,0 +1,16 @@
+{
+  "checkpoint": "F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Checkpoints\\Prompt10C2A_20261028_Before",
+  "checkpointZipSha256": "a290a09bbf6bc6b5e5ee8aaf087da44180e97ef89d505b9981249de2ec1352d7",
+  "originalFiles": 5966,
+  "byteIdenticalOriginalFiles": 5966,
+  "changedOriginalFiles": [],
+  "restoredHistoricalEvidenceAndRunnerSetting": [
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10C2/NativeClearance_Crawl.csv",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10C2/NativeClearance_Crawl.json",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10C2/NativeClearance_Crawl.png",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10C2/NativeClearance_FastCrawl.csv",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10C2/NativeClearance_FastCrawl.json",
+    "Assets/_TheLastShift/Documentation/Validation/Prompt10C2/NativeClearance_FastCrawl.png"
+  ],
+  "scope": "Only NEW integration variants, selector, editor/test helpers, documentation/evidence added. Original production/source files remain byte-identical."
+}

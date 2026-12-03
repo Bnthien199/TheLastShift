@@ -1,0 +1,35 @@
+{
+  "checkedOriginalFiles": 6337,
+  "unchangedOriginalFiles": 6333,
+  "changedOriginalFiles": [
+    {
+      "path": "Assets/_TheLastShift/Resources/EndingCredits.json",
+      "before": "e995dbe11fc00200dc49944d941c99b99e6cb7668e93b38496f277304a593ebe",
+      "after": "f05d86383c8749e97c2153597ff62b6fd2891fd437db235fcd2c598d16ee3f48"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+      "before": "64a475da398bfb97ef832908c581bdc8585eedc6f2b9d669227bf67a30590153",
+      "after": "66fc4a1ae07e90578d38975f9a596e1805cf50287c267a0de8fbde978bb2de41"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs",
+      "before": "bb38cba36901ef543ebd5ab520fa0cf561d048fa806d1d0f53624f0c39bd0d65",
+      "after": "f9a8b08654a9adf0973d8b253397e6a16679820a996d4cc615950048e2b58b61"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/UI/EchoEndingSequence.cs",
+      "before": "efb05cf56e07581fcf4bee75d3179302e654b6ad00ce5af75658416d4b6fb802",
+      "after": "82ebb4f59310d3f4c37107ed838312f816475bc318f867ec17afeb68f3077d9d"
+    }
+  ],
+  "onlyAuthorizedOriginalChanges": true,
+  "originalSceneDocuments": 4319,
+  "changedOriginalSceneDocuments": [
+    "9223372036854775807"
+  ],
+  "onlySceneRootsListChanged": true,
+  "addedSceneDocuments": 5,
+  "checkpoint": "F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Checkpoints\\Prompt10C2D_20261028_195156",
+  "watcherNavSha256": "84f281d4dbe665cd20ea4bc194cf87223a56298eb65e58baddb39b1098571f88"
+}

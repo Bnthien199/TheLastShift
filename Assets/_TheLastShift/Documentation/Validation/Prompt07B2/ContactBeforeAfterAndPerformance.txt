@@ -1,0 +1,7 @@
+NEW speed=1.4 rendered-marker maximum full-stance XZ drift=0.001220703 actual shoe minimum vertical error=2.384186E-07 reach residual=0 cyclestride=1.05 footfalls=11 mean methodCpuMs=2.50241666666667
+LEGACY speed=1.4 shoe bottom-ring center maximum inferred backward-swing stance drift=0.2485352 floor error=0.04752111; old API sampled60Hz for fair algorithm comparison, not old30Hz renderer or human realism score
+NEW speed=3.8 rendered-marker maximum full-stance XZ drift=0.001220703 actual shoe minimum vertical error=2.384186E-07 reach residual=0 cyclestride=1.45 footfalls=21 mean methodCpuMs=2.31818708333333
+LEGACY speed=3.8 shoe bottom-ring center maximum inferred backward-swing stance drift=0.3405762 floor error=0.08395195; old API sampled60Hz for fair algorithm comparison, not old30Hz renderer or human realism score
+GC calibration known64KiB allocation counterDelta=0; counter usable=False
+WARM90 methodCpuMeanMs=2.35524222222222 managedCounterBytes=0 runtimeMeshBytes=1720464
+TEST-ONLY setup: preview actor manually translated at constant known velocity; no gameplay route/AI claim. Native evidence separate.

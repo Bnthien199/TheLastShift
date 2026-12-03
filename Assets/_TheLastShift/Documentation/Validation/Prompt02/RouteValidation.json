@@ -1,0 +1,11 @@
+{
+  "walk": "48 route points PASS at 3 m/s; feet .03..4.03",
+  "sprint": "PASS at 5 m/s: reached 48 route waypoints; room entrances 101-205, ascent/descent and return; feet range 0.03..4.03. No keyboard or mouse simulated.",
+  "nav": {
+    "before": 513,
+    "after": 513,
+    "dirty": false,
+    "navigation": "(-20.00, 0.00, 0.00): PathComplete corners=2\n(-6.00, 0.00, 4.30): PathComplete corners=4\n(6.00, 0.00, 4.30): PathComplete corners=4\n(18.00, 0.00, 4.30): PathComplete corners=5\n(27.00, 0.00, -5.00): PathComplete corners=6\n(-15.50, 4.00, 4.30): PathComplete corners=15\n(-5.50, 4.00, 4.30): PathComplete corners=15\n(5.50, 4.00, 4.30): PathComplete corners=10\n(15.50, 4.00, 4.30): PathComplete corners=14\n(25.50, 4.00, 4.30): PathComplete corners=15\n(23.00, 4.00, 10.50): PathComplete corners=16"
+  },
+  "keyboardMouseSimulated": false
+}

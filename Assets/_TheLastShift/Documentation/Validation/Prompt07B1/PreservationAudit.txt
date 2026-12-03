@@ -1,0 +1,54 @@
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherAI.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherAudioController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherPerception.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherRevealTrigger.cs
+UNCHANGED Assets/_TheLastShift/Scripts\AI\WatcherVisualAnimator.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\CorridorLightInstability.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\EnvironmentAudioController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\HospitalHorrorEvents.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Environment\LightingStateController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inspect\DocumentDefinition.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inspect\DocumentInteractable.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\DoorAccessCondition.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\DoorController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\IGameFlagProvider.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\IInteractable.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\PickupItem.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Interaction\PlayerInteraction.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inventory\ItemDefinition.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Inventory\PlayerInventory.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Player\FirstPersonController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Player\FlashlightController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\FuseBoxController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\GameProgressionManager.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\GeneratorController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\IsolationConsole.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\KeypadController.cs
+UNCHANGED Assets/_TheLastShift/Scripts\Progression\PuzzlePanel.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\GameplayHUD.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InspectPanel.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InteractionPromptView.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InventoryPanel.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\InventorySlotView.cs
+NEW Assets/_TheLastShift/Scripts\UI\LevelCompletionView.cs
+APPROVED CHANGE Assets/_TheLastShift/Scripts\UI\UIStateManager.cs
+UNCHANGED Assets/_TheLastShift/Scripts\UI\WatcherGameOverView.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\ArchitectureRefinementTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\DoorAccessTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\EnvironmentFoundationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\FoundationTests.cs
+NEW Assets/_TheLastShift/Tests\EditMode\GameplayRepair07B1Tests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\HorrorPolish06CRTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\HospitalGreyboxTests.cs
+APPROVED CHANGE Assets/_TheLastShift/Tests\EditMode\HospitalPresentationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\InteractionInventoryTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\PlayerSelfOcclusionTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\ProgressionPuzzleTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\UIInventoryInspectTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\WatcherChaseTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\WatcherFoundationTests.cs
+UNCHANGED Assets/_TheLastShift/Tests\EditMode\WatcherPresentation07ATests.cs
+NEW Assets/_TheLastShift/Tests\PlayMode\CriticalGameplay07B1PlayTests.cs
+Watcher source mesh equals07A: True
+NavMesh equals06B: True
+PC pipeline unchanged: True

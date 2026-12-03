@@ -1,0 +1,1 @@
+PASS actual agent from one QA spawn at real 304 exit; live skin checks; nodes=0 meanMotorMs=0.0809245777777778 maxMotorMs=12.6794

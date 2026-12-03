@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-04",
+  "status": "RESPONSE / SAFETY PASS; CPU PEAK PARTIAL",
+  "before": {
+    "plan": {
+      "mean": 1.5175925609138277,
+      "p95": 4.583337783813477,
+      "max": 4.583337783813477,
+      "count": 18
+    },
+    "movement": {
+      "mean": 1.3509880514705883,
+      "p95": 4.98333740234375,
+      "max": 5.0333251953125,
+      "count": 34
+    },
+    "cpu": {
+      "mean": 0.10715285081078105,
+      "p95": 0.0707,
+      "max": 2.5906,
+      "count": 36323
+    },
+    "skinChecks": 36323,
+    "replans": 0,
+    "hits": 0,
+    "misses": 0,
+    "rejects": 0
+  },
+  "after": {
+    "plan": {
+      "mean": 0.02407407532963488,
+      "p95": 0.06666667014360428,
+      "max": 0.06666667014360428,
+      "count": 18
+    },
+    "movement": {
+      "mean": 0.5553804285386029,
+      "p95": 0.98333740234375,
+      "max": 0.98333740234375,
+      "count": 34
+    },
+    "cpu": {
+      "mean": 0.04242921325648415,
+      "p95": 0.0507,
+      "max": 15.592,
+      "count": 34700
+    },
+    "skinChecks": 34700,
+    "replans": 0,
+    "hits": 14,
+    "misses": 4,
+    "rejects": 0
+  },
+  "liveMotorPeakMs": 9.0437,
+  "startupLibraryLoadMs": 2.4676,
+  "changedOriginalFiles": [
+    "Assets/_TheLastShift/Scripts/Navigation/Subject017ClearanceProfile.cs",
+    "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs"
+  ],
+  "originalFileCount": 271,
+  "native": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 646.254429,
+    "resultState": "Passed"
+  },
+  "edit": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 7.5473491,
+    "resultState": "Passed"
+  }
+}

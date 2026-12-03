@@ -1,0 +1,42 @@
+{
+  "frames": 225,
+  "fps": 20,
+  "durationSeconds": 11.25,
+  "resolution": [
+    960,
+    594
+  ],
+  "sourceResolutions": [
+    [
+      1366,
+      768
+    ]
+  ],
+  "codec": "mp4v",
+  "audio": false,
+  "sha256": "06f485c17ce71b2d8aff02ea3027bf451f8dbebf985e7bd03ed41fe975ea2f7c",
+  "bytes": 1526392,
+  "decodedEveryFrame": true,
+  "heldFramesToMaintainTime": 0,
+  "capturedFrom": "Unity Game View; native HospitalLevel lighting and gameplay flashlight",
+  "cuts": [
+    {
+      "take": "Hit",
+      "frames": 125,
+      "states": [
+        "Chase",
+        "Attack",
+        "Caught"
+      ]
+    },
+    {
+      "take": "Sidestep",
+      "frames": 100,
+      "states": [
+        "Chase",
+        "Attack",
+        "Recovery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "objects": 1471,
+  "components": 4496,
+  "renderers": 1052,
+  "activeRenderers": 771,
+  "visibleTriangleInstances": 1003868,
+  "uniqueMaterials": 56,
+  "uniqueTextures": 58,
+  "textureEditorBytes": 132470732,
+  "colliders": 529,
+  "lights": 33,
+  "rigidbodies": 0
+}

@@ -1,0 +1,30 @@
+{
+  "availableAudioClips": 0,
+  "status": "AUDIO FOUNDATION READY / MISSING CONTENT",
+  "foundationOwner": "EnvironmentAudioController (unchanged; original15 sources)",
+  "movementOwner": "one WatcherAudioController; one extra3D source",
+  "missingFoundationSlots": [
+    "hospitalAmbience",
+    "zones[Floor01]",
+    "zones[Floor02]",
+    "zones[Engineering]",
+    "zones[Operating202]",
+    "generatorStart",
+    "doorOpen",
+    "doorClose",
+    "fuseInstall",
+    "keypadSuccess",
+    "keypadFailure",
+    "watcherAlert",
+    "watcherChase",
+    "gameOver"
+  ],
+  "missingMovementCategories": [
+    "footsteps[] (approved creature steps)",
+    "patrolTexture",
+    "chaseTexture",
+    "searchTexture"
+  ],
+  "provenance": "No local AudioClips or rigged Model assets found in Assets. No download, artificial tones or substitute sound assignment.",
+  "notes": "18 optional content categories, not18 imported files. Alert/Chase-start/GameOver remain owned by the existing environment foundation; new adapter does not duplicate those one-shots."
+}

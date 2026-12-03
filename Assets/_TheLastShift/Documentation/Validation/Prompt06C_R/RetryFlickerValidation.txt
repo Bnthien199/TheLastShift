@@ -1,0 +1,14 @@
+PASS QA terminal overlay for actual Retry button
+PASS actual scene reload destroys prior player exactly once
+PASS fresh single enabled flicker owner with four sources
+PASS Retry starts emergency state
+PASS Retry resets inventory
+PASS Retry resets all three cues
+PASS Retry preserves light and camera counts
+PASS fresh single Watcher instance
+PASS live varying bounded flicker Corridor1_2 0.9657199..0.9893132
+PASS live varying bounded flicker Corridor2_0 0.9858862..0.9926524
+PASS live varying bounded flicker Corridor2_1 0.9759132..0.9956892
+PASS live varying bounded flicker Corridor2_3 0.8761964..0.9910823
+PASS at least20 actual-frame samples per source
+RESULT PASS actual Retry and live unsynchronised mild lighting; GameOver opened as controlled QA setup, not Caught replay

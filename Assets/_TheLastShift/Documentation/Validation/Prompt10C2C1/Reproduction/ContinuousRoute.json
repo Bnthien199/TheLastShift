@@ -1,0 +1,42 @@
+{
+    "status": "BLOCKED",
+    "method": "Actual native PlayerLoop/Animator and NavMeshAgent; first live skin vertex penetration into an unchanged original scene BoxCollider. Stop before AI. Exactly one initial marker spawn; no movement teleport, inventory injection or simulated enemy displacement.",
+    "leg": "Corridor03 to 302 approach",
+    "collider": "Wall03_CorridorSouth_1",
+    "path": "EnvironmentRoot/Hospital/Floor03/Corridor03_RestrictedSpine/Wall03_CorridorSouth_1",
+    "bone": "Head_30",
+    "clip": "FastCrawl_Doorway",
+    "stage": "Moving",
+    "completedLegs": [
+        "303 marker to real doorway approach",
+        "303 exit to Corridor03"
+    ],
+    "nativeFrame": 2377,
+    "vertex": 5032,
+    "verticesInside": 6,
+    "phase": 11.595102310180664,
+    "depthMetres": 0.002378797624260187,
+    "rootYaw": 260.7701110839844,
+    "root": [
+        2.8093645572662355,
+        8.005000114440918,
+        -1.2497282028198243
+    ],
+    "point": [
+        1.147412657737732,
+        8.910943984985352,
+        -2.402378797531128
+    ],
+    "colliderCenter": [
+        -0.30000007152557375,
+        9.75,
+        -2.5
+    ],
+    "colliderSize": [
+        1.0,
+        1.0,
+        1.0
+    ],
+    "skinChecks": 2358,
+    "meanSkinCheckMilliseconds": 1.4465877014419
+}

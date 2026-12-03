@@ -1,0 +1,2 @@
+FBX imported and baked with existing unit/axis transforms; triangles=45868; UV=36383; bounds=Center: (0.0000, 1.2500, 0.0000), Extents: (0.9661, 1.2500, 0.9762)
+Material01: base/MR suffix none, normal _1, alpha blend; Material03: base/MR _1, normal _2; Material02: base/MR _2, normal none. glTF MR.B metallic, 1-MR.G smoothness; no fabricated AO; emission disabled. Original metadata verified.

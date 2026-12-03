@@ -1,0 +1,247 @@
+PASS fresh live critical path session
+PASS cloned player CharacterController physically blocked: 303 experiment bed start=(10.90, 8.03, 6.50) end=(11.58, 8.03, 6.50)
+STEP PASS 0 Native collision clone 303 experiment bed
+PASS cloned player CharacterController physically blocked: 302 observation console start=(3.30, 8.03, 3.90) end=(4.08, 8.03, 3.90)
+STEP PASS 1 Native collision clone 302 observation console
+PASS cloned player CharacterController physically blocked: 301 research bench start=(-5.00, 8.03, 3.70) end=(-5.00, 8.03, 4.80)
+STEP PASS 2 Native collision clone 301 research bench
+PASS cloned player CharacterController physically blocked: 304 west archive rack start=(-5.50, 8.03, -5.25) end=(-6.45, 8.03, -5.25)
+STEP PASS 3 Native collision clone 304 west archive rack
+PASS cloned player CharacterController physically blocked: 304 east archive rack start=(-4.50, 8.03, -5.25) end=(-3.55, 8.03, -5.25)
+STEP PASS 4 Native collision clone 304 east archive rack
+PASS cloned player CharacterController physically blocked: 303 instrument cart start=(12.50, 8.03, 10.80) end=(13.38, 8.03, 10.80)
+STEP PASS 5 Native collision clone 303 instrument cart
+PASS cloned player CharacterController physically blocked: Corridor03 electrical cabinet start=(10.50, 8.03, -2.80) end=(10.50, 8.03, -3.55)
+STEP PASS 6 Native collision clone Corridor03 electrical cabinet
+PASS isolated collision probe did not advance gameplay or reveal
+STEP PASS 7 Dispose isolated physics probe
+PASS initial emergency lighting
+PASS flashlight cannot turn on before pickup
+STEP PASS 8 06A emergency light and flashlight ownership
+STEP PASS 9 CC (-23.00, 0.00, -7.70)
+STEP PASS 10 CC (-18.00, 0.00, -7.70)
+PASS raycast interaction Pickup_FlashlightPickup_101
+STEP PASS 11 E Pickup_FlashlightPickup_101
+PASS picked-up flashlight illuminates
+PASS inventory suspends F input and preserves beam
+PASS closing overlay restores flashlight toggle
+PASS flashlight used during dark critical route
+STEP PASS 12 06A flashlight and inventory overlay gates
+STEP PASS 13 CC (-23.00, 0.00, -7.70)
+STEP PASS 14 CC (-23.00, 0.00, -4.00)
+STEP PASS 15 CC (-23.00, 0.00, 0.00)
+STEP PASS 16 CC (-20.00, 0.00, 0.00)
+STEP PASS 17 CC (-6.00, 0.00, 0.00)
+STEP PASS 18 CC (-6.00, 0.00, 6.50)
+PASS raycast interaction Pickup_SecurityKeycard_102
+STEP PASS 19 E Pickup_SecurityKeycard_102
+STEP PASS 20 CC (-6.00, 0.00, 0.00)
+STEP PASS 21 CC (6.00, 0.00, 0.00)
+STEP PASS 22 CC (6.00, 0.00, 6.80)
+PASS raycast interaction Pickup_Fuse01_103
+STEP PASS 23 E Pickup_Fuse01_103
+STEP PASS 24 CC (6.00, 0.00, 0.00)
+STEP PASS 25 CC (18.00, 0.00, 0.80)
+PASS raycast interaction EngineeringDoor_104
+STEP PASS 26 E EngineeringDoor_104
+STEP PASS 27 Motor EngineeringDoor_104
+STEP PASS 28 CC (18.00, 0.00, 5.00)
+STEP PASS 29 CC (15.00, 0.00, 5.00)
+STEP PASS 30 CC (15.00, 0.00, 6.80)
+PASS raycast interaction Pickup_Fuse02_104
+STEP PASS 31 E Pickup_Fuse02_104
+STEP PASS 32 CC (15.00, 0.00, 5.00)
+STEP PASS 33 CC (20.70, 0.00, 5.00)
+PASS raycast interaction FuseBox_104_Interaction
+STEP PASS 34 E FuseBox_104_Interaction
+STEP PASS 35 Button InstallFuse01
+STEP PASS 36 Button InstallFuse02
+STEP PASS 37 Escape overlay
+STEP PASS 38 CC (19.00, 0.00, 6.70)
+PASS raycast interaction Generator_104_Interaction
+STEP PASS 39 E Generator_104_Interaction
+PASS native generator event powers lighting controller
+PASS powered circuit Corridor1_0
+PASS powered circuit Corridor1_1
+PASS powered circuit Corridor1_2
+PASS powered circuit Corridor2_0
+PASS powered circuit Corridor2_1
+PASS powered circuit Corridor2_2
+PASS powered circuit Corridor2_3
+PASS powered circuit Reception
+PASS powered circuit Stairwell
+PASS powered circuit FixtureRoom_102_Diffuser
+PASS powered circuit FixtureRoom_103_Diffuser
+PASS powered circuit FixtureRoom_104_Diffuser
+PASS powered circuit FixtureRoom_105_Diffuser
+PASS powered circuit FixtureRoom_201_Diffuser
+PASS powered circuit FixtureRoom_202_Diffuser
+PASS powered circuit FixtureRoom_203_Diffuser
+PASS powered circuit FixtureRoom_204_Diffuser
+PASS powered circuit FixtureRoom_205_Diffuser
+PASS powered circuit F3_StairWest_Light
+PASS powered circuit F3_StairEast_Light
+PASS powered circuit F3_StairSoffitWash_Light
+PASS powered circuit F3_Corridor_-6.5_Light
+PASS powered circuit F3_Corridor_-0.5_Light
+PASS powered circuit F3_Corridor_5.5_Light
+PASS powered circuit F3_Corridor_11.5_Light
+PASS powered circuit F3_Room301_Light
+PASS powered circuit F3_Room302_Light
+PASS powered circuit F3_Room303_Front_Light
+PASS powered circuit F3_Room303_Rear_Light
+PASS powered circuit F3_Room304_Light
+STEP PASS 40 06A authoritative power lighting
+STEP PASS 41 CC (18.00, 0.00, 5.00)
+STEP PASS 42 CC (18.00, 0.00, 0.00)
+STEP PASS 43 CC (0.60, 0.00, -0.80)
+PASS raycast interaction StairPowerGate_West
+STEP PASS 44 E StairPowerGate_West
+STEP PASS 45 Motor StairPowerGate_West
+PASS raycast interaction StairPowerGate_East
+STEP PASS 46 E StairPowerGate_East
+STEP PASS 47 Motor StairPowerGate_East
+STEP PASS 48 CC (1.00, 0.00, -4.00)
+STEP PASS 49 CC (1.00, 2.00, -13.00)
+STEP PASS 50 CC (5.00, 2.00, -13.00)
+STEP PASS 51 CC (5.00, 4.00, -3.20)
+STEP PASS 52 CC (5.00, 4.00, 0.00)
+PASS Watcher dormant before optional wing
+STEP PASS 53 Start optional Floor03 round trip
+STEP PASS 54 CC (5.00, 4.00, -3.20)
+STEP PASS 55 CC (1.00, 4.00, -3.20)
+STEP PASS 56 CC (1.00, 4.00, -4.00)
+STEP PASS 57 CC (1.00, 6.00, -13.00)
+STEP PASS 58 CC (5.00, 6.00, -13.00)
+STEP PASS 59 CC (5.00, 8.00, -3.20)
+STEP PASS 60 CC (5.00, 8.00, -0.50)
+STEP PASS 61 CC (-4.50, 8.00, -0.50)
+STEP PASS 62 CC (-4.50, 8.00, 3.00)
+STEP PASS 63 CC (-6.70, 8.00, 3.00)
+PASS Room301 reached by physical traversal
+STEP PASS 64 Room301 reachable
+STEP PASS 65 CC (-4.50, 8.00, 3.00)
+STEP PASS 66 CC (-4.50, 8.00, -0.50)
+STEP PASS 67 CC (2.50, 8.00, -0.50)
+STEP PASS 68 CC (2.50, 8.00, 5.00)
+STEP PASS 69 CC (3.20, 8.00, 5.00)
+PASS Room302 reached by physical traversal
+STEP PASS 70 Room302 reachable
+STEP PASS 71 CC (2.50, 8.00, 5.00)
+STEP PASS 72 CC (2.50, 8.00, -0.50)
+STEP PASS 73 CC (10.50, 8.00, -0.50)
+STEP PASS 74 CC (10.50, 8.00, 5.00)
+STEP PASS 75 CC (10.50, 8.00, 9.00)
+STEP PASS 76 CC (13.10, 8.00, 10.70)
+PASS Room303 reached by physical traversal
+STEP PASS 77 Room303 reachable
+STEP PASS 78 CC (10.50, 8.00, 9.00)
+STEP PASS 79 CC (10.50, 8.00, 5.00)
+STEP PASS 80 CC (10.50, 8.00, -0.50)
+STEP PASS 81 CC (-5.00, 8.00, -0.50)
+STEP PASS 82 CC (-5.00, 8.00, -5.50)
+PASS Room304 reached by physical traversal
+STEP PASS 83 Room304 reachable
+STEP PASS 84 CC (-5.00, 8.00, -0.50)
+STEP PASS 85 CC (5.00, 8.00, -0.50)
+STEP PASS 86 CC (5.00, 8.00, -3.20)
+STEP PASS 87 CC (5.00, 6.00, -13.00)
+STEP PASS 88 CC (1.00, 6.00, -13.00)
+STEP PASS 89 CC (1.00, 4.00, -3.20)
+STEP PASS 90 CC (5.00, 4.00, -3.20)
+STEP PASS 91 CC (5.00, 4.00, 0.00)
+PASS optional exploration preserves inventory and progression
+PASS Floor03 does not trigger the Floor02 reveal
+STEP PASS 92 Returned from optional Floor03
+STEP PASS 93 CC (-15.50, 4.00, 0.00)
+STEP PASS 94 CC (-15.50, 4.00, 10.50)
+PASS raycast interaction Document_patient_echo_017
+PASS approved readable clue
+STEP PASS 95 Read patient clue201
+STEP PASS 96 Escape overlay
+STEP PASS 97 CC (-15.50, 4.00, 0.00)
+STEP PASS 98 CC (-5.50, 4.00, 0.00)
+STEP PASS 99 CC (-5.50, 4.00, 3.40)
+HORROR EVENT 0 at 279.0199
+AI Patrol at 279.0199
+AI Alert at 279.8077
+AI Chase at 280.6386
+STEP PASS 100 Wait natural Chase
+STEP PASS 101 Capture native Chase visibility
+STEP PASS 102 CC (-5.50, 4.00, 0.00)
+STEP PASS 103 CC (5.00, 4.00, 0.00)
+STEP PASS 104 CC (5.00, 4.00, -3.20)
+AI Search at 284.3316
+STEP PASS 105 CC (5.00, 2.00, -13.00)
+STEP PASS 106 CC (1.00, 2.00, -13.00)
+STEP PASS 107 CC (1.00, 0.00, -3.20)
+STEP PASS 108 CC (1.00, 0.00, 0.00)
+STEP PASS 109 CC (-6.00, 0.00, 0.00)
+AI Patrol at 292.3356
+STEP PASS 110 Escape and wait safe patrol gap
+STEP PASS 111 CC (1.00, 0.00, 0.00)
+STEP PASS 112 CC (1.00, 0.00, -4.00)
+STEP PASS 113 CC (1.00, 2.00, -13.00)
+STEP PASS 114 CC (5.00, 2.00, -13.00)
+STEP PASS 115 CC (5.00, 4.00, -3.20)
+STEP PASS 116 CC (5.00, 4.00, 0.00)
+HORROR EVENT 1 at 322.4104
+STEP PASS 117 CC (5.50, 4.00, 4.50)
+STEP PASS 118 CC (3.00, 4.00, 4.50)
+PASS raycast interaction Keypad_203_Interaction
+STEP PASS 119 E Keypad_203_Interaction
+STEP PASS 120 Read keypad one second
+STEP PASS 121 Button Digit1
+STEP PASS 122 Button Digit4
+STEP PASS 123 Button Digit0
+STEP PASS 124 Button Digit8
+STEP PASS 125 Button Confirm
+STEP PASS 126 Escape overlay
+STEP PASS 127 CC (5.50, 4.00, 4.50)
+STEP PASS 128 CC (5.50, 4.00, 0.00)
+STEP PASS 129 CC (15.50, 4.00, 0.80)
+PASS raycast interaction ControlDoor_204
+STEP PASS 130 E ControlDoor_204
+STEP PASS 131 Motor ControlDoor_204
+STEP PASS 132 CC (15.50, 4.00, 5.00)
+STEP PASS 133 CC (15.50, 4.00, 10.30)
+PASS raycast interaction IsolationConsole_204_Interaction
+STEP PASS 134 E IsolationConsole_204_Interaction
+STEP PASS 135 CC (15.50, 4.00, 5.00)
+STEP PASS 136 CC (15.50, 4.00, 0.00)
+STEP PASS 137 CC (25.50, 4.00, 0.80)
+PASS raycast interaction IsolationDoor_205
+STEP PASS 138 E IsolationDoor_205
+STEP PASS 139 Motor IsolationDoor_205
+HORROR EVENT 2 at 335.1584
+STEP PASS 140 CC (25.50, 4.00, 4.50)
+STEP PASS 141 CC (23.00, 4.00, 6.00)
+STEP PASS 142 CC (23.00, 4.00, 10.40)
+PASS raycast interaction Pickup_EscapeKey_205
+STEP PASS 143 E Pickup_EscapeKey_205
+STEP PASS 144 CC (23.00, 4.00, 6.00)
+STEP PASS 145 CC (25.50, 4.00, 4.50)
+STEP PASS 146 CC (25.50, 4.00, 0.00)
+STEP PASS 147 CC (5.00, 4.00, 0.00)
+STEP PASS 148 CC (5.00, 4.00, -3.20)
+STEP PASS 149 CC (5.00, 2.00, -13.00)
+STEP PASS 150 CC (1.00, 2.00, -13.00)
+STEP PASS 151 CC (1.00, 0.00, -3.20)
+STEP PASS 152 CC (1.00, 0.00, 0.00)
+STEP PASS 153 CC (-20.00, 0.00, 0.00)
+STEP PASS 154 CC (-23.60, 0.00, -0.80)
+PASS raycast interaction MainExitDoor_101
+STEP PASS 155 E MainExitDoor_101
+STEP PASS 156 Motor MainExitDoor_101
+PASS live critical route finishes with correct progression
+PASS live AI Chase/Search/Patrol occurred during full progression
+PASS player escaped active enemy and observed successful Completion UI
+PASS approved audio cues played across gameplay events
+PASS one AudioListener after full route
+PASS horror cue fires exactly once 0
+PASS horror cue fires exactly once 1
+PASS horror cue fires exactly once 2
+STEP PASS 157 Validate completed world
+STEP PASS 158 Capture ending UI
+STEP PASS 159 Wait screenshot end frame
+RESULT PASS 160 live steps; seconds=166.606

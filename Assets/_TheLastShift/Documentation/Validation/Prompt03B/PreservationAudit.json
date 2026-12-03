@@ -1,0 +1,20 @@
+{
+  "originalObjects": 802,
+  "retainedObjects": 802,
+  "nonUITransformDifferences": [],
+  "protectedFilesChangedExceptApprovedFPSGate": [],
+  "existingGameplayMapUnchanged": true,
+  "totalObjects": 879,
+  "eventSystems": 1,
+  "cameras": 1,
+  "audioListeners": 1,
+  "players": 1,
+  "missingScripts": 0,
+  "uiState": "Gameplay",
+  "fpsInputEnabled": true,
+  "characterControllerEnabled": true,
+  "pickupsActive": 5,
+  "documents": 4,
+  "canvases": 2,
+  "sceneSaved": true
+}

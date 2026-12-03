@@ -1,0 +1,8 @@
+ANIMATION PASS / AUDIO CONTENT PENDING
+212/212 EditMode PASS;45 behavior PASS;31 Retry/Input/Menu PASS
+Native6state screenshots and2phase frames; root authoritative
+998objects/705renderers/21Lights/16AudioSources/1Listener
+45previous source files unchanged; originalWatcherMesh byte-identical
+Scene/prefab saved;scene clean;Play=False
+Validator0issues;Console0errors/1MCP transport warning
+No new110-route run; audio clips0;content18categories pending

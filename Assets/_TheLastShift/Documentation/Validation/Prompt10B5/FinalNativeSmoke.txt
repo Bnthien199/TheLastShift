@@ -1,0 +1,5 @@
+Short final native smoke after material slot correction
+Playing=True time=2.334234 frames=359
+AudioListeners=1
+PresentationObjects=7
+Subject017 AI/agent not implemented or tested

@@ -1,0 +1,18 @@
+using System.IO;
+using System.Linq;
+using NUnit.Framework;
+using UnityEditor;
+using UnityEngine;
+using TheLastShift.UI;
+namespace TheLastShift.Tests
+{
+ public sealed class Ending07CEditTests
+ {
+  const string R="Assets/_TheLastShift/";
+  [Test]public void CreditsHaveThreeExplicitEditableMembersAndNoInventedSoundAttributions(){var asset=Resources.Load<TextAsset>("EndingCredits");Assert.That(asset,Is.Not.Null);var data=JsonUtility.FromJson<EndingCreditsData>(asset.text);Assert.That(data.members.Length,Is.EqualTo(3));Assert.That(data.members.All(m=>m.Contains("ĐIỀN")),Is.True);Assert.That(data.BuildText(),Does.Contain("Chưa tích hợp"));}
+  [Test]public void CreditsRemainReadableWithMissingTeamOrMembers(){var d=new EndingCreditsData{team=null,members=null};Assert.That(d.BuildText(),Does.Contain("ĐIỀN TÊN NHÓM").And.Contain("ĐIỀN THÀNH VIÊN"));}
+  [Test]public void AllAcceptedBaselineTestSourcesRemainByteIdentical(){foreach(string p in Directory.GetFiles(R+"Tests","*.cs",SearchOption.AllDirectories)){string b=R+"Documentation/Validation/Prompt07C/Backup/"+p.Replace('/','_').Replace('\\','_')+".txt";if(File.Exists(b))Assert.That(File.ReadAllBytes(p),Is.EqualTo(File.ReadAllBytes(b)),p);}}
+  [Test]public void ProtectedWorldAndRuntimeSourcesRemainAtAcceptedBaseline(){foreach(string p in Directory.GetFiles(R+"Scripts","*.cs",SearchOption.AllDirectories)){if(p.EndsWith("LevelCompletionView.cs")||p.EndsWith("EchoEndingSequence.cs"))continue;string b=R+"Documentation/Validation/Prompt07C/Backup/"+p.Replace('/','_').Replace('\\','_')+".txt";Assert.That(File.ReadAllBytes(p),Is.EqualTo(File.ReadAllBytes(b)),p);}foreach(string p in new[]{"Scenes/HospitalLevel.unity","Scenes/MainMenu.unity","Prefabs/Enemies/TheWatcher.prefab","Settings/Navigation/WatcherFloor02.asset"})Assert.That(File.ReadAllBytes(R+p),Is.EqualTo(File.ReadAllBytes(R+"Documentation/Validation/Prompt07C/Backup/"+(R+p).Replace('/','_')+".txt")),p);}
+  [Test]public void CompletionRetainsTheOnlyProgressionSubscription(){string source=File.ReadAllText(R+"Scripts/UI/LevelCompletionView.cs");Assert.That(source,Does.Contain("ExitReadyChanged+=OnExitReady").And.Contain("progression.ExitReady").And.Contain("Sequence.Begin()"));Assert.That(File.ReadAllText(R+"Scripts/UI/EchoEndingSequence.cs"),Does.Not.Contain("ExitReadyChanged+="));Assert.That(EchoEndingSequence.Duration,Is.InRange(60,90));}
+ }
+}

@@ -1,0 +1,18 @@
+{
+    "label": "FineSteering304_F",
+    "state": "Passed",
+    "utc": "2026-10-28T07:07:04.5400248Z",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 34.5229654,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.Room304TurnaroundAtRealPortalExit",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 34.4261314
+        }
+    ]
+}

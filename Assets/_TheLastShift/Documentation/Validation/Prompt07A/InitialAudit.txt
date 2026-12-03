@@ -1,0 +1,4 @@
+AudioClips=0 ModelAssets=0
+Watcher body=WatcherPresentation vertices=12097 submeshes=1 readable=True
+WatcherSource=TheWatcher parent=Enemies position=(-7.50, 4.01, 7.00)
+Components=Transform,NavMeshAgent,WatcherPerception,WatcherAI,AudioSource

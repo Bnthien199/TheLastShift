@@ -1,0 +1,1 @@
+303 planner token unchanged; lowVertices=4344; strikeTop=9.649393; minimumSolidMargin=0.430607; 202 dock front=13.360; controller stopped at z=13.030; 302 eye line clear.

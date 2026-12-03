@@ -1,0 +1,1 @@
+Editor routing before=PointersAndKeyboardsRespectGameViewFocus; during=AllDeviceInputAlwaysGoesToGameView; focused=False; actionEnabled=True; performed=0; phase=Revelation; UI=Completion; timeScale=0

@@ -1,0 +1,5 @@
+ROI top-origin x25..75%, y38..84%; stride2; excludes sign/UI. Gamma2.2 approximation, not display calibration. BeforePower and FlashlightOff are the identical source capture.
+01_Corridor_BeforePower.png,srgbMean=3.083914,linearGamma22Proxy=0.00031042,samples=211840
+02_Corridor_AfterPower.png,srgbMean=5.001441,linearGamma22Proxy=0.00118598,samples=211840
+03_Flashlight_Off.png,srgbMean=3.083914,linearGamma22Proxy=0.00031042,samples=211840
+04_Flashlight_On.png,srgbMean=9.954882,linearGamma22Proxy=0.00209670,samples=211840

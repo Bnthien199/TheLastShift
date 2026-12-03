@@ -1,0 +1,4 @@
+Original objects unchanged: 887/887; scene objects=968; differences=
+Existing script changes: Assets/_TheLastShift/Scripts\UI\UIStateManager.cs
+DoorController byte-identical: True
+Cameras=1; AudioListeners=1; EventSystems=1; Canvas=2

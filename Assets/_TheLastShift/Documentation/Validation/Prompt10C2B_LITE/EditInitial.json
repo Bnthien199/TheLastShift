@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "f043f3dda8e840548def0700ee9f799c",
+    "status": "failed",
+    "mode": "EditMode",
+    "started_unix_ms": 1793148166813,
+    "finished_unix_ms": 1793148173131,
+    "last_update_unix_ms": 1793148173131,
+    "progress": {
+      "completed": 3,
+      "total": 3,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": 1793148172785,
+      "last_finished_test_full_name": "TheLastShift.Tests.Subject017Navigation10C2BTests.SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths",
+      "last_finished_unix_ms": 1793148172973,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "blocked_reason": null,
+      "failures_so_far": [
+        {
+          "full_name": "TheLastShift.Tests.Subject017Navigation10C2BTests.SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners",
+          "message": "  Expected: False\r\n  But was:  True\r\n"
+        },
+        {
+          "full_name": "TheLastShift.Tests.Subject017Navigation10C2BTests.SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths",
+          "message": "  Expected: True\r\n  But was:  False\r\n"
+        }
+      ],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": null
+  },
+  "hint": null
+}

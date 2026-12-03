@@ -1,0 +1,6 @@
+Missing scripts=0; broken prefabs=0
+ALLOWED EnvironmentRoot/Hospital/Floor02_Ceilings/Ceiling_Stairwell UnityEngine.Transform
+ALLOWED EnvironmentRoot/Hospital/Roof/Roof_Stairwell UnityEngine.Transform
+Compared 3145 baseline components; allowed diffs=2; unexpected=0
+Scene total objects=1119 renderers=813 lights=21
+Floor03 objects=120 renderers=107 runtime scripts=0

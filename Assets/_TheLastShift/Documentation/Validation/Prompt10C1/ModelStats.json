@@ -1,0 +1,78 @@
+{
+  "source": "Lesser Cyclops Variant Rig / DM-913 / CC BY 4.0",
+  "unity": "6000.5.6f1",
+  "vertices": 9964,
+  "triangles": 18164,
+  "bones": 100,
+  "skinnedRenderers": 1,
+  "materials": 1,
+  "positiveScale": true,
+  "meshEditorBytes": 2516432,
+  "textures": [
+    {
+      "slot": "_BaseMap",
+      "path": "Assets/_TheLastShift/Art/Subject017/Source/LesserCyclops_DM913/textures/Cyclops2_Material_baseColor.png",
+      "width": 2048,
+      "height": 2048,
+      "editorBytes": 5615192
+    },
+    {
+      "slot": "_BumpMap",
+      "path": "Assets/_TheLastShift/Art/Subject017/Source/LesserCyclops_DM913/textures/Cyclops2_Material_normal.png",
+      "width": 2048,
+      "height": 2048,
+      "editorBytes": 11229456
+    },
+    {
+      "slot": "_MetallicGlossMap",
+      "path": "Assets/_TheLastShift/Art/Subject017/Textures/Subject017_MetallicSmoothness.png",
+      "width": 2048,
+      "height": 2048,
+      "editorBytes": 11229456
+    }
+  ],
+  "clips": [
+    {
+      "name": "Idle",
+      "length": 4.8,
+      "frameRate": 30.0,
+      "bindings": 700,
+      "loop": true
+    },
+    {
+      "name": "Crawl",
+      "length": 2.6,
+      "frameRate": 30.0,
+      "bindings": 700,
+      "loop": true
+    },
+    {
+      "name": "FastCrawl",
+      "length": 1.35,
+      "frameRate": 30.0,
+      "bindings": 700,
+      "loop": true
+    },
+    {
+      "name": "Investigate",
+      "length": 4.8,
+      "frameRate": 30.0,
+      "bindings": 700,
+      "loop": true
+    },
+    {
+      "name": "Reveal",
+      "length": 2.8,
+      "frameRate": 30.0,
+      "bindings": 700,
+      "loop": false
+    },
+    {
+      "name": "Attack",
+      "length": 1.45,
+      "frameRate": 30.0,
+      "bindings": 700,
+      "loop": false
+    }
+  ]
+}

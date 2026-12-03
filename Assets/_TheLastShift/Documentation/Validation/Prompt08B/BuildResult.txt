@@ -1,0 +1,12 @@
+Unity=6000.5.6f1
+Target=StandaloneWindows64
+Result=Succeeded
+Duration=00:02:48.5256747
+Bytes=124573273
+Errors=0
+Warnings=1
+RawBuildOptions=ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, CleanBuildCache, DetailedBuildReport
+Warning: Assets\_TheLastShift\Scripts\UI\EchoEndingSequence.cs(32,15): warning CS0108: 'EchoEndingSequence.tag' hides inherited member 'Component.tag'. Use the new keyword if hiding was intended.
+StartUTC(tool job)=2026-10-21T20:33:45.1777404Z
+EndUTC(tool job)=2026-10-21T20:36:33.8348764Z
+DevelopmentFlag=False; backend verified Mono2x; options enum text is raw, not backend evidence.

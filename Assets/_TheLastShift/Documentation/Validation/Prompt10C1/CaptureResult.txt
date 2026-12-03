@@ -1,0 +1,1 @@
+Complete; frames=648; output 960x540 at 24 FPS using Time.captureFramerate; native PlayerLoop/Animator; NOT a realtime FPS benchmark; no audio.

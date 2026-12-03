@@ -1,0 +1,70 @@
+{
+  "meshes": {
+    "C02_Objects": [
+      4148,
+      6566
+    ],
+    "C02_Traces": [
+      230,
+      232
+    ],
+    "203_Traces": [
+      4,
+      8
+    ],
+    "205_Traces": [
+      654,
+      658
+    ],
+    "202_Traces": [
+      197,
+      199
+    ]
+  },
+  "walls": [
+    [
+      "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/WallRoomNorth_Segment0",
+      "Wall_AgedPaint.mat",
+      "d6076f34a33751dfb7b28175684a22f8",
+      "912ae497b1b96b348848ab9fbce884bc"
+    ],
+    [
+      "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment3",
+      "painted_plaster_wall.mat",
+      "afdf1cb47d6f5ae685b256a900f7c310",
+      "c83bd7017cf9a4c4cba7fae9a816bc11"
+    ],
+    [
+      "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Segment2",
+      "Wall_AgedPaint_Corridor06CR.mat",
+      "afdf1cb47d6f5ae685b256a900f7c310",
+      "2d834367d432a8b4fb5ea6de5944f78f"
+    ],
+    [
+      "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/WallRoomNorth_Segment0",
+      "Wall_AgedPaint.mat",
+      "afdf1cb47d6f5ae685b256a900f7c310",
+      "912ae497b1b96b348848ab9fbce884bc"
+    ]
+  ],
+  "changedBlocks": [
+    470865361,
+    937547912,
+    959276992,
+    1260875531,
+    1444872246,
+    2048020021,
+    2048020033,
+    2048020045,
+    2048020053,
+    2048020057
+  ],
+  "triDelta": 2430,
+  "before": "ae1a787750e923685b2e6365a3818e7d976c4637f029171ebc6d617e8128ca9f",
+  "after": "606301b4f0c998903c598b453a35fcd6104871cdca65aeba8348290bb33b5ca9",
+  "preserved10D13Files": 203,
+  "sceneObjectOrComponentBlocksAdded": 0,
+  "newLights": 0,
+  "lightRotations": 1,
+  "colliderEdits": 0
+}

@@ -1,0 +1,1 @@
+PASS actual CC front303 approach distance=2.552435 current LOS, safe stopped pose, original sampled Attack envelope; player then physically moved too close and readiness rejected. No Attack/GameOver. skinChecks=711

@@ -1,0 +1,6 @@
+Objects=1196
+Components=3787
+Renderers=871
+Lights=33
+ShadowLights=0
+Circuits=30

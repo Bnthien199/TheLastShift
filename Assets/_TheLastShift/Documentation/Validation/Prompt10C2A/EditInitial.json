@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "447226285e6e47578bf5a6bb3cf2cf3d",
+    "status": "failed",
+    "mode": "EditMode",
+    "started_unix_ms": 1793144822421,
+    "finished_unix_ms": 1793144879962,
+    "last_update_unix_ms": 1793144879962,
+    "progress": {
+      "completed": 29,
+      "total": 29,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": 1793144876957,
+      "last_finished_test_full_name": "TheLastShift.Tests.VisualOptimization10B6Tests.ZeroAreaRemovalPreservesEveryNonzeroSurfaceAndItsUvNormalsAndTangents",
+      "last_finished_unix_ms": 1793144879806,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "blocked_reason": null,
+      "failures_so_far": [
+        {
+          "full_name": "TheLastShift.Tests.Subject017Doorway10C2ATests.CorrectedClipsPreserveEndpointsSegmentLengthsAndLoopWithoutFreezing(\"FastCrawl\")",
+          "message": "  Hand.R_69\r\n  Expected: less than 0.0015d\r\n  But was:  0.00241359021f\r\n"
+        }
+      ],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": null
+  },
+  "hint": null
+}

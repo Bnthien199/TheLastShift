@@ -1,0 +1,301 @@
+{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "TheLastShift.Runtime::TheLastShift.Environment.LightingStateController",
+        "progression": {
+            "instanceID": 0
+        },
+        "circuits": [
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6200000047683716,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 1.149999976158142,
+                "poweredIntensity": 2.0999999046325685,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 2.0,
+                "poweredIntensity": 2.0,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2176000028848648,
+                    "g": 0.25279998779296877,
+                    "b": 0.2687999904155731,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.47999998927116396,
+                "poweredIntensity": 1.649999976158142,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.800000011920929,
+                "poweredIntensity": 1.850000023841858,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.7200000286102295,
+                "poweredIntensity": 2.4000000953674318,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.23680000007152558,
+                    "g": 0.25920000672340395,
+                    "b": 0.24639998376369477,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.47999998927116396,
+                "poweredIntensity": 1.649999976158142,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.47999998927116396,
+                "poweredIntensity": 1.649999976158142,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.6000000238418579,
+                "poweredIntensity": 2.799999952316284,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.47999998927116396,
+                "poweredIntensity": 1.649999976158142,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.47999998927116396,
+                "poweredIntensity": 1.649999976158142,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.20799998939037324,
+                    "g": 0.25600001215934756,
+                    "b": 0.2655999958515167,
+                    "a": 0.3199999928474426
+                }
+            },
+            {
+                "light": {
+                    "instanceID": 0
+                },
+                "emergencyIntensity": 0.699999988079071,
+                "poweredIntensity": 1.399999976158142,
+                "diffuser": {
+                    "instanceID": 0
+                },
+                "emissionColor": {
+                    "r": 0.2720000147819519,
+                    "g": 0.15359999239444734,
+                    "b": 0.13760000467300416,
+                    "a": 0.3199999928474426
+                }
+            }
+        ]
+    }
+}

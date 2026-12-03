@@ -1,0 +1,34 @@
+# THE LAST SHIFT — Trạng thái dự án
+Ngày: 16/10/2026 (Asia/Bangkok). Mốc: Prompt 02 — hospital greybox hoàn chỉnh.
+Trạng thái: PASS cho phạm vi dựng level và kiểm tra không gian đã thực thi.
+
+## Nền tảng
+Unity 6000.5.6f1 / URP / StandaloneWindows64; không đổi package hoặc project.
+Prompt 01: 6 test nền tảng đã đạt; người dùng xác nhận manual FPS tests trong yêu cầu Prompt 02. Đây là xác nhận từ người dùng, không phải mô phỏng input do agent thực hiện.
+
+## Đã hoàn thành
+- Hai tầng Y=0/Y=4, đúng 10 phòng 101–105 và 201–205.
+- Reception lớn phía tây, quầy chữ L, main west entrance; 205 ở phía đông tầng hai có accent đỏ.
+- Cầu thang chữ U trung tâm phía nam, 20 bậc thật .2 m, chiếu nghỉ Y=2, ô thang không bị slab che.
+- Props greybox, cửa mở vật lý, service alcoves không mang số, materials và shared unit prefabs.
+- PlayerSpawn trong 101; Player prefab/controller/Input Actions giữ nguyên byte.
+- 32 marker trực quan và alias PlayerSpawn_101; không có gameplay của Prompt 03.
+- Editor generator chỉ chạy theo yêu cầu, có ownership guard; Prompt 01 prototype được archive/tắt.
+- Tài liệu map, inventory, report, năm ảnh kiểm chứng và bằng chứng test.
+
+## Kết quả xác minh
+- 22/22 EditMode tests đạt, 0 failed/skipped; gồm 6 foundation checks và 16 greybox cases.
+- Scene validator: 0 missing scripts, 0 broken prefabs, 0 issues.
+- Play Mode: player enabled, grounded, đúng camera; không runtime exception quan sát được.
+- CharacterController.Move thực qua 48 điểm ở 3 m/s và 5 m/s, gồm cửa phòng, cầu thang lên/xuống, khu vực key 205 và về reception. Feet range .03…4.03; không mô phỏng keyboard/mouse.
+- NavMesh tạm 11/11 PathComplete từ reception tới các phòng và vị trí tiếp cận EscapeKey.
+- Rebuild bản cuối: 513 objects trước/sau; không sinh trùng player.
+- Compilation hoàn tất, không còn lỗi compile; custom label shader không có shader error.
+- Console có warning từ MCP dọn test job treo; không phải warning runtime của level.
+- Windows build chưa chạy; không tuyên bố build executable thành công.
+
+## Còn lại / Prompt 03
+Interaction, inventory, flashlight, doors/locks, puzzle, objectives, checkpoint/respawn, AI/chase và UI/ending.
+Chốt kích thước agent The Watcher trước bake NavMesh production.
+Manual walkthrough khuyến nghị: 101 → 102/103/104 → thang → 201–205 → thang → 101, thử WASD/Shift/look/cursor và cảm giác scale.
+Greybox đang mở mái, chưa có lighting/audio/art hoàn thiện. Không có blocker kỹ thuật còn lại trong phạm vi Prompt 02.

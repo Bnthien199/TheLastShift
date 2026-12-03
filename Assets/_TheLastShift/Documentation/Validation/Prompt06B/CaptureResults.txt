@@ -1,0 +1,7 @@
+PASS actual GameView 03_Floor01_Corridor_After06B position=(-10.00, 0.03, 0.00)
+PASS actual GameView 04_Floor02_Corridor_After06B position=(-17.00, 4.03, 0.00)
+PASS actual GameView 05_OperatingTheater202_After06B position=(-3.00, 4.03, 5.90)
+PASS actual GameView 06_Isolation205_After06B position=(25.50, 4.03, 5.00)
+PASS actual GameView 07_Watcher_After06B position=(-7.50, 4.03, 4.10)
+PASS actual GameView 08_Laboratory203_After06B position=(5.50, 4.03, 5.00)
+PASS actual GameView 09_ControlRoom204_After06B position=(15.50, 4.03, 5.00)

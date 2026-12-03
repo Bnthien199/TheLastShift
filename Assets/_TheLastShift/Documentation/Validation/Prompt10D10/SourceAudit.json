@@ -1,0 +1,19 @@
+{
+  "changedTrackedFiles": [
+    "Assets/_TheLastShift/Resources/EndingCredits.json",
+    "Assets/_TheLastShift/Scripts/Progression/PuzzlePanel.cs",
+    "Assets/_TheLastShift/Scripts/UI/EchoEndingSequence.cs",
+    "Assets/_TheLastShift/Scripts/UI/EchoHospitalDossier.cs",
+    "Assets/_TheLastShift/Scripts/UI/HospitalUIStyle.cs",
+    "Assets/_TheLastShift/Scripts/UI/InventoryPanel.cs",
+    "Assets/_TheLastShift/Scripts/UI/InventorySlotView.cs",
+    "Assets/_TheLastShift/Tests/EditMode/Ending07CEditTests.cs"
+  ],
+  "newTest": "Tests/PlayMode/DossierPolish10D10PlayTests.cs",
+  "unchangedCheckpointFiles": 413,
+  "hospitalLevelSha256": "e7a13e4cbc9d971cd2f4dd61e0fab6aa2b12cc6c3e8f7e43a0bde0de577d0638",
+  "mainMenuSha256": "f98a066be531796f3a856b5cca6a213646fb64d036b8a191587bafedd2aa8b42",
+  "unchangedAudioPreferencesSha256": "21efbcdbbbb2e4bf7af5a13bb50963975d4e9f76a329f67c181a666da12fab2e",
+  "unchangedAudioLibrarySha256": "3a0db29502ca405cd1ff1c259ee8500c5c4e6088621f806f7cf6d5bba8530fa5",
+  "jsonChange": "Only team changed, from placeholder to an empty string"
+}

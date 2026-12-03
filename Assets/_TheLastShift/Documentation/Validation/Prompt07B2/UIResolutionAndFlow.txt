@@ -1,0 +1,405 @@
+STEP PASS 0 Resolution 05_MainMenu(1920, 1080)
+STEP PASS 1 settle 05_MainMenu
+PASS verified capture 05_MainMenu (1920, 1080)
+Resolution=1920x1080 texts=8 buttons=3 issues=0 
+PASS layout fits 05_MainMenu(1920, 1080)
+STEP PASS 2 Capture 05_MainMenu(1920, 1080)
+STEP PASS 3 capture end frame 05_MainMenu
+STEP PASS 4 Resolution 05_MainMenu(1600, 900)
+STEP PASS 5 settle 05_MainMenu
+PASS verified capture 05_MainMenu (1600, 900)
+Resolution=1600x900 texts=8 buttons=3 issues=0 
+PASS layout fits 05_MainMenu(1600, 900)
+STEP PASS 6 Capture 05_MainMenu(1600, 900)
+STEP PASS 7 capture end frame 05_MainMenu
+STEP PASS 8 Resolution 05_MainMenu(1366, 768)
+STEP PASS 9 settle 05_MainMenu
+PASS verified capture 05_MainMenu (1366, 768)
+Resolution=1366x768 texts=8 buttons=3 issues=0 
+PASS layout fits 05_MainMenu(1366, 768)
+STEP PASS 10 Capture 05_MainMenu(1366, 768)
+STEP PASS 11 capture end frame 05_MainMenu
+PASS button active ShowInstructions
+PASS actual raycast target ShowInstructions
+PASS help exclusive
+STEP PASS 12 Open help
+STEP PASS 13 Resolution 06_MainMenu_Help(1920, 1080)
+STEP PASS 14 settle 06_MainMenu_Help
+PASS verified capture 06_MainMenu_Help (1920, 1080)
+Resolution=1920x1080 texts=11 buttons=1 issues=0 
+PASS layout fits 06_MainMenu_Help(1920, 1080)
+STEP PASS 15 Capture 06_MainMenu_Help(1920, 1080)
+STEP PASS 16 capture end frame 06_MainMenu_Help
+STEP PASS 17 Resolution 06_MainMenu_Help(1600, 900)
+STEP PASS 18 settle 06_MainMenu_Help
+PASS verified capture 06_MainMenu_Help (1600, 900)
+Resolution=1600x900 texts=11 buttons=1 issues=0 
+PASS layout fits 06_MainMenu_Help(1600, 900)
+STEP PASS 19 Capture 06_MainMenu_Help(1600, 900)
+STEP PASS 20 capture end frame 06_MainMenu_Help
+STEP PASS 21 Resolution 06_MainMenu_Help(1366, 768)
+STEP PASS 22 settle 06_MainMenu_Help
+PASS verified capture 06_MainMenu_Help (1366, 768)
+Resolution=1366x768 texts=11 buttons=1 issues=0 
+PASS layout fits 06_MainMenu_Help(1366, 768)
+STEP PASS 23 Capture 06_MainMenu_Help(1366, 768)
+STEP PASS 24 capture end frame 06_MainMenu_Help
+STEP PASS 25 press Escape
+STEP PASS 26 key frame Escape
+STEP PASS 27 release Escape
+STEP PASS 28 key settled Escape
+PASS Escape closes menu help
+PASS button active QuitGame
+PASS actual raycast target QuitGame
+PASS Editor Quit safe feedback
+STEP PASS 29 Editor Quit
+PASS button active StartNewGame
+PASS actual raycast target StartNewGame
+STEP PASS 30 Actual Start
+STEP PASS 31 Wait Hospital
+STEP PASS 32 Hospital Awake/Start
+PASS menu Start creates fresh game
+PASS actual E raycast Pickup_FlashlightPickup_101
+STEP PASS 33 Fresh first game
+PASS isolated UI setup pickup Pickup_SecurityKeycard_102
+PASS isolated UI setup pickup Pickup_Fuse01_103
+PASS isolated UI setup pickup Pickup_Fuse02_104
+PASS isolated UI setup pickup Pickup_EscapeKey_205
+STEP PASS 34 Inventory setup
+STEP PASS 35 press Tab
+STEP PASS 36 key frame Tab
+STEP PASS 37 release Tab
+STEP PASS 38 key settled Tab
+PASS virtual Tab opens gated inventory
+STEP PASS 39 Inventory gate
+STEP PASS 40 Resolution 08_Inventory(1920, 1080)
+STEP PASS 41 settle 08_Inventory
+PASS verified capture 08_Inventory (1920, 1080)
+Resolution=1920x1080 texts=18 buttons=6 issues=0 
+PASS layout fits 08_Inventory(1920, 1080)
+STEP PASS 42 Capture 08_Inventory(1920, 1080)
+STEP PASS 43 capture end frame 08_Inventory
+STEP PASS 44 Resolution 08_Inventory(1600, 900)
+STEP PASS 45 settle 08_Inventory
+PASS verified capture 08_Inventory (1600, 900)
+Resolution=1600x900 texts=18 buttons=6 issues=0 
+PASS layout fits 08_Inventory(1600, 900)
+STEP PASS 46 Capture 08_Inventory(1600, 900)
+STEP PASS 47 capture end frame 08_Inventory
+STEP PASS 48 Resolution 08_Inventory(1366, 768)
+STEP PASS 49 settle 08_Inventory
+PASS verified capture 08_Inventory (1366, 768)
+Resolution=1366x768 texts=18 buttons=6 issues=0 
+PASS layout fits 08_Inventory(1366, 768)
+STEP PASS 50 Capture 08_Inventory(1366, 768)
+STEP PASS 51 capture end frame 08_Inventory
+STEP PASS 52 press Tab
+STEP PASS 53 key frame Tab
+STEP PASS 54 release Tab
+STEP PASS 55 key settled Tab
+PASS virtual Tab restores gameplay
+STEP PASS 56 Inventory close
+PASS existing Inspect interaction security_shift_101
+STEP PASS 57 Document security_shift_101
+STEP PASS 58 Resolution Document_security_shift_101(1920, 1080)
+STEP PASS 59 settle Document_security_shift_101
+PASS verified capture Document_security_shift_101 (1920, 1080)
+Resolution=1920x1080 texts=4 buttons=1 issues=0 
+PASS layout fits Document_security_shift_101(1920, 1080)
+STEP PASS 60 Capture Document_security_shift_101(1920, 1080)
+STEP PASS 61 capture end frame Document_security_shift_101
+STEP PASS 62 Resolution Document_security_shift_101(1600, 900)
+STEP PASS 63 settle Document_security_shift_101
+PASS verified capture Document_security_shift_101 (1600, 900)
+Resolution=1600x900 texts=4 buttons=1 issues=0 
+PASS layout fits Document_security_shift_101(1600, 900)
+STEP PASS 64 Capture Document_security_shift_101(1600, 900)
+STEP PASS 65 capture end frame Document_security_shift_101
+STEP PASS 66 Resolution Document_security_shift_101(1366, 768)
+STEP PASS 67 settle Document_security_shift_101
+PASS verified capture Document_security_shift_101 (1366, 768)
+Resolution=1366x768 texts=4 buttons=1 issues=0 
+PASS layout fits Document_security_shift_101(1366, 768)
+STEP PASS 68 Capture Document_security_shift_101(1366, 768)
+STEP PASS 69 capture end frame Document_security_shift_101
+STEP PASS 70 press Escape
+STEP PASS 71 key frame Escape
+STEP PASS 72 release Escape
+STEP PASS 73 key settled Escape
+PASS Inspect closes via Escape security_shift_101
+STEP PASS 74 Close doc security_shift_101
+PASS existing Inspect interaction echo_research_105
+STEP PASS 75 Document echo_research_105
+STEP PASS 76 Resolution Document_echo_research_105(1920, 1080)
+STEP PASS 77 settle Document_echo_research_105
+PASS verified capture Document_echo_research_105 (1920, 1080)
+Resolution=1920x1080 texts=5 buttons=1 issues=0 
+PASS layout fits Document_echo_research_105(1920, 1080)
+STEP PASS 78 Capture Document_echo_research_105(1920, 1080)
+STEP PASS 79 capture end frame Document_echo_research_105
+STEP PASS 80 Resolution Document_echo_research_105(1600, 900)
+STEP PASS 81 settle Document_echo_research_105
+PASS verified capture Document_echo_research_105 (1600, 900)
+Resolution=1600x900 texts=5 buttons=1 issues=0 
+PASS layout fits Document_echo_research_105(1600, 900)
+STEP PASS 82 Capture Document_echo_research_105(1600, 900)
+STEP PASS 83 capture end frame Document_echo_research_105
+STEP PASS 84 Resolution Document_echo_research_105(1366, 768)
+STEP PASS 85 settle Document_echo_research_105
+PASS verified capture Document_echo_research_105 (1366, 768)
+Resolution=1366x768 texts=5 buttons=1 issues=0 
+PASS layout fits Document_echo_research_105(1366, 768)
+STEP PASS 86 Capture Document_echo_research_105(1366, 768)
+STEP PASS 87 capture end frame Document_echo_research_105
+STEP PASS 88 press Escape
+STEP PASS 89 key frame Escape
+STEP PASS 90 release Escape
+STEP PASS 91 key settled Escape
+PASS Inspect closes via Escape echo_research_105
+STEP PASS 92 Close doc echo_research_105
+PASS existing Inspect interaction patient_echo_017
+STEP PASS 93 Document patient_echo_017
+STEP PASS 94 Resolution 09_Inspect(1920, 1080)
+STEP PASS 95 settle 09_Inspect
+PASS verified capture 09_Inspect (1920, 1080)
+Resolution=1920x1080 texts=5 buttons=1 issues=0 
+PASS layout fits 09_Inspect(1920, 1080)
+STEP PASS 96 Capture 09_Inspect(1920, 1080)
+STEP PASS 97 capture end frame 09_Inspect
+STEP PASS 98 Resolution 09_Inspect(1600, 900)
+STEP PASS 99 settle 09_Inspect
+PASS verified capture 09_Inspect (1600, 900)
+Resolution=1600x900 texts=5 buttons=1 issues=0 
+PASS layout fits 09_Inspect(1600, 900)
+STEP PASS 100 Capture 09_Inspect(1600, 900)
+STEP PASS 101 capture end frame 09_Inspect
+STEP PASS 102 Resolution 09_Inspect(1366, 768)
+STEP PASS 103 settle 09_Inspect
+PASS verified capture 09_Inspect (1366, 768)
+Resolution=1366x768 texts=5 buttons=1 issues=0 
+PASS layout fits 09_Inspect(1366, 768)
+STEP PASS 104 Capture 09_Inspect(1366, 768)
+STEP PASS 105 capture end frame 09_Inspect
+STEP PASS 106 press Escape
+STEP PASS 107 key frame Escape
+STEP PASS 108 release Escape
+STEP PASS 109 key settled Escape
+PASS Inspect closes via Escape patient_echo_017
+STEP PASS 110 Close doc patient_echo_017
+PASS existing Inspect interaction photograph_017
+STEP PASS 111 Document photograph_017
+STEP PASS 112 Resolution Document_photograph_017(1920, 1080)
+STEP PASS 113 settle Document_photograph_017
+PASS verified capture Document_photograph_017 (1920, 1080)
+Resolution=1920x1080 texts=6 buttons=1 issues=0 
+PASS layout fits Document_photograph_017(1920, 1080)
+STEP PASS 114 Capture Document_photograph_017(1920, 1080)
+STEP PASS 115 capture end frame Document_photograph_017
+STEP PASS 116 Resolution Document_photograph_017(1600, 900)
+STEP PASS 117 settle Document_photograph_017
+PASS verified capture Document_photograph_017 (1600, 900)
+Resolution=1600x900 texts=6 buttons=1 issues=0 
+PASS layout fits Document_photograph_017(1600, 900)
+STEP PASS 118 Capture Document_photograph_017(1600, 900)
+STEP PASS 119 capture end frame Document_photograph_017
+STEP PASS 120 Resolution Document_photograph_017(1366, 768)
+STEP PASS 121 settle Document_photograph_017
+PASS verified capture Document_photograph_017 (1366, 768)
+Resolution=1366x768 texts=6 buttons=1 issues=0 
+PASS layout fits Document_photograph_017(1366, 768)
+STEP PASS 122 Capture Document_photograph_017(1366, 768)
+STEP PASS 123 capture end frame Document_photograph_017
+STEP PASS 124 press Escape
+STEP PASS 125 key frame Escape
+STEP PASS 126 release Escape
+STEP PASS 127 key settled Escape
+PASS Inspect closes via Escape photograph_017
+STEP PASS 128 Close doc photograph_017
+PASS actual E raycast FuseBox_104_Interaction
+STEP PASS 129 Open fuse actual E
+STEP PASS 130 Resolution 10_FusePanel_Missing(1920, 1080)
+STEP PASS 131 settle 10_FusePanel_Missing
+PASS verified capture 10_FusePanel_Missing (1920, 1080)
+Resolution=1920x1080 texts=6 buttons=3 issues=0 
+PASS layout fits 10_FusePanel_Missing(1920, 1080)
+STEP PASS 132 Capture 10_FusePanel_Missing(1920, 1080)
+STEP PASS 133 capture end frame 10_FusePanel_Missing
+STEP PASS 134 Resolution 10_FusePanel_Missing(1600, 900)
+STEP PASS 135 settle 10_FusePanel_Missing
+PASS verified capture 10_FusePanel_Missing (1600, 900)
+Resolution=1600x900 texts=6 buttons=3 issues=0 
+PASS layout fits 10_FusePanel_Missing(1600, 900)
+STEP PASS 136 Capture 10_FusePanel_Missing(1600, 900)
+STEP PASS 137 capture end frame 10_FusePanel_Missing
+STEP PASS 138 Resolution 10_FusePanel_Missing(1366, 768)
+STEP PASS 139 settle 10_FusePanel_Missing
+PASS verified capture 10_FusePanel_Missing (1366, 768)
+Resolution=1366x768 texts=6 buttons=3 issues=0 
+PASS layout fits 10_FusePanel_Missing(1366, 768)
+STEP PASS 140 Capture 10_FusePanel_Missing(1366, 768)
+STEP PASS 141 capture end frame 10_FusePanel_Missing
+PASS button active InstallFuse01
+PASS actual raycast target InstallFuse01
+PASS button active InstallFuse02
+PASS actual raycast target InstallFuse02
+PASS native fuse ownership installation
+STEP PASS 142 Install fuse actual buttons
+STEP PASS 143 Resolution 10_FusePanel(1920, 1080)
+STEP PASS 144 settle 10_FusePanel
+PASS verified capture 10_FusePanel (1920, 1080)
+Resolution=1920x1080 texts=6 buttons=1 issues=0 
+PASS layout fits 10_FusePanel(1920, 1080)
+STEP PASS 145 Capture 10_FusePanel(1920, 1080)
+STEP PASS 146 capture end frame 10_FusePanel
+STEP PASS 147 Resolution 10_FusePanel(1600, 900)
+STEP PASS 148 settle 10_FusePanel
+PASS verified capture 10_FusePanel (1600, 900)
+Resolution=1600x900 texts=6 buttons=1 issues=0 
+PASS layout fits 10_FusePanel(1600, 900)
+STEP PASS 149 Capture 10_FusePanel(1600, 900)
+STEP PASS 150 capture end frame 10_FusePanel
+STEP PASS 151 Resolution 10_FusePanel(1366, 768)
+STEP PASS 152 settle 10_FusePanel
+PASS verified capture 10_FusePanel (1366, 768)
+Resolution=1366x768 texts=6 buttons=1 issues=0 
+PASS layout fits 10_FusePanel(1366, 768)
+STEP PASS 153 Capture 10_FusePanel(1366, 768)
+STEP PASS 154 capture end frame 10_FusePanel
+STEP PASS 155 press Escape
+STEP PASS 156 key frame Escape
+STEP PASS 157 release Escape
+STEP PASS 158 key settled Escape
+PASS actual E raycast Keypad_203_Interaction
+STEP PASS 159 Open keypad E
+PASS button active Digit0
+PASS actual raycast target Digit0
+PASS button active Digit0
+PASS actual raycast target Digit0
+PASS button active Digit0
+PASS actual raycast target Digit0
+PASS button active Digit0
+PASS actual raycast target Digit0
+PASS button active Confirm
+PASS actual raycast target Confirm
+PASS wrong code does not unlock
+STEP PASS 160 Wrong code
+STEP PASS 161 Resolution 11_Keypad_Error(1920, 1080)
+STEP PASS 162 settle 11_Keypad_Error
+PASS verified capture 11_Keypad_Error (1920, 1080)
+Resolution=1920x1080 texts=17 buttons=14 issues=0 
+PASS layout fits 11_Keypad_Error(1920, 1080)
+STEP PASS 163 Capture 11_Keypad_Error(1920, 1080)
+STEP PASS 164 capture end frame 11_Keypad_Error
+STEP PASS 165 Resolution 11_Keypad_Error(1600, 900)
+STEP PASS 166 settle 11_Keypad_Error
+PASS verified capture 11_Keypad_Error (1600, 900)
+Resolution=1600x900 texts=17 buttons=14 issues=0 
+PASS layout fits 11_Keypad_Error(1600, 900)
+STEP PASS 167 Capture 11_Keypad_Error(1600, 900)
+STEP PASS 168 capture end frame 11_Keypad_Error
+STEP PASS 169 Resolution 11_Keypad_Error(1366, 768)
+STEP PASS 170 settle 11_Keypad_Error
+PASS verified capture 11_Keypad_Error (1366, 768)
+Resolution=1366x768 texts=17 buttons=14 issues=0 
+PASS layout fits 11_Keypad_Error(1366, 768)
+STEP PASS 171 Capture 11_Keypad_Error(1366, 768)
+STEP PASS 172 capture end frame 11_Keypad_Error
+PASS button active Clear
+PASS actual raycast target Clear
+PASS button active Digit1
+PASS actual raycast target Digit1
+PASS button active Digit4
+PASS actual raycast target Digit4
+PASS button active Digit0
+PASS actual raycast target Digit0
+PASS button active Digit8
+PASS actual raycast target Digit8
+PASS button active Confirm
+PASS actual raycast target Confirm
+PASS actual keypad1408 unlocks
+STEP PASS 173 Correct keypad buttons
+STEP PASS 174 Resolution 11_Keypad(1920, 1080)
+STEP PASS 175 settle 11_Keypad
+PASS verified capture 11_Keypad (1920, 1080)
+Resolution=1920x1080 texts=17 buttons=14 issues=0 
+PASS layout fits 11_Keypad(1920, 1080)
+STEP PASS 176 Capture 11_Keypad(1920, 1080)
+STEP PASS 177 capture end frame 11_Keypad
+STEP PASS 178 Resolution 11_Keypad(1600, 900)
+STEP PASS 179 settle 11_Keypad
+PASS verified capture 11_Keypad (1600, 900)
+Resolution=1600x900 texts=17 buttons=14 issues=0 
+PASS layout fits 11_Keypad(1600, 900)
+STEP PASS 180 Capture 11_Keypad(1600, 900)
+STEP PASS 181 capture end frame 11_Keypad
+STEP PASS 182 Resolution 11_Keypad(1366, 768)
+STEP PASS 183 settle 11_Keypad
+PASS verified capture 11_Keypad (1366, 768)
+Resolution=1366x768 texts=17 buttons=14 issues=0 
+PASS layout fits 11_Keypad(1366, 768)
+STEP PASS 184 Capture 11_Keypad(1366, 768)
+STEP PASS 185 capture end frame 11_Keypad
+STEP PASS 186 press Escape
+STEP PASS 187 key frame Escape
+STEP PASS 188 release Escape
+STEP PASS 189 key settled Escape
+PASS owned flashlight toggles
+STEP PASS 190 HUD pose
+STEP PASS 191 Resolution 07_HUD(1920, 1080)
+STEP PASS 192 settle 07_HUD
+PASS verified capture 07_HUD (1920, 1080)
+Resolution=1920x1080 texts=1 buttons=0 issues=0 
+PASS layout fits 07_HUD(1920, 1080)
+STEP PASS 193 Capture 07_HUD(1920, 1080)
+STEP PASS 194 capture end frame 07_HUD
+STEP PASS 195 Resolution 07_HUD(1600, 900)
+STEP PASS 196 settle 07_HUD
+PASS verified capture 07_HUD (1600, 900)
+Resolution=1600x900 texts=1 buttons=0 issues=0 
+PASS layout fits 07_HUD(1600, 900)
+STEP PASS 197 Capture 07_HUD(1600, 900)
+STEP PASS 198 capture end frame 07_HUD
+STEP PASS 199 Resolution 07_HUD(1366, 768)
+STEP PASS 200 settle 07_HUD
+PASS verified capture 07_HUD (1366, 768)
+Resolution=1366x768 texts=1 buttons=0 issues=0 
+PASS layout fits 07_HUD(1366, 768)
+STEP PASS 201 Capture 07_HUD(1366, 768)
+STEP PASS 202 capture end frame 07_HUD
+PASS actual E raycast MainExitDoor_101
+STEP PASS 203 Native exit for isolated completion UI
+STEP PASS 204 Wait completion
+STEP PASS 205 Resolution 13_Completion(1920, 1080)
+STEP PASS 206 settle 13_Completion
+PASS verified capture 13_Completion (1920, 1080)
+Resolution=1920x1080 texts=4 buttons=1 issues=0 
+PASS layout fits 13_Completion(1920, 1080)
+STEP PASS 207 Capture 13_Completion(1920, 1080)
+STEP PASS 208 capture end frame 13_Completion
+STEP PASS 209 Resolution 13_Completion(1600, 900)
+STEP PASS 210 settle 13_Completion
+PASS verified capture 13_Completion (1600, 900)
+Resolution=1600x900 texts=4 buttons=1 issues=0 
+PASS layout fits 13_Completion(1600, 900)
+STEP PASS 211 Capture 13_Completion(1600, 900)
+STEP PASS 212 capture end frame 13_Completion
+STEP PASS 213 Resolution 13_Completion(1366, 768)
+STEP PASS 214 settle 13_Completion
+PASS verified capture 13_Completion (1366, 768)
+Resolution=1366x768 texts=4 buttons=1 issues=0 
+PASS layout fits 13_Completion(1366, 768)
+STEP PASS 215 Capture 13_Completion(1366, 768)
+STEP PASS 216 capture end frame 13_Completion
+PASS button active CompletionReturnMainMenu
+PASS actual raycast target CompletionReturnMainMenu
+STEP PASS 217 Ending Menu button
+STEP PASS 218 Wait MainMenu
+STEP PASS 219 Menu ready
+PASS button active StartNewGame
+PASS actual raycast target StartNewGame
+STEP PASS 220 Start fresh for full route
+STEP PASS 221 Wait fresh Hospital
+STEP PASS 222 Fresh ready
+PASS actual Completion/Menu/Start resets everything
+STEP PASS 223 Check final fresh world
+RESULT PASS 224 UI steps / all native captures verified; isolated item/pose setup explicitly not full-route

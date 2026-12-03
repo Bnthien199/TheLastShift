@@ -1,0 +1,33 @@
+if (EditorApplication.isPlaying) throw new System.Exception("EditMode diagnostic only");
+string e="Assets/_TheLastShift/Documentation/Validation/Prompt10C2/";
+foreach(string clipName in new[]{"Crawl","FastCrawl"})
+{
+ var s=UnityEditor.SceneManagement.EditorSceneManager.OpenPreviewScene("Assets/_TheLastShift/Scenes/HospitalLevel.unity");
+ var transient=new System.Collections.Generic.List<UnityEngine.Object>();
+ try
+ {
+  var data=Newtonsoft.Json.Linq.JObject.Parse(System.IO.File.ReadAllText(e+"NativeClearance_"+clipName+".json"));
+  var all=s.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<Transform>(true)).ToArray();
+  var actor=UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_TheLastShift/Prefabs/Characters/Subject017.prefab"));
+  UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(actor,s);actor.GetComponent<Animator>().enabled=false;
+  var root=(Newtonsoft.Json.Linq.JArray)data["root"];actor.transform.position=new Vector3((float)root[0],(float)root[1],(float)root[2]);
+  var clip=AssetDatabase.LoadAssetAtPath<AnimationClip>("Assets/_TheLastShift/Art/Subject017/Animations/"+clipName+".anim");
+  clip.SampleAnimation(actor,Mathf.Repeat((float)data["normalizedTime"],1)*clip.length);
+  var skin=actor.GetComponentInChildren<SkinnedMeshRenderer>();var mesh=new Mesh();skin.BakeMesh(mesh,true);transient.Add(mesh);
+  var pose=new GameObject("DiagnosticSampledSkin_NOT_Gameplay");UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(pose,s);pose.transform.position=actor.transform.position;
+  pose.AddComponent<MeshFilter>().sharedMesh=mesh;var material=new Material(Shader.Find("Universal Render Pipeline/Unlit"));transient.Add(material);
+  material.SetTexture("_BaseMap",skin.sharedMaterial.GetTexture("_BaseMap"));material.SetColor("_BaseColor",Color.white);pose.AddComponent<MeshRenderer>().sharedMaterial=material;skin.enabled=false;
+  var hit=all.SelectMany(t=>t.GetComponents<BoxCollider>()).Single(c=>c.name==(string)data["collider"]);
+  var volume=GameObject.CreatePrimitive(PrimitiveType.Cube);volume.name="ActualColliderVolume_Highlight";UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(volume,s);UnityEngine.Object.DestroyImmediate(volume.GetComponent<Collider>());
+  volume.transform.position=hit.transform.TransformPoint(hit.center);volume.transform.rotation=hit.transform.rotation;volume.transform.localScale=Vector3.Scale(hit.size,hit.transform.lossyScale);
+  var red=new Material(Shader.Find("Universal Render Pipeline/Unlit"));transient.Add(red);red.SetColor("_BaseColor",new Color(1,.08f,.05f,.35f));red.SetFloat("_Surface",1);red.SetOverrideTag("RenderType","Transparent");red.SetInt("_SrcBlend",5);red.SetInt("_DstBlend",10);red.SetInt("_ZWrite",0);red.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");red.renderQueue=3000;volume.GetComponent<Renderer>().sharedMaterial=red;
+  var point=(Newtonsoft.Json.Linq.JArray)data["point"];var contact=new Vector3((float)point[0],(float)point[1],(float)point[2]);
+  var arrow=new GameObject("ContactPointer");UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(arrow,s);var line=arrow.AddComponent<LineRenderer>();line.positionCount=2;line.SetPositions(new[]{contact+new Vector3(.4f,.5f,.35f),contact});line.startWidth=.012f;line.endWidth=.012f;var yellow=new Material(Shader.Find("Universal Render Pipeline/Unlit"));transient.Add(yellow);yellow.SetColor("_BaseColor",Color.yellow);line.sharedMaterial=yellow;
+  var photo=new GameObject("DiagnosticCamera");UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(photo,s);var cam=photo.AddComponent<Camera>();cam.scene=s;cam.transform.position=new Vector3(4.8f,10.15f,3.9f);cam.transform.LookAt(new Vector3(2.3f,8.8f,1.35f));cam.fieldOfView=50;cam.nearClipPlane=.03f;cam.aspect=16f/9;
+  var label=new GameObject("DiagnosticLabel");label.transform.SetParent(cam.transform,false);label.transform.localPosition=new Vector3(-.76f,.39f,1);var text=label.AddComponent<TextMesh>();text.font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");text.fontSize=42;text.characterSize=.0038f;text.anchor=TextAnchor.UpperLeft;text.color=Color.yellow;
+  text.text="10C.2 / "+clipName+" / NATIVE BLOCKER RECONSTRUCTION\nDIAGNOSTIC: UNLIT SKIN + RED PHYSICAL COLLIDER\nNOT GAMEPLAY LIGHTING / ORIGINAL SCALE 1 / NO AI";text.font.RequestCharactersInTexture(text.text,42);label.GetComponent<Renderer>().sharedMaterial=text.font.material;
+  TheLastShift.EditorTools.Subject017Authoring10C1.Capture(cam,e+"DiagnosticClearance_"+clipName+".png",1920,1080);
+ }
+ finally{UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(s);foreach(var obj in transient)if(obj!=null)UnityEngine.Object.DestroyImmediate(obj);}
+}
+return "Two diagnostic reconstructions of recorded native skin/collider contacts saved; production scene unchanged";

@@ -1,0 +1,149 @@
+{
+  "202_head": {
+    "shot": "202_Encounter",
+    "region": [
+      763,
+      427,
+      796,
+      463
+    ],
+    "luma": {
+      "Before": {
+        "mean": 8.92,
+        "p99": 40,
+        "maximum": 40
+      },
+      "After": {
+        "mean": 11.18,
+        "p99": 50,
+        "maximum": 51
+      }
+    }
+  },
+  "202_wall_near_head": {
+    "shot": "202_Encounter",
+    "region": [
+      713,
+      427,
+      746,
+      463
+    ],
+    "luma": {
+      "Before": {
+        "mean": 44.77,
+        "p99": 47,
+        "maximum": 47
+      },
+      "After": {
+        "mean": 55.83,
+        "p99": 58,
+        "maximum": 59
+      }
+    }
+  },
+  "202_shoulder_edge": {
+    "shot": "202_Encounter",
+    "region": [
+      810,
+      512,
+      849,
+      566
+    ],
+    "luma": {
+      "Before": {
+        "mean": 10.69,
+        "p99": 29,
+        "maximum": 31
+      },
+      "After": {
+        "mean": 13.45,
+        "p99": 38,
+        "maximum": 41
+      }
+    }
+  },
+  "303_back": {
+    "shot": "303_Encounter",
+    "region": [
+      854,
+      562,
+      921,
+      600
+    ],
+    "luma": {
+      "Before": {
+        "mean": 5.74,
+        "p99": 12,
+        "maximum": 58
+      },
+      "After": {
+        "mean": 82.87,
+        "p99": 128,
+        "maximum": 139
+      }
+    }
+  },
+  "303_forearm": {
+    "shot": "303_Encounter",
+    "region": [
+      762,
+      675,
+      786,
+      706
+    ],
+    "luma": {
+      "Before": {
+        "mean": 30.29,
+        "p99": 55,
+        "maximum": 56
+      },
+      "After": {
+        "mean": 55.6,
+        "p99": 82,
+        "maximum": 85
+      }
+    }
+  },
+  "303_actor_view": {
+    "shot": "303_Encounter",
+    "region": [
+      712,
+      545,
+      1010,
+      758
+    ],
+    "luma": {
+      "Before": {
+        "mean": 28.59,
+        "p99": 61,
+        "maximum": 67
+      },
+      "After": {
+        "mean": 48.95,
+        "p99": 118,
+        "maximum": 139
+      }
+    }
+  },
+  "303_rail": {
+    "shot": "303_Wide",
+    "region": [
+      939,
+      384,
+      1124,
+      404
+    ],
+    "luma": {
+      "Before": {
+        "mean": 4.5,
+        "p99": 5,
+        "maximum": 5
+      },
+      "After": {
+        "mean": 75.97,
+        "p99": 151,
+        "maximum": 157
+      }
+    }
+  }
+}

@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="12" result="Failed(Child)" total="12" passed="0" failed="12" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:54:16Z" duration="191.0937309">
+  <test-suite type="TestSuite" id="1178" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="133" result="Failed" site="Child" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:54:16Z" duration="191.093731" total="12" passed="0" failed="12" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1172" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="133" result="Failed" site="Child" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:54:16Z" duration="191.081131" total="12" passed="0" failed="12" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="22956" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1173" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="133" result="Failed" site="Child" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:54:16Z" duration="191.078493" total="12" passed="0" failed="12" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1174" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="133" result="Failed" site="Child" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:54:16Z" duration="191.075899" total="12" passed="0" failed="12" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1014" name="CinematicInteriors10D5PlayTests" fullname="TheLastShift.Tests.CinematicInteriors10D5PlayTests" classname="TheLastShift.Tests.CinematicInteriors10D5PlayTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:51:06Z" duration="1.633759" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1015" name="HighEquipmentKeepsVerifiedCollisionWorldAndSightline" fullname="TheLastShift.Tests.CinematicInteriors10D5PlayTests.HighEquipmentKeepsVerifiedCollisionWorldAndSightline" methodname="HighEquipmentKeepsVerifiedCollisionWorldAndSightline" classname="TheLastShift.Tests.CinematicInteriors10D5PlayTests" runstate="Runnable" seed="787110913" result="Failed" start-time="2026-11-06 15:51:05Z" end-time="2026-11-06 15:51:06Z" duration="1.614827" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="45000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Error] Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1033" name="HeroInteriors10D4PlayTests" fullname="TheLastShift.Tests.HeroInteriors10D4PlayTests" classname="TheLastShift.Tests.HeroInteriors10D4PlayTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-11-06 15:51:06Z" end-time="2026-11-06 15:51:07Z" duration="1.030170" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1034" name="LargeFurnitureBlocksNativePlayerAndObservationRemainsClear" fullname="TheLastShift.Tests.HeroInteriors10D4PlayTests.LargeFurnitureBlocksNativePlayerAndObservationRemainsClear" methodname="LargeFurnitureBlocksNativePlayerAndObservationRemainsClear" classname="TheLastShift.Tests.HeroInteriors10D4PlayTests" runstate="Runnable" seed="1875933386" result="Failed" start-time="2026-11-06 15:51:06Z" end-time="2026-11-06 15:51:07Z" duration="1.016603" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="45000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Error] Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1053" name="Subject017Attack10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" testcasecount="20" result="Failed" site="Child" start-time="2026-11-06 15:51:07Z" end-time="2026-11-06 15:51:13Z" duration="5.686699" total="6" passed="0" failed="6" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1057" name="Actual301AttackEligibilityAndEnvironmentClearance" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Actual301AttackEligibilityAndEnvironmentClearance" methodname="Actual301AttackEligibilityAndEnvironmentClearance" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="1978681462" result="Failed" label="Error" start-time="2026-11-06 15:51:07Z" end-time="2026-11-06 15:51:08Z" duration="0.980564" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                <stack-trace><![CDATA[--SetUp
+  at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<Open>d__23.MoveNext () [0x002e0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Attack10C2E2PlayTests.cs:45 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:35 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:155 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+            <test-case id="1058" name="Actual302AttackEligibilityAndEnvironmentClearance" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Actual302AttackEligibilityAndEnvironmentClearance" methodname="Actual302AttackEligibilityAndEnvironmentClearance" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="333527479" result="Failed" label="Error" start-time="2026-11-06 15:51:08Z" end-time="2026-11-06 15:51:09Z" duration="0.967721" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                <stack-trace><![CDATA[--SetUp
+  at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<Open>d__23.MoveNext () [0x002e0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Attack10C2E2PlayTests.cs:45 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:35 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:155 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+            <test-case id="1066" name="D1PauseRetainsSubjectCauseAfterResume" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.D1PauseRetainsSubjectCauseAfterResume" methodname="D1PauseRetainsSubjectCauseAfterResume" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="1358790008" result="Failed" label="Error" start-time="2026-11-06 15:51:09Z" end-time="2026-11-06 15:51:10Z" duration="0.934854" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                <stack-trace><![CDATA[--SetUp
+  at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<Open>d__23.MoveNext () [0x002e0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Attack10C2E2PlayTests.cs:45 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:35 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:155 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+            <test-case id="1064" name="D1SubjectWatcherSubjectAcrossRetryAndNewGame" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.D1SubjectWatcherSubjectAcrossRetryAndNewGame" methodname="D1SubjectWatcherSubjectAcrossRetryAndNewGame" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="78652116" result="Failed" label="Error" start-time="2026-11-06 15:51:10Z" end-time="2026-11-06 15:51:11Z" duration="0.947726" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                <stack-trace><![CDATA[--SetUp
+  at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<Open>d__23.MoveNext () [0x002e0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Attack10C2E2PlayTests.cs:45 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:35 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:155 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+            <test-case id="1065" name="D1WindupEscapeRemainsNonTerminal" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.D1WindupEscapeRemainsNonTerminal" methodname="D1WindupEscapeRemainsNonTerminal" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="1933014121" result="Failed" label="Error" start-time="2026-11-06 15:51:11Z" end-time="2026-11-06 15:51:12Z" duration="0.918563" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                <stack-trace><![CDATA[--SetUp
+  at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<Open>d__23.MoveNext () [0x002e0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Attack10C2E2PlayTests.cs:45 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:35 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:155 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+            <test-case id="1069" name="Room304HistoricalPositionCatchesOnPhysicalContact" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Room304HistoricalPositionCatchesOnPhysicalContact" methodname="Room304HistoricalPositionCatchesOnPhysicalContact" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="1102404611" result="Failed" label="Error" start-time="2026-11-06 15:51:12Z" end-time="2026-11-06 15:51:13Z" duration="0.925669" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                <stack-trace><![CDATA[--SetUp
+  at TheLastShift.Tests.Subject017Attack10C2E2PlayTests+<Open>d__23.MoveNext () [0x002e0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Subject017Attack10C2E2PlayTests.cs:45 
+  at UnityEngine.TestTools.EnumeratorHelper+<ProgressOnEnumerator>d__5.MoveNext () [0x00017] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\EnumeratorHelper.cs:35 
+  at UnityEngine.TestTools.BeforeAfterTestCommandBase`1+<ExecuteEnumerable>d__16[T].MoveNext () [0x00132] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Commands\BeforeAfterTestCommandBase.cs:155 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1036" name="Subject017Critical10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-11-06 15:51:13Z" end-time="2026-11-06 15:54:13Z" duration="179.959127" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1037" name="D1PlayableThreeFloorReviewAndEnding" fullname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests.D1PlayableThreeFloorReviewAndEnding" methodname="D1PlayableThreeFloorReviewAndEnding" classname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests" runstate="Runnable" seed="1687051856" result="Failed" start-time="2026-11-06 15:51:13Z" end-time="2026-11-06 15:54:13Z" duration="179.950458" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="420000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[Unhandled log message: '[Error] Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1103" name="Subject017Doorways10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" runstate="Runnable" testcasecount="4" result="Failed" site="Child" start-time="2026-11-06 15:54:13Z" end-time="2026-11-06 15:54:15Z" duration="1.796349" total="2" passed="0" failed="2" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1104" name="CrawlUsesAgentThroughEveryDoorBothDirections" fullname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests.CrawlUsesAgentThroughEveryDoorBothDirections" methodname="CrawlUsesAgentThroughEveryDoorBothDirections" classname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" runstate="Runnable" seed="1854189469" result="Failed" start-time="2026-11-06 15:54:13Z" end-time="2026-11-06 15:54:14Z" duration="0.913582" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="180000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : Unhandled log message: '[Error] Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+            <test-case id="1105" name="FastCrawlUsesAgentThroughEveryDoorBothDirections" fullname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests.FastCrawlUsesAgentThroughEveryDoorBothDirections" methodname="FastCrawlUsesAgentThroughEveryDoorBothDirections" classname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" runstate="Runnable" seed="1925866354" result="Failed" start-time="2026-11-06 15:54:14Z" end-time="2026-11-06 15:54:15Z" duration="0.878159" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="180000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : Unhandled log message: '[Error] Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1147" name="Subject017Routes10C2E1PlayTests" fullname="TheLastShift.Tests.Subject017Routes10C2E1PlayTests" classname="TheLastShift.Tests.Subject017Routes10C2E1PlayTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-11-06 15:54:15Z" end-time="2026-11-06 15:54:16Z" duration="0.964988" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1148" name="ForwardAndReversePlanningWithOriginalSkinAssertions" fullname="TheLastShift.Tests.Subject017Routes10C2E1PlayTests.ForwardAndReversePlanningWithOriginalSkinAssertions" methodname="ForwardAndReversePlanningWithOriginalSkinAssertions" classname="TheLastShift.Tests.Subject017Routes10C2E1PlayTests" runstate="Runnable" seed="717565163" result="Failed" start-time="2026-11-06 15:54:15Z" end-time="2026-11-06 15:54:16Z" duration="0.956752" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1800000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[SetUp : Unhandled log message: '[Error] Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.'. Use UnityEngine.TestTools.LogAssert.Expect]]></message>
+                <stack-trace><![CDATA[
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Problem detected while opening the Scene file: 'Assets/_TheLastShift/Scenes/HospitalLevel.unity'.
+Check the following logs for more details.
+Component (MonoBehaviour) has a broken GameObject reference. Fixing.
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:55:00Z" duration="13.4867621">
+  <test-suite type="TestSuite" id="1181" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="135" result="Passed" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:55:00Z" duration="13.486762" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1175" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Temp/Prompt10D6/QAProject/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="135" result="Passed" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:55:00Z" duration="13.469476" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25944" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1176" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="135" result="Passed" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:55:00Z" duration="13.464839" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1177" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="135" result="Passed" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:55:00Z" duration="13.459824" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1036" name="HorrorHeroRooms10D6PlayTests" fullname="TheLastShift.Tests.HorrorHeroRooms10D6PlayTests" classname="TheLastShift.Tests.HorrorHeroRooms10D6PlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:55:00Z" duration="13.447682" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1038" name="MajorEquipmentRetainsClearanceAndBlocksPlayerIn202" fullname="TheLastShift.Tests.HorrorHeroRooms10D6PlayTests.MajorEquipmentRetainsClearanceAndBlocksPlayerIn202" methodname="MajorEquipmentRetainsClearanceAndBlocksPlayerIn202" classname="TheLastShift.Tests.HorrorHeroRooms10D6PlayTests" runstate="Runnable" seed="1474370119" result="Passed" start-time="2026-11-07 07:54:46Z" end-time="2026-11-07 07:54:51Z" duration="4.724661" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="60000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1037" name="MatchedHeroRoomsCapture" fullname="TheLastShift.Tests.HorrorHeroRooms10D6PlayTests.MatchedHeroRoomsCapture" methodname="MatchedHeroRoomsCapture" classname="TheLastShift.Tests.HorrorHeroRooms10D6PlayTests" runstate="Runnable" seed="1671521299" result="Passed" start-time="2026-11-07 07:54:51Z" end-time="2026-11-07 07:55:00Z" duration="8.699304" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="120000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

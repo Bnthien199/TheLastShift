@@ -1,0 +1,10 @@
+{
+  "observedErrorWarningEntries": 0,
+  "historicalWarnings": [
+    "MCP test initialization timeout",
+    "MCP manually cleared orphaned test job"
+  ],
+  "compilationFailed": false,
+  "playing": false,
+  "sceneDirty": false
+}

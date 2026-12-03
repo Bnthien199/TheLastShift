@@ -1,0 +1,36 @@
+GameplayRoot/EnvironmentArt_06B filtered 21779 triangles
+EnvironmentArt_09A filtered 128 triangles
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/MetalFrame disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Mattress disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Headboard disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/RestraintEquipment disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MedicalMonitor disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/EscapeKeyCabinet disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/MetalFrame disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Mattress disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Headboard disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/MetalFrame disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Mattress disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Headboard disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LaboratoryBench_W disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LaboratoryBench_E disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LabEquipment disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LabEquipment disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room204_Control/ControlConsole disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor disabled visual; root retained
+EnvironmentRoot/Hospital/Floor02/Room204_Control/UnlockPanel disabled visual; root retained
+GameplayRoot/EnvironmentArt_06B filtered 132 triangles

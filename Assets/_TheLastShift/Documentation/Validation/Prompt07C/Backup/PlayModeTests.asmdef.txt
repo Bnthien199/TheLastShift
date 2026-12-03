@@ -1,0 +1,1 @@
+{"name":"TheLastShift.PlayModeTests","references":["TheLastShift.Runtime","Unity.ugui"],"optionalUnityReferences":["TestAssemblies"]}

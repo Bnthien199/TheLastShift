@@ -1,0 +1,77 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "00c04b8511814b8baec5208a0aa7d4a7",
+    "status": "succeeded",
+    "mode": "PlayMode",
+    "started_unix_ms": 1793145778599,
+    "finished_unix_ms": 1793145879006,
+    "last_update_unix_ms": 1793145879006,
+    "progress": {
+      "completed": 4,
+      "total": 4,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": 1793145840333,
+      "last_finished_test_full_name": "TheLastShift.Tests.Subject017DoorwayVideo10C2APlayTests.NativeDoor302CrawlAndFastCrawlVideoAndFourDoorPhotos",
+      "last_finished_unix_ms": 1793145879000,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "PlayMode",
+      "summary": {
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 94.9824149,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "CrawlAllFourDoorsBothDirectionsPhasesBlendsAndTurns",
+          "fullName": "TheLastShift.Tests.Subject017Doorway10C2APlayTests.CrawlAllFourDoorsBothDirectionsPhasesBlendsAndTurns",
+          "state": "Passed",
+          "durationSeconds": 40.5350751,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FastCrawlAllFourDoorsBothDirectionsPhasesBlendsAndTurns",
+          "fullName": "TheLastShift.Tests.Subject017Doorway10C2APlayTests.FastCrawlAllFourDoorsBothDirectionsPhasesBlendsAndTurns",
+          "state": "Passed",
+          "durationSeconds": 14.5264761,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "SelectorKeepsIdleUntilRequestedAndPauseFreezesNativeBlend",
+          "fullName": "TheLastShift.Tests.Subject017Doorway10C2APlayTests.SelectorKeepsIdleUntilRequestedAndPauseFreezesNativeBlend",
+          "state": "Passed",
+          "durationSeconds": 1.2326725,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "NativeDoor302CrawlAndFastCrawlVideoAndFourDoorPhotos",
+          "fullName": "TheLastShift.Tests.Subject017DoorwayVideo10C2APlayTests.NativeDoor302CrawlAndFastCrawlVideoAndFourDoorPhotos",
+          "state": "Passed",
+          "durationSeconds": 38.6668825,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "hint": null
+}

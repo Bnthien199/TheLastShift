@@ -1,0 +1,13 @@
+PASS fresh dormant Watcher on existing NavMesh
+PASS fresh initial world state
+PASS QA setup collects flashlight
+PASS QA setup collects security_keycard
+PASS QA setup collects fuse_01
+PASS QA setup collects fuse_02
+PASS QA setup collects escape_key
+PASS QA setup installs owned fuses
+PASS QA setup uses real generator power transition
+PASS QA setup reads document through existing Inspect
+RESULT FAIL System.Exception: actual Room202 powered trigger still activates
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__2 (System.Boolean ok, System.String msg) [0x00006] in <40b713b9babc4dd9b10c8ca2c9eb62c9>:0 
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__6 () [0x000e3] in <40b713b9babc4dd9b10c8ca2c9eb62c9>:0 

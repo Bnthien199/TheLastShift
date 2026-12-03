@@ -1,0 +1,290 @@
+[
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.0,
+    "minOffsetWith2cmMargin": 0.10055057525634757,
+    "maxOffsetWith2cmMargin": 0.08089293718338021,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1182618737220764
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.125,
+    "minOffsetWith2cmMargin": 0.10593645095825187,
+    "maxOffsetWith2cmMargin": 0.07487936496734628,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1233564615249634
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.25,
+    "minOffsetWith2cmMargin": 0.10502724170684806,
+    "maxOffsetWith2cmMargin": 0.06945581912994393,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1223461627960205
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.375,
+    "minOffsetWith2cmMargin": 0.0993428659439086,
+    "maxOffsetWith2cmMargin": 0.0653081703186036,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.107559859752655
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.5,
+    "minOffsetWith2cmMargin": 0.07757691860198966,
+    "maxOffsetWith2cmMargin": 0.06326098918914803,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1061166524887085
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.625,
+    "minOffsetWith2cmMargin": 0.10259263038635245,
+    "maxOffsetWith2cmMargin": 0.06390293121337899,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1096100211143494
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.75,
+    "minOffsetWith2cmMargin": 0.10793642520904533,
+    "maxOffsetWith2cmMargin": 0.06925697803497323,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1253345012664795
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 0,
+    "entryPhase": 0.875,
+    "minOffsetWith2cmMargin": 0.1034012269973754,
+    "maxOffsetWith2cmMargin": 0.0817501115798951,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1210445165634155
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.0,
+    "minOffsetWith2cmMargin": -0.08089293718338021,
+    "maxOffsetWith2cmMargin": -0.10055057525634757,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1182618737220764
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.125,
+    "minOffsetWith2cmMargin": -0.07487936496734628,
+    "maxOffsetWith2cmMargin": -0.10593645095825187,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1233564615249634
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.25,
+    "minOffsetWith2cmMargin": -0.06945581912994393,
+    "maxOffsetWith2cmMargin": -0.10502724170684806,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1223461627960205
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.375,
+    "minOffsetWith2cmMargin": -0.0653081703186036,
+    "maxOffsetWith2cmMargin": -0.0993428659439086,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.107559859752655
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.5,
+    "minOffsetWith2cmMargin": -0.06326098918914803,
+    "maxOffsetWith2cmMargin": -0.07757691860198966,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1061166524887085
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.625,
+    "minOffsetWith2cmMargin": -0.06390293121337899,
+    "maxOffsetWith2cmMargin": -0.10259263038635245,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1096100211143494
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.75,
+    "minOffsetWith2cmMargin": -0.06925697803497323,
+    "maxOffsetWith2cmMargin": -0.10793642520904533,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1253345012664795
+  },
+  {
+    "clip": "Crawl",
+    "yaw": 180,
+    "entryPhase": 0.875,
+    "minOffsetWith2cmMargin": -0.0817501115798951,
+    "maxOffsetWith2cmMargin": -0.1034012269973754,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1210445165634155
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.0,
+    "minOffsetWith2cmMargin": 0.10746185302734367,
+    "maxOffsetWith2cmMargin": 0.07662280082702645,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1179311275482178
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.125,
+    "minOffsetWith2cmMargin": 0.10377327919006339,
+    "maxOffsetWith2cmMargin": 0.06613464832305917,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1271657943725586
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.25,
+    "minOffsetWith2cmMargin": 0.12692706108093252,
+    "maxOffsetWith2cmMargin": 0.06613464832305917,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1379613280296326
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.375,
+    "minOffsetWith2cmMargin": 0.13983003616332998,
+    "maxOffsetWith2cmMargin": 0.057949738502502526,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.150628387928009
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.5,
+    "minOffsetWith2cmMargin": 0.14288620471954336,
+    "maxOffsetWith2cmMargin": 0.057949738502502526,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.152895450592041
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.625,
+    "minOffsetWith2cmMargin": 0.1446941328048705,
+    "maxOffsetWith2cmMargin": 0.055079298019409265,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.155474007129669
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.75,
+    "minOffsetWith2cmMargin": 0.1446941328048705,
+    "maxOffsetWith2cmMargin": 0.056997375488281335,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.155474007129669
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 0,
+    "entryPhase": 0.875,
+    "minOffsetWith2cmMargin": 0.137893362045288,
+    "maxOffsetWith2cmMargin": 0.0745925474166871,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.138597786426544
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.0,
+    "minOffsetWith2cmMargin": -0.07662280082702645,
+    "maxOffsetWith2cmMargin": -0.10746185302734367,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1179311275482178
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.125,
+    "minOffsetWith2cmMargin": -0.06613464832305917,
+    "maxOffsetWith2cmMargin": -0.10377327919006339,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1271657943725586
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.25,
+    "minOffsetWith2cmMargin": -0.06613464832305917,
+    "maxOffsetWith2cmMargin": -0.12692706108093252,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.1379613280296326
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.375,
+    "minOffsetWith2cmMargin": -0.057949738502502526,
+    "maxOffsetWith2cmMargin": -0.13983003616332998,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.150628387928009
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.5,
+    "minOffsetWith2cmMargin": -0.057949738502502526,
+    "maxOffsetWith2cmMargin": -0.14288620471954336,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.152895450592041
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.625,
+    "minOffsetWith2cmMargin": -0.055079298019409265,
+    "maxOffsetWith2cmMargin": -0.1446941328048705,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.155474007129669
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.75,
+    "minOffsetWith2cmMargin": -0.056997375488281335,
+    "maxOffsetWith2cmMargin": -0.1446941328048705,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.155474007129669
+  },
+  {
+    "clip": "FastCrawl",
+    "yaw": 180,
+    "entryPhase": 0.875,
+    "minOffsetWith2cmMargin": -0.0745925474166871,
+    "maxOffsetWith2cmMargin": -0.137893362045288,
+    "bestConstantOffsetExists": false,
+    "maxPortalSliceWidth": 2.138597786426544
+  }
+]

@@ -1,0 +1,34 @@
+PASS real caught GameOver is active before Retry
+PASS virtual Escape/Tab cannot dismiss GameOver
+PASS virtual W cannot move behind GameOver
+PASS virtual mouse cannot rotate behind GameOver
+PASS virtual F/E blocked in GameOver
+PASS GameOver cursor is released by existing FPS owner
+PASS Retry button requests actual scene restart
+PASS double Retry click produces one HospitalLevel load
+PASS Retry creates one fresh Dormant Watcher
+PASS Retry clears owned unique inventory IDs
+PASS Retry resets all authoritative progression and exit state
+PASS Retry resets both fuse installations
+PASS Retry restores all five pickup visibilities consistently
+PASS Retry resets document read state
+PASS Retry resets six door motion/access latches
+PASS 07B1 Retry resets successful completion state separately from GameOver
+PASS Retry restores Gameplay and all control gates
+PASS Retry restores approved Reception spawn
+PASS Retry does not duplicate AI/EventSystem/Canvas
+PASS Retry hides terminal overlay
+PASS 06A Retry resets environmental emergency lighting
+PASS 06A Retry creates fresh optional audio state
+PASS 07A Retry preserves original15 sources plus one movement source, one Listener and silent clips
+PASS 06B Retry clears all three horror events
+PASS 07A Retry initializes one fresh Dormant visual
+PASS 07A Retry resets phase and footfalls
+PASS 07A Retry resets movement audio requests and playback
+PASS 07A Retry creates a runtime mesh instead of changing source asset
+PASS 07B2 Retry resets new contact animator and footfalls
+PASS QA opens terminal overlay to verify menu action
+PASS Return to Menu button loads configured MainMenu
+PASS MainMenu has no carried Watcher
+PASS MainMenu cursor remains usable
+RESULT PASS; actual scene-restart Retry, coherent world reset, Menu and virtual input verified

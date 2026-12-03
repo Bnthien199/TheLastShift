@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Skipped:Ignored" total="1" passed="0" failed="0" inconclusive="0" skipped="1" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.8732224">
+  <test-suite type="TestSuite" id="1590" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="117" result="Skipped" label="Ignored" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.873222" total="1" passed="0" failed="0" inconclusive="0" skipped="1" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <reason>
+      <message><![CDATA[One or more child tests were ignored]]></message>
+    </reason>
+    <test-suite type="Assembly" id="1584" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="117" result="Skipped" label="Ignored" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.867090" total="1" passed="0" failed="0" inconclusive="0" skipped="1" asserts="0">
+      <properties>
+        <property name="_PID" value="25668" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <reason>
+        <message><![CDATA[One or more child tests were ignored]]></message>
+      </reason>
+      <test-suite type="TestSuite" id="1585" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="117" result="Skipped" label="Ignored" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.862697" total="1" passed="0" failed="0" inconclusive="0" skipped="1" asserts="0">
+        <properties />
+        <reason>
+          <message><![CDATA[One or more child tests were ignored]]></message>
+        </reason>
+        <test-suite type="TestSuite" id="1586" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="117" result="Skipped" label="Ignored" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.857765" total="1" passed="0" failed="0" inconclusive="0" skipped="1" asserts="0">
+          <properties />
+          <reason>
+            <message><![CDATA[One or more child tests were ignored]]></message>
+          </reason>
+          <test-suite type="TestFixture" id="1473" name="Subject017Attack10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" testcasecount="10" result="Skipped" label="Ignored" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.854204" total="1" passed="0" failed="0" inconclusive="0" skipped="1" asserts="0">
+            <properties />
+            <reason>
+              <message><![CDATA[One or more child tests were ignored]]></message>
+            </reason>
+            <test-case id="1479" name="Actual304AttackEligibilityAndEnvironmentClearance" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Actual304AttackEligibilityAndEnvironmentClearance" methodname="Actual304AttackEligibilityAndEnvironmentClearance" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="1620999668" result="Skipped" label="Ignored" start-time="2026-11-05 16:16:38Z" end-time="2026-11-05 16:18:00Z" duration="81.848376" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <reason>
+                <message><![CDATA[SAFE REJECTION, not an Attack PASS: No strike-compatible close candidate; safe fallback]]></message>
+              </reason>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

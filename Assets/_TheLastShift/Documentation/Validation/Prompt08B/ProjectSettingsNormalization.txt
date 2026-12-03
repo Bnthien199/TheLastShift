@@ -1,0 +1,3 @@
+Checkpoint m_BuildTargetBatching: []
+After build: Standalone m_StaticBatching:1 m_DynamicBatching:0.
+Only ProjectSettings byte difference found. Recorded as build configuration serialization; no runtime/gameplay source edits; no measured optimization claim. 51 other source/scene/critical setting checks unchanged.

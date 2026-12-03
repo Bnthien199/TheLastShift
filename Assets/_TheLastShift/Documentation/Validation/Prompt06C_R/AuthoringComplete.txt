@@ -1,0 +1,1 @@
+06CR authored: 284 combined decorative pieces; art=43625 vertices / 42718 triangles. No new object/renderer/collider. Pickup roots/interaction hit volumes preserved; visual scale/hiding presentation changed.

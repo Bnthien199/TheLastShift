@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="14" result="Passed" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:08:13Z" duration="279.0452039">
+  <test-suite type="TestSuite" id="1188" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="139" result="Passed" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:08:13Z" duration="279.045204" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1182" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="139" result="Passed" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:08:13Z" duration="279.029456" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28568" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1183" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="139" result="Passed" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:08:13Z" duration="279.026549" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1184" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="139" result="Passed" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:08:13Z" duration="279.024581" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1026" name="Ending07CPlayTests" fullname="TheLastShift.Tests.Ending07CPlayTests" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:03:42Z" duration="8.032811" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1029" name="AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe" fullname="TheLastShift.Tests.Ending07CPlayTests.AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe" methodname="AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="382532271" result="Passed" start-time="2026-11-08 18:03:34Z" end-time="2026-11-08 18:03:38Z" duration="3.586630" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld" fullname="TheLastShift.Tests.Ending07CPlayTests.CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld" methodname="CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="2054340158" result="Passed" start-time="2026-11-08 18:03:38Z" end-time="2026-11-08 18:03:42Z" duration="4.428779" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1033" name="EndingEsc10B6PlayTests" fullname="TheLastShift.Tests.EndingEsc10B6PlayTests" classname="TheLastShift.Tests.EndingEsc10B6PlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-08 18:03:42Z" end-time="2026-11-08 18:03:47Z" duration="4.596159" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1034" name="ExplicitEditorKeyboardRoutingSkipsEndingAndRetainsCompletionAuthority" fullname="TheLastShift.Tests.EndingEsc10B6PlayTests.ExplicitEditorKeyboardRoutingSkipsEndingAndRetainsCompletionAuthority" methodname="ExplicitEditorKeyboardRoutingSkipsEndingAndRetainsCompletionAuthority" classname="TheLastShift.Tests.EndingEsc10B6PlayTests" runstate="Runnable" seed="688714548" result="Passed" start-time="2026-11-08 18:03:42Z" end-time="2026-11-08 18:03:45Z" duration="2.480854" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1035" name="QueuedEscapePreservesPauseSettingsAndOverlayPriority" fullname="TheLastShift.Tests.EndingEsc10B6PlayTests.QueuedEscapePreservesPauseSettingsAndOverlayPriority" methodname="QueuedEscapePreservesPauseSettingsAndOverlayPriority" classname="TheLastShift.Tests.EndingEsc10B6PlayTests" runstate="Runnable" seed="1509944102" result="Passed" start-time="2026-11-08 18:03:45Z" end-time="2026-11-08 18:03:47Z" duration="2.070248" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1047" name="MenuFlow07B2PlayTests" fullname="TheLastShift.Tests.MenuFlow07B2PlayTests" classname="TheLastShift.Tests.MenuFlow07B2PlayTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-08 18:03:47Z" end-time="2026-11-08 18:03:54Z" duration="6.738270" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1050" name="ActualStartButtonLoadsOneFreshHospital" fullname="TheLastShift.Tests.MenuFlow07B2PlayTests.ActualStartButtonLoadsOneFreshHospital" methodname="ActualStartButtonLoadsOneFreshHospital" classname="TheLastShift.Tests.MenuFlow07B2PlayTests" runstate="Runnable" seed="1367117561" result="Passed" start-time="2026-11-08 18:03:47Z" end-time="2026-11-08 18:03:50Z" duration="2.855062" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1049" name="EditorQuitProvidesSafeFeedback" fullname="TheLastShift.Tests.MenuFlow07B2PlayTests.EditorQuitProvidesSafeFeedback" methodname="EditorQuitProvidesSafeFeedback" classname="TheLastShift.Tests.MenuFlow07B2PlayTests" runstate="Runnable" seed="625441753" result="Passed" start-time="2026-11-08 18:03:50Z" end-time="2026-11-08 18:03:52Z" duration="1.863106" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1048" name="HelpOpensClosesAndBlocksUnderlyingButtons" fullname="TheLastShift.Tests.MenuFlow07B2PlayTests.HelpOpensClosesAndBlocksUnderlyingButtons" methodname="HelpOpensClosesAndBlocksUnderlyingButtons" classname="TheLastShift.Tests.MenuFlow07B2PlayTests" runstate="Runnable" seed="1681610757" result="Passed" start-time="2026-11-08 18:03:52Z" end-time="2026-11-08 18:03:54Z" duration="1.977725" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1051" name="PauseAudio08C1PlayTests" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-08 18:03:54Z" end-time="2026-11-08 18:04:06Z" duration="12.085225" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1053" name="InventoryInspectPuzzleCloseFirstAndTerminalStatesKeepAuthority" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.InventoryInspectPuzzleCloseFirstAndTerminalStatesKeepAuthority" methodname="InventoryInspectPuzzleCloseFirstAndTerminalStatesKeepAuthority" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="1217246491" result="Passed" start-time="2026-11-08 18:03:54Z" end-time="2026-11-08 18:03:56Z" duration="2.036830" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1052" name="PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset" methodname="PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="572906654" result="Passed" start-time="2026-11-08 18:03:56Z" end-time="2026-11-08 18:04:00Z" duration="4.052979" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1055" name="ReturnMenuRequiresConfirmationAndSettingsAreReachableThere" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.ReturnMenuRequiresConfirmationAndSettingsAreReachableThere" methodname="ReturnMenuRequiresConfirmationAndSettingsAreReachableThere" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="574120128" result="Passed" start-time="2026-11-08 18:04:00Z" end-time="2026-11-08 18:04:03Z" duration="2.982081" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1054" name="SlidersScaleRealSourcesPersistAndDoNotAccumulate" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.SlidersScaleRealSourcesPersistAndDoNotAccumulate" methodname="SlidersScaleRealSourcesPersistAndDoNotAccumulate" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="910919269" result="Passed" start-time="2026-11-08 18:04:03Z" end-time="2026-11-08 18:04:06Z" duration="2.953128" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1061" name="Subject017Attack10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-11-08 18:04:06Z" end-time="2026-11-08 18:05:12Z" duration="66.324657" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1072" name="D1SubjectWatcherSubjectAcrossRetryAndNewGame" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.D1SubjectWatcherSubjectAcrossRetryAndNewGame" methodname="D1SubjectWatcherSubjectAcrossRetryAndNewGame" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="2142653052" result="Passed" start-time="2026-11-08 18:04:06Z" end-time="2026-11-08 18:05:12Z" duration="66.278523" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1044" name="Subject017Critical10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-08 18:05:12Z" end-time="2026-11-08 18:08:12Z" duration="179.962889" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1045" name="D1PlayableThreeFloorReviewAndEnding" fullname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests.D1PlayableThreeFloorReviewAndEnding" methodname="D1PlayableThreeFloorReviewAndEnding" classname="TheLastShift.Tests.Subject017Critical10C2E2PlayTests" runstate="Runnable" seed="1364893590" result="Passed" start-time="2026-11-08 18:05:12Z" end-time="2026-11-08 18:08:12Z" duration="179.953613" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="420000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1116" name="Subject017Encounter10C2D1RegressionPlayTests" fullname="TheLastShift.Tests.Subject017Encounter10C2D1RegressionPlayTests" classname="TheLastShift.Tests.Subject017Encounter10C2D1RegressionPlayTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-08 18:08:12Z" end-time="2026-11-08 18:08:13Z" duration="1.280198" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1118" name="CreditsKeepTeamAudioAndCharacterAttributionWithinPanel" fullname="TheLastShift.Tests.Subject017Encounter10C2D1RegressionPlayTests.CreditsKeepTeamAudioAndCharacterAttributionWithinPanel" methodname="CreditsKeepTeamAudioAndCharacterAttributionWithinPanel" classname="TheLastShift.Tests.Subject017Encounter10C2D1RegressionPlayTests" runstate="Runnable" seed="1563991235" result="Passed" start-time="2026-11-08 18:08:12Z" end-time="2026-11-08 18:08:13Z" duration="1.275972" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="120000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

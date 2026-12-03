@@ -1,0 +1,6 @@
+Original components compared: 3142
+Differences: 
+New renderers: 1
+New colliders: 0
+New vertices: 23396
+Objects: 999

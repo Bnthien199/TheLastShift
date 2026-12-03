@@ -1,0 +1,18 @@
+{
+    "label": "CorrectedFast_B",
+    "state": "Failed(Child)",
+    "utc": "2026-10-28T06:41:53.3205293Z",
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "seconds": 19.2244067,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.ForwardFast",
+            "state": "Failed",
+            "message": "  Actual blended skin escaped conservative proxy union\r\n  Expected: True\r\n  But was:  False\r\n",
+            "stack": "at TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.Check () [0x000dd] in F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Assets\\_TheLastShift\\Tests\\PlayMode\\Subject017SafeSteering10C2C1PlayTests.cs:78\r\nat TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests+<Wait>d__26.MoveNext () [0x0004c] in F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Assets\\_TheLastShift\\Tests\\PlayMode\\Subject017SafeSteering10C2C1PlayTests.cs:66\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n",
+            "seconds": 19.1383872
+        }
+    ]
+}

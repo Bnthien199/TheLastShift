@@ -1,0 +1,14 @@
+{
+  "202": {
+    "repeatedPoseMeanAbsRGB255": 0.0,
+    "repeatedPoseFractionDiffOver12": 0.0
+  },
+  "205": {
+    "repeatedPoseMeanAbsRGB255": 0.1394,
+    "repeatedPoseFractionDiffOver12": 0.00843
+  },
+  "303": {
+    "repeatedPoseMeanAbsRGB255": 0.0,
+    "repeatedPoseFractionDiffOver12": 0.0
+  }
+}

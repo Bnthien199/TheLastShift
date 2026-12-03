@@ -1,0 +1,56 @@
+PASS fresh dormant Watcher on existing NavMesh
+PASS fresh initial world state
+PASS QA setup collects flashlight
+PASS QA setup collects security_keycard
+PASS QA setup collects fuse_01
+PASS QA setup collects fuse_02
+PASS QA setup collects escape_key
+PASS QA setup installs owned fuses
+PASS QA setup uses real generator power transition
+PASS QA opens powered stair gate through existing access
+PASS powered stair gate physically open
+PASS QA opens powered stair gate through existing access
+PASS powered stair gate physically open
+PASS QA setup reads document through existing Inspect
+STATE Patrol at 1.32 pos (-7.50, 4.01, 7.00)
+PASS actual Room202 powered trigger still activates
+STATE Alert at 2.037706 pos (-7.50, 4.01, 6.20)
+STATE Chase at 2.842172 pos (-7.50, 4.01, 6.00)
+PASS confirmed detection passes through Alert
+PASS chase speed 3.8 is below sprint5
+PASS real CC sprint waypoint (-5.50, 4.00, 0.00)
+PASS real CC sprint waypoint (5.00, 4.00, 0.00)
+PASS real CC sprint waypoint (5.00, 4.00, -3.20)
+STATE Search at 6.469206 pos (1.94, 4.01, -0.20)
+PASS real CC sprint waypoint (5.00, 2.00, -13.00)
+PASS real CC sprint waypoint (1.00, 2.00, -13.00)
+PASS real CC sprint waypoint (1.00, 0.00, -3.20)
+PASS real CC sprint waypoint (1.00, 0.00, 0.00)
+STATE Patrol at 12.47071 pos (6.25, 4.01, -2.23)
+PASS real CC sprint waypoint (-6.00, 0.00, 0.00)
+PASS player physically escapes via staircase to Floor1
+PASS visible moving player updates last-known destination
+PASS pursuit recalculates paths for moving target
+PASS path requests bounded, not every frame
+PASS hidden downstairs movement does not update last-known position
+PASS lost target transitions Chase to Search
+PASS bounded search ends and returns to Patrol
+PASS patrol navigation resumes after search
+PASS QA same-floor agent setup on NavMesh
+STATE Alert at 15.08142 pos (-9.00, 4.01, 0.00)
+STATE Chase at 15.88192 pos (-9.00, 4.01, 0.00)
+PASS controlled visible encounter re-enters Chase
+STATE Search at 17.76748 pos (-3.34, 4.01, 0.00)
+PASS search starts after real floor occlusion
+STATE Chase at 18.46284 pos (-3.00, 4.01, 0.00)
+PASS Search reacquires only a visible reachable player
+PASS Search transitions back to Chase
+PASS QA Retry fixture solves real keypad
+PASS QA Retry fixture activates real console
+STATE Caught at 18.47023 pos (-3.00, 4.01, 0.00)
+PASS caught fires once and rejects repeats
+PASS caught event drives GameOver and blocks gameplay
+PASS GameOver cannot be dismissed by Escape or Tab
+PASS caught stops Watcher navigation
+PASS Retry fixture contains changed inventory/pickups/documents/fuses/flags/doors
+RESULT PASS; real CC escape waypoints=8; state events=10; elapsed=17.97613

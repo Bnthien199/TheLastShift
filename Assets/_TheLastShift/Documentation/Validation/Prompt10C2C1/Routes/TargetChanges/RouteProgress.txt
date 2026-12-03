@@ -1,0 +1,1 @@
+Change target while approaching portal / 300 frames / root=(2.50, 8.01, -1.30) / stage=Settling

@@ -1,0 +1,5 @@
+(-5.50, 0.00, 0.00) sample .25m=False
+(5.00, 4.00, -3.40) sample .25m=False
+(15.50, 4.00, 4.00) sample .25m=False
+(25.50, 4.00, 4.00) sample .25m=False
+vertices=349 triangles=153 Y=4.01..4.97

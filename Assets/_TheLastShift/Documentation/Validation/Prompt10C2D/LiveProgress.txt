@@ -1,0 +1,1 @@
+Patrol roomMask=15 arrivals=3 root=(10.50, 8.01, 8.98) motor=Moving frame=22920

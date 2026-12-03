@@ -1,0 +1,52 @@
+# PROMPT 09B — Audit, acquisition & diagnostic QA
+
+23/10/2026. **BLOCKED tại bước nhận file asset 3D. Không có ART QUALITY PASS.**
+
+## Đã hoàn tất
+- Checkpoint recoverable tại Documentation/Validation/Prompt09B/Checkpoint/: scene HospitalLevel và meta, bản sao các mesh/meta 09A dạng .txt, SHA256 của 09A.
+- Audit scene: 999 object, 706 renderer, 31 material. Không sửa production gameplay, scene architecture, UI, AI, NavMesh, audio hoặc Windows package.
+- MaterialAudit.csv và FurnitureAudit.txt ghi dữ liệu Unity thực; không dựa vào tên gọi để kết luận model đã chi tiết.
+
+## Kết luận audit
+- ReceptionCounter_Long/Return vẫn là khối hộp có UV mới; Countertop, DeskMonitor, SecurityDesk, cabinets và MetalFrame còn mesh Cube. OperatingTable proxy hiện không phải asset bàn mổ hoàn thiện; visual ghép vẫn đơn giản.
+- Metal_Dark dùng trên 221 renderer; Plastic_Yellowed 48; Wood_Worn 23. Vật liệu dùng chung quá rộng làm nhiều đồ giống nhau.
+- Những vật liệu chính Wall_AgedPaint, Floor_OldVinyl, Floor_DirtyTile, Plastic_Yellowed, Metal_Dark/Brushed, Wood_Worn, Fabric_Faded có BaseMap nhưng không có BumpMap hoặc MetallicGlossMap. Chỉ một số material hành lang có occlusion riêng. Chưa có bộ PBR bề mặt đầy đủ cho các vật liệu này.
+- Giữ cân nhắc các mesh rails, IV, surgical-lamp silhouette và atlas wayfinding làm phụ trợ; chúng chưa thay thế được hero assets. Hai mesh ghép 06B/09A trộn đồ của nhiều phòng làm việc thay từng visual khó hơn và culling kém.
+- Ảnh sáng cho thấy mặt quầy/chân bàn/chăn nệm còn phẳng, một số chi tiết lơ lửng và đồ ghép thiếu liên kết. Đồ điện tử/cabinet vẫn nhìn như proxy. Đây là vấn đề asset thật, không chỉ là thiếu sáng.
+- Lighting gốc làm mất chi tiết trong ảnh; không có đủ căn cứ quy lỗi cho exposure. Không chỉnh global exposure/ambient hay flashlight/powered light để che vấn đề.
+
+## Asset đã nghiên cứu — chưa tải/import
+| Asset | Creator | Source | License | Target | Tệp nhận được |
+|---|---|---|---|---|---|
+| Metal Office Desk | Ulan Cabanilla | https://polyhaven.com/a/metal_office_desk | CC0 1.0 | Reception 101, thử pipeline model/PBR | **KHÔNG CÓ TỆP XÁC MINH** |
+
+Nguồn xác nhận license: https://polyhaven.com/license và https://creativecommons.org/publicdomain/zero/1.0/. Trang asset nêu kích thước rộng 2m, khoảng 7K triangles; không kéo giãn thành toàn bộ quầy L. Đây là asset thử đầu tiên, chưa đủ để hoàn tất Reception.
+- Request API công khai https://api.polyhaven.com/assets?t=models ngoài sandbox trả HTTP 403. Trong sandbox ban đầu lỗi DNS.
+- Đã mở trang asset chính thức, chọn 1K (nút tải hiển thị 1,91 MB) và thử Download. Không nhận được đường dẫn file xác minh; theo dõi sự kiện download hết hạn 15 giây. Không thể khẳng định nút tải đã đưa file vào project.
+- Không bypass hạn chế, không nhập asset không rõ license, không thay bằng Kenney/cartoon/primitive. Không tiếp tục mua/tải pack lớn hoặc thử lặp vô hạn.
+- **Imported files: 0. Objects replaced: 0. New PBR materials: 0.** Theo stop condition, chưa mở rộng sang 202/205/corridors.
+
+## Bằng chứng thật 1920×1080
+10 ảnh Unity camera renders tại Validation/Prompt09B:
+Reception101, Operating202, Isolation205, Corridor1, Corridor2; mỗi góc có _OriginalLighting.png và _Diagnostic.png.
+- Cùng camera trong từng cặp; có caption ngay trong ảnh.
+- Diagnostic dùng hai directional trắng tạm thời intensity 1.6/0.6, shadows off; không sửa exposure/post-processing để giấu hình khối.
+- Đây là **baseline audit**, không phải before/after art upgrade. Không tạo ảnh after giả.
+- Camera/label/light tạm đều đã xóa trong finally. Đối chiếu 21 Light gốc: giữ nguyên serialization. Scene trên đĩa khớp byte checkpoint. DiagnosticRestoration.txt ghi kết quả.
+- Ảnh chẩn đoán chỉ giúp đọc asset; không phải đề xuất áp ánh sáng này vào gameplay. Cần duyệt lighting riêng nếu thay sau này.
+
+## Validation và hiệu năng
+- Scene Validate: 0 issue, 0 missing script, 0 broken prefab; scene được reload về bản sạch sau diagnostic.
+- Không thêm persistent renderer/material/texture/light/collider; object và renderer giữ 999/706.
+- Không chạy lại gameplay regression vì chưa đổi production asset/code. Không gán PASS mới cho pickups, doors, fuse/generator/keypad, stairs, Watcher hay ending trong lượt này.
+- 25/25 PlayMode và tuyến 112/112 thuộc 09A trước đây, không phải kiểm thử mới của 09B.
+- Historical EditMode 705 vs 706 renderer vẫn được ghi riêng; không sửa hoặc xóa art để làm test qua.
+- Không đo frame time Windows, không chứng nhận 60 FPS.
+
+## Cần để tiếp tục
+Tải từ trang chính thức Metal Office Desk: chọn 1K, FBX kèm texture trong ZIP nếu có. Cần model thực và Diffuse/Base Color, Normal GL, Roughness, Metal, AO; không chỉ ảnh preview. Gửi archive hoặc đường dẫn file local để kiểm tra integrity/license trước import.
+Sau khi nhận: import vào thư mục 09B riêng; kiểm tra UV/scale, tạo URP Lit (normal map đúng importer; metallic R và smoothness alpha = 1−roughness; AO theo channel URP); thay visual trong phạm vi collider/anchor cũ. Nếu model không hợp quầy chính, giữ làm workstation, tìm đúng quầy; không phóng sai tỉ lệ.
+Chỉ sau Reception có cải thiện thật và ảnh rõ mới tiếp tục 202/205. Visual acceptance cần người dùng duyệt.
+
+## Tệp thay đổi
+Chỉ báo cáo này, MaterialAudit.csv, FurnitureAudit.txt, DiagnosticRestoration.txt, AssetAcquisition.csv và checkpoint/10 ảnh trong Documentation/Validation/Prompt09B/. Không thêm script authoring, không sửa test, không thay gameplay source, không thay scene đã lưu hoặc gói Windows.

@@ -1,0 +1,1600 @@
+{
+  "_meta": {
+    "fastmcp": {
+      "wrap_result": true
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"success\":true,\"message\":\"Test job status retrieved.\",\"error\":null,\"data\":{\"job_id\":\"ad1073e539c44e189bc0cb5f769cc958\",\"status\":\"succeeded\",\"mode\":\"EditMode\",\"started_unix_ms\":1792346588252,\"finished_unix_ms\":1792346607811,\"last_update_unix_ms\":1792346607811,\"progress\":{\"completed\":171,\"total\":171,\"current_test_full_name\":null,\"current_test_started_unix_ms\":1792346607640,\"last_finished_test_full_name\":\"TheLastShift.Tests.WatcherFoundationTests.SolidWallOrClosedDoor_BlocksSight\",\"last_finished_unix_ms\":1792346607642,\"stuck_suspected\":false,\"editor_is_focused\":false,\"run_in_background\":null,\"focus_nudge_attempts\":null,\"focus_nudge_limit\":null,\"focus_nudge_status\":null,\"blocked_reason\":null,\"failures_so_far\":[],\"failures_capped\":false},\"error\":null,\"result\":{\"mode\":\"EditMode\",\"summary\":{\"total\":171,\"passed\":171,\"failed\":0,\"skipped\":0,\"durationSeconds\":15.2576753,\"resultState\":\"Passed\"},\"results\":[{\"name\":\"CorridorsAndStairwellHaveCeilingsAndRoofIsActive\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.CorridorsAndStairwellHaveCeilingsAndRoofIsActive\",\"state\":\"Passed\",\"durationSeconds\":0.1575123,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive\",\"state\":\"Passed\",\"durationSeconds\":0.129215,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged\",\"state\":\"Passed\",\"durationSeconds\":0.165237,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(101,1)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(101,1)\",\"state\":\"Passed\",\"durationSeconds\":0.1230925,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(102,1)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(102,1)\",\"state\":\"Passed\",\"durationSeconds\":0.1490223,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(103,1)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(103,1)\",\"state\":\"Passed\",\"durationSeconds\":0.1100249,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(104,1)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(104,1)\",\"state\":\"Passed\",\"durationSeconds\":0.111804,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(105,1)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(105,1)\",\"state\":\"Passed\",\"durationSeconds\":0.1127978,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(201,2)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(201,2)\",\"state\":\"Passed\",\"durationSeconds\":0.1109545,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(202,2)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(202,2)\",\"state\":\"Passed\",\"durationSeconds\":0.1133583,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(203,2)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(203,2)\",\"state\":\"Passed\",\"durationSeconds\":0.112024,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(204,2)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(204,2)\",\"state\":\"Passed\",\"durationSeconds\":0.1109578,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(205,2)\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(205,2)\",\"state\":\"Passed\",\"durationSeconds\":0.1237697,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MarkersKeepTheirOriginalPositionsParentsAndActivation\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.MarkersKeepTheirOriginalPositionsParentsAndActivation\",\"state\":\"Passed\",\"durationSeconds\":0.1357212,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"RoomSignsAreCompactAndArchitectureHasNoRigidbodies\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.RoomSignsAreCompactAndArchitectureHasNoRigidbodies\",\"state\":\"Passed\",\"durationSeconds\":0.1164368,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"StairFlightsRetainFullBodyClearance\",\"fullName\":\"TheLastShift.Tests.ArchitectureRefinementTests.StairFlightsRetainFullBodyClearance\",\"state\":\"Passed\",\"durationSeconds\":0.1256935,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"CompleteCycle_UsesConsistentStatesAndPrompts\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.CompleteCycle_UsesConsistentStatesAndPrompts\",\"state\":\"Passed\",\"durationSeconds\":0.0151632,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ComponentSuspension_RetainsAndResumesDoorState\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.ComponentSuspension_RetainsAndResumesDoorState\",\"state\":\"Passed\",\"durationSeconds\":0.0015699,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EmptyFlagRequirement_IsInvalid\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.EmptyFlagRequirement_IsInvalid\",\"state\":\"Passed\",\"durationSeconds\":0.0023663,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks\",\"state\":\"Passed\",\"durationSeconds\":0.0017269,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InjectedFlagProvider_WorksWithoutGlobalFramework\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.InjectedFlagProvider_WorksWithoutGlobalFramework\",\"state\":\"Passed\",\"durationSeconds\":0.0020956,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidItemRequirement_FailsClosed\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.InvalidItemRequirement_FailsClosed\",\"state\":\"Passed\",\"durationSeconds\":0.0028336,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MissingKeycard_DeniesWithoutAnimationAndGivesReason\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.MissingKeycard_DeniesWithoutAnimationAndGivesReason\",\"state\":\"Passed\",\"durationSeconds\":0.0011254,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inventory)\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inventory)\",\"state\":\"Passed\",\"durationSeconds\":0.1432458,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inspect)\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inspect)\",\"state\":\"Passed\",\"durationSeconds\":0.1937082,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OwnedKeycard_UnlocksOpensAndIsNotConsumed\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.OwnedKeycard_UnlocksOpensAndIsNotConsumed\",\"state\":\"Passed\",\"durationSeconds\":0.002102,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(False)\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(False)\",\"state\":\"Passed\",\"durationSeconds\":0.0061136,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(True)\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(True)\",\"state\":\"Passed\",\"durationSeconds\":0.0025891,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"RepeatedInputWhileMoving_DoesNotRestartTransition\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.RepeatedInputWhileMoving_DoesNotRestartTransition\",\"state\":\"Passed\",\"durationSeconds\":0.0018358,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences\",\"state\":\"Passed\",\"durationSeconds\":0.127159,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UnlockedDoor_AllowsOpening\",\"fullName\":\"TheLastShift.Tests.DoorAccessTests.UnlockedDoor_AllowsOpening\",\"state\":\"Passed\",\"durationSeconds\":0.0016598,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"AllSerializedSceneReferencesAreValid\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.AllSerializedSceneReferencesAreValid\",\"state\":\"Passed\",\"durationSeconds\":0.1263358,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"AlreadyPoweredManagerIsHandledOnInitialization\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.AlreadyPoweredManagerIsHandledOnInitialization\",\"state\":\"Passed\",\"durationSeconds\":0.1390995,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DuplicatePowerFlagDoesNotChangeLighting\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.DuplicatePowerFlagDoesNotChangeLighting\",\"state\":\"Passed\",\"durationSeconds\":0.1282411,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill\",\"state\":\"Passed\",\"durationSeconds\":0.1121659,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EveryAudioSourceHasSafeStartupAndBoundedDistance\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.EveryAudioSourceHasSafeStartupAndBoundedDistance\",\"state\":\"Passed\",\"durationSeconds\":0.1157967,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ExactlyOneListenerCameraAndEventSystem\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.ExactlyOneListenerCameraAndEventSystem\",\"state\":\"Passed\",\"durationSeconds\":0.1148923,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"LightingStartsInEmergencyState\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.LightingStartsInEmergencyState\",\"state\":\"Passed\",\"durationSeconds\":0.1115381,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MissingOptionalClipsDoNotThrowOrPlay\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.MissingOptionalClipsDoNotThrowOrPlay\",\"state\":\"Passed\",\"durationSeconds\":0.1150631,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OneAudioFoundationWithFourReferencedZones\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.OneAudioFoundationWithFourReferencedZones\",\"state\":\"Passed\",\"durationSeconds\":0.1094137,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OneLightingControllerAndEighteenUniqueCircuits\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.OneLightingControllerAndEighteenUniqueCircuits\",\"state\":\"Passed\",\"durationSeconds\":0.1113901,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OutsideHospitalHasNoZone\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.OutsideHospitalHasNoZone\",\"state\":\"Passed\",\"durationSeconds\":0.1112605,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"PowerEventChangesEverySwitchedCircuit\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.PowerEventChangesEverySwitchedCircuit\",\"state\":\"Passed\",\"durationSeconds\":0.1473713,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ShadowAndObjectBudgetsArePreserved\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.ShadowAndObjectBudgetsArePreserved\",\"state\":\"Passed\",\"durationSeconds\":0.1245111,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ZoneSelectionUsesFloorAndSpecificRoomPriority(0,1.7f,0,0)\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(0,1.7f,0,0)\",\"state\":\"Passed\",\"durationSeconds\":0.1285078,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ZoneSelectionUsesFloorAndSpecificRoomPriority(0,5.7f,0,1)\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(0,5.7f,0,1)\",\"state\":\"Passed\",\"durationSeconds\":0.1110859,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ZoneSelectionUsesFloorAndSpecificRoomPriority(18,1.7f,7,2)\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(18,1.7f,7,2)\",\"state\":\"Passed\",\"durationSeconds\":0.1111722,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ZoneSelectionUsesFloorAndSpecificRoomPriority(-5.5f,5.7f,8,3)\",\"fullName\":\"TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(-5.5f,5.7f,8,3)\",\"state\":\"Passed\",\"durationSeconds\":0.1082486,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ActiveBuildSceneList_StartsWithMenuThenHospital\",\"fullName\":\"TheLastShift.Tests.FoundationTests.ActiveBuildSceneList_StartsWithMenuThenHospital\",\"state\":\"Passed\",\"durationSeconds\":0.0024996,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles\",\"fullName\":\"TheLastShift.Tests.FoundationTests.HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles\",\"state\":\"Passed\",\"durationSeconds\":0.1384326,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InputAsset_HasRequiredKeyboardAndMouseBindings\",\"fullName\":\"TheLastShift.Tests.FoundationTests.InputAsset_HasRequiredKeyboardAndMouseBindings\",\"state\":\"Passed\",\"durationSeconds\":0.0049918,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"PlayerPrefab_HasExplicitLocalReferencesAndHumanScale\",\"fullName\":\"TheLastShift.Tests.FoundationTests.PlayerPrefab_HasExplicitLocalReferencesAndHumanScale\",\"state\":\"Passed\",\"durationSeconds\":0.0015818,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\\\"MainMenu\\\")\",\"fullName\":\"TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\\\"MainMenu\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.0056492,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\\\"HospitalLevel\\\")\",\"fullName\":\"TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\\\"HospitalLevel\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.2687804,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.129182,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1258892,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1245951,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1102588,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1164648,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1153756,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1100192,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1173184,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)\",\"state\":\"Passed\",\"durationSeconds\":0.1136385,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap\",\"state\":\"Passed\",\"durationSeconds\":0.1425749,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MainCorridorCenterline_IsUnobstructedOnBothFloors\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.MainCorridorCenterline_IsUnobstructedOnBothFloors\",\"state\":\"Passed\",\"durationSeconds\":0.2670576,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ReceptionEntranceAndCorridorConnection_AreRealOpenings\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.ReceptionEntranceAndCorridorConnection_AreRealOpenings\",\"state\":\"Passed\",\"durationSeconds\":0.1280686,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor\",\"state\":\"Passed\",\"durationSeconds\":0.1166504,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SingleActivePlayerCameraAndListener_AndPrototypeIsArchived\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.SingleActivePlayerCameraAndListener_AndPrototypeIsArchived\",\"state\":\"Passed\",\"durationSeconds\":0.1113799,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid\",\"state\":\"Passed\",\"durationSeconds\":0.1127311,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"TwoFloors_HaveExactlyTenUniqueNumberedRooms\",\"fullName\":\"TheLastShift.Tests.HospitalGreyboxTests.TwoFloors_HaveExactlyTenUniqueNumberedRooms\",\"state\":\"Passed\",\"durationSeconds\":0.1124703,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DestroyedTargetAndMissingCamera_AreSafe\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.DestroyedTargetAndMissingCamera_AreSafe\",\"state\":\"Passed\",\"durationSeconds\":0.0061825,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DisabledInteraction_CannotCollect\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.DisabledInteraction_CannotCollect\",\"state\":\"Passed\",\"durationSeconds\":0.0009256,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DuplicateStableId_IsRejectedWithoutChangeEvent\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.DuplicateStableId_IsRejectedWithoutChangeEvent\",\"state\":\"Passed\",\"durationSeconds\":0.0010578,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DuplicateWorldPickup_DoesNotConsumeOnFailedAdd\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.DuplicateWorldPickup_DoesNotConsumeOnFailedAdd\",\"state\":\"Passed\",\"durationSeconds\":0.001114,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Flashlight_RejectsToggleWithoutOwnership\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Flashlight_RejectsToggleWithoutOwnership\",\"state\":\"Passed\",\"durationSeconds\":0.0009784,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight\",\"state\":\"Passed\",\"durationSeconds\":0.0009489,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"FocusedTarget_IsRecheckedAfterMovingOutOfRange\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.FocusedTarget_IsRecheckedAfterMovingOutOfRange\",\"state\":\"Passed\",\"durationSeconds\":0.0010499,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring\",\"state\":\"Passed\",\"durationSeconds\":0.1371696,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Inventory_SurvivesComponentAndObjectSuspension\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Inventory_SurvivesComponentAndObjectSuspension\",\"state\":\"Passed\",\"durationSeconds\":0.0012972,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"NearestWall_PreventsInteractionWithPickupBehindIt\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.NearestWall_PreventsInteractionWithPickupBehindIt\",\"state\":\"Passed\",\"durationSeconds\":0.001727,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"NullEmptyAndDestroyedItems_AreSafelyRejected\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.NullEmptyAndDestroyedItems_AreSafelyRejected\",\"state\":\"Passed\",\"durationSeconds\":0.0012312,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OwnershipQuery_UsesExactStableIds\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.OwnershipQuery_UsesExactStableIds\",\"state\":\"Passed\",\"durationSeconds\":0.0009968,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Pickup_ResolvesParentAndConsumesOnlyOnce\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Pickup_ResolvesParentAndConsumesOnlyOnce\",\"state\":\"Passed\",\"durationSeconds\":0.0015603,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Raycast_EnforcesMaximumRangeAtColliderSurface(2.4f,True)\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.4f,True)\",\"state\":\"Passed\",\"durationSeconds\":0.0022136,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Raycast_EnforcesMaximumRangeAtColliderSurface(2.59f,True)\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.59f,True)\",\"state\":\"Passed\",\"durationSeconds\":0.0008971,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Raycast_EnforcesMaximumRangeAtColliderSurface(2.61f,False)\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.61f,False)\",\"state\":\"Passed\",\"durationSeconds\":0.0008292,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Raycast_EnforcesMaximumRangeAtColliderSurface(3.0f,False)\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(3.0f,False)\",\"state\":\"Passed\",\"durationSeconds\":0.0007381,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates\",\"state\":\"Passed\",\"durationSeconds\":0.0023689,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"RequiredDefinitionsAndNewInputBindings_AreConfigured\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.RequiredDefinitionsAndNewInputBindings_AreConfigured\",\"state\":\"Passed\",\"durationSeconds\":0.0071317,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UniqueItem_AddsOnceAndNotifiesListeners\",\"fullName\":\"TheLastShift.Tests.InteractionInventoryTests.UniqueItem_AddsOnceAndNotifiesListeners\",\"state\":\"Passed\",\"durationSeconds\":0.0013599,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OwnedCollider_IsIgnoredButNearestWallStillBlocks(False,True)\",\"fullName\":\"TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks(False,True)\",\"state\":\"Passed\",\"durationSeconds\":0.0035932,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"OwnedCollider_IsIgnoredButNearestWallStillBlocks(True,False)\",\"fullName\":\"TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks(True,False)\",\"state\":\"Passed\",\"durationSeconds\":0.0007341,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider\",\"state\":\"Passed\",\"durationSeconds\":0.1501065,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation\",\"state\":\"Passed\",\"durationSeconds\":0.1627988,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"CorrespondingFuseOnly_AndNoConsumption\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.CorrespondingFuseOnly_AndNoConsumption\",\"state\":\"Passed\",\"durationSeconds\":0.1308602,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DuplicateFuse_DoesNotPublishTwice\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.DuplicateFuse_DoesNotPublishTwice\",\"state\":\"Passed\",\"durationSeconds\":0.1273618,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Existing104_StillRequiresSecurityKeycard\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.Existing104_StillRequiresSecurityKeycard\",\"state\":\"Passed\",\"durationSeconds\":0.1277547,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent\",\"state\":\"Passed\",\"durationSeconds\":0.1931278,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Generator_RequiresInstallationNotJustOwnership\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.Generator_RequiresInstallationNotJustOwnership\",\"state\":\"Passed\",\"durationSeconds\":0.1291242,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidKeypad_DoesNotUnlock(\\\"\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\\\"\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1341176,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidKeypad_DoesNotUnlock(\\\"140\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\\\"140\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1368867,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidKeypad_DoesNotUnlock(\\\"14080\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\\\"14080\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1448489,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidKeypad_DoesNotUnlock(\\\"14a8\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\\\"14a8\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1383922,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidKeypad_DoesNotUnlock(\\\"0000\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\\\"0000\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1299095,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"KeypadAndConsole_GateReal204And205WithoutConsumption\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.KeypadAndConsole_GateReal204And205WithoutConsumption\",\"state\":\"Passed\",\"durationSeconds\":0.1694872,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState\",\"state\":\"Passed\",\"durationSeconds\":0.1662154,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"KnownFlag_ImplementsExistingProviderAndPublishesOnce(\\\"POWER_RESTORED\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(\\\"POWER_RESTORED\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1290458,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"KnownFlag_ImplementsExistingProviderAndPublishesOnce(\\\"KEYPAD_SOLVED\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(\\\"KEYPAD_SOLVED\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1324836,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"KnownFlag_ImplementsExistingProviderAndPublishesOnce(\\\"ISOLATION_UNLOCKED\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(\\\"ISOLATION_UNLOCKED\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1323097,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MissingFuse_IsRejectedWithApprovedFeedback\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.MissingFuse_IsRejectedWithApprovedFeedback\",\"state\":\"Passed\",\"durationSeconds\":0.1554138,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores\",\"state\":\"Passed\",\"durationSeconds\":0.1766313,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\\\"StairPowerGate_West\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\\\"StairPowerGate_West\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1422363,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\\\"StairPowerGate_East\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\\\"StairPowerGate_East\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1344215,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UnknownFlag_CannotBeStored(null)\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(null)\",\"state\":\"Passed\",\"durationSeconds\":0.1289674,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UnknownFlag_CannotBeStored(\\\"\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(\\\"\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1307835,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UnknownFlag_CannotBeStored(\\\"KEY PAD_SOLVED\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(\\\"KEY PAD_SOLVED\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1273476,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UnknownFlag_CannotBeStored(\\\"escape_key\\\")\",\"fullName\":\"TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(\\\"escape_key\\\")\",\"state\":\"Passed\",\"durationSeconds\":0.1276319,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ConflictingTransitions_AreRejected\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.ConflictingTransitions_AreRejected\",\"state\":\"Passed\",\"durationSeconds\":0.1279363,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce\",\"state\":\"Passed\",\"durationSeconds\":0.141788,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"EmptyInventory_ShowsEmptyStateAndNoOwnedSlots\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.EmptyInventory_ShowsEmptyStateAndNoOwnedSlots\",\"state\":\"Passed\",\"durationSeconds\":0.150673,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"GameplayToInspect_BindsTitleAndBody\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.GameplayToInspect_BindsTitleAndBody\",\"state\":\"Passed\",\"durationSeconds\":0.1185059,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"GameplayToInventory_SuspendsInputsButPreservesControllerAndPose\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.GameplayToInventory_SuspendsInputsButPreservesControllerAndPose\",\"state\":\"Passed\",\"durationSeconds\":0.1184684,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InspectEscape_ClosesOnlyTheActiveOverlay\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.InspectEscape_ClosesOnlyTheActiveOverlay\",\"state\":\"Passed\",\"durationSeconds\":0.1158428,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Inventory_DisplaysOnlyOwnedItems\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.Inventory_DisplaysOnlyOwnedItems\",\"state\":\"Passed\",\"durationSeconds\":0.1164437,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InventoryEscape_RestoresGameplay\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.InventoryEscape_RestoresGameplay\",\"state\":\"Passed\",\"durationSeconds\":0.1145135,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InventoryTab_ReturnsToGameplayAndRestoresInputs\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.InventoryTab_ReturnsToGameplayAndRestoresInputs\",\"state\":\"Passed\",\"durationSeconds\":0.1157894,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MissingIcon_UsesVisibleFallback\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.MissingIcon_UsesVisibleFallback\",\"state\":\"Passed\",\"durationSeconds\":0.1388609,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"NewUIBindings_PreserveGameplayEAndF\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.NewUIBindings_PreserveGameplayEAndF\",\"state\":\"Passed\",\"durationSeconds\":0.1586905,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Overlay_BlocksFlashlightToggleWithoutExtinguishingIt\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.Overlay_BlocksFlashlightToggleWithoutExtinguishingIt\",\"state\":\"Passed\",\"durationSeconds\":0.1605812,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Overlay_BlocksGameplayInteraction\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.Overlay_BlocksGameplayInteraction\",\"state\":\"Passed\",\"durationSeconds\":0.1320608,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Overlay_PreservesPriorDisabledGameplayInputs\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.Overlay_PreservesPriorDisabledGameplayInputs\",\"state\":\"Passed\",\"durationSeconds\":0.1254794,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait\",\"state\":\"Passed\",\"durationSeconds\":0.1324423,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases\",\"state\":\"Passed\",\"durationSeconds\":0.1238074,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SlotButtonSelection_UpdatesNameAndDescription\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.SlotButtonSelection_UpdatesNameAndDescription\",\"state\":\"Passed\",\"durationSeconds\":0.1194342,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"TabDuringInspect_IsIgnored\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.TabDuringInspect_IsIgnored\",\"state\":\"Passed\",\"durationSeconds\":0.1346561,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges\",\"state\":\"Passed\",\"durationSeconds\":0.1351966,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue\",\"fullName\":\"TheLastShift.Tests.UIInventoryInspectTests.VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue\",\"state\":\"Passed\",\"durationSeconds\":0.1233938,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"AlertToChase_IsExplicitAndBelowPlayerSprintSpeed\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.AlertToChase_IsExplicitAndBelowPlayerSprintSpeed\",\"state\":\"Passed\",\"durationSeconds\":0.0096035,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Caught_IsTerminalAndPublishesOnlyOnce\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.Caught_IsTerminalAndPublishesOnlyOnce\",\"state\":\"Passed\",\"durationSeconds\":0.0021618,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Caught_RejectsDistanceOutsideConfiguredRadius\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.Caught_RejectsDistanceOutsideConfiguredRadius\",\"state\":\"Passed\",\"durationSeconds\":0.0012615,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Caught_RequiresActiveChase\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.Caught_RequiresActiveChase\",\"state\":\"Passed\",\"durationSeconds\":0.0013894,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ClosedDoor_BlocksCaughtEvenInsideRadius\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.ClosedDoor_BlocksCaughtEvenInsideRadius\",\"state\":\"Passed\",\"durationSeconds\":0.0016512,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)\",\"state\":\"Passed\",\"durationSeconds\":0.1487297,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)\",\"state\":\"Passed\",\"durationSeconds\":0.1214324,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)\",\"state\":\"Passed\",\"durationSeconds\":0.121036,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)\",\"state\":\"Passed\",\"durationSeconds\":0.1279284,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter\",\"state\":\"Passed\",\"durationSeconds\":0.0042808,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"MissingTarget_CannotCatch\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.MissingTarget_CannotCatch\",\"state\":\"Passed\",\"durationSeconds\":0.00125,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ObservedPosition_IsPlayerGroundPosition\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.ObservedPosition_IsPlayerGroundPosition\",\"state\":\"Passed\",\"durationSeconds\":0.0023134,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SeparateFloor_BlocksCaughtDespiteSameXZ\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.SeparateFloor_BlocksCaughtDespiteSameXZ\",\"state\":\"Passed\",\"durationSeconds\":0.0014731,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol\",\"state\":\"Passed\",\"durationSeconds\":0.0013098,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation\",\"state\":\"Passed\",\"durationSeconds\":0.0015517,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"VisibleMovement_UpdatesLastKnownBeforeNavigationDecision\",\"fullName\":\"TheLastShift.Tests.WatcherChaseTests.VisibleMovement_UpdatesLastKnownBeforeNavigationDecision\",\"state\":\"Passed\",\"durationSeconds\":0.0009521,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Activation_IsOneTime_AndSixApprovedStatesExist\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Activation_IsOneTime_AndSixApprovedStatesExist\",\"state\":\"Passed\",\"durationSeconds\":0.0031593,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol\",\"state\":\"Passed\",\"durationSeconds\":0.0014147,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"DormantStartup_DoesNotRequestMovementOrPerception\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.DormantStartup_DoesNotRequestMovementOrPerception\",\"state\":\"Passed\",\"durationSeconds\":0.0009927,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"ExitedUnpoweredRoom_WaitsForNextRealEntry\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.ExitedUnpoweredRoom_WaitsForNextRealEntry\",\"state\":\"Passed\",\"durationSeconds\":0.0015944,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Floor_BlocksCrossFloorDetection\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Floor_BlocksCrossFloorDetection\",\"state\":\"Passed\",\"durationSeconds\":0.0014562,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InterruptedSight_ResetsConfirmation\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.InterruptedSight_ResetsConfirmation\",\"state\":\"Passed\",\"durationSeconds\":0.0013762,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop\",\"state\":\"Passed\",\"durationSeconds\":0.005109,\"message\":null,\"stackTrace\":null,\"output\":\"Watcher: Agent chưa nằm trên NavMesh.\\r\\n\"},{\"name\":\"MissingPlayer_IsSafe\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.MissingPlayer_IsSafe\",\"state\":\"Passed\",\"durationSeconds\":0.0012385,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Perception_InRangeForwardRequiresConfirmation\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Perception_InRangeForwardRequiresConfirmation\",\"state\":\"Passed\",\"durationSeconds\":0.0011554,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Perception_RejectsOutsideFovOrRange(0,-4)\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(0,-4)\",\"state\":\"Passed\",\"durationSeconds\":0.0017678,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Perception_RejectsOutsideFovOrRange(4,1)\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(4,1)\",\"state\":\"Passed\",\"durationSeconds\":0.0008745,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Perception_RejectsOutsideFovOrRange(0,12)\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(0,12)\",\"state\":\"Passed\",\"durationSeconds\":0.000916,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"PowerAlone_DoesNotActivateWithoutRoomEntry\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.PowerAlone_DoesNotActivateWithoutRoomEntry\",\"state\":\"Passed\",\"durationSeconds\":0.001461,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Reveal_RejectsNonPlayerCollider\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Reveal_RejectsNonPlayerCollider\",\"state\":\"Passed\",\"durationSeconds\":0.0010396,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"Reveal_RequiresPowerWhileInside\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.Reveal_RequiresPowerWhileInside\",\"state\":\"Passed\",\"durationSeconds\":0.0010306,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData\",\"state\":\"Passed\",\"durationSeconds\":0.1250226,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder\",\"state\":\"Passed\",\"durationSeconds\":0.0034047,\"message\":null,\"stackTrace\":null,\"output\":\"\"},{\"name\":\"SolidWallOrClosedDoor_BlocksSight\",\"fullName\":\"TheLastShift.Tests.WatcherFoundationTests.SolidWallOrClosedDoor_BlocksSight\",\"state\":\"Passed\",\"durationSeconds\":0.0016959,\"message\":null,\"stackTrace\":null,\"output\":\"\"}]}},\"hint\":null}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "success": true,
+      "message": "Test job status retrieved.",
+      "error": null,
+      "data": {
+        "job_id": "ad1073e539c44e189bc0cb5f769cc958",
+        "status": "succeeded",
+        "mode": "EditMode",
+        "started_unix_ms": 1792346588252,
+        "finished_unix_ms": 1792346607811,
+        "last_update_unix_ms": 1792346607811,
+        "progress": {
+          "completed": 171,
+          "total": 171,
+          "current_test_full_name": null,
+          "current_test_started_unix_ms": 1792346607640,
+          "last_finished_test_full_name": "TheLastShift.Tests.WatcherFoundationTests.SolidWallOrClosedDoor_BlocksSight",
+          "last_finished_unix_ms": 1792346607642,
+          "stuck_suspected": false,
+          "editor_is_focused": false,
+          "run_in_background": null,
+          "focus_nudge_attempts": null,
+          "focus_nudge_limit": null,
+          "focus_nudge_status": null,
+          "blocked_reason": null,
+          "failures_so_far": [],
+          "failures_capped": false
+        },
+        "error": null,
+        "result": {
+          "mode": "EditMode",
+          "summary": {
+            "total": 171,
+            "passed": 171,
+            "failed": 0,
+            "skipped": 0,
+            "durationSeconds": 15.2576753,
+            "resultState": "Passed"
+          },
+          "results": [
+            {
+              "name": "CorridorsAndStairwellHaveCeilingsAndRoofIsActive",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.CorridorsAndStairwellHaveCeilingsAndRoofIsActive",
+              "state": "Passed",
+              "durationSeconds": 0.1575123,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive",
+              "state": "Passed",
+              "durationSeconds": 0.129215,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged",
+              "state": "Passed",
+              "durationSeconds": 0.165237,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(101,1)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(101,1)",
+              "state": "Passed",
+              "durationSeconds": 0.1230925,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(102,1)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(102,1)",
+              "state": "Passed",
+              "durationSeconds": 0.1490223,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(103,1)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(103,1)",
+              "state": "Passed",
+              "durationSeconds": 0.1100249,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(104,1)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(104,1)",
+              "state": "Passed",
+              "durationSeconds": 0.111804,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(105,1)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(105,1)",
+              "state": "Passed",
+              "durationSeconds": 0.1127978,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(201,2)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(201,2)",
+              "state": "Passed",
+              "durationSeconds": 0.1109545,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(202,2)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(202,2)",
+              "state": "Passed",
+              "durationSeconds": 0.1133583,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(203,2)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(203,2)",
+              "state": "Passed",
+              "durationSeconds": 0.112024,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(204,2)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(204,2)",
+              "state": "Passed",
+              "durationSeconds": 0.1109578,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(205,2)",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(205,2)",
+              "state": "Passed",
+              "durationSeconds": 0.1237697,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MarkersKeepTheirOriginalPositionsParentsAndActivation",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.MarkersKeepTheirOriginalPositionsParentsAndActivation",
+              "state": "Passed",
+              "durationSeconds": 0.1357212,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "RoomSignsAreCompactAndArchitectureHasNoRigidbodies",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.RoomSignsAreCompactAndArchitectureHasNoRigidbodies",
+              "state": "Passed",
+              "durationSeconds": 0.1164368,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "StairFlightsRetainFullBodyClearance",
+              "fullName": "TheLastShift.Tests.ArchitectureRefinementTests.StairFlightsRetainFullBodyClearance",
+              "state": "Passed",
+              "durationSeconds": 0.1256935,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "CompleteCycle_UsesConsistentStatesAndPrompts",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.CompleteCycle_UsesConsistentStatesAndPrompts",
+              "state": "Passed",
+              "durationSeconds": 0.0151632,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ComponentSuspension_RetainsAndResumesDoorState",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.ComponentSuspension_RetainsAndResumesDoorState",
+              "state": "Passed",
+              "durationSeconds": 0.0015699,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EmptyFlagRequirement_IsInvalid",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.EmptyFlagRequirement_IsInvalid",
+              "state": "Passed",
+              "durationSeconds": 0.0023663,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks",
+              "state": "Passed",
+              "durationSeconds": 0.0017269,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InjectedFlagProvider_WorksWithoutGlobalFramework",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.InjectedFlagProvider_WorksWithoutGlobalFramework",
+              "state": "Passed",
+              "durationSeconds": 0.0020956,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidItemRequirement_FailsClosed",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.InvalidItemRequirement_FailsClosed",
+              "state": "Passed",
+              "durationSeconds": 0.0028336,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MissingKeycard_DeniesWithoutAnimationAndGivesReason",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.MissingKeycard_DeniesWithoutAnimationAndGivesReason",
+              "state": "Passed",
+              "durationSeconds": 0.0011254,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inventory)",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inventory)",
+              "state": "Passed",
+              "durationSeconds": 0.1432458,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inspect)",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inspect)",
+              "state": "Passed",
+              "durationSeconds": 0.1937082,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OwnedKeycard_UnlocksOpensAndIsNotConsumed",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.OwnedKeycard_UnlocksOpensAndIsNotConsumed",
+              "state": "Passed",
+              "durationSeconds": 0.002102,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(False)",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(False)",
+              "state": "Passed",
+              "durationSeconds": 0.0061136,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(True)",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(True)",
+              "state": "Passed",
+              "durationSeconds": 0.0025891,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "RepeatedInputWhileMoving_DoesNotRestartTransition",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.RepeatedInputWhileMoving_DoesNotRestartTransition",
+              "state": "Passed",
+              "durationSeconds": 0.0018358,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences",
+              "state": "Passed",
+              "durationSeconds": 0.127159,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UnlockedDoor_AllowsOpening",
+              "fullName": "TheLastShift.Tests.DoorAccessTests.UnlockedDoor_AllowsOpening",
+              "state": "Passed",
+              "durationSeconds": 0.0016598,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "AllSerializedSceneReferencesAreValid",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.AllSerializedSceneReferencesAreValid",
+              "state": "Passed",
+              "durationSeconds": 0.1263358,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "AlreadyPoweredManagerIsHandledOnInitialization",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.AlreadyPoweredManagerIsHandledOnInitialization",
+              "state": "Passed",
+              "durationSeconds": 0.1390995,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DuplicatePowerFlagDoesNotChangeLighting",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.DuplicatePowerFlagDoesNotChangeLighting",
+              "state": "Passed",
+              "durationSeconds": 0.1282411,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill",
+              "state": "Passed",
+              "durationSeconds": 0.1121659,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EveryAudioSourceHasSafeStartupAndBoundedDistance",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.EveryAudioSourceHasSafeStartupAndBoundedDistance",
+              "state": "Passed",
+              "durationSeconds": 0.1157967,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ExactlyOneListenerCameraAndEventSystem",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.ExactlyOneListenerCameraAndEventSystem",
+              "state": "Passed",
+              "durationSeconds": 0.1148923,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "LightingStartsInEmergencyState",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.LightingStartsInEmergencyState",
+              "state": "Passed",
+              "durationSeconds": 0.1115381,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MissingOptionalClipsDoNotThrowOrPlay",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.MissingOptionalClipsDoNotThrowOrPlay",
+              "state": "Passed",
+              "durationSeconds": 0.1150631,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OneAudioFoundationWithFourReferencedZones",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.OneAudioFoundationWithFourReferencedZones",
+              "state": "Passed",
+              "durationSeconds": 0.1094137,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OneLightingControllerAndEighteenUniqueCircuits",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.OneLightingControllerAndEighteenUniqueCircuits",
+              "state": "Passed",
+              "durationSeconds": 0.1113901,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OutsideHospitalHasNoZone",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.OutsideHospitalHasNoZone",
+              "state": "Passed",
+              "durationSeconds": 0.1112605,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "PowerEventChangesEverySwitchedCircuit",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.PowerEventChangesEverySwitchedCircuit",
+              "state": "Passed",
+              "durationSeconds": 0.1473713,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ShadowAndObjectBudgetsArePreserved",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.ShadowAndObjectBudgetsArePreserved",
+              "state": "Passed",
+              "durationSeconds": 0.1245111,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ZoneSelectionUsesFloorAndSpecificRoomPriority(0,1.7f,0,0)",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(0,1.7f,0,0)",
+              "state": "Passed",
+              "durationSeconds": 0.1285078,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ZoneSelectionUsesFloorAndSpecificRoomPriority(0,5.7f,0,1)",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(0,5.7f,0,1)",
+              "state": "Passed",
+              "durationSeconds": 0.1110859,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ZoneSelectionUsesFloorAndSpecificRoomPriority(18,1.7f,7,2)",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(18,1.7f,7,2)",
+              "state": "Passed",
+              "durationSeconds": 0.1111722,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ZoneSelectionUsesFloorAndSpecificRoomPriority(-5.5f,5.7f,8,3)",
+              "fullName": "TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(-5.5f,5.7f,8,3)",
+              "state": "Passed",
+              "durationSeconds": 0.1082486,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ActiveBuildSceneList_StartsWithMenuThenHospital",
+              "fullName": "TheLastShift.Tests.FoundationTests.ActiveBuildSceneList_StartsWithMenuThenHospital",
+              "state": "Passed",
+              "durationSeconds": 0.0024996,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles",
+              "fullName": "TheLastShift.Tests.FoundationTests.HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles",
+              "state": "Passed",
+              "durationSeconds": 0.1384326,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InputAsset_HasRequiredKeyboardAndMouseBindings",
+              "fullName": "TheLastShift.Tests.FoundationTests.InputAsset_HasRequiredKeyboardAndMouseBindings",
+              "state": "Passed",
+              "durationSeconds": 0.0049918,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "PlayerPrefab_HasExplicitLocalReferencesAndHumanScale",
+              "fullName": "TheLastShift.Tests.FoundationTests.PlayerPrefab_HasExplicitLocalReferencesAndHumanScale",
+              "state": "Passed",
+              "durationSeconds": 0.0015818,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"MainMenu\")",
+              "fullName": "TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"MainMenu\")",
+              "state": "Passed",
+              "durationSeconds": 0.0056492,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"HospitalLevel\")",
+              "fullName": "TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"HospitalLevel\")",
+              "state": "Passed",
+              "durationSeconds": 0.2687804,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.129182,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1258892,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1245951,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1102588,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1164648,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1153756,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1100192,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1173184,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)",
+              "state": "Passed",
+              "durationSeconds": 0.1136385,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap",
+              "state": "Passed",
+              "durationSeconds": 0.1425749,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MainCorridorCenterline_IsUnobstructedOnBothFloors",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.MainCorridorCenterline_IsUnobstructedOnBothFloors",
+              "state": "Passed",
+              "durationSeconds": 0.2670576,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ReceptionEntranceAndCorridorConnection_AreRealOpenings",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.ReceptionEntranceAndCorridorConnection_AreRealOpenings",
+              "state": "Passed",
+              "durationSeconds": 0.1280686,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor",
+              "state": "Passed",
+              "durationSeconds": 0.1166504,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SingleActivePlayerCameraAndListener_AndPrototypeIsArchived",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.SingleActivePlayerCameraAndListener_AndPrototypeIsArchived",
+              "state": "Passed",
+              "durationSeconds": 0.1113799,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid",
+              "state": "Passed",
+              "durationSeconds": 0.1127311,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "TwoFloors_HaveExactlyTenUniqueNumberedRooms",
+              "fullName": "TheLastShift.Tests.HospitalGreyboxTests.TwoFloors_HaveExactlyTenUniqueNumberedRooms",
+              "state": "Passed",
+              "durationSeconds": 0.1124703,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DestroyedTargetAndMissingCamera_AreSafe",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.DestroyedTargetAndMissingCamera_AreSafe",
+              "state": "Passed",
+              "durationSeconds": 0.0061825,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DisabledInteraction_CannotCollect",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.DisabledInteraction_CannotCollect",
+              "state": "Passed",
+              "durationSeconds": 0.0009256,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DuplicateStableId_IsRejectedWithoutChangeEvent",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.DuplicateStableId_IsRejectedWithoutChangeEvent",
+              "state": "Passed",
+              "durationSeconds": 0.0010578,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DuplicateWorldPickup_DoesNotConsumeOnFailedAdd",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.DuplicateWorldPickup_DoesNotConsumeOnFailedAdd",
+              "state": "Passed",
+              "durationSeconds": 0.001114,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Flashlight_RejectsToggleWithoutOwnership",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Flashlight_RejectsToggleWithoutOwnership",
+              "state": "Passed",
+              "durationSeconds": 0.0009784,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight",
+              "state": "Passed",
+              "durationSeconds": 0.0009489,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "FocusedTarget_IsRecheckedAfterMovingOutOfRange",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.FocusedTarget_IsRecheckedAfterMovingOutOfRange",
+              "state": "Passed",
+              "durationSeconds": 0.0010499,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring",
+              "state": "Passed",
+              "durationSeconds": 0.1371696,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Inventory_SurvivesComponentAndObjectSuspension",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Inventory_SurvivesComponentAndObjectSuspension",
+              "state": "Passed",
+              "durationSeconds": 0.0012972,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "NearestWall_PreventsInteractionWithPickupBehindIt",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.NearestWall_PreventsInteractionWithPickupBehindIt",
+              "state": "Passed",
+              "durationSeconds": 0.001727,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "NullEmptyAndDestroyedItems_AreSafelyRejected",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.NullEmptyAndDestroyedItems_AreSafelyRejected",
+              "state": "Passed",
+              "durationSeconds": 0.0012312,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OwnershipQuery_UsesExactStableIds",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.OwnershipQuery_UsesExactStableIds",
+              "state": "Passed",
+              "durationSeconds": 0.0009968,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Pickup_ResolvesParentAndConsumesOnlyOnce",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Pickup_ResolvesParentAndConsumesOnlyOnce",
+              "state": "Passed",
+              "durationSeconds": 0.0015603,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Raycast_EnforcesMaximumRangeAtColliderSurface(2.4f,True)",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.4f,True)",
+              "state": "Passed",
+              "durationSeconds": 0.0022136,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Raycast_EnforcesMaximumRangeAtColliderSurface(2.59f,True)",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.59f,True)",
+              "state": "Passed",
+              "durationSeconds": 0.0008971,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Raycast_EnforcesMaximumRangeAtColliderSurface(2.61f,False)",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.61f,False)",
+              "state": "Passed",
+              "durationSeconds": 0.0008292,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Raycast_EnforcesMaximumRangeAtColliderSurface(3.0f,False)",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(3.0f,False)",
+              "state": "Passed",
+              "durationSeconds": 0.0007381,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates",
+              "state": "Passed",
+              "durationSeconds": 0.0023689,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "RequiredDefinitionsAndNewInputBindings_AreConfigured",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.RequiredDefinitionsAndNewInputBindings_AreConfigured",
+              "state": "Passed",
+              "durationSeconds": 0.0071317,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UniqueItem_AddsOnceAndNotifiesListeners",
+              "fullName": "TheLastShift.Tests.InteractionInventoryTests.UniqueItem_AddsOnceAndNotifiesListeners",
+              "state": "Passed",
+              "durationSeconds": 0.0013599,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OwnedCollider_IsIgnoredButNearestWallStillBlocks(False,True)",
+              "fullName": "TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks(False,True)",
+              "state": "Passed",
+              "durationSeconds": 0.0035932,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "OwnedCollider_IsIgnoredButNearestWallStillBlocks(True,False)",
+              "fullName": "TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks(True,False)",
+              "state": "Passed",
+              "durationSeconds": 0.0007341,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider",
+              "state": "Passed",
+              "durationSeconds": 0.1501065,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation",
+              "state": "Passed",
+              "durationSeconds": 0.1627988,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "CorrespondingFuseOnly_AndNoConsumption",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.CorrespondingFuseOnly_AndNoConsumption",
+              "state": "Passed",
+              "durationSeconds": 0.1308602,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DuplicateFuse_DoesNotPublishTwice",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.DuplicateFuse_DoesNotPublishTwice",
+              "state": "Passed",
+              "durationSeconds": 0.1273618,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Existing104_StillRequiresSecurityKeycard",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.Existing104_StillRequiresSecurityKeycard",
+              "state": "Passed",
+              "durationSeconds": 0.1277547,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent",
+              "state": "Passed",
+              "durationSeconds": 0.1931278,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Generator_RequiresInstallationNotJustOwnership",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.Generator_RequiresInstallationNotJustOwnership",
+              "state": "Passed",
+              "durationSeconds": 0.1291242,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidKeypad_DoesNotUnlock(\"\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\"\")",
+              "state": "Passed",
+              "durationSeconds": 0.1341176,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidKeypad_DoesNotUnlock(\"140\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\"140\")",
+              "state": "Passed",
+              "durationSeconds": 0.1368867,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidKeypad_DoesNotUnlock(\"14080\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\"14080\")",
+              "state": "Passed",
+              "durationSeconds": 0.1448489,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidKeypad_DoesNotUnlock(\"14a8\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\"14a8\")",
+              "state": "Passed",
+              "durationSeconds": 0.1383922,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidKeypad_DoesNotUnlock(\"0000\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(\"0000\")",
+              "state": "Passed",
+              "durationSeconds": 0.1299095,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "KeypadAndConsole_GateReal204And205WithoutConsumption",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.KeypadAndConsole_GateReal204And205WithoutConsumption",
+              "state": "Passed",
+              "durationSeconds": 0.1694872,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState",
+              "state": "Passed",
+              "durationSeconds": 0.1662154,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "KnownFlag_ImplementsExistingProviderAndPublishesOnce(\"POWER_RESTORED\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(\"POWER_RESTORED\")",
+              "state": "Passed",
+              "durationSeconds": 0.1290458,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "KnownFlag_ImplementsExistingProviderAndPublishesOnce(\"KEYPAD_SOLVED\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(\"KEYPAD_SOLVED\")",
+              "state": "Passed",
+              "durationSeconds": 0.1324836,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "KnownFlag_ImplementsExistingProviderAndPublishesOnce(\"ISOLATION_UNLOCKED\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(\"ISOLATION_UNLOCKED\")",
+              "state": "Passed",
+              "durationSeconds": 0.1323097,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MissingFuse_IsRejectedWithApprovedFeedback",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.MissingFuse_IsRejectedWithApprovedFeedback",
+              "state": "Passed",
+              "durationSeconds": 0.1554138,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores",
+              "state": "Passed",
+              "durationSeconds": 0.1766313,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\"StairPowerGate_West\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\"StairPowerGate_West\")",
+              "state": "Passed",
+              "durationSeconds": 0.1422363,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\"StairPowerGate_East\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(\"StairPowerGate_East\")",
+              "state": "Passed",
+              "durationSeconds": 0.1344215,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UnknownFlag_CannotBeStored(null)",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(null)",
+              "state": "Passed",
+              "durationSeconds": 0.1289674,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UnknownFlag_CannotBeStored(\"\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(\"\")",
+              "state": "Passed",
+              "durationSeconds": 0.1307835,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UnknownFlag_CannotBeStored(\"KEY PAD_SOLVED\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(\"KEY PAD_SOLVED\")",
+              "state": "Passed",
+              "durationSeconds": 0.1273476,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UnknownFlag_CannotBeStored(\"escape_key\")",
+              "fullName": "TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(\"escape_key\")",
+              "state": "Passed",
+              "durationSeconds": 0.1276319,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ConflictingTransitions_AreRejected",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.ConflictingTransitions_AreRejected",
+              "state": "Passed",
+              "durationSeconds": 0.1279363,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce",
+              "state": "Passed",
+              "durationSeconds": 0.141788,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "EmptyInventory_ShowsEmptyStateAndNoOwnedSlots",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.EmptyInventory_ShowsEmptyStateAndNoOwnedSlots",
+              "state": "Passed",
+              "durationSeconds": 0.150673,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "GameplayToInspect_BindsTitleAndBody",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.GameplayToInspect_BindsTitleAndBody",
+              "state": "Passed",
+              "durationSeconds": 0.1185059,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "GameplayToInventory_SuspendsInputsButPreservesControllerAndPose",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.GameplayToInventory_SuspendsInputsButPreservesControllerAndPose",
+              "state": "Passed",
+              "durationSeconds": 0.1184684,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InspectEscape_ClosesOnlyTheActiveOverlay",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.InspectEscape_ClosesOnlyTheActiveOverlay",
+              "state": "Passed",
+              "durationSeconds": 0.1158428,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Inventory_DisplaysOnlyOwnedItems",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.Inventory_DisplaysOnlyOwnedItems",
+              "state": "Passed",
+              "durationSeconds": 0.1164437,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InventoryEscape_RestoresGameplay",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.InventoryEscape_RestoresGameplay",
+              "state": "Passed",
+              "durationSeconds": 0.1145135,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InventoryTab_ReturnsToGameplayAndRestoresInputs",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.InventoryTab_ReturnsToGameplayAndRestoresInputs",
+              "state": "Passed",
+              "durationSeconds": 0.1157894,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MissingIcon_UsesVisibleFallback",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.MissingIcon_UsesVisibleFallback",
+              "state": "Passed",
+              "durationSeconds": 0.1388609,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "NewUIBindings_PreserveGameplayEAndF",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.NewUIBindings_PreserveGameplayEAndF",
+              "state": "Passed",
+              "durationSeconds": 0.1586905,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Overlay_BlocksFlashlightToggleWithoutExtinguishingIt",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.Overlay_BlocksFlashlightToggleWithoutExtinguishingIt",
+              "state": "Passed",
+              "durationSeconds": 0.1605812,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Overlay_BlocksGameplayInteraction",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.Overlay_BlocksGameplayInteraction",
+              "state": "Passed",
+              "durationSeconds": 0.1320608,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Overlay_PreservesPriorDisabledGameplayInputs",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.Overlay_PreservesPriorDisabledGameplayInputs",
+              "state": "Passed",
+              "durationSeconds": 0.1254794,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait",
+              "state": "Passed",
+              "durationSeconds": 0.1324423,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases",
+              "state": "Passed",
+              "durationSeconds": 0.1238074,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SlotButtonSelection_UpdatesNameAndDescription",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.SlotButtonSelection_UpdatesNameAndDescription",
+              "state": "Passed",
+              "durationSeconds": 0.1194342,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "TabDuringInspect_IsIgnored",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.TabDuringInspect_IsIgnored",
+              "state": "Passed",
+              "durationSeconds": 0.1346561,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges",
+              "state": "Passed",
+              "durationSeconds": 0.1351966,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue",
+              "fullName": "TheLastShift.Tests.UIInventoryInspectTests.VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue",
+              "state": "Passed",
+              "durationSeconds": 0.1233938,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "AlertToChase_IsExplicitAndBelowPlayerSprintSpeed",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.AlertToChase_IsExplicitAndBelowPlayerSprintSpeed",
+              "state": "Passed",
+              "durationSeconds": 0.0096035,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Caught_IsTerminalAndPublishesOnlyOnce",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.Caught_IsTerminalAndPublishesOnlyOnce",
+              "state": "Passed",
+              "durationSeconds": 0.0021618,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Caught_RejectsDistanceOutsideConfiguredRadius",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.Caught_RejectsDistanceOutsideConfiguredRadius",
+              "state": "Passed",
+              "durationSeconds": 0.0012615,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Caught_RequiresActiveChase",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.Caught_RequiresActiveChase",
+              "state": "Passed",
+              "durationSeconds": 0.0013894,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ClosedDoor_BlocksCaughtEvenInsideRadius",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.ClosedDoor_BlocksCaughtEvenInsideRadius",
+              "state": "Passed",
+              "durationSeconds": 0.0016512,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)",
+              "state": "Passed",
+              "durationSeconds": 0.1487297,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)",
+              "state": "Passed",
+              "durationSeconds": 0.1214324,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)",
+              "state": "Passed",
+              "durationSeconds": 0.121036,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)",
+              "state": "Passed",
+              "durationSeconds": 0.1279284,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter",
+              "state": "Passed",
+              "durationSeconds": 0.0042808,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "MissingTarget_CannotCatch",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.MissingTarget_CannotCatch",
+              "state": "Passed",
+              "durationSeconds": 0.00125,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ObservedPosition_IsPlayerGroundPosition",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.ObservedPosition_IsPlayerGroundPosition",
+              "state": "Passed",
+              "durationSeconds": 0.0023134,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SeparateFloor_BlocksCaughtDespiteSameXZ",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.SeparateFloor_BlocksCaughtDespiteSameXZ",
+              "state": "Passed",
+              "durationSeconds": 0.0014731,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol",
+              "state": "Passed",
+              "durationSeconds": 0.0013098,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation",
+              "state": "Passed",
+              "durationSeconds": 0.0015517,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "VisibleMovement_UpdatesLastKnownBeforeNavigationDecision",
+              "fullName": "TheLastShift.Tests.WatcherChaseTests.VisibleMovement_UpdatesLastKnownBeforeNavigationDecision",
+              "state": "Passed",
+              "durationSeconds": 0.0009521,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Activation_IsOneTime_AndSixApprovedStatesExist",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Activation_IsOneTime_AndSixApprovedStatesExist",
+              "state": "Passed",
+              "durationSeconds": 0.0031593,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol",
+              "state": "Passed",
+              "durationSeconds": 0.0014147,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "DormantStartup_DoesNotRequestMovementOrPerception",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.DormantStartup_DoesNotRequestMovementOrPerception",
+              "state": "Passed",
+              "durationSeconds": 0.0009927,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "ExitedUnpoweredRoom_WaitsForNextRealEntry",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.ExitedUnpoweredRoom_WaitsForNextRealEntry",
+              "state": "Passed",
+              "durationSeconds": 0.0015944,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Floor_BlocksCrossFloorDetection",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Floor_BlocksCrossFloorDetection",
+              "state": "Passed",
+              "durationSeconds": 0.0014562,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InterruptedSight_ResetsConfirmation",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.InterruptedSight_ResetsConfirmation",
+              "state": "Passed",
+              "durationSeconds": 0.0013762,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop",
+              "state": "Passed",
+              "durationSeconds": 0.005109,
+              "message": null,
+              "stackTrace": null,
+              "output": "Watcher: Agent chưa nằm trên NavMesh.\r\n"
+            },
+            {
+              "name": "MissingPlayer_IsSafe",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.MissingPlayer_IsSafe",
+              "state": "Passed",
+              "durationSeconds": 0.0012385,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Perception_InRangeForwardRequiresConfirmation",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Perception_InRangeForwardRequiresConfirmation",
+              "state": "Passed",
+              "durationSeconds": 0.0011554,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Perception_RejectsOutsideFovOrRange(0,-4)",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(0,-4)",
+              "state": "Passed",
+              "durationSeconds": 0.0017678,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Perception_RejectsOutsideFovOrRange(4,1)",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(4,1)",
+              "state": "Passed",
+              "durationSeconds": 0.0008745,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Perception_RejectsOutsideFovOrRange(0,12)",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(0,12)",
+              "state": "Passed",
+              "durationSeconds": 0.000916,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "PowerAlone_DoesNotActivateWithoutRoomEntry",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.PowerAlone_DoesNotActivateWithoutRoomEntry",
+              "state": "Passed",
+              "durationSeconds": 0.001461,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Reveal_RejectsNonPlayerCollider",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Reveal_RejectsNonPlayerCollider",
+              "state": "Passed",
+              "durationSeconds": 0.0010396,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "Reveal_RequiresPowerWhileInside",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.Reveal_RequiresPowerWhileInside",
+              "state": "Passed",
+              "durationSeconds": 0.0010306,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData",
+              "state": "Passed",
+              "durationSeconds": 0.1250226,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder",
+              "state": "Passed",
+              "durationSeconds": 0.0034047,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            },
+            {
+              "name": "SolidWallOrClosedDoor_BlocksSight",
+              "fullName": "TheLastShift.Tests.WatcherFoundationTests.SolidWallOrClosedDoor_BlocksSight",
+              "state": "Passed",
+              "durationSeconds": 0.0016959,
+              "message": null,
+              "stackTrace": null,
+              "output": ""
+            }
+          ]
+        }
+      },
+      "hint": null
+    }
+  },
+  "isError": false
+}

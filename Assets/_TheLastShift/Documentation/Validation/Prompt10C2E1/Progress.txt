@@ -1,0 +1,1 @@
+Reveal complete for hearing comparison state=Reveal motor=Idle root=(10.50, 8.01, 9.00) player=(10.50, 8.03, 5.15) sight=False age=999

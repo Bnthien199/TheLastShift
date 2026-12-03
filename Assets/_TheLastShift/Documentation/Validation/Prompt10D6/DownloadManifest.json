@@ -1,0 +1,79 @@
+[
+  {
+    "file": "medical_box_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/medical_box/medical_box_1k.fbx",
+    "md5": "fa44408a4a30d62a0608b505b51e6182",
+    "size": 139628,
+    "sha256": "1c5705d818448038c6b3811273340379d948fb5bcdbeb751b9f040b5a0a600f9"
+  },
+  {
+    "file": "medical_box_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/medical_box/medical_box_diff_1k.jpg",
+    "md5": "671ae67229ffd836b6a5dc259cdae74f",
+    "size": 674432,
+    "sha256": "64627e4be15f9a83a2d160b62e54bb9963f225c2312671b3d6d82928f7de19a9"
+  },
+  {
+    "file": "medical_box_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/medical_box/medical_box_nor_gl_1k.png",
+    "md5": "f4348ecede27dc1baf8db8a57cf22e70",
+    "size": 3137374,
+    "sha256": "a540b72dd3559f8803c9a2d2a65a096273228538f02285f1ccb1ebc0decfcf3d"
+  },
+  {
+    "file": "medical_box_arm_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/medical_box/medical_box_arm_1k.png",
+    "md5": "c712a4f9d1ae59181b3e717f01548b70",
+    "size": 3313042,
+    "sha256": "4ffc5a2b684b6e695dfbcb7dc30b8477ccf669f0ee074af4c071285bf8a1407a"
+  },
+  {
+    "file": "modular_industrial_pipes_01_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_1k.fbx",
+    "md5": "2aa06d128fe4909729f745e507abea36",
+    "size": 399820,
+    "sha256": "2d8249d6e5e8f2498490dc823aa3d90620276b248a4f73087386617a120576dc"
+  },
+  {
+    "file": "modular_industrial_pipes_01_group01_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_diff_1k.jpg",
+    "md5": "28678434837d64476cb8d75d0314166e",
+    "size": 553576,
+    "sha256": "c0233f66b18e3374dfbbb8c8078a41f6571a0809d3eb14dd9d3c332265cfde7b"
+  },
+  {
+    "file": "modular_industrial_pipes_01_group01_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_nor_gl_1k.png",
+    "md5": "8adb80a130ff0d8074e9dfb3a3449aad",
+    "size": 1439922,
+    "sha256": "c9e9b28ffb9ddb76ab7ff5e9ea366d5e973ca41d7340dcb9080a18cd30353884"
+  },
+  {
+    "file": "modular_industrial_pipes_01_group01_arm_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group01_arm_1k.png",
+    "md5": "e1bccb9d36bde80adf6495612bdacf2d",
+    "size": 1501825,
+    "sha256": "ff99b36c84959c52c56ff8e2f82ab9ef1cabcb67621e107e48f1160d3a9c7d39"
+  },
+  {
+    "file": "modular_industrial_pipes_01_group02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_diff_1k.jpg",
+    "md5": "d3d951f471cfcd15e89cedcd43d28606",
+    "size": 580676,
+    "sha256": "ef8a75c402a8871903dcaa147b023d57c640d0de4c7a8acdfdee822861656a92"
+  },
+  {
+    "file": "modular_industrial_pipes_01_group02_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_nor_gl_1k.png",
+    "md5": "c623312a84db36125b83a8243c25609b",
+    "size": 1549785,
+    "sha256": "fcd31243e9fa7169e892f5bcc12bc137d151986d43b1be35fc2773ebca7fc5d9"
+  },
+  {
+    "file": "modular_industrial_pipes_01_group02_arm_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_group02_arm_1k.png",
+    "md5": "e3c638782118c14e89ffca6cdd8eb505",
+    "size": 1640897,
+    "sha256": "0038ab8f4d839ab0637696642503832fb9eb3d53c5ee3893736ffe66e7e16bb0"
+  }
+]

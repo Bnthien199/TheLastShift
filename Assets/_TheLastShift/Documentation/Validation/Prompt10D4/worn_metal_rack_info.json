@@ -1,0 +1,55 @@
+{
+  "type": 2,
+  "name": "Worn Metal Rack",
+  "categories": [
+    "collection: project_lighthouse",
+    "furniture",
+    "shelves",
+    "industrial"
+  ],
+  "tags": [
+    "shelves",
+    "storage",
+    "metal",
+    "rusted",
+    "old",
+    "worn",
+    "workshop",
+    "garage",
+    "shed"
+  ],
+  "description": "Free 8K model: aged metal rack with green painted frame and four dusty shelves. Realistic rust, chips and dents, with faint labels for a gritty look.",
+  "authors": {
+    "Luca B": "All"
+  },
+  "donated": true,
+  "max_resolution": [
+    8192,
+    8192
+  ],
+  "polycount": 6372,
+  "files_hash": "352dfdcf30b7a585c2708b04970bb9e1524363e1",
+  "texel_density": 4095.9755742223538,
+  "dimensions": [
+    915.4166579246521,
+    600.0000238418579,
+    1899.9999766365256
+  ],
+  "date_published": 1781913600,
+  "category_id": "306ba141-9b10-54f2-8d06-09031cea8318",
+  "category": "Furniture/Storage Furniture/Shelving & Bookcases",
+  "collections": [
+    "project_lighthouse"
+  ],
+  "attributes": {
+    "condition": [
+      "rusted"
+    ],
+    "material": [
+      "metal"
+    ]
+  },
+  "img_version": "09ece685",
+  "download_count": 3200,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/worn_metal_rack.png?width=256&height=256&format=webp&v=09ece685"
+}

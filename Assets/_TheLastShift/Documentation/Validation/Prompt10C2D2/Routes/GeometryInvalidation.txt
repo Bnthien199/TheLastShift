@@ -1,0 +1,1 @@
+PASS changed original-snapshot assumptions reject cached motion; blocked pose holds root; temporary probe removed, native agent safely recovers and completes original cached route. Rejections=2 skinChecks=1245

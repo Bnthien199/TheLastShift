@@ -1,0 +1,7 @@
+{
+  "name": "TheLastShift.Runtime",
+  "rootNamespace": "TheLastShift",
+  "references": [
+    "Unity.InputSystem"
+  ]
+}

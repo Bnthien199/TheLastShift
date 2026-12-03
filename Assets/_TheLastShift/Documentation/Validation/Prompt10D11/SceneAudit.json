@@ -1,0 +1,454 @@
+{
+  "Before": "e7a13e4cbc9d971cd2f4dd61e0fab6aa2b12cc6c3e8f7e43a0bde0de577d0638",
+  "After": "93c2c8a94b890e1ea62ec7c8288a5e0afd6127bb5c654bd08c93718b750a7f07",
+  "OriginalBlocks": 5241,
+  "AddedBlocks": 53,
+  "AddedPrefabRendererReferences": [
+    361722790
+  ],
+  "Allowed": {
+    "43220729": {
+      "id": 43220729,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_2",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_2",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "66951860": {
+      "id": 66951860,
+      "classId": 1001,
+      "before": "Floor_UpperLanding",
+      "after": "",
+      "delta": "--- \n\n+++ \n\n@@ -76 +76 @@\n\n-      objectReference: {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+      objectReference: {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "101036698": {
+      "id": 101036698,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}\n-  m_LocalPosition: {x: -0.65, y: 7.35, z: -8.5}\n+  m_LocalRotation: {x: 0.5, y: -0.5, z: -0.5, w: -0.5}\n+  m_LocalPosition: {x: -0.65, y: 7.08, z: -8.5}"
+    },
+    "105513746": {
+      "id": 105513746,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_9",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_9",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "131918135": {
+      "id": 131918135,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Guard03_West",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Guard03_West",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "233980705": {
+      "id": 233980705,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_6",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_6",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "245600592": {
+      "id": 245600592,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/SignText_03/StaticSign10B",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/SignText_03/StaticSign10B",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "246976240": {
+      "id": 246976240,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/ReturnWayfinding",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/ReturnWayfinding",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "263006191": {
+      "id": 263006191,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_0",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_0",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "361408962": {
+      "id": 361408962,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_0",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_0",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "361722788": {
+      "id": 361722788,
+      "classId": 1001,
+      "before": "LandingFixture_Diffuser",
+      "after": "",
+      "delta": "--- \n\n+++ \n\n@@ -7 +7 @@\n\n-    m_TransformParent: {fileID: 1154429087}\n+    m_TransformParent: {fileID: 2124244613}\n@@ -27 +27 @@\n\n-      value: 3\n+      value: 0\n@@ -31 +31 @@\n\n-      value: 7.3450003\n+      value: -0.098\n@@ -35 +35 @@\n\n-      value: -12\n+      value: 0\n@@ -72 +72 @@\n\n-      objectReference: {fileID: 2100000, guid: e96ccf056d56f434f8485152f241a3c6, type: 2}\n+      objectReference: {fileID: 2100000, guid: 03345e4dfff9157479ecd865e23dcc1b, type: 2}"
+    },
+    "382768904": {
+      "id": 382768904,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_1",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_1",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "421963429": {
+      "id": 421963429,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairSoffitWash_Fixture/F3_StairSoffitWash_Light",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/F3_StairSoffitWash_Fixture/F3_StairSoffitWash_Light",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: -0.49857348, y: -0.12972091, z: -0.69510615, w: 0.5014225}\n-  m_LocalPosition: {x: 0, y: 0, z: 0}\n+  m_LocalRotation: {x: -0.7216982, y: -0.45575887, z: -0.27818558, w: -0.4405093}\n+  m_LocalPosition: {x: 0, y: -0.102999985, z: 0}"
+    },
+    "421963430": {
+      "id": 421963430,
+      "classId": 108,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairSoffitWash_Fixture/F3_StairSoffitWash_Light",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/F3_StairSoffitWash_Fixture/F3_StairSoffitWash_Light",
+      "delta": "--- \n\n+++ \n\n@@ -13,3 +13,3 @@\n\n-  m_Range: 8\n-  m_SpotAngle: 100\n-  m_InnerSpotAngle: 80\n+  m_Range: 6.8\n+  m_SpotAngle: 138\n+  m_InnerSpotAngle: 106\n@@ -50 +50 @@\n\n-  m_RenderingLayerMask: 2\n+  m_RenderingLayerMask: 16"
+    },
+    "421963431": {
+      "id": 421963431,
+      "classId": 114,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairSoffitWash_Fixture/F3_StairSoffitWash_Light",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/F3_StairSoffitWash_Fixture/F3_StairSoffitWash_Light",
+      "delta": "--- \n\n+++ \n\n@@ -21 +21 @@\n\n-    m_Bits: 2\n+    m_Bits: 16"
+    },
+    "431123500": {
+      "id": 431123500,
+      "classId": 23,
+      "before": "EnvironmentArt_10B2/Stairwell01to02/Flight01_East_Authored",
+      "after": "EnvironmentArt_10B2/Stairwell01to02/Flight01_East_Authored",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "461885320": {
+      "id": 461885320,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Flight03_West_Authored",
+      "after": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Flight03_West_Authored",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "584104162": {
+      "id": 584104162,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_1",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_1",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "602084643": {
+      "id": 602084643,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_7",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_7",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "633526772": {
+      "id": 633526772,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Wall03_StairWest",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Wall03_StairWest",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "655860377": {
+      "id": 655860377,
+      "classId": 23,
+      "before": "EnvironmentArt_10B2/Stairwell01to02/Flight01_West_Authored",
+      "after": "EnvironmentArt_10B2/Stairwell01to02/Flight01_West_Authored",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "684784948": {
+      "id": 684784948,
+      "classId": 1001,
+      "before": "Floor_MidLanding",
+      "after": "",
+      "delta": "--- \n\n+++ \n\n@@ -76 +76 @@\n\n-      objectReference: {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+      objectReference: {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "685290499": {
+      "id": 685290499,
+      "classId": 23,
+      "before": "EnvironmentArt_10B2/Stairwell01to02/Rail01_East_Tubular",
+      "after": "EnvironmentArt_10B2/Stairwell01to02/Rail01_East_Tubular",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: e6b0268cc1e3d004cbe08db7ffcc866f, type: 2}"
+    },
+    "759331471": {
+      "id": 759331471,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/SignText_03",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/SignText_03",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "801519483": {
+      "id": 801519483,
+      "classId": 23,
+      "before": "EnvironmentArt_10B2/Stairwell01to02/Rail01_West_Tubular",
+      "after": "EnvironmentArt_10B2/Stairwell01to02/Rail01_West_Tubular",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: e6b0268cc1e3d004cbe08db7ffcc866f, type: 2}"
+    },
+    "803802722": {
+      "id": 803802722,
+      "classId": 114,
+      "before": "LightingRoot",
+      "after": "LightingRoot",
+      "delta": "--- \n\n+++ \n\n@@ -57,3 +57,3 @@\n\n-    poweredIntensity: 10\n-    diffuser: {fileID: 0}\n-    emissionColor: {r: 0.2176, g: 0.2528, b: 0.2688, a: 0.32}\n+    poweredIntensity: 13\n+    diffuser: {fileID: 361722790}\n+    emissionColor: {r: 0.5, g: 0.66, b: 0.62, a: 1}\n@@ -107 +107 @@\n\n-    poweredIntensity: 12\n+    poweredIntensity: 17.5\n@@ -112 +112 @@\n\n-    poweredIntensity: 12\n+    poweredIntensity: 17.5\n@@ -117 +117 @@\n\n-    poweredIntensity: 8\n+    poweredIntensity: 12"
+    },
+    "848605936": {
+      "id": 848605936,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03",
+      "delta": "--- \n\n+++ \n\n@@ -16 +15,0 @@\n\n-  - {fileID: 1990446282}"
+    },
+    "851051563": {
+      "id": 851051563,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor02_TransferLanding",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor02_TransferLanding",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "876284282": {
+      "id": 876284282,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_7",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_7",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "905205604": {
+      "id": 905205604,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_9",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_9",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "906167711": {
+      "id": 906167711,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_5",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_5",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "972317343": {
+      "id": 972317343,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Guard03_East",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Guard03_East",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1051087425": {
+      "id": 1051087425,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/ArchitectureRefinement/InspectionLighting",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/InspectionLighting",
+      "delta": "--- \n\n+++ \n\n@@ -22 +21,0 @@\n\n-  - {fileID: 1806461112}"
+    },
+    "1069069332": {
+      "id": 1069069332,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Wall03_StairEast",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Wall03_StairEast",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1117221730": {
+      "id": 1117221730,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairEast_Fixture",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairEast_Fixture",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}\n-  m_LocalPosition: {x: 6.65, y: 9.35, z: -8.5}\n+  m_LocalRotation: {x: 0.5, y: 0.5, z: 0.5, w: -0.5}\n+  m_LocalPosition: {x: 6.675, y: 9.15, z: -8.5}"
+    },
+    "1154429087": {
+      "id": 1154429087,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails",
+      "delta": "--- \n\n+++ \n\n@@ -49,2 +49,3 @@\n\n-  - {fileID: 1240454532}\n-  - {fileID: 361722789}\n+  - {fileID: 2124244613}\n+  - {fileID: 1990446282}\n+  - {fileID: 1890555241}"
+    },
+    "1161238848": {
+      "id": 1161238848,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor03_UpperLanding",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor03_UpperLanding",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "1183733484": {
+      "id": 1183733484,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_6",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_6",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1184888638": {
+      "id": 1184888638,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Wall03_StairSouth_0",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Wall03_StairSouth_0",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1215776269": {
+      "id": 1215776269,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_8",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_8",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1227494159": {
+      "id": 1227494159,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Flight03_East_Authored",
+      "after": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Flight03_East_Authored",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    },
+    "1240454531": {
+      "id": 1240454531,
+      "classId": 1001,
+      "before": "LandingFixture_Housing",
+      "after": "",
+      "delta": "--- \n\n+++ \n\n@@ -7 +7 @@\n\n-    m_TransformParent: {fileID: 1154429087}\n+    m_TransformParent: {fileID: 2124244613}\n@@ -27 +27 @@\n\n-      value: 3\n+      value: 0\n@@ -31 +31 @@\n\n-      value: 7.4\n+      value: -0.045\n@@ -35 +35 @@\n\n-      value: -12\n+      value: 0\n@@ -72 +72 @@\n\n-      objectReference: {fileID: 2100000, guid: 2d258c0d9edcbfb4d873ab37f16ee84f, type: 2}\n+      objectReference: {fileID: 2100000, guid: e6b0268cc1e3d004cbe08db7ffcc866f, type: 2}"
+    },
+    "1247902848": {
+      "id": 1247902848,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/SignPlate_03",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/SignPlate_03",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1294660348": {
+      "id": 1294660348,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_2",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_2",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1520417518": {
+      "id": 1520417518,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_5",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_5",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1581171471": {
+      "id": 1581171471,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Rail03_West_Tubular",
+      "after": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Rail03_West_Tubular",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: e6b0268cc1e3d004cbe08db7ffcc866f, type: 2}"
+    },
+    "1608912507": {
+      "id": 1608912507,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_3",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_3",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1653662910": {
+      "id": 1653662910,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Rail03_East_Tubular",
+      "after": "EnvironmentRoot/Hospital/Floor03/Presentation10B/Rail03_East_Tubular",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: e6b0268cc1e3d004cbe08db7ffcc866f, type: 2}"
+    },
+    "1806461112": {
+      "id": 1806461112,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/ArchitectureRefinement/InspectionLighting/Stairwell",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/LandingFixture_Mount10D11/Stairwell",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}\n-  m_LocalPosition: {x: 3, y: 6.8, z: -9}\n+  m_LocalRotation: {x: 0.28687856, y: 0.13852789, z: -0.04196621, w: 0.9469686}\n+  m_LocalPosition: {x: 0, y: -0.123000145, z: 0}\n@@ -14 +14 @@\n\n-  m_Father: {fileID: 1051087425}\n+  m_Father: {fileID: 2124244613}"
+    },
+    "1806461113": {
+      "id": 1806461113,
+      "classId": 108,
+      "before": "EnvironmentRoot/Hospital/ArchitectureRefinement/InspectionLighting/Stairwell",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/LandingFixture_Mount10D11/Stairwell",
+      "delta": "--- \n\n+++ \n\n@@ -10 +10 @@\n\n-  m_Type: 2\n+  m_Type: 0\n@@ -13,3 +13,3 @@\n\n-  m_Range: 12\n-  m_SpotAngle: 30\n-  m_InnerSpotAngle: 21.80208\n+  m_Range: 10.5\n+  m_SpotAngle: 146\n+  m_InnerSpotAngle: 104"
+    },
+    "1846713941": {
+      "id": 1846713941,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_4",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_East_4",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1848176146": {
+      "id": 1848176146,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture/F3_StairWest_Light",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture/F3_StairWest_Light",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: 0.66546476, y: 0.23907457, z: -0.6654648, w: 0.23907463}\n-  m_LocalPosition: {x: 0, y: 0, z: 0}\n+  m_LocalRotation: {x: -0.7888004, y: 0.41040707, z: 0.21118948, w: -0.40590513}\n+  m_LocalPosition: {x: 0, y: -0.102999985, z: 0}"
+    },
+    "1848176147": {
+      "id": 1848176147,
+      "classId": 108,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture/F3_StairWest_Light",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture/F3_StairWest_Light",
+      "delta": "--- \n\n+++ \n\n@@ -13,3 +13,3 @@\n\n-  m_Range: 4\n-  m_SpotAngle: 150\n-  m_InnerSpotAngle: 115\n+  m_Range: 6.4\n+  m_SpotAngle: 140\n+  m_InnerSpotAngle: 106"
+    },
+    "1911013943": {
+      "id": 1911013943,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_4",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_4",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1945196010": {
+      "id": 1945196010,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/TransferLanding_SouthGuard",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/TransferLanding_SouthGuard",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1969736224": {
+      "id": 1969736224,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_8",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_8",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1989177017": {
+      "id": 1989177017,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/ReturnWayfinding/StaticSign10B",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/ReturnWayfinding/StaticSign10B",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "1990446282": {
+      "id": 1990446282,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairSoffitWash_Fixture",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/F3_StairSoffitWash_Fixture",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}\n-  m_LocalPosition: {x: 6.4, y: 3.8, z: -10.5}\n+  m_LocalRotation: {x: 0.5, y: -0.5, z: -0.5, w: -0.5}\n+  m_LocalPosition: {x: -0.65, y: 2.65, z: -3.65}\n@@ -15 +15 @@\n\n-  m_Father: {fileID: 848605936}\n+  m_Father: {fileID: 1154429087}"
+    },
+    "1990446283": {
+      "id": 1990446283,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairSoffitWash_Fixture",
+      "after": "EnvironmentRoot/Hospital/ArchitectureRefinement/StairDetails/F3_StairSoffitWash_Fixture",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 3\n+  m_RenderingLayerMask: 17"
+    },
+    "2022283189": {
+      "id": 2022283189,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_3",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Stair03_West_3",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3"
+    },
+    "2043264404": {
+      "id": 2043264404,
+      "classId": 4,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairEast_Fixture/F3_StairEast_Light",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairEast_Fixture/F3_StairEast_Light",
+      "delta": "--- \n\n+++ \n\n@@ -9,2 +9,2 @@\n\n-  m_LocalRotation: {x: -0.23907463, y: -0.66546476, z: -0.23907463, w: 0.66546476}\n-  m_LocalPosition: {x: 0, y: 0, z: 0}\n+  m_LocalRotation: {x: -0.77765274, y: -0.3656792, z: -0.21762064, w: -0.4627917}\n+  m_LocalPosition: {x: 0, y: -0.103000164, z: 0}"
+    },
+    "2043264405": {
+      "id": 2043264405,
+      "classId": 108,
+      "before": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairEast_Fixture/F3_StairEast_Light",
+      "after": "EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairEast_Fixture/F3_StairEast_Light",
+      "delta": "--- \n\n+++ \n\n@@ -13,3 +13,3 @@\n\n-  m_Range: 4\n-  m_SpotAngle: 150\n-  m_InnerSpotAngle: 115\n+  m_Range: 6.35\n+  m_SpotAngle: 140\n+  m_InnerSpotAngle: 106"
+    },
+    "2091397301": {
+      "id": 2091397301,
+      "classId": 23,
+      "before": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor03_MidLanding",
+      "after": "EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor03_MidLanding",
+      "delta": "--- \n\n+++ \n\n@@ -23 +23 @@\n\n-  m_RenderingLayerMask: 19\n+  m_RenderingLayerMask: 3\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: ee20881c99caf02418e90925fa5cd6c8, type: 2}\n+  - {fileID: 2100000, guid: 31f1684dc746e144abde9dfd26ef3d89, type: 2}"
+    }
+  },
+  "Unexpected": {},
+  "OtherCheckpointFilesChanged": []
+}

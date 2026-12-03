@@ -1,0 +1,5 @@
+Packed NavMesh asset: Assets/_TheLastShift/Settings/Navigation/WatcherFloor02.asset
+Surface/data/agent type: -1372625422
+Editor spawn position: (-7.50, 4.01, 7.00)
+Sample within 1m on matching type: True
+Player startup warning persists. Player recovery/navigation NOT VERIFIED; initialization ordering remains a hypothesis. No AI/NavMesh changes.

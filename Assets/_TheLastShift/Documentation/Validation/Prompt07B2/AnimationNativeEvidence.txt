@@ -1,0 +1,21 @@
+CAPTURE 01_Watcher_Idle state=Dormant speed=0 phase=1.759292 root=(-7.50, 4.01, 7.00) L=(-7.39, 4.00, 6.93) R=(-7.62, 4.00, 6.93)
+STATE Patrol time=37.28537
+CAPTURE 02_Watcher_Patrol_Contact state=Patrol speed=1.022341 phase=2.398711 root=(-7.50, 4.01, 6.89) L=(-7.39, 4.00, 6.93) R=(-7.62, 4.07, 6.70)
+CAPTURE 03_Watcher_Patrol_Swing state=Patrol speed=1.4 phase=3.523704 root=(-7.50, 4.01, 6.71) L=(-7.39, 4.00, 6.93) R=(-7.62, 4.00, 6.40)
+STATE Alert time=38.07168
+CAPTURE 07_Watcher_Turning state=Alert speed=1.380808 phase=0.677199 root=(-7.50, 4.01, 6.11) L=(-7.39, 4.00, 5.88) R=(-7.62, 4.03, 6.37)
+STATE Chase time=38.87457
+CAPTURE 05_Watcher_Chase_Swing state=Chase speed=2.509981 phase=4.515587 root=(-7.08, 4.01, 4.99) L=(-7.04, 4.09, 5.11) R=(-7.07, 4.00, 4.84)
+CAPTURE 04_Watcher_Chase_Contact state=Chase speed=3.209534 phase=0.3976144 root=(-6.85, 4.01, 4.64) L=(-6.61, 4.00, 4.42) R=(-7.07, 4.00, 4.84)
+STATE Search time=42.52072
+CAPTURE 06_Watcher_Search state=Search speed=2.331879 phase=3.24293 root=(3.01, 4.01, -0.84) L=(2.86, 4.01, -0.61) R=(3.33, 4.01, -1.17)
+STATE Patrol time=50.52441
+STATE Alert time=52.82936
+STATE Chase time=53.63057
+STATE Search time=55.52013
+STATE Chase time=56.24005
+STATE Caught time=56.25033
+CAPTURE 08_Watcher_Caught state=Caught speed=0 phase=4.345897 root=(-3.00, 4.01, 0.00) L=(-2.92, 4.00, 0.11) R=(-2.93, 4.00, -0.12)
+METRICS native samples=2372 speed=0.2004714..3.800042 max stance horizontal frame drift=0.0003519501 max virtual hip recovery=0.07265282 max IK reach residual=0 max contact ground residual=0 CPU meanMs=2.27078060708263 maxMs=3.4836 full render-rate deformation; includes sampling but excludes observer CPU
+AUDIO contact footfalls=49 requests=49 played=0 floor samples=57
+RESULT PASS native state/phase/contact evidence, not a claim of photorealism

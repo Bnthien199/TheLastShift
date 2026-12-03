@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:41Z" duration="27.024042">
+  <test-suite type="TestSuite" id="1203" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:41Z" duration="27.024042" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1197" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:41Z" duration="27.010719" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="27412" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1198" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:41Z" duration="26.994355" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1199" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:41Z" duration="26.992005" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1055" name="IncidentReadability10D14PlayTests" fullname="TheLastShift.Tests.IncidentReadability10D14PlayTests" classname="TheLastShift.Tests.IncidentReadability10D14PlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:41Z" duration="26.988613" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1057" name="MatchedHospitalViews" fullname="TheLastShift.Tests.IncidentReadability10D14PlayTests.MatchedHospitalViews" methodname="MatchedHospitalViews" classname="TheLastShift.Tests.IncidentReadability10D14PlayTests" runstate="Runnable" seed="1843346761" result="Passed" start-time="2026-11-26 17:44:14Z" end-time="2026-11-26 17:44:33Z" duration="18.544645" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="240000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1056" name="WalkProductionViews" fullname="TheLastShift.Tests.IncidentReadability10D14PlayTests.WalkProductionViews" methodname="WalkProductionViews" classname="TheLastShift.Tests.IncidentReadability10D14PlayTests" runstate="Runnable" seed="2019712466" result="Passed" start-time="2026-11-26 17:44:33Z" end-time="2026-11-26 17:44:41Z" duration="8.422434" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="90000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

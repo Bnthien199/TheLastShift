@@ -1,0 +1,158 @@
+{
+  "status": "succeeded",
+  "physicalKeyboardUsed": false,
+  "virtualKeyboardUsed": true,
+  "settingsRestored": true,
+  "rows": [
+    {
+      "name": "Awake initializes Room104 closed and locked",
+      "pass": true,
+      "frame": 43
+    },
+    {
+      "name": "Closed leaf physically blocks actual CharacterController",
+      "pass": true,
+      "frame": 43
+    },
+    {
+      "name": "Actual E without keycard denies access",
+      "pass": true,
+      "frame": 46
+    },
+    {
+      "name": "Locked Vietnamese feedback uses existing HUD",
+      "pass": true,
+      "frame": 46
+    },
+    {
+      "name": "Existing raycast resolves Room102 security keycard",
+      "pass": true,
+      "frame": 49
+    },
+    {
+      "name": "Actual E collects existing Room102 keycard",
+      "pass": true,
+      "frame": 52
+    },
+    {
+      "name": "Existing raycast resolves DoorController on collider parent",
+      "pass": true,
+      "frame": 55
+    },
+    {
+      "name": "Actual E with keycard unlocks and starts one transition",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Unlock Vietnamese feedback uses existing HUD",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Repeated interaction is rejected while moving",
+      "pass": true,
+      "frame": 58
+    },
+    {
+      "name": "Door opens inward fully without wall or prop obstruction",
+      "pass": true,
+      "frame": 190
+    },
+    {
+      "name": "Opening does not teleport or push player",
+      "pass": true,
+      "frame": 190
+    },
+    {
+      "name": "Open doorway has body collider clearance",
+      "pass": true,
+      "frame": 190
+    },
+    {
+      "name": "Actual CharacterController walks through open door",
+      "pass": true,
+      "frame": 190
+    },
+    {
+      "name": "Door remains reachable from inside for closing",
+      "pass": true,
+      "frame": 193
+    },
+    {
+      "name": "Actual E initiates closing",
+      "pass": true,
+      "frame": 196
+    },
+    {
+      "name": "Closing pauses when player occupies swing arc",
+      "pass": true,
+      "frame": 234
+    },
+    {
+      "name": "Closing obstruction does not move player",
+      "pass": true,
+      "frame": 234
+    },
+    {
+      "name": "Closing resumes after player clears arc and retains unlock state",
+      "pass": true,
+      "frame": 341
+    },
+    {
+      "name": "Keycard is not consumed",
+      "pass": true,
+      "frame": 341
+    },
+    {
+      "name": "Inventory blocks direct door API and player interaction",
+      "pass": true,
+      "frame": 341
+    },
+    {
+      "name": "Inspect blocks direct door API and player interaction",
+      "pass": true,
+      "frame": 341
+    },
+    {
+      "name": "Only Room104 has an active door restriction",
+      "pass": true,
+      "frame": 341
+    }
+  ]
+}

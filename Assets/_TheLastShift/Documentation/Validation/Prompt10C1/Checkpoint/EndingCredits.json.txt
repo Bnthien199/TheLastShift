@@ -1,0 +1,9 @@
+{
+  "team": "[ĐIỀN TÊN NHÓM]",
+  "members": [
+    "Cù Đức Khoa",
+    "Bùi Ngọc Thiện",
+    "Vũ Xuân Trường"
+  ],
+  "acknowledgement": "Đồ án học tập — Unity / C#"
+}

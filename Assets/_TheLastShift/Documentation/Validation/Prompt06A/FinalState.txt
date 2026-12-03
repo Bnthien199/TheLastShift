@@ -1,0 +1,8 @@
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity
+SavedClean=True Playing=False Compiling=False
+Ambient=RGBA(0.180, 0.215, 0.240, 1.000)
+Objects=997 MissingScripts=0
+LightingPowered=False
+EditMode=171/171 PASS; Live=110/110 PASS; Behavior=45 PASS; Retry/Input=26 PASS
+Audio=SYSTEM READY / CONTENT PENDING; local AudioClips=0
+Console: 0 observed critical compile/gameplay errors; 1 MCP transport warning after Stop/refresh (WebSocket is not initialised). Subsequent queries successful.

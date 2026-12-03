@@ -1,0 +1,5 @@
+RESULT PASS
+ProtectedSources=46 Changed=
+SceneByteIdenticalToPreRefinement=True PrefabByteIdenticalToPreRefinement=True
+Objects=998 Renderers=705 Lights=21 AudioSources=15
+SceneDirty=False Playing=False

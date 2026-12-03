@@ -1,0 +1,36 @@
+# PROJECT STATUS — THE LAST SHIFT
+
+Ngày: 16/10/2026 (Asia/Bangkok).
+Mốc: Prompt 04B — Fuse Puzzle, ECHO Keypad & Game Progression.
+Trạng thái: **PASS trong scope**.
+
+## Hoàn thành
+
+- Giữ nguyên DoorController, DoorAccessCondition, IGameFlagProvider, FPS/Player prefab/Input/generator/Inventory/Inspect/flashlight hiện có.
+- GameProgressionManager implements IGameFlagProvider: POWER_RESTORED, KEYPAD_SOLVED, ISOLATION_UNLOCKED; một flag store, unknown false, idempotent events, session only.
+- Fuse box: hai slot đúng item, không consume, chặn lắp lặp. Generator chỉ chạy khi hai fuse đã lắp, có notification và indicator.
+- Cửa cầu thang hai cánh tại Door_StairFloor01, dùng condition power cũ; upper landing thông, lên/xuống bằng CharacterController. Không thay geometry.
+- Keypad203 mã1408, 0–9/clear/delete/confirm; hồ sơ201 có ngày sự cố14/08/2014 và DDMM.
+- Door204/205 dùng đúng condition assets cũ. Một console204 đặt ISOLATION_UNLOCKED.
+- Exit101 cần inventory escape_key, chỉ phát ExitReady sau cửa thực mở; không consume/key flag/ending.
+- UIStateManager.Puzzle dùng OverlayCanvas và cursor owner cũ; chặn gameplay, Escape đóng, Tab không stack.
+
+## Kiểm chứng cuối
+
+- **120/120 EditMode PASS**: 95 case trước +25 mới, 0 fail/skip.
+- Không xóa/giảm case cũ. Cập nhật kỳ vọng scene có6 cửa và thay placeholder clue bằng ngày+DDMM; giữ các assertion gốc còn phù hợp, tăng kiểm tra references cho cả6 cửa.
+- **133/133 Play critical-path checks**, 58 waypoint CC; đủ chuỗi101→102→103→104→stairs→201→203→204→205→stairs→101, có ghé202 và đi qua exit.
+- **10/10 Input System Keyboard/Mouse ảo**: E/W/look/F/Tab/Escape/cursor. Không nhận là manual keyboard.
+- Bổ sung48 waypoint qua cả10 phòng, cầu thang hai chiều/return: PASS.
+- Motor DoorController byte-identical. 887/887 object trước04B giữ identity/pose/activation; scene968 objects, 1 camera/AudioListener/EventSystem, 2 Canvas.
+- Scene validator0 issue/missing script/broken prefab. Không quan sát compile/runtime gameplay error; kiểm tra cuối có1 warning WebSocket transport MCP, retry đã thành công.
+- Đã sửa nút máy phát bị proxy che ray bằng cách đưa nút ra mặt trước; marker/geometry giữ nguyên; rerun toàn critical path PASS.
+- HospitalLevel lưu, Play dừng.
+
+## Handoff
+
+Xem PROMPT_04B_REPORT.md và Documentation/Validation/Prompt04B/ để biết exact APIs/files, backup,120 result,Play logs và manual QA.
+30 Play assertions04A là baseline lịch sử; không cộng vào143 check của04B.
+Scene authoring giữ leaf mở như04A; Awake luôn startsOpen=false. Đây không phải bypass khóa trong Play.
+Ảnh205 vẫn placeholder; chưa portrait/audio/AI/cutscene/credits/persistence/Windows build hoặc physical keyboard/Alt+Tab QA ở pass này.
+Sẵn sàng Prompt05 — Monster AI; cần test NavMesh/agent/cửa cho monster riêng.

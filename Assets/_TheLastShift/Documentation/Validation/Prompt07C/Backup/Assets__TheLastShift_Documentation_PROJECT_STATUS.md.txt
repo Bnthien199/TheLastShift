@@ -1,0 +1,54 @@
+# PROJECT STATUS — THE LAST SHIFT
+
+Ngày:21/10/2026 (Asia/Bangkok).
+Mốc:Prompt07B.2 — Watcher Locomotion 2.0 & UI/UX.
+Trạng thái:**ANIMATION IMPLEMENTATION PASS / CHARACTER VISUAL PARTIAL / UI FUNCTIONAL PASS / UI POLISH PASS trong phạm vi QA**. Windows/performance/audio content và manual motion acceptance pending.
+Âm thanh:**0AudioClip**; contact hooks sẵn sàng, chưa audio-complete.
+
+## Prompt07B.2 — kết quả hiện tại
+Contact locomotion theo displacement, chân trụ/swing/knee/ankle/stop/turn và adapter footfall. MainMenu có Start/Help/Quit; HUD/Inventory/Inspect/Fuse/Keypad/GameOver/Completion được tinh chỉnh. Help ẩn menu nền để tránh chồng chữ.
+**246/246 EditMode +6/6 PlayMode PASS** sau sửa Help; giữ nguyên221baseline và16baseline test source files. **112/112 native route steps PASS trong121.2173s**, actual Start→Completion, không teleport/item/flag injection. Behavior43, Retry33, Completion18, UI224steps PASS; không cộng probe checks vào NUnit total.
+Native2372moving samples: max cumulative stance drift1.352mm, reach residual0, CPUmean2.27ms/pose. GC counter thất bại calibration64KiB, không công nhận0GC. 64PNG evidence/aliases, UI ba kích thước; Help chụp lại sau sửa cuối.
+Lighting/flashlight blocks, gameplay/AI/progression/UI-state sources, mesh/NavMesh giữ nguyên. Chỉ nguồn runtime cũ WatcherAudioController thêm adapter. 998objects/705renderers/21Lights/16AudioSources/2Canvas/1ES. Search8s và speeds1.4/3.8/1.6.
+Hospital/MainMenu validators0issues. Console cuối0error/1obsolete warning từ HospitalPolish06CR cũ. Scene clean,Play stopped;0size QA,khôi phục GameView. Chưa Windows build/duyệt chuyển động trực tiếp. Xem PROMPT_07B2_REPORT.md và Validation/Prompt07B2.
+
+## Prompt07B.1 — lịch sử
+Đã sửa corridor power presentation:7diffuser references+emission flags, ambient/corridor/emergency contrast và flashlight7.5; giữ18circuits/21Lights. Thêm Completion state/view riêng, cửa thật với escape_key → màn thắng/title/Menu/input lock/idempotence/reset. Search scene override6→8s; speed/range/reaction giữ nguyên. **221/221 EditMode +3/3 PlayMode PASS;112/112 native full route PASS trong121.1315s**, không item/flag/Warp injection. Behavior43distinct assertions/8CC stair escape,32Retry và17completion/Menu/reset checks PASS. Validator0issues;Console cuối0error/0warning;scene saved/clean,Play stopped. Chỉ audit animation, không sửa rig/mesh/animation. Human12–15min chưa được chứng minh; MainMenu vẫn placeholder khôngStart (new-game reset kiểm tra QA scene load). Sẵn sàng07B.2 về kỹ thuật; xem PROMPT_07B1_REPORT.md và Validation/Prompt07B1.
+
+## Đã lưu từ06B (lịch sử)
+- Nâng vật liệu/texture và props bệnh viện, ưu tiên Reception101, Engineering104, Operating202, Isolation205; bổ sung corridor/203/204 và phòng phụ.
+- Watcher đã refinement spline sculpt: vai lệch/cổ cong, nếp áo và bàn tay năm ngón;12.097vertices/23.232triangles, một material có normal map. Giữ nguyên AI, perception, agent và navigation.
+- Ba cue visual/text một lần tại202/203/205, không chặn input hoặc ghi progression; Retry reset đủ ba.
+- Tái sử dụng18lighting circuits/21Lights,15AudioSources/1Listener của06A. Không thêm audio manager.
+- Đủ12ảnh Unity GameView tại Documentation/Validation/Prompt06B.
+
+## Kiểm chứng06B (lịch sử)
+- **186/186 EditMode PASS**,0fail/skip:171test cũ giữ nguyên byte+15test mới.
+- **110/110 full critical path PASS trong129,5854s**, không item/flag injection hoặc actor Warp.
+- **45/45 behavior PASS**,8stair escape waypoints; **27/27 Retry/Input/Menu PASS**.
+- **4/4 document raycast→Inspect PASS** trong probe bổ sung có đặt pose QA.
+- Giữ997/997object gốc, tổng998;705renderers,21Lights,15AudioSources,1Camera/Listener/EventSystem,2Canvas,6doors/1Watcher.
+- 46source/test trước06B giữ nguyên byte; không thay171test cũ. NavMesh giữ349vertices/153triangles.
+- Validator0issue,0missing script; Console cuối0error;1warning MCP WebSocket transport sau Stop (không phải gameplay). HospitalLevel saved/clean,Play stopped.
+- Biên bản đầy đủ, giới hạn phương pháp QA và lịch sử lỗi công cụ nằm trong PROMPT_06B_REPORT.md.
+
+## Phần còn lại
+Art procedural vẫn có dấu vết low-poly/proxy; cần duyệt hình ảnh và hero-prop/Watcher/exterior pass để đạt realistic final-art. Chưa có rig/animation cuối, contact shadows vẫn hạn chế.
+14optional audio slots06A chưa có clip hợp lệ; ba cue06B hiện visual/text. Ảnh Minh pending.
+Chưa xác minh Windows build, FPS/GPU laptop hoặc physical input/focus. Retry reload toàn HospitalLevel; checkpoint giữa màn deferred. AI vẫn theo phạm vi navigation05A/05B.
+Gameplay/event foundation có thể dùng cho bước tiếp; chưa release-ready và chưa công nhận hoàn thành final-art.
+
+## Lịch sử
+Prompt06A: PASS trong scope lighting/atmosphere/audio foundation;171tests,110route steps,45behavior,26Retry. Báo cáo và Validation/Prompt06A giữ nguyên.
+Prompt06B: xem PROMPT_06B_REPORT.md và Documentation/Validation/Prompt06B cho kết quả, snapshot, checkpoint và12ảnh.
+
+Tiếp tục06B:186/186tests,45/45behavior,27/27Retry chạy lại PASS sau refinement. Scene/prefab byte-identical trước refinement,46nguồn cũ giữ nguyên. Ảnh07 đã cập nhật sau tải lại scene; xem mục22 báo cáo và Validation/Prompt06B/Refinement. Full route110/110 và4document là evidence của lượt trước refinement.
+
+## Prompt06C (19/10/2026)
+Chỉ chỉnh7đèn hành lang: intensity/range/emission, giữ18circuits/21Lights, cầu thang/room lights/flashlight/UI và gameplay.186/186 EditMode PASS; focused power/3cue restore/keypad PASS; đủ5ảnh. Không chạy lại full route/AI/Retry. Scene saved/clean,Play stopped; validator0issue,Console truy vấn cuối0error/0warning. Xem PROMPT_06C_REPORT.md và Validation/Prompt06C. Sẵn sàng07A về lighting foundation; final art/audio/platform QA vẫn pending.
+
+## Prompt06C-R (19/10/2026)
+Corridors tối hơn khoảng46%/56% theo proxy ảnh cùng góc;7existing Spot sources hướng xuống, local corridor material occlusion; không hạ global ambient.4fixtures chập chờn nhẹ. Sửa tỷ lệ4pickups và thêm ngăn mở/clutter quanh roots giữ nguyên.284chi tiết gộp;998objects/705renderers/21Lights/18circuits giữ nguyên.194/194tests,114focused interaction/light checks,13Retry/flicker checks PASS; đủ7ảnh yêu cầu và raw evidence. Không chạy lại native full route/Chase. Scene saved/clean,Play stopped; validator0issue;0error và1MCP transport warning sau Stop. Xem PROMPT_06C_R_REPORT.md. Sẵn sàng07A trong scope hiện tại; final art/audio/platform QA vẫn pending.
+
+## Prompt07A (19/10/2026)
+Cached mesh animation cho6state, tối đa30Hz, root/agent/perception giữ quyền như cũ. Giữ nguyên mesh06B; thêm một movement AudioSource3D, tổng16=15foundation+1; vẫn1Listener và một dedicated movement-audio owner. Không có AudioClip/rigged model, không tải hoặc tạo âm thanh thay thế.212/212 EditMode (194+18),45native behavior/8CC stair escape,31Retry/input/menu checks PASS. Đủ6ảnh+2phase frames; native vertex motion thật. Code cuối sampled pose CPU khoảng1.219ms; isolated batch0managed allocation. Scene saved/clean,Play stopped; validator0issue;0error/1MCP transport warning sau Stop. Không chạy lại110route. Xem PROMPT_07A_REPORT.md và Validation/Prompt07A. Sẵn sàng07B về animation foundation; audio content/mix/final-art/platform QA còn pending.

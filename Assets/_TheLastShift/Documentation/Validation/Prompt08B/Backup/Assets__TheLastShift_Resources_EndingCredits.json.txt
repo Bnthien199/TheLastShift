@@ -1,0 +1,9 @@
+{
+  "team": "[ĐIỀN TÊN NHÓM]",
+  "members": [
+    "[THÀNH VIÊN 1 — ĐIỀN TÊN / VAI TRÒ]",
+    "[THÀNH VIÊN 2 — ĐIỀN TÊN / VAI TRÒ]",
+    "[THÀNH VIÊN 3 — ĐIỀN TÊN / VAI TRÒ]"
+  ],
+  "acknowledgement": "Đồ án học tập — Unity / C#"
+}

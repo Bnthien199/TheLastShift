@@ -1,0 +1,53 @@
+FAIL; 48 assertions; 17 CC waypoints; feet 0.02999978..0.03644441
+PASS fresh session inventory
+PASS fresh session flags
+PASS initial denied EngineeringDoor_104
+PASS initial denied StairPowerGate_West
+PASS initial denied StairPowerGate_East
+PASS initial denied ControlDoor_204
+PASS initial denied IsolationDoor_205
+PASS initial denied MainExitDoor_101
+PASS CC waypoint (-20.00, 0.00, 0.00) actual (-20.06, 0.03, -0.08)
+PASS CC waypoint (1.00, 0.00, 0.00) actual (0.94, 0.03, 0.00)
+PASS CC waypoint (1.00, 0.00, -1.30) actual (1.00, 0.03, -1.25)
+PASS unpowered stair collider blocks capsule
+PASS CC waypoint (1.00, 0.00, 0.00) actual (1.00, 0.03, -0.07)
+PASS CC waypoint (-6.00, 0.00, 0.00) actual (-5.95, 0.03, 0.00)
+PASS CC waypoint (-6.00, 0.00, 6.50) actual (-6.00, 0.03, 6.45)
+PASS ray target reachable security keycard102
+PASS nearest solid resolves security keycard102
+PASS interact security keycard102
+PASS keycard owned
+PASS CC waypoint (-6.00, 0.00, 0.00) actual (-6.00, 0.03, 0.10)
+PASS CC waypoint (6.00, 0.00, 0.00) actual (5.95, 0.03, 0.00)
+PASS CC waypoint (6.00, 0.00, 6.80) actual (6.00, 0.03, 6.70)
+PASS ray target reachable fuse01
+PASS nearest solid resolves fuse01
+PASS interact fuse01
+PASS CC waypoint (6.00, 0.00, 0.00) actual (6.00, 0.03, 0.05)
+PASS CC waypoint (18.00, 0.00, 0.80) actual (17.93, 0.03, 0.80)
+PASS ray target reachable 104 keycard door
+PASS nearest solid resolves 104 keycard door
+PASS interact 104 keycard door
+PASS motor fully open EngineeringDoor_104
+PASS CC waypoint (18.00, 0.00, 5.00) actual (18.00, 0.03, 4.94)
+PASS CC waypoint (15.00, 0.00, 5.00) actual (15.10, 0.03, 5.00)
+PASS CC waypoint (15.00, 0.00, 6.80) actual (15.00, 0.03, 6.75)
+PASS ray target reachable fuse02
+PASS nearest solid resolves fuse02
+PASS interact fuse02
+PASS CC waypoint (15.00, 0.00, 5.00) actual (15.00, 0.03, 5.10)
+PASS CC waypoint (20.70, 0.00, 5.00) actual (20.65, 0.03, 5.00)
+PASS ray target reachable fuse box
+PASS nearest solid resolves fuse box
+PASS interact fuse box
+PASS puzzle gameplay blocks
+PASS puzzle rejects overlay stack
+PASS UI independently installs both fuses
+PASS fuses retained
+PASS Escape handler restores gameplay
+PASS CC waypoint (19.00, 0.00, 6.70) actual (19.05, 0.03, 6.65)
+System.Exception: ray target reachable generator
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__0 (System.Boolean ok, System.String msg) [0x00006] in <04cf4537f7d246218dd3a9845fa5f894>:0 
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__3 (UnityEngine.GameObject target, System.String msg) [0x0003c] in <04cf4537f7d246218dd3a9845fa5f894>:0 
+  at MCPDynamicCode.Execute () [0x006ab] in <04cf4537f7d246218dd3a9845fa5f894>:0 

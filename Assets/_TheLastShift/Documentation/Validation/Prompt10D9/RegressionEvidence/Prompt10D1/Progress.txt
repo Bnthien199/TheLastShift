@@ -1,0 +1,1 @@
+Second real Subject 017 catch after New Game state=Attack motor=Idle root=(10.50, 8.01, 5.50) player=(10.50, 8.03, 3.15) sight=True age=0

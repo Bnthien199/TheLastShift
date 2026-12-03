@@ -1,0 +1,19 @@
+PASS actual successful ending visible and paused
+PASS completion rejects duplicate or GameOver takeover
+PASS virtual Tab/Escape cannot dismiss success
+PASS virtual movement/look blocked
+PASS E/F and all explicit gameplay gates blocked
+PASS completion cursor released
+PASS one successful completion owner
+PASS actual completion Menu button requests scene
+PASS double menu click loads MainMenu exactly once
+PASS menu has normal time and cursor
+PASS no Watcher carried into menu
+SETUP: MainMenu baseline is placeholder with no Start button; new-game reset verified by QA scene load, not a claimed menu Start interaction.
+PASS fresh HospitalLevel loaded for new-game reset
+PASS fresh success state and panel reset
+PASS all progression flags reset
+PASS new-game inventory empty
+PASS new-game controls restored
+PASS new-game unpaused and Watcher dormant
+RESULT PASS

@@ -1,0 +1,13 @@
+Light,Enabled,Intensity,Expected,RenderingMask
+F3_StairWest_Light,True,12,12,2
+F3_StairEast_Light,True,12,12,2
+F3_StairSoffitWash_Light,True,8,8,2
+F3_Corridor_-6.5_Light,True,10,10,2
+F3_Corridor_-0.5_Light,True,10,10,2
+F3_Corridor_5.5_Light,True,10,10,2
+F3_Corridor_11.5_Light,True,10,10,2
+F3_Room301_Light,True,10,10,2
+F3_Room302_Light,True,10,10,2
+F3_Room303_Front_Light,True,12,12,2
+F3_Room303_Rear_Light,True,12,12,2
+F3_Room304_Light,True,7.5,7.5,2

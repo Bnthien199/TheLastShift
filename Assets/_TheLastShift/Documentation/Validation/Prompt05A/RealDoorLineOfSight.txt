@@ -1,0 +1,3 @@
+Real Door204 CLOSED blocks LOS: True
+Door opens through existing flag condition: True / Open
+Real Door204 OPEN permits LOS to player capsule chest: True

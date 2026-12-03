@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-05 17:06:28Z" end-time="2026-11-05 17:06:31Z" duration="2.3183231">
+  <test-suite type="TestSuite" id="1000" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 17:06:28Z" end-time="2026-11-05 17:06:31Z" duration="2.318323" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1420" name="TheLastShift.EditModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.EditModeTests.dll" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 17:06:28Z" end-time="2026-11-05 17:06:31Z" duration="2.219866" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25668" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1421" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 17:06:28Z" end-time="2026-11-05 17:06:31Z" duration="2.124184" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1422" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 17:06:28Z" end-time="2026-11-05 17:06:31Z" duration="2.024700" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1160" name="GameplayRepair07B1Tests" fullname="TheLastShift.Tests.GameplayRepair07B1Tests" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-05 17:06:29Z" end-time="2026-11-05 17:06:30Z" duration="0.994803" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1163" name="CaughtCannotBecomeSuccessfulCompletion" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CaughtCannotBecomeSuccessfulCompletion" methodname="CaughtCannotBecomeSuccessfulCompletion" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="232206527" result="Passed" start-time="2026-11-05 17:06:29Z" end-time="2026-11-05 17:06:29Z" duration="0.700995" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1162" name="CompletionIsIdempotentAndCannotBecomeGameOver" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CompletionIsIdempotentAndCannotBecomeGameOver" methodname="CompletionIsIdempotentAndCannotBecomeGameOver" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="1929596633" result="Passed" start-time="2026-11-05 17:06:29Z" end-time="2026-11-05 17:06:30Z" duration="0.181910" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1362" name="WatcherChaseTests" fullname="TheLastShift.Tests.WatcherChaseTests" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-11-05 17:06:30Z" end-time="2026-11-05 17:06:31Z" duration="0.931568" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1379" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-05 17:06:30Z" end-time="2026-11-05 17:06:31Z" duration="0.930282" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1375" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="471577878" result="Passed" start-time="2026-11-05 17:06:30Z" end-time="2026-11-05 17:06:30Z" duration="0.209641" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1376" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1664483790" result="Passed" start-time="2026-11-05 17:06:30Z" end-time="2026-11-05 17:06:30Z" duration="0.195724" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1377" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="713958353" result="Passed" start-time="2026-11-05 17:06:30Z" end-time="2026-11-05 17:06:30Z" duration="0.237032" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1378" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1821525970" result="Passed" start-time="2026-11-05 17:06:30Z" end-time="2026-11-05 17:06:31Z" duration="0.186717" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,461 @@
+PASS actual generator power state Native_PowerOff
+PASS actual circuit follows generator: Corridor1_0 / Native_PowerOff
+PASS isolated shadowless source Corridor1_0
+PASS actual circuit follows generator: Corridor1_1 / Native_PowerOff
+PASS isolated shadowless source Corridor1_1
+PASS actual circuit follows generator: Corridor1_2 / Native_PowerOff
+PASS isolated shadowless source Corridor1_2
+PASS actual circuit follows generator: Corridor2_0 / Native_PowerOff
+PASS isolated shadowless source Corridor2_0
+PASS actual circuit follows generator: Corridor2_1 / Native_PowerOff
+PASS isolated shadowless source Corridor2_1
+PASS actual circuit follows generator: Corridor2_2 / Native_PowerOff
+PASS isolated shadowless source Corridor2_2
+PASS actual circuit follows generator: Corridor2_3 / Native_PowerOff
+PASS isolated shadowless source Corridor2_3
+PASS actual circuit follows generator: Reception / Native_PowerOff
+PASS isolated shadowless source Reception
+PASS actual circuit follows generator: Stairwell / Native_PowerOff
+PASS isolated shadowless source Stairwell
+PASS actual circuit follows generator: FixtureRoom_102_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_102_Diffuser
+PASS actual circuit follows generator: FixtureRoom_103_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_103_Diffuser
+PASS actual circuit follows generator: FixtureRoom_104_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_104_Diffuser
+PASS actual circuit follows generator: FixtureRoom_105_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_105_Diffuser
+PASS actual circuit follows generator: FixtureRoom_201_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_201_Diffuser
+PASS actual circuit follows generator: FixtureRoom_202_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_202_Diffuser
+PASS actual circuit follows generator: FixtureRoom_203_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_203_Diffuser
+PASS actual circuit follows generator: FixtureRoom_204_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_204_Diffuser
+PASS actual circuit follows generator: FixtureRoom_205_Diffuser / Native_PowerOff
+PASS isolated shadowless source FixtureRoom_205_Diffuser
+PASS actual circuit follows generator: F3_StairWest_Light / Native_PowerOff
+PASS isolated shadowless source F3_StairWest_Light
+PASS actual circuit follows generator: F3_StairEast_Light / Native_PowerOff
+PASS isolated shadowless source F3_StairEast_Light
+PASS actual circuit follows generator: F3_StairSoffitWash_Light / Native_PowerOff
+PASS isolated shadowless source F3_StairSoffitWash_Light
+PASS actual circuit follows generator: F3_Corridor_-6.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_-6.5_Light
+PASS actual circuit follows generator: F3_Corridor_-0.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_-0.5_Light
+PASS actual circuit follows generator: F3_Corridor_5.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_5.5_Light
+PASS actual circuit follows generator: F3_Corridor_11.5_Light / Native_PowerOff
+PASS isolated shadowless source F3_Corridor_11.5_Light
+PASS actual circuit follows generator: F3_Room301_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room301_Light
+PASS actual circuit follows generator: F3_Room302_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room302_Light
+PASS actual circuit follows generator: F3_Room303_Front_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room303_Front_Light
+PASS actual circuit follows generator: F3_Room303_Rear_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room303_Rear_Light
+PASS actual circuit follows generator: F3_Room304_Light / Native_PowerOff
+PASS isolated shadowless source F3_Room304_Light
+PASS solid active player-colliding Presentation10B5
+PASS four physical collider faces Presentation10B5
+PASS solid active player-colliding Presentation10B5
+PASS four physical collider faces Presentation10B5
+PASS solid active player-colliding Presentation10B5
+PASS four physical collider faces Presentation10B5
+PASS solid active player-colliding Presentation10B5
+PASS four physical collider faces Presentation10B5
+PASS solid active player-colliding Presentation10B5
+PASS four physical collider faces Presentation10B5
+PASS solid active player-colliding Room301_EchoResearchLab
+PASS four physical collider faces Room301_EchoResearchLab
+PASS solid active player-colliding Room302_Observation
+PASS four physical collider faces Room302_Observation
+PASS solid active player-colliding Room303_ExperimentChamber
+PASS four physical collider faces Room303_ExperimentChamber
+PASS solid active player-colliding Room304_RestrictedArchive
+PASS four physical collider faces Room304_RestrictedArchive
+PASS solid active player-colliding Room304_RestrictedArchive
+PASS four physical collider faces Room304_RestrictedArchive
+PASS new art leaves doorway clear (-4.50, 8.95, 1.50)
+PASS new art leaves doorway clear (2.50, 8.95, 1.50)
+PASS new art leaves doorway clear (10.50, 8.95, 1.50)
+PASS new art leaves doorway clear (-5.00, 8.95, -2.50)
+PASS new art leaves doorway clear (5.00, 8.95, -2.50)
+PASS fresh live critical path session
+PASS cloned player CharacterController physically blocked: 303 experiment bed start=(10.90, 8.03, 6.50) end=(11.58, 8.03, 6.50)
+STEP PASS 0 Native collision clone 303 experiment bed
+PASS cloned player CharacterController physically blocked: 302 observation console start=(3.30, 8.03, 3.90) end=(4.08, 8.03, 3.90)
+STEP PASS 1 Native collision clone 302 observation console
+PASS cloned player CharacterController physically blocked: 301 research bench start=(-5.00, 8.03, 3.70) end=(-5.00, 8.03, 4.80)
+STEP PASS 2 Native collision clone 301 research bench
+PASS cloned player CharacterController physically blocked: 304 west archive rack start=(-5.50, 8.03, -5.25) end=(-6.45, 8.03, -5.25)
+STEP PASS 3 Native collision clone 304 west archive rack
+PASS cloned player CharacterController physically blocked: 304 east archive rack start=(-4.50, 8.03, -5.25) end=(-3.55, 8.03, -5.25)
+STEP PASS 4 Native collision clone 304 east archive rack
+PASS cloned player CharacterController physically blocked: 303 instrument cart start=(12.50, 8.03, 10.80) end=(13.38, 8.03, 10.80)
+STEP PASS 5 Native collision clone 303 instrument cart
+PASS cloned player CharacterController physically blocked: Corridor03 electrical cabinet start=(10.50, 8.03, -2.80) end=(10.50, 8.03, -3.55)
+STEP PASS 6 Native collision clone Corridor03 electrical cabinet
+PASS isolated collision probe did not advance gameplay or reveal
+STEP PASS 7 Dispose isolated physics probe
+PASS original patrol link WatcherPoint_01 complete with local carving
+PASS original patrol link WatcherPoint_02 complete with local carving
+PASS original patrol link WatcherPoint_03 complete with local carving
+PASS original patrol link WatcherPoint_04 complete with local carving
+PASS original patrol link WatcherPoint_05 complete with local carving
+PASS original patrol link WatcherPoint_06 complete with local carving
+STEP PASS 8 Six original patrol links remain complete
+PASS initial emergency lighting
+PASS flashlight cannot turn on before pickup
+STEP PASS 9 06A emergency light and flashlight ownership
+STEP PASS 10 CC (-23.00, 0.00, -7.95)
+STEP PASS 11 CC (-23.00, 0.00, -11.50)
+STEP PASS 12 CC (-21.20, 0.00, -11.50)
+PASS actual player blocked by 101 staff desk start=(-21.28, 0.03, -11.50) end=(-20.53, 0.03, -11.50)
+STEP PASS 13 Solid push 101 staff desk
+STEP PASS 14 CC (-23.00, 0.00, -11.50)
+STEP PASS 15 CC (-23.00, 0.00, -7.95)
+STEP PASS 16 CC (-18.00, 0.00, -7.95)
+PASS raycast interaction Pickup_FlashlightPickup_101
+STEP PASS 17 E Pickup_FlashlightPickup_101
+PASS picked-up flashlight illuminates
+PASS inventory suspends F input and preserves beam
+PASS closing overlay restores flashlight toggle
+PASS flashlight used during dark critical route
+STEP PASS 18 06A flashlight and inventory overlay gates
+STEP PASS 19 CC (-16.00, 0.00, -7.95)
+PASS raycast interaction Document_security_shift_101
+STEP PASS 20 E Document_security_shift_101
+STEP PASS 21 Escape overlay
+STEP PASS 22 CC (-16.00, 0.00, -7.95)
+STEP PASS 23 CC (-23.00, 0.00, -7.95)
+STEP PASS 24 CC (-23.00, 0.00, -4.00)
+STEP PASS 25 CC (-23.00, 0.00, 0.00)
+STEP PASS 26 CC (-20.00, 0.00, 0.00)
+STEP PASS 27 CC (-20.00, 0.00, 2.50)
+STEP PASS 28 CC (-17.00, 0.00, 2.50)
+STEP PASS 29 CC (-17.00, 0.00, 0.00)
+STEP PASS 30 CC (-6.00, 0.00, 0.00)
+STEP PASS 31 CC (-6.00, 0.00, 6.70)
+PASS actual player blocked by 102 duty chair start=(-6.00, 0.03, 6.60) end=(-6.60, 0.03, 6.67)
+STEP PASS 32 Solid push 102 duty chair
+STEP PASS 33 CC (-6.00, 0.00, 6.50)
+PASS raycast interaction Pickup_SecurityKeycard_102
+STEP PASS 34 E Pickup_SecurityKeycard_102
+STEP PASS 35 CC (-6.00, 0.00, 0.00)
+STEP PASS 36 CC (6.00, 0.00, 0.00)
+STEP PASS 37 CC (6.00, 0.00, 6.80)
+PASS raycast interaction Pickup_Fuse01_103
+STEP PASS 38 E Pickup_Fuse01_103
+STEP PASS 39 CC (4.00, 0.00, 6.80)
+PASS actual player blocked by 103 loaded rack start=(4.08, 0.03, 6.80) end=(3.23, 0.03, 6.80)
+STEP PASS 40 Solid push 103 loaded rack
+STEP PASS 41 CC (6.00, 0.00, 6.80)
+STEP PASS 42 CC (6.00, 0.00, 0.00)
+STEP PASS 43 CC (27.00, 0.00, 0.00)
+STEP PASS 44 CC (27.00, 0.00, -5.80)
+STEP PASS 45 CC (27.20, 0.00, -8.50)
+PASS actual player blocked by 105 patient bed start=(27.19, 0.03, -8.41) end=(26.72, 0.03, -8.41)
+STEP PASS 46 Solid push 105 patient bed
+STEP PASS 47 CC (27.20, 0.00, -8.50)
+STEP PASS 48 CC (27.20, 0.00, -9.60)
+PASS raycast interaction Document_echo_research_105
+STEP PASS 49 E Document_echo_research_105
+STEP PASS 50 Escape overlay
+STEP PASS 51 CC (27.20, 0.00, -6.00)
+STEP PASS 52 CC (27.00, 0.00, -4.00)
+STEP PASS 53 CC (27.00, 0.00, 0.00)
+STEP PASS 54 CC (18.00, 0.00, 0.80)
+PASS raycast interaction EngineeringDoor_104
+STEP PASS 55 E EngineeringDoor_104
+STEP PASS 56 Motor EngineeringDoor_104
+STEP PASS 57 CC (18.00, 0.00, 5.00)
+STEP PASS 58 CC (15.00, 0.00, 5.00)
+STEP PASS 59 CC (15.00, 0.00, 6.80)
+PASS raycast interaction Pickup_Fuse02_104
+STEP PASS 60 E Pickup_Fuse02_104
+STEP PASS 61 CC (16.20, 0.00, 6.80)
+STEP PASS 62 CC (16.20, 0.00, 9.80)
+PASS actual player blocked by 104 maintenance bench start=(16.20, 0.03, 9.71) end=(16.20, 0.03, 10.24)
+STEP PASS 63 Solid push 104 maintenance bench
+STEP PASS 64 CC (16.20, 0.00, 6.80)
+STEP PASS 65 CC (15.00, 0.00, 5.00)
+STEP PASS 66 CC (20.70, 0.00, 5.00)
+PASS raycast interaction FuseBox_104_Interaction
+STEP PASS 67 E FuseBox_104_Interaction
+STEP PASS 68 Button InstallFuse01
+STEP PASS 69 Button InstallFuse02
+STEP PASS 70 Escape overlay
+STEP PASS 71 CC (19.00, 0.00, 6.70)
+PASS raycast interaction Generator_104_Interaction
+STEP PASS 72 E Generator_104_Interaction
+PASS actual generator power state Native_PowerOn
+PASS actual circuit follows generator: Corridor1_0 / Native_PowerOn
+PASS isolated shadowless source Corridor1_0
+PASS actual circuit follows generator: Corridor1_1 / Native_PowerOn
+PASS isolated shadowless source Corridor1_1
+PASS actual circuit follows generator: Corridor1_2 / Native_PowerOn
+PASS isolated shadowless source Corridor1_2
+PASS actual circuit follows generator: Corridor2_0 / Native_PowerOn
+PASS isolated shadowless source Corridor2_0
+PASS actual circuit follows generator: Corridor2_1 / Native_PowerOn
+PASS isolated shadowless source Corridor2_1
+PASS actual circuit follows generator: Corridor2_2 / Native_PowerOn
+PASS isolated shadowless source Corridor2_2
+PASS actual circuit follows generator: Corridor2_3 / Native_PowerOn
+PASS isolated shadowless source Corridor2_3
+PASS actual circuit follows generator: Reception / Native_PowerOn
+PASS isolated shadowless source Reception
+PASS actual circuit follows generator: Stairwell / Native_PowerOn
+PASS isolated shadowless source Stairwell
+PASS actual circuit follows generator: FixtureRoom_102_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_102_Diffuser
+PASS actual circuit follows generator: FixtureRoom_103_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_103_Diffuser
+PASS actual circuit follows generator: FixtureRoom_104_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_104_Diffuser
+PASS actual circuit follows generator: FixtureRoom_105_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_105_Diffuser
+PASS actual circuit follows generator: FixtureRoom_201_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_201_Diffuser
+PASS actual circuit follows generator: FixtureRoom_202_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_202_Diffuser
+PASS actual circuit follows generator: FixtureRoom_203_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_203_Diffuser
+PASS actual circuit follows generator: FixtureRoom_204_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_204_Diffuser
+PASS actual circuit follows generator: FixtureRoom_205_Diffuser / Native_PowerOn
+PASS isolated shadowless source FixtureRoom_205_Diffuser
+PASS actual circuit follows generator: F3_StairWest_Light / Native_PowerOn
+PASS isolated shadowless source F3_StairWest_Light
+PASS actual circuit follows generator: F3_StairEast_Light / Native_PowerOn
+PASS isolated shadowless source F3_StairEast_Light
+PASS actual circuit follows generator: F3_StairSoffitWash_Light / Native_PowerOn
+PASS isolated shadowless source F3_StairSoffitWash_Light
+PASS actual circuit follows generator: F3_Corridor_-6.5_Light / Native_PowerOn
+PASS isolated shadowless source F3_Corridor_-6.5_Light
+PASS actual circuit follows generator: F3_Corridor_-0.5_Light / Native_PowerOn
+PASS isolated shadowless source F3_Corridor_-0.5_Light
+PASS actual circuit follows generator: F3_Corridor_5.5_Light / Native_PowerOn
+PASS isolated shadowless source F3_Corridor_5.5_Light
+PASS actual circuit follows generator: F3_Corridor_11.5_Light / Native_PowerOn
+PASS isolated shadowless source F3_Corridor_11.5_Light
+PASS actual circuit follows generator: F3_Room301_Light / Native_PowerOn
+PASS isolated shadowless source F3_Room301_Light
+PASS actual circuit follows generator: F3_Room302_Light / Native_PowerOn
+PASS isolated shadowless source F3_Room302_Light
+PASS actual circuit follows generator: F3_Room303_Front_Light / Native_PowerOn
+PASS isolated shadowless source F3_Room303_Front_Light
+PASS actual circuit follows generator: F3_Room303_Rear_Light / Native_PowerOn
+PASS isolated shadowless source F3_Room303_Rear_Light
+PASS actual circuit follows generator: F3_Room304_Light / Native_PowerOn
+PASS isolated shadowless source F3_Room304_Light
+PASS native generator event powers lighting controller
+PASS powered circuit Corridor1_0
+PASS powered circuit Corridor1_1
+PASS powered circuit Corridor1_2
+PASS powered circuit Corridor2_0
+PASS powered circuit Corridor2_1
+PASS powered circuit Corridor2_2
+PASS powered circuit Corridor2_3
+PASS powered circuit Reception
+PASS powered circuit Stairwell
+PASS powered circuit FixtureRoom_102_Diffuser
+PASS powered circuit FixtureRoom_103_Diffuser
+PASS powered circuit FixtureRoom_104_Diffuser
+PASS powered circuit FixtureRoom_105_Diffuser
+PASS powered circuit FixtureRoom_201_Diffuser
+PASS powered circuit FixtureRoom_202_Diffuser
+PASS powered circuit FixtureRoom_203_Diffuser
+PASS powered circuit FixtureRoom_204_Diffuser
+PASS powered circuit FixtureRoom_205_Diffuser
+PASS powered circuit F3_StairWest_Light
+PASS powered circuit F3_StairEast_Light
+PASS powered circuit F3_StairSoffitWash_Light
+PASS powered circuit F3_Corridor_-6.5_Light
+PASS powered circuit F3_Corridor_-0.5_Light
+PASS powered circuit F3_Corridor_5.5_Light
+PASS powered circuit F3_Corridor_11.5_Light
+PASS powered circuit F3_Room301_Light
+PASS powered circuit F3_Room302_Light
+PASS powered circuit F3_Room303_Front_Light
+PASS powered circuit F3_Room303_Rear_Light
+PASS powered circuit F3_Room304_Light
+STEP PASS 73 06A authoritative power lighting
+STEP PASS 74 CC (18.00, 0.00, 5.00)
+STEP PASS 75 CC (18.00, 0.00, 0.00)
+STEP PASS 76 CC (0.60, 0.00, -0.80)
+PASS raycast interaction StairPowerGate_West
+STEP PASS 77 E StairPowerGate_West
+STEP PASS 78 Motor StairPowerGate_West
+PASS raycast interaction StairPowerGate_East
+STEP PASS 79 E StairPowerGate_East
+STEP PASS 80 Motor StairPowerGate_East
+STEP PASS 81 CC (1.00, 0.00, -4.00)
+STEP PASS 82 CC (1.00, 2.00, -13.00)
+STEP PASS 83 CC (5.00, 2.00, -13.00)
+STEP PASS 84 CC (5.00, 4.00, -3.20)
+STEP PASS 85 CC (5.00, 4.00, 0.00)
+PASS Watcher dormant before optional wing
+STEP PASS 86 Start optional Floor03 round trip
+STEP PASS 87 CC (5.00, 4.00, -3.20)
+STEP PASS 88 CC (1.00, 4.00, -3.20)
+STEP PASS 89 CC (1.00, 4.00, -4.00)
+STEP PASS 90 CC (1.00, 6.00, -13.00)
+STEP PASS 91 CC (5.00, 6.00, -13.00)
+STEP PASS 92 CC (5.00, 8.00, -3.20)
+STEP PASS 93 CC (5.00, 8.00, -0.50)
+STEP PASS 94 CC (-4.50, 8.00, -0.50)
+STEP PASS 95 CC (-4.50, 8.00, 3.00)
+STEP PASS 96 CC (-6.70, 8.00, 3.00)
+PASS Room301 reached by physical traversal
+STEP PASS 97 Room301 reachable
+STEP PASS 98 CC (-4.50, 8.00, 3.00)
+STEP PASS 99 CC (-4.50, 8.00, -0.50)
+STEP PASS 100 CC (2.50, 8.00, -0.50)
+STEP PASS 101 CC (2.50, 8.00, 5.00)
+STEP PASS 102 CC (3.20, 8.00, 5.00)
+PASS Room302 reached by physical traversal
+STEP PASS 103 Room302 reachable
+STEP PASS 104 CC (2.50, 8.00, 5.00)
+STEP PASS 105 CC (2.50, 8.00, -0.50)
+STEP PASS 106 CC (10.50, 8.00, -0.50)
+STEP PASS 107 CC (10.50, 8.00, 5.00)
+STEP PASS 108 CC (10.50, 8.00, 6.50)
+PASS actual player blocked by 303 experiment bed start=(10.50, 8.03, 6.42) end=(11.58, 8.03, 6.42)
+STEP PASS 109 Solid push 303 experiment bed
+STEP PASS 110 CC (10.50, 8.00, 6.50)
+STEP PASS 111 CC (10.50, 8.00, 9.00)
+PASS future reveal marker exact position retained; actual player traversed centre of reserved area
+STEP PASS 112 Subject017 reveal clearance
+STEP PASS 113 CC (13.10, 8.00, 10.70)
+PASS Room303 reached by physical traversal
+STEP PASS 114 Room303 reachable
+STEP PASS 115 CC (10.50, 8.00, 9.00)
+STEP PASS 116 CC (10.50, 8.00, 5.00)
+STEP PASS 117 CC (10.50, 8.00, -0.50)
+STEP PASS 118 CC (-5.00, 8.00, -0.50)
+STEP PASS 119 CC (-5.00, 8.00, -5.50)
+PASS Room304 reached by physical traversal
+STEP PASS 120 Room304 reachable
+STEP PASS 121 CC (-5.00, 8.00, -0.50)
+STEP PASS 122 CC (5.00, 8.00, -0.50)
+STEP PASS 123 CC (5.00, 8.00, -3.20)
+STEP PASS 124 CC (5.00, 6.00, -13.00)
+STEP PASS 125 CC (1.00, 6.00, -13.00)
+STEP PASS 126 CC (1.00, 4.00, -3.20)
+STEP PASS 127 CC (5.00, 4.00, -3.20)
+STEP PASS 128 CC (5.00, 4.00, 0.00)
+PASS optional exploration preserves inventory and progression
+PASS Floor03 does not trigger the Floor02 reveal
+STEP PASS 129 Returned from optional Floor03
+STEP PASS 130 CC (-15.50, 4.00, 0.00)
+STEP PASS 131 CC (-15.50, 4.00, 10.50)
+PASS raycast interaction Document_patient_echo_017
+PASS approved readable clue
+STEP PASS 132 Read patient clue201
+STEP PASS 133 Escape overlay
+STEP PASS 134 CC (-15.50, 4.00, 0.00)
+STEP PASS 135 CC (-5.50, 4.00, 0.00)
+STEP PASS 136 CC (-5.50, 4.00, 3.40)
+HORROR EVENT 0 at 110.98
+AI Patrol at 110.98
+AI Alert at 111.697
+AI Chase at 112.4987
+STEP PASS 137 Wait natural Chase
+STEP PASS 138 Capture native Chase visibility
+STEP PASS 139 CC (-5.50, 4.00, 0.00)
+STEP PASS 140 CC (5.00, 4.00, 0.00)
+STEP PASS 141 CC (5.00, 4.00, -3.20)
+AI Search at 116.1239
+STEP PASS 142 CC (5.00, 2.00, -13.00)
+STEP PASS 143 CC (1.00, 2.00, -13.00)
+STEP PASS 144 CC (1.00, 0.00, -3.20)
+STEP PASS 145 CC (1.00, 0.00, 0.00)
+STEP PASS 146 CC (-6.00, 0.00, 0.00)
+AI Patrol at 124.1286
+STEP PASS 147 Escape and wait safe patrol gap
+STEP PASS 148 CC (1.00, 0.00, 0.00)
+STEP PASS 149 CC (1.00, 0.00, -4.00)
+STEP PASS 150 CC (1.00, 2.00, -13.00)
+STEP PASS 151 CC (5.00, 2.00, -13.00)
+STEP PASS 152 CC (5.00, 4.00, -3.20)
+STEP PASS 153 CC (5.00, 4.00, 0.00)
+HORROR EVENT 1 at 153.929
+STEP PASS 154 CC (5.50, 4.00, 4.50)
+STEP PASS 155 CC (3.00, 4.00, 4.50)
+PASS raycast interaction Keypad_203_Interaction
+STEP PASS 156 E Keypad_203_Interaction
+STEP PASS 157 Read keypad one second
+STEP PASS 158 Button Digit1
+STEP PASS 159 Button Digit4
+STEP PASS 160 Button Digit0
+STEP PASS 161 Button Digit8
+STEP PASS 162 Button Confirm
+STEP PASS 163 Escape overlay
+STEP PASS 164 CC (5.50, 4.00, 4.50)
+STEP PASS 165 CC (5.50, 4.00, 8.80)
+STEP PASS 166 CC (5.50, 4.00, 4.50)
+STEP PASS 167 CC (5.50, 4.00, 0.00)
+AI Alert at 158.8662
+AI Chase at 159.6686
+STEP PASS 168 CC (15.50, 4.00, 0.80)
+PASS raycast interaction ControlDoor_204
+STEP PASS 169 E ControlDoor_204
+STEP PASS 170 Motor ControlDoor_204
+AI Search at 161.6537
+STEP PASS 171 CC (15.50, 4.00, 5.00)
+STEP PASS 172 CC (15.50, 4.00, 10.30)
+PASS raycast interaction IsolationConsole_204_Interaction
+STEP PASS 173 E IsolationConsole_204_Interaction
+STEP PASS 174 CC (15.50, 4.00, 5.00)
+STEP PASS 175 CC (15.50, 4.00, 0.00)
+STEP PASS 176 CC (25.50, 4.00, 0.80)
+PASS raycast interaction IsolationDoor_205
+STEP PASS 177 E IsolationDoor_205
+STEP PASS 178 Motor IsolationDoor_205
+HORROR EVENT 2 at 168.3624
+STEP PASS 179 CC (25.50, 4.00, 4.50)
+STEP PASS 180 CC (23.00, 4.00, 6.00)
+AI Patrol at 169.6575
+STEP PASS 181 CC (23.00, 4.00, 10.40)
+PASS raycast interaction Pickup_EscapeKey_205
+STEP PASS 182 E Pickup_EscapeKey_205
+STEP PASS 183 CC (24.20, 4.00, 10.40)
+STEP PASS 184 CC (24.20, 4.00, 13.80)
+STEP PASS 185 CC (28.00, 4.00, 13.80)
+PASS raycast interaction Document_photograph_017
+STEP PASS 186 E Document_photograph_017
+STEP PASS 187 Escape overlay
+STEP PASS 188 CC (24.20, 4.00, 13.80)
+STEP PASS 189 CC (24.20, 4.00, 10.40)
+STEP PASS 190 CC (23.00, 4.00, 10.40)
+STEP PASS 191 CC (23.00, 4.00, 6.00)
+STEP PASS 192 CC (25.50, 4.00, 4.50)
+STEP PASS 193 CC (25.50, 4.00, 0.00)
+STEP PASS 194 CC (5.00, 4.00, 0.00)
+STEP PASS 195 CC (5.00, 4.00, -3.20)
+STEP PASS 196 CC (5.00, 2.00, -13.00)
+STEP PASS 197 CC (1.00, 2.00, -13.00)
+STEP PASS 198 CC (1.00, 0.00, -3.20)
+STEP PASS 199 CC (1.00, 0.00, 0.00)
+STEP PASS 200 CC (-20.00, 0.00, 0.00)
+STEP PASS 201 CC (-23.60, 0.00, -0.80)
+PASS raycast interaction MainExitDoor_101
+STEP PASS 202 E MainExitDoor_101
+STEP PASS 203 Motor MainExitDoor_101
+PASS live critical route finishes with correct progression
+PASS live AI Chase/Search/Patrol occurred during full progression
+PASS player escaped active enemy and observed successful Completion UI
+PASS approved audio cues played across gameplay events
+PASS one AudioListener after full route
+PASS horror cue fires exactly once 0
+PASS horror cue fires exactly once 1
+PASS horror cue fires exactly once 2
+STEP PASS 204 Validate completed world
+STEP PASS 205 Capture ending UI
+STEP PASS 206 Wait screenshot end frame
+RESULT PASS 207 live steps; seconds=192.0359

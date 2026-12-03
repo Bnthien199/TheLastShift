@@ -1,0 +1,1 @@
+Mốc: Prompt 03A — PASS. 58/58 EditMode (38 regression +20 mới), 5/5 Play Mode pickup probes đạt; Console sạch. Scene lưu 802 objects, 1 player/camera/listener, không PlayerInput. Xem PROMPT_03A_REPORT.md và Validation/Prompt03A. Chưa physical keyboard QA; sẵn sàng Prompt 03B.

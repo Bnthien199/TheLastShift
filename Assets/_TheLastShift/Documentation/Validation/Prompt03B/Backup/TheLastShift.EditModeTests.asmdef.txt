@@ -1,0 +1,14 @@
+{
+  "name": "TheLastShift.EditModeTests",
+  "rootNamespace": "TheLastShift.Tests",
+  "references": [
+    "TheLastShift.Runtime",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,7 @@
+Succeeded
+StandaloneWindows64
+F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Builds/Windows/ReleaseCandidate08C1B/TheLastShift.exe
+00:00:27.7314722
+Bytes: 124587281
+Errors: 0 Warnings: 1
+Warning: Assets\_TheLastShift\Scripts\UI\EchoEndingSequence.cs(32,15): warning CS0108: 'EchoEndingSequence.tag' hides inherited member 'Component.tag'. Use the new keyword if hiding was intended.

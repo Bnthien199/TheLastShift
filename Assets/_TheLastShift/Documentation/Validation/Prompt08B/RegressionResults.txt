@@ -1,0 +1,1 @@
+Executed in08B:254/254 EditMode PASS;20/20 PlayMode PASS;0failed/skip. Editor automated route112/112 steps129.6745s. Natural ending70s +3Replay/Skip/Menu/newgame PASS. Probes are not additional NUnit tests. Standalone full route NOT VERIFIED.

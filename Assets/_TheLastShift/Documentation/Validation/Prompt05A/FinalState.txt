@@ -1,0 +1,1 @@
+scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity dirty=False Play=False compiling=False prefab=True navData=Assets/_TheLastShift/Settings/Navigation/WatcherFloor02.asset

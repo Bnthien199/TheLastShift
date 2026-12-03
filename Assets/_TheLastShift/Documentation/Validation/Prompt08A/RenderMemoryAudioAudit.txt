@@ -1,0 +1,4 @@
+Runtime mesh bytes=1720464 body mesh references=1
+Renderers=687 lights=21 shadowed lights=0 URP additional lights/object=4
+AudioSources=16 activeAudio=0 listeners=1
+No rendering/lighting/source settings changed. No content/audio mastering validation.

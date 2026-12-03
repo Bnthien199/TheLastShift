@@ -1,0 +1,1 @@
+PASS one initial QA spawn at real portal exit, then actual agent movement, full live skin checks, no further Warp/translation. meanMotorMs=0.365827408920667 maxMotorMs=7.3248 nodes=4058

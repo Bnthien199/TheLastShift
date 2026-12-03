@@ -1,0 +1,9 @@
+Compared 3145 original components; after save/reload.
+Visual-only differences:
+StaffWorkSurface MeshFilter
+StaffWorkSurface MeshRenderer
+StaffStorage_-20 MeshFilter
+StaffStorage_-20 MeshRenderer
+StaffStorage_-16 MeshFilter
+StaffStorage_-16 MeshRenderer
+Unexpected: 0

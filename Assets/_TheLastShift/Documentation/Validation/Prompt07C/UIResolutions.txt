@@ -1,0 +1,16 @@
+03_ECHO017_ClassifiedRecord Resolution=1920x1080 texts=5 buttons=1 issues=0 
+04_ECHO017_Revelation Resolution=1920x1080 texts=5 buttons=1 issues=0 
+05_MemoryLoop_Cycle128 Resolution=1920x1080 texts=5 buttons=1 issues=0 
+07_FinalTitle Resolution=1920x1080 texts=5 buttons=1 issues=0 
+08_Credits Resolution=1920x1080 texts=6 buttons=2 issues=0 
+03_ECHO017_ClassifiedRecord Resolution=1600x900 texts=5 buttons=1 issues=0 
+04_ECHO017_Revelation Resolution=1600x900 texts=5 buttons=1 issues=0 
+05_MemoryLoop_Cycle128 Resolution=1600x900 texts=5 buttons=1 issues=0 
+07_FinalTitle Resolution=1600x900 texts=5 buttons=1 issues=0 
+08_Credits Resolution=1600x900 texts=6 buttons=2 issues=0 
+03_ECHO017_ClassifiedRecord Resolution=1366x768 texts=5 buttons=1 issues=0 
+04_ECHO017_Revelation Resolution=1366x768 texts=5 buttons=1 issues=0 
+05_MemoryLoop_Cycle128 Resolution=1366x768 texts=5 buttons=1 issues=0 
+07_FinalTitle Resolution=1366x768 texts=5 buttons=1 issues=0 
+08_Credits Resolution=1366x768 texts=6 buttons=2 issues=0 
+PASS isolated presentation QA: time advanced through public scheduler; world/progression untouched

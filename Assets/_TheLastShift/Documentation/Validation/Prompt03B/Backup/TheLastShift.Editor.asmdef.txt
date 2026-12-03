@@ -1,0 +1,10 @@
+{
+  "name": "TheLastShift.Editor",
+  "rootNamespace": "TheLastShift.Editor",
+  "references": [
+    "TheLastShift.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

@@ -1,0 +1,1 @@
+Installed NVIDIA FrameViewSDK/bin/PresentMon_x64.exe: capture attempts returned exit1, no frame CSV, stdout/stderr empty. Help was readable. No FPS/GPU timings inferred. No admin/security UI bypass or substitute Editor frame data used.

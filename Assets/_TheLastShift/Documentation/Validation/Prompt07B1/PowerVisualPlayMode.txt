@@ -1,0 +1,26 @@
+PASS fresh pre-power
+PASS test-only real pickup API Pickup_FlashlightPickup_101
+PASS owned flashlight on
+PASS flashlight off for same-pose comparison
+PASS test-only real pickup API Pickup_Fuse01_103
+PASS test-only real pickup API Pickup_Fuse02_104
+PASS both real fuses installed via test-only puzzle API
+PASS actual generator raycast interaction
+PASS native power event
+PASS power/flicker Corridor1_0 actual=1.8 configured=1.8
+PASS powered emissive surface Fixture_0_Diffuser
+PASS power/flicker Corridor1_1 actual=2.1 configured=2.1
+PASS powered emissive surface Fixture_1_Diffuser
+PASS power/flicker Corridor1_2 actual=1.62449 configured=1.65
+PASS powered emissive surface Fixture_2_Diffuser
+PASS power/flicker Corridor2_0 actual=1.77816 configured=1.8
+PASS powered emissive surface Fixture_0_Diffuser
+PASS power/flicker Corridor2_1 actual=1.47461 configured=1.5
+PASS powered emissive surface Fixture_1_Diffuser
+PASS power/flicker Corridor2_2 actual=1.95 configured=1.95
+PASS powered emissive surface Fixture_2_Diffuser
+PASS power/flicker Corridor2_3 actual=1.532652 configured=1.55
+PASS powered emissive surface Fixture_3_Diffuser
+PASS actual locked exit rejects missing escape_key
+PASS no completion without key
+RESULT PASS. Isolated setup uses pose changes/pickup and fuse APIs; not a full route.

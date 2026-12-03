@@ -1,0 +1,6 @@
+PASS cloned player CharacterController physically blocked: 202 operating table start=(-5.50, 4.03, 6.80) end=(-5.50, 4.03, 7.65)
+PASS cloned player CharacterController physically blocked: 205 isolation bed start=(26.00, 4.03, 7.30) end=(26.00, 4.03, 8.57)
+PASS cloned player CharacterController physically blocked: 201 overflow bed start=(-17.50, 4.03, 6.60) end=(-17.50, 4.03, 5.39)
+PASS cloned player CharacterController physically blocked: 203 lab workstation start=(4.50, 4.03, 8.90) end=(3.40, 4.03, 8.90)
+PASS cloned player CharacterController physically blocked: 204 control console start=(15.50, 4.03, 9.90) end=(15.50, 4.03, 11.10)
+PASS cloned player CharacterController physically blocked: Corridor02 medical cart start=(-10.50, 4.03, 0.15) end=(-10.50, 4.03, 1.53)

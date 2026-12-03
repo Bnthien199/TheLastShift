@@ -1,0 +1,124 @@
+InitialOFF,0,Corridor1_0,0.018,True
+InitialOFF,1,Corridor1_1,0.023,True
+InitialOFF,2,Corridor1_2,0.018,True
+InitialOFF,3,Corridor2_0,0.017,True
+InitialOFF,4,Corridor2_1,0.012,True
+InitialOFF,5,Corridor2_2,0.020,True
+InitialOFF,6,Corridor2_3,0.014,True
+InitialOFF,7,Reception,0.450,True
+InitialOFF,8,Stairwell,2.000,True
+InitialOFF,9,FixtureRoom_102_Diffuser,0.230,True
+InitialOFF,10,FixtureRoom_103_Diffuser,0.280,True
+InitialOFF,11,FixtureRoom_104_Diffuser,0.320,True
+InitialOFF,12,FixtureRoom_105_Diffuser,0.480,True
+InitialOFF,13,FixtureRoom_201_Diffuser,0.480,True
+InitialOFF,14,FixtureRoom_202_Diffuser,0.600,True
+InitialOFF,15,FixtureRoom_203_Diffuser,0.480,True
+InitialOFF,16,FixtureRoom_204_Diffuser,0.480,True
+InitialOFF,17,FixtureRoom_205_Diffuser,0.700,True
+InitialOFF,18,F3_StairWest_Light,0.025,True
+InitialOFF,19,F3_StairEast_Light,0.025,True
+InitialOFF,20,F3_StairSoffitWash_Light,0.015,True
+InitialOFF,21,F3_Corridor_-6.5_Light,0.018,True
+InitialOFF,22,F3_Corridor_-0.5_Light,0.018,True
+InitialOFF,23,F3_Corridor_5.5_Light,0.018,True
+InitialOFF,24,F3_Corridor_11.5_Light,0.018,True
+InitialOFF,25,F3_Room301_Light,0.000,False
+InitialOFF,26,F3_Room302_Light,0.000,False
+InitialOFF,27,F3_Room303_Front_Light,0.000,False
+InitialOFF,28,F3_Room303_Rear_Light,0.000,False
+InitialOFF,29,F3_Room304_Light,0.000,False
+GeneratorON,0,Corridor1_0,8.500,True
+GeneratorON,1,Corridor1_1,9.000,True
+GeneratorON,2,Corridor1_2,8.000,True
+GeneratorON,3,Corridor2_0,1.800,True
+GeneratorON,4,Corridor2_1,1.500,True
+GeneratorON,5,Corridor2_2,1.950,True
+GeneratorON,6,Corridor2_3,1.550,True
+GeneratorON,7,Reception,10.000,True
+GeneratorON,8,Stairwell,19.000,True
+GeneratorON,9,FixtureRoom_102_Diffuser,1.650,True
+GeneratorON,10,FixtureRoom_103_Diffuser,1.850,True
+GeneratorON,11,FixtureRoom_104_Diffuser,2.400,True
+GeneratorON,12,FixtureRoom_105_Diffuser,1.650,True
+GeneratorON,13,FixtureRoom_201_Diffuser,1.650,True
+GeneratorON,14,FixtureRoom_202_Diffuser,5.000,True
+GeneratorON,15,FixtureRoom_203_Diffuser,1.650,True
+GeneratorON,16,FixtureRoom_204_Diffuser,1.650,True
+GeneratorON,17,FixtureRoom_205_Diffuser,1.400,True
+GeneratorON,18,F3_StairWest_Light,17.500,True
+GeneratorON,19,F3_StairEast_Light,17.500,True
+GeneratorON,20,F3_StairSoffitWash_Light,12.000,True
+GeneratorON,21,F3_Corridor_-6.5_Light,10.000,True
+GeneratorON,22,F3_Corridor_-0.5_Light,10.000,True
+GeneratorON,23,F3_Corridor_5.5_Light,10.000,True
+GeneratorON,24,F3_Corridor_11.5_Light,10.000,True
+GeneratorON,25,F3_Room301_Light,10.000,True
+GeneratorON,26,F3_Room302_Light,10.000,True
+GeneratorON,27,F3_Room303_Front_Light,10.200,True
+GeneratorON,28,F3_Room303_Rear_Light,12.000,True
+GeneratorON,29,F3_Room304_Light,7.500,True
+12 up lower rail approach,False,(0.999, 0.030, -3.535),(1.000, 1.230, -8.050),278,278,0.0000,0.0381,3.000
+inner rail y=1.2 blocked player at (2.260, 1.230, -8.050)
+rail-return,False,(2.260, 1.230, -8.050),(1.096, 1.230, -8.142),65,65,0.0000,0.0000,3.000
+12 up west,False,(1.096, 1.230, -8.142),(1.002, 2.030, -12.896),287,287,0.0000,0.0394,3.000
+12 up intermediate landing,False,(1.002, 2.030, -12.896),(4.901, 2.030, -12.997),220,220,0.0000,0.0000,3.000
+12 up east,False,(4.901, 2.030, -12.997),(4.999, 4.030, -3.309),519,519,0.0000,0.0428,3.000
+floor2 transfer west,False,(4.999, 4.030, -3.309),(1.101, 4.030, -3.203),222,222,0.0000,0.0000,3.000
+23 up lower rail approach,False,(1.101, 4.030, -3.203),(1.002, 5.230, -8.039),298,298,0.0000,0.0369,3.000
+inner rail y=5.2 blocked player at (2.270, 5.230, -8.039)
+rail-return,False,(2.270, 5.230, -8.039),(1.096, 5.230, -8.142),62,62,0.0000,0.0000,3.000
+23 up west,False,(1.096, 5.230, -8.142),(1.002, 6.030, -12.885),280,280,0.0000,0.0340,3.000
+23 up intermediate landing,False,(1.002, 6.030, -12.885),(4.893, 6.030, -12.997),225,225,0.0000,0.0000,3.000
+23 up east,False,(4.893, 6.030, -12.997),(4.999, 8.030, -3.308),523,523,0.0000,0.0435,3.000
+23 down east,False,(4.999, 8.030, -3.308),(5.000, 6.030, -12.894),500,603,0.0564,0.0000,3.000
+23 down intermediate landing,False,(5.000, 6.030, -12.894),(1.112, 6.030, -12.997),216,216,0.0000,0.0000,3.000
+23 down west,False,(1.112, 6.030, -12.997),(1.001, 4.039, -3.696),392,468,0.0547,0.0000,3.000
+floor2 transfer east,False,(1.001, 4.039, -3.696),(4.901, 4.030, -3.212),162,162,0.0000,0.0000,3.000
+12 down east,False,(4.901, 4.030, -3.212),(4.999, 2.030, -12.893),455,546,0.0563,0.0000,3.000
+12 down intermediate landing,False,(4.999, 2.030, -12.893),(1.101, 2.030, -12.997),208,208,0.0000,0.0000,3.000
+12 down west,False,(1.101, 2.030, -12.997),(1.001, 0.065, -3.711),415,495,0.0543,0.0000,3.000
+12 up west,True,(1.001, 0.065, -3.711),(1.000, 2.030, -12.885),324,324,0.0000,0.0578,5.000
+12 up intermediate landing,True,(1.000, 2.030, -12.885),(4.903, 2.030, -12.997),130,130,0.0000,0.0000,5.000
+12 up east,True,(4.903, 2.030, -12.997),(4.999, 4.030, -3.285),307,307,0.0000,0.0627,5.000
+floor2 transfer west,True,(4.999, 4.030, -3.285),(1.087, 4.030, -3.202),130,130,0.0000,0.0000,5.000
+23 up west,True,(1.087, 4.030, -3.202),(1.001, 6.030, -12.907),360,360,0.0000,0.0612,5.000
+23 up intermediate landing,True,(1.001, 6.030, -12.907),(4.902, 6.030, -12.998),136,136,0.0000,0.0000,5.000
+23 up east,True,(4.902, 6.030, -12.998),(4.999, 8.030, -3.302),311,311,0.0000,0.0675,5.000
+23 down east,True,(4.999, 8.030, -3.302),(5.000, 6.030, -12.890),243,362,0.0650,0.0000,5.000
+23 down intermediate landing,True,(5.000, 6.030, -12.890),(1.113, 6.030, -12.997),134,134,0.0000,0.0000,5.000
+23 down west,True,(1.113, 6.030, -12.997),(1.001, 4.101, -3.698),207,305,0.0647,0.0000,5.000
+floor2 transfer east,True,(1.001, 4.101, -3.698),(4.897, 4.030, -3.213),129,132,0.0184,0.0000,5.000
+12 down east,True,(4.897, 4.030, -3.213),(4.999, 2.030, -12.891),240,355,0.0654,0.0000,5.000
+12 down intermediate landing,True,(4.999, 2.030, -12.891),(1.094, 2.030, -12.997),135,135,0.0000,0.0000,5.000
+12 down west,True,(1.094, 2.030, -12.997),(1.001, 0.109, -3.714),210,306,0.0656,0.0000,5.000
+RetryOFF,0,Corridor1_0,0.018,True
+RetryOFF,1,Corridor1_1,0.023,True
+RetryOFF,2,Corridor1_2,0.018,True
+RetryOFF,3,Corridor2_0,0.017,True
+RetryOFF,4,Corridor2_1,0.012,True
+RetryOFF,5,Corridor2_2,0.020,True
+RetryOFF,6,Corridor2_3,0.014,True
+RetryOFF,7,Reception,0.450,True
+RetryOFF,8,Stairwell,2.000,True
+RetryOFF,9,FixtureRoom_102_Diffuser,0.230,True
+RetryOFF,10,FixtureRoom_103_Diffuser,0.280,True
+RetryOFF,11,FixtureRoom_104_Diffuser,0.320,True
+RetryOFF,12,FixtureRoom_105_Diffuser,0.480,True
+RetryOFF,13,FixtureRoom_201_Diffuser,0.480,True
+RetryOFF,14,FixtureRoom_202_Diffuser,0.600,True
+RetryOFF,15,FixtureRoom_203_Diffuser,0.480,True
+RetryOFF,16,FixtureRoom_204_Diffuser,0.480,True
+RetryOFF,17,FixtureRoom_205_Diffuser,0.700,True
+RetryOFF,18,F3_StairWest_Light,0.025,True
+RetryOFF,19,F3_StairEast_Light,0.025,True
+RetryOFF,20,F3_StairSoffitWash_Light,0.015,True
+RetryOFF,21,F3_Corridor_-6.5_Light,0.018,True
+RetryOFF,22,F3_Corridor_-0.5_Light,0.018,True
+RetryOFF,23,F3_Corridor_5.5_Light,0.018,True
+RetryOFF,24,F3_Corridor_11.5_Light,0.018,True
+RetryOFF,25,F3_Room301_Light,0.000,False
+RetryOFF,26,F3_Room302_Light,0.000,False
+RetryOFF,27,F3_Room303_Front_Light,0.000,False
+RetryOFF,28,F3_Room303_Rear_Light,0.000,False
+RetryOFF,29,F3_Room304_Light,0.000,False

@@ -1,0 +1,33 @@
+# PROJECT STATUS — THE LAST SHIFT
+
+Ngày: 16/10/2026 (Asia/Bangkok).
+Mốc: Prompt05A — The Watcher NavMesh, Patrol & Player Detection.
+Trạng thái: **PASS trong scope05A**.
+
+## Foundation hiện tại
+
+- Giữ toàn bộ04B: sáu cửa/conditions, fuse/generator/power, keypad1408, console/isolation, escape_key/ExitReady, Inventory/Inspect/flashlight/UI/input.
+- Một prefab Enemies/TheWatcher, một instance active trong Room202 tại(-7.5,4.01,7), silhouette primitive2.2m, NavMeshAgent radius.32/height2.1/speed1.4/angular240.
+- Agent type The Watcher, NavMeshSurface Volume tầng2, baked Settings/Navigation/WatcherFloor02.asset. Không Floor1/stairs/locked204/205 trong vùng navigation.
+- Sáu waypoint serialized quanh202 và corridor201–203; wait.8s, arrival.25, path theo leg, retry1.5s/stuck8s.
+- Dormant→Patrol chỉ sau POWER_RESTORED +player vào trigger202. Idempotent, không instantiate thêm.
+- Detection11m/FOV95°/confirm.7s/eye2.02, ray respect solid walls/doors/floors; Alert dừng/quay nhìn, mất dấu2.5s→Patrol.
+- Chỉ có Dormant/Patrol/Alert; chưa chase/search/caught/damage/respawn. Không HUD/input/mission change.
+
+## Kiểm chứng
+
+- **138/138 EditMode PASS** =120 trước giữ nguyên byte +18 mới,0fail/skip.
+- **32/32 Play Watcher checks PASS**: actual CC trigger before/after power, natural Alert/loss, complete6-waypoint route/7arrivals/8path requests, agent grounded/tầng2.
+-3 actual Door204 LOS checks đạt: closed block, condition open, open visible.
+- **133/13304B regression assertions**,58 waypoint CC session sạch: critical path/exit vẫn hoàn tất.
+- NavMesh349vertices/153triangles; waypoint groundY4.01. SampleFloor1/stairlanding/204/205 đều false tại điểm audit.
+-968/968 object cũ preserved; scene988,6doors,1Watcher/camera/AudioListener/EventSystem. Không sửa source/test cũ, motor hoặc progression.
+- Validator0issue/missing script/broken prefab. Lỗi khởi tạo NavMeshPath ban đầu đã sửa, không tái hiện trong Play cuối; Console cuối1 warning transport WebSocket MCP, tool vẫn phản hồi.
+- HospitalLevel và NavMesh saved; Play dừng.
+
+## Handoff
+
+Xem PROMPT_05A_REPORT.md và Documentation/Validation/Prompt05A/ cho settings, tọa độ, backup, logs/probe và manual QA.
+Play Watcher probe có setup pose/cờ riêng, patrol dùng timeScale2 nhưng speed1.4 giữ nguyên; không nhận là physical keyboard hoặc full concurrent playthrough.
+Prefab visual không có solid collider/rig/animation; navigation chỉ subset tầng2. Chưa Windows build/focus QA.
+Sẵn sàng05B trên foundation này; chase/search/caught, NavMesh/cửa/cầu thang cho AI phải thiết kế và kiểm chứng riêng.

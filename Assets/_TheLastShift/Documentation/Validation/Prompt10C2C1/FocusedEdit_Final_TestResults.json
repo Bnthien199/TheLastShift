@@ -1,0 +1,74 @@
+{
+    "label": "FocusedEdit_Final",
+    "state": "Passed",
+    "utc": "2026-10-28T07:45:37.2633355Z",
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 60.6396438,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017Doorway10C2ATests.CorrectedClipsPreservePlantedContactsSegmentLengthsAndLoopWithoutFreezing(\"Crawl\")",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 0.5195701
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Doorway10C2ATests.CorrectedClipsPreservePlantedContactsSegmentLengthsAndLoopWithoutFreezing(\"FastCrawl\")",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 0.5621449
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Doorway10C2ATests.DenseSkinnedEnvelopeHasPositiveClearanceAtFiveDegreeYawAndPlantedStance(\"Crawl\",0.48f)",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 27.2185154
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Doorway10C2ATests.DenseSkinnedEnvelopeHasPositiveClearanceAtFiveDegreeYawAndPlantedStance(\"FastCrawl\",0.72f)",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 28.597366
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Doorway10C2ATests.SelectorRejectsLateRegistrationAndNeverMovesTheRoot",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 0.0062222
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Doorway10C2ATests.VariantSharesOriginalSkinMaterialsAvatarAndUnitScaleWithoutGameplayOwners",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 0.0159904
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Navigation10C2BTests.SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 1.4758239
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Navigation10C2BTests.SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 0.7482539
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1Tests.SweptProxyRejectsTheRecordedHeadWallCollisionPose",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 0.8267511
+        }
+    ]
+}

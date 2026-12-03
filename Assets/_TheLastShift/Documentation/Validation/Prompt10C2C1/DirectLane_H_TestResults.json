@@ -1,0 +1,18 @@
+{
+    "label": "DirectLane_H",
+    "state": "Passed",
+    "utc": "2026-10-28T07:20:58.4718220Z",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 27.4704415,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.CorridorReturn303AvoidsSearchExplosion",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 27.3780119
+        }
+    ]
+}

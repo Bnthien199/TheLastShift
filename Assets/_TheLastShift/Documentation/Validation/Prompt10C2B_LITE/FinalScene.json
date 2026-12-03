@@ -1,0 +1,18 @@
+{
+  "scene": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+  "dirty": false,
+  "subjectInactive": true,
+  "subjectPosition": [
+    10.5,
+    8.3,
+    9.0
+  ],
+  "subjectType": -334000983,
+  "rootMotion": false,
+  "missingScripts": 0,
+  "listeners": 1,
+  "lights": 33,
+  "timeScale": 1.0,
+  "captureFramerate": 0,
+  "watcherType": -1372625422
+}

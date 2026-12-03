@@ -1,0 +1,12 @@
+{
+  "Floor01": {
+    "sRGB_weighted_mean_reduction_percent": 45.55,
+    "linear_luminance_mean_reduction_percent": 63.46,
+    "method": "final screenshots; requested matching camera pose; ROI x8-92%,y18-88%; image proxy, not calibrated perception"
+  },
+  "Floor02": {
+    "sRGB_weighted_mean_reduction_percent": 56.41,
+    "linear_luminance_mean_reduction_percent": 75.38,
+    "method": "final screenshots; requested matching camera pose; ROI x8-92%,y18-88%; image proxy, not calibrated perception"
+  }
+}

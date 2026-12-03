@@ -1,0 +1,4 @@
+Original objects preserved: 968/968; scene total=988
+Differences=
+Previous source/test file differences=
+DoorControllers=6 Watchers=1 Cameras=1 AudioListeners=1 EventSystems=1

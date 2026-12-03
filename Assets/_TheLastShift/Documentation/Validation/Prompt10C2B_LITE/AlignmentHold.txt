@@ -1,0 +1,1 @@
+PASS native agent held at Door302 approach while narrow blend/20-degree heading correction completed; movement resumed only after alignment; runtime updatePosition=true/updateRotation=false.

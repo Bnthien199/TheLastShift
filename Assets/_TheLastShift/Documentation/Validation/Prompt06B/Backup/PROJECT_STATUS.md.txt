@@ -1,0 +1,34 @@
+# PROJECT STATUS — THE LAST SHIFT
+
+Ngày: 19/10/2026 (Asia/Bangkok).
+Mốc: Prompt 06A — Horror Lighting, Atmosphere & Audio Foundation.
+Trạng thái: **PASS trong scope 06A**.
+Âm thanh: **AUDIO SYSTEM READY / CONTENT PENDING** — chưa có AudioClip thực tế.
+
+## Hoàn thành
+
+- LightingStateController duy nhất trên LightingRoot, tái sử dụng hierarchy/fixtures: 18 circuit, 17 tăng sáng theo POWER_RESTORED, cầu thang luôn có ánh sáng nền.
+- Ambient lạnh giảm, đèn practical phòng và corridor có falloff; 202 là focal point, 205 đỏ trầm. Không thêm fog/Volume/package hoặc đổi quality.
+- EnvironmentAudioController duy nhất: hospital ambience +4 zone ưu tiên/fade; generator, sáu cửa, fuse, keypad, Watcher và Game Over hooks. Clip null im lặng an toàn.
+- Giữ nguyên Player/flashlight/input, inventory/Inspect/UI, progression/puzzle, door conditions/motor, Watcher FSM/NavMesh, Game Over và Retry.
+- Tám ảnh bắt buộc và các ảnh overlay thực tế đã lưu trong Validation/Prompt06A.
+- Không triển khai environment art/Watcher visual/horror events của06B.
+
+## Kiểm chứng
+
+- **171/171 EditMode PASS**, 0 fail/skip:154 baseline+17 mới; không sửa hoặc yếu hóa test cũ.
+- **110/110 full critical path steps PASS trong119.6548s**: flashlight/ownership/UI gates, fuses/generator/18circuit, stairs,201/reveal202,Chase/Search/escape, keypad/console205/key/exit; AI chạy liên tục, không actor Warp/item/flag injection.
+- **45 behavior checks PASS**, 8CC stair escape waypoints; **26 Retry/Input/Menu checks PASS**, gồm reset lighting/audio 06A.
+- **997/997 baseline objects giữ identity/name/pose/activation**;705renderers,21Lights,15AudioSources,1Camera/Listener/EventSystem,2Canvas,6doors/1Watcher.
+- NavMesh349vertices/153triangles giữ nguyên;43source/test/prefab baseline và PC_RPAsset giữ nguyên byte.
+- Validator0issue; không có compile/gameplay error quan sát được. Console cuối có1warning MCP transport `[WebSocket] Unexpected receive error: WebSocket is not initialised`, truy vấn vẫn hoạt động. HospitalLevel saved/clean,Play stopped.
+
+## Giới hạn và handoff
+
+14optional audio slots chưa có clip:1hospital,4zones,9events. Chưa có ambience/sound design để nghe hoặc xác minh cân âm.
+Đèn practical không realtime shadows để giữ chi phí; vẫn có thể rò sáng/thiếu contact shadow. Material/models còn greybox.
+Không đo FPS/GPU time, chưa Windows build/physical keyboard/focus QA. Retry vẫn load lại toàn HospitalLevel; checkpoint giữa màn DEFERRED.
+AI navigation vẫn giới hạn vùng tầng2 như05A/05B; không chase xuống thang/vào204/205, không hearing/final rig/model/cinematic.
+Sẵn sàng 06B; không coi là bản phát hành hoàn chỉnh.
+
+Xem PROMPT_06A_REPORT.md và Documentation/Validation/Prompt06A cho checkpoint, full results, scene preservation, probe sources, ảnh và manual acceptance.

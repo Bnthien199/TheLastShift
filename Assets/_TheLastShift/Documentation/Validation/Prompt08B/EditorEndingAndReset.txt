@@ -1,0 +1,9 @@
+EDITOR ONLY: authentic route -> natural ending; observation starts at elapsed=35.77765
+PHASE MemoryLoop elapsed=38.16581 timeScale=0
+PHASE FinalTitle elapsed=56.00084 timeScale=0
+PHASE Credits elapsed=70 timeScale=0
+PASS natural credits duration=70 scale=0
+PASS 3 Replay/Skip cycles
+PASS Menu scale=1
+PASS fresh new game empty inventory, power false, Dormant, scale1; double Start guarded
+RESULT PASS

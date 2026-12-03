@@ -1,0 +1,41 @@
+THE LAST SHIFT — 08B — PARTIAL / RELEASE CANDIDATE — NOT RELEASE-READY
+22/10/2026, Asia/Bangkok.
+
+BUILD SUCCEEDED: Windows x64, Mono, stripping Disabled, non-Development.
+Unity 6000.5.6f1 / URP 17.5.0; MainMenu then HospitalLevel.
+BuildReport: 124573273 bytes, ~168.7 seconds, 0 errors, 1 CS0108 warning (tag field).
+
+STANDALONE LAUNCH PASS (smoke scope): executable launches, Vietnamese MainMenu,
+Help open/close by mouse, Quit button exits, Start loads Reception without pink materials.
+Real screenshots are labeled Standalone. Editor captures are not standalone evidence.
+
+CURRENT REGRESSION: 254/254 EditMode, 20/20 PlayMode PASS in 08B.
+EDITOR ROUTE: 112/112 steps, 129.6745 seconds; no item/flag injection or actor Warp.
+Automation moves CharacterController each real frame, aims camera and uses actual raycast
+interaction/button events, waits for door motors and AI. This is not physical-keyboard testing.
+Natural Editor ending reaches Credits at 70 seconds unscaled; three Replay/Skip cycles,
+Menu and new-game reset pass. These do not prove a standalone full playthrough.
+
+STANDALONE FULL PLAYTHROUGH: NOT VERIFIED.
+Keyboard injection did not produce reliable game actions; user unable to test physical keys yet.
+Standalone log contains "Failed to create agent because there is no valid NavMesh" during scene
+initialization, although the baked NavMesh is packed in the build. Runtime Watcher must be verified
+before release; no unsupported AI/NavMesh change was applied based on this message alone.
+
+PERFORMANCE TARGET: NOT VERIFIED. PresentMon returned exit 1, no frame CSV.
+FPS/median/P95/P99/GPU timings are unavailable. Process CPU/memory samples are separate evidence,
+not a substitute for frame-time measurements. No speculative optimization was applied.
+Representative 20–30 minute standalone stress session: NOT TESTED.
+
+AUDIO: all 20 licensed clips are packed, resource/clip tests pass, ambienceGain=1.45 preserved.
+Editor mix manually accepted per user's 08B instruction. Standalone audible mix and all cue
+playbacks remain unverified. Do not equate packaged clips with audible playback approval.
+
+CREDITS CONTENT PARTIAL: team and three member names/roles remain editable placeholders.
+CC0 provenance included. No names invented.
+
+BEFORE RELEASE: physical WASD/mouse/Tab/Esc; full canonical standalone route; Watcher navigation;
+GameOver/Retry; flashlight/power; all audio; 70-second ending/Replay/Menu/new game;
+30-second frame-time scenarios at both resolutions; 20–30-minute representative stability session.
+
+ZIP integrity PASS; {'executableMachine': '0x8664', 'playerFiles': 199, 'playerBytes': 124594162, 'zipBytes': 50195009, 'zipSHA256': '43e1bf8f975b008f373578b2ff2d223521684c1dd4d365d4fc7050b495bb633b', 'exeSHA256': 'e0f2357d8e9db65fc9f144e51124e3b366089de2d8496979070510e2282c8596', 'zipCRC': 'PASS', 'allEntrySHA256': 'PASS', 'excluded': 'Unity generated *_BurstDebugInformation_DoNotShip only; original output retained'}

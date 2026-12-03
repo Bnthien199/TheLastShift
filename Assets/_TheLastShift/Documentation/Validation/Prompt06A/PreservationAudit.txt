@@ -1,0 +1,6 @@
+Baseline=997 Current=997 Preserved=997
+Issues=
+Renderers=705 Lights=21 ShadowLights=0 AudioSources=15 Listeners=1 Camera=1 Canvas=2 EventSystem=1
+Doors=6 Watchers=1 NavVertices=349 NavTriangles=153
+MissingScripts=0
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity Dirty=False Playing=False

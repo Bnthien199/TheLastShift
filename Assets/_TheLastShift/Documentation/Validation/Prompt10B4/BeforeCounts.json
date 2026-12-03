@@ -1,0 +1,14 @@
+{
+    "objects": 1471,
+    "components": 4496,
+    "renderers": 1052,
+    "activeRenderers": 771,
+    "materials": 56,
+    "textures": 58,
+    "colliders": 529,
+    "activeColliders": 522,
+    "navObstacles": 0,
+    "lights": 33,
+    "triangles": 1003868,
+    "textureEditorBytes": 132470732
+}

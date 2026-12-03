@@ -1,0 +1,558 @@
+{
+  "ImageSamples": {
+    "Before": {
+      "23_Above_P1_F1.png": {
+        "meanLuma": 0.15911,
+        "percentAbovePointOne": 73.84
+      },
+      "12_Fixture_P1_F0.png": {
+        "meanLuma": 0.06445,
+        "percentAbovePointOne": 28.8
+      },
+      "12_Above_P0_F1.png": {
+        "meanLuma": 0.08391,
+        "percentAbovePointOne": 38.49
+      },
+      "23_Below_P1_F0.png": {
+        "meanLuma": 0.17659,
+        "percentAbovePointOne": 70.5
+      },
+      "23_Fixture_P1_F1.png": {
+        "meanLuma": 0.41569,
+        "percentAbovePointOne": 99.58
+      },
+      "23_Mid_P0_F0.png": {
+        "meanLuma": 0.05764,
+        "percentAbovePointOne": 18.65
+      },
+      "12_Below_P0_F0.png": {
+        "meanLuma": 0.05024,
+        "percentAbovePointOne": 7.07
+      },
+      "23_Below_P0_F0.png": {
+        "meanLuma": 0.07537,
+        "percentAbovePointOne": 32.17
+      },
+      "12_Below_P1_F1.png": {
+        "meanLuma": 0.12407,
+        "percentAbovePointOne": 61.61
+      },
+      "12_Above_P1_F1.png": {
+        "meanLuma": 0.15957,
+        "percentAbovePointOne": 66.12
+      },
+      "23_Below_P1_F1.png": {
+        "meanLuma": 0.19867,
+        "percentAbovePointOne": 81.12
+      },
+      "12_Fixture_P1_F1.png": {
+        "meanLuma": 0.11137,
+        "percentAbovePointOne": 50.47
+      },
+      "23_Mid_P0_F1.png": {
+        "meanLuma": 0.08049,
+        "percentAbovePointOne": 31.72
+      },
+      "23_Mid_P1_F0.png": {
+        "meanLuma": 0.13829,
+        "percentAbovePointOne": 51.03
+      },
+      "12_Above_P1_F0.png": {
+        "meanLuma": 0.14456,
+        "percentAbovePointOne": 54.66
+      },
+      "12_Below_P0_F1.png": {
+        "meanLuma": 0.08014,
+        "percentAbovePointOne": 31.15
+      },
+      "12_Below_P1_F0.png": {
+        "meanLuma": 0.0976,
+        "percentAbovePointOne": 43.95
+      },
+      "12_Mid_P0_F0.png": {
+        "meanLuma": 0.05467,
+        "percentAbovePointOne": 16.85
+      },
+      "12_Mid_P1_F0.png": {
+        "meanLuma": 0.11893,
+        "percentAbovePointOne": 40.71
+      },
+      "12_Above_P0_F0.png": {
+        "meanLuma": 0.06271,
+        "percentAbovePointOne": 21.11
+      },
+      "23_Mid_P1_F1.png": {
+        "meanLuma": 0.15478,
+        "percentAbovePointOne": 60.2
+      },
+      "12_Fixture_P0_F0.png": {
+        "meanLuma": 0.02534,
+        "percentAbovePointOne": 7.41
+      },
+      "23_Fixture_P0_F0.png": {
+        "meanLuma": 0.13815,
+        "percentAbovePointOne": 86.95
+      },
+      "23_Fixture_P0_F1.png": {
+        "meanLuma": 0.27691,
+        "percentAbovePointOne": 92.32
+      },
+      "23_Above_P0_F0.png": {
+        "meanLuma": 0.05433,
+        "percentAbovePointOne": 12.89
+      },
+      "23_Above_P1_F0.png": {
+        "meanLuma": 0.14055,
+        "percentAbovePointOne": 63.31
+      },
+      "12_Mid_P0_F1.png": {
+        "meanLuma": 0.07853,
+        "percentAbovePointOne": 31.54
+      },
+      "23_Fixture_P1_F0.png": {
+        "meanLuma": 0.31107,
+        "percentAbovePointOne": 95.31
+      },
+      "23_Above_P0_F1.png": {
+        "meanLuma": 0.07702,
+        "percentAbovePointOne": 27.5
+      },
+      "12_Mid_P1_F1.png": {
+        "meanLuma": 0.1366,
+        "percentAbovePointOne": 51.04
+      },
+      "12_Fixture_P0_F1.png": {
+        "meanLuma": 0.07449,
+        "percentAbovePointOne": 29.7
+      },
+      "23_Below_P0_F1.png": {
+        "meanLuma": 0.10319,
+        "percentAbovePointOne": 52.72
+      }
+    },
+    "After": {
+      "23_Above_P1_F1.png": {
+        "meanLuma": 0.12538,
+        "percentAbovePointOne": 46.25
+      },
+      "12_Fixture_P1_F0.png": {
+        "meanLuma": 0.01256,
+        "percentAbovePointOne": 0.42
+      },
+      "12_Above_P0_F1.png": {
+        "meanLuma": 0.05096,
+        "percentAbovePointOne": 16.06
+      },
+      "23_Below_P1_F0.png": {
+        "meanLuma": 0.09816,
+        "percentAbovePointOne": 36.99
+      },
+      "23_Fixture_P1_F1.png": {
+        "meanLuma": 0.20053,
+        "percentAbovePointOne": 35.95
+      },
+      "23_Mid_P0_F0.png": {
+        "meanLuma": 0.01786,
+        "percentAbovePointOne": 0.23
+      },
+      "12_Below_P0_F0.png": {
+        "meanLuma": 0.03186,
+        "percentAbovePointOne": 1.12
+      },
+      "23_Below_P0_F0.png": {
+        "meanLuma": 0.02978,
+        "percentAbovePointOne": 5.48
+      },
+      "12_Below_P1_F1.png": {
+        "meanLuma": 0.13228,
+        "percentAbovePointOne": 65.5
+      },
+      "12_Above_P1_F1.png": {
+        "meanLuma": 0.08781,
+        "percentAbovePointOne": 34.84
+      },
+      "23_Below_P1_F1.png": {
+        "meanLuma": 0.13356,
+        "percentAbovePointOne": 51.88
+      },
+      "12_Fixture_P1_F1.png": {
+        "meanLuma": 0.0629,
+        "percentAbovePointOne": 21.26
+      },
+      "23_Mid_P0_F1.png": {
+        "meanLuma": 0.04463,
+        "percentAbovePointOne": 14.41
+      },
+      "23_Mid_P1_F0.png": {
+        "meanLuma": 0.05117,
+        "percentAbovePointOne": 15.56
+      },
+      "12_Above_P1_F0.png": {
+        "meanLuma": 0.06853,
+        "percentAbovePointOne": 22.32
+      },
+      "12_Below_P0_F1.png": {
+        "meanLuma": 0.07107,
+        "percentAbovePointOne": 21.68
+      },
+      "12_Below_P1_F0.png": {
+        "meanLuma": 0.10366,
+        "percentAbovePointOne": 56.57
+      },
+      "12_Mid_P0_F0.png": {
+        "meanLuma": 0.05329,
+        "percentAbovePointOne": 20.89
+      },
+      "12_Mid_P1_F0.png": {
+        "meanLuma": 0.13578,
+        "percentAbovePointOne": 49.7
+      },
+      "12_Above_P0_F0.png": {
+        "meanLuma": 0.02905,
+        "percentAbovePointOne": 2.78
+      },
+      "23_Mid_P1_F1.png": {
+        "meanLuma": 0.07312,
+        "percentAbovePointOne": 26.29
+      },
+      "12_Fixture_P0_F0.png": {
+        "meanLuma": 0.012,
+        "percentAbovePointOne": 0.3
+      },
+      "23_Fixture_P0_F0.png": {
+        "meanLuma": 0.02187,
+        "percentAbovePointOne": 0.2
+      },
+      "23_Fixture_P0_F1.png": {
+        "meanLuma": 0.18967,
+        "percentAbovePointOne": 35.44
+      },
+      "23_Above_P0_F0.png": {
+        "meanLuma": 0.01622,
+        "percentAbovePointOne": 0.06
+      },
+      "23_Above_P1_F0.png": {
+        "meanLuma": 0.11016,
+        "percentAbovePointOne": 38.08
+      },
+      "12_Mid_P0_F1.png": {
+        "meanLuma": 0.07912,
+        "percentAbovePointOne": 36.66
+      },
+      "23_Fixture_P1_F0.png": {
+        "meanLuma": 0.04286,
+        "percentAbovePointOne": 2.35
+      },
+      "23_Above_P0_F1.png": {
+        "meanLuma": 0.0393,
+        "percentAbovePointOne": 11.95
+      },
+      "12_Mid_P1_F1.png": {
+        "meanLuma": 0.1521,
+        "percentAbovePointOne": 58.67
+      },
+      "12_Fixture_P0_F1.png": {
+        "meanLuma": 0.06253,
+        "percentAbovePointOne": 21.26
+      },
+      "23_Below_P0_F1.png": {
+        "meanLuma": 0.06967,
+        "percentAbovePointOne": 24.78
+      }
+    }
+  },
+  "Context": {
+    "Before": {
+      "EditorPID": "15812",
+      "UnityProcesses": "4",
+      "Quality": "PC",
+      "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "API": "Direct3D12",
+      "FrameTiming": "True",
+      "ActiveRenderers": "854",
+      "TriangleInstances": "18188671",
+      "DistinctMaterials": "83"
+    },
+    "After": {
+      "EditorPID": "15812",
+      "UnityProcesses": "4",
+      "Quality": "PC",
+      "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "API": "Direct3D12",
+      "FrameTiming": "True",
+      "ActiveRenderers": "865",
+      "TriangleInstances": "18673866",
+      "DistinctMaterials": "87"
+    }
+  },
+  "Performance": {
+    "Before": {
+      "all": {
+        "EditorFrameMs": {
+          "mean": 5.5314,
+          "median": 5.4274,
+          "p95": 6.2208,
+          "max": 7.3616
+        },
+        "CpuFrameMs": {
+          "mean": 5.5291,
+          "median": 5.4215,
+          "p95": 6.2089,
+          "max": 7.1957
+        },
+        "CpuMainMs": {
+          "mean": 3.8385,
+          "median": 3.7475,
+          "p95": 4.39,
+          "max": 5.1661
+        },
+        "GpuFrameMs": {
+          "mean": 1.8153,
+          "median": 1.6993,
+          "p95": 2.1238,
+          "max": 2.3183
+        },
+        "DrawCalls": {
+          "mean": 634.8333,
+          "median": 164.5,
+          "p95": 1649.0,
+          "max": 1649.0
+        },
+        "SetPass": {
+          "mean": 62.8333,
+          "median": 47.5,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "Triangles": {
+          "mean": 600341.3333,
+          "median": 88498.0,
+          "p95": 1648908.0,
+          "max": 1648908.0
+        }
+      },
+      "12": {
+        "EditorFrameMs": {
+          "mean": 5.5491,
+          "median": 5.4924,
+          "p95": 6.2668,
+          "max": 7.0743
+        },
+        "CpuFrameMs": {
+          "mean": 5.5489,
+          "median": 5.458,
+          "p95": 6.2331,
+          "max": 7.1957
+        },
+        "CpuMainMs": {
+          "mean": 3.8405,
+          "median": 3.7456,
+          "p95": 4.3938,
+          "max": 5.1661
+        },
+        "GpuFrameMs": {
+          "mean": 1.8384,
+          "median": 1.7244,
+          "p95": 2.1156,
+          "max": 2.3183
+        },
+        "DrawCalls": {
+          "mean": 611.0,
+          "median": 127.0,
+          "p95": 1603.0,
+          "max": 1603.0
+        },
+        "SetPass": {
+          "mean": 62.0,
+          "median": 47.0,
+          "p95": 98.0,
+          "max": 98.0
+        },
+        "Triangles": {
+          "mean": 592048.0,
+          "median": 72358.0,
+          "p95": 1632476.0,
+          "max": 1632476.0
+        }
+      },
+      "23": {
+        "EditorFrameMs": {
+          "mean": 5.5136,
+          "median": 5.3995,
+          "p95": 6.1857,
+          "max": 7.3616
+        },
+        "CpuFrameMs": {
+          "mean": 5.5094,
+          "median": 5.41,
+          "p95": 6.164,
+          "max": 6.6495
+        },
+        "CpuMainMs": {
+          "mean": 3.8365,
+          "median": 3.7475,
+          "p95": 4.3288,
+          "max": 4.7712
+        },
+        "GpuFrameMs": {
+          "mean": 1.7922,
+          "median": 1.664,
+          "p95": 2.1279,
+          "max": 2.1535
+        },
+        "DrawCalls": {
+          "mean": 658.6667,
+          "median": 202.0,
+          "p95": 1649.0,
+          "max": 1649.0
+        },
+        "SetPass": {
+          "mean": 63.6667,
+          "median": 48.0,
+          "p95": 96.0,
+          "max": 96.0
+        },
+        "Triangles": {
+          "mean": 608634.6667,
+          "median": 104046.0,
+          "p95": 1648908.0,
+          "max": 1648908.0
+        }
+      }
+    },
+    "After": {
+      "all": {
+        "EditorFrameMs": {
+          "mean": 5.6149,
+          "median": 5.5637,
+          "p95": 6.3657,
+          "max": 7.6189
+        },
+        "CpuFrameMs": {
+          "mean": 5.6071,
+          "median": 5.5712,
+          "p95": 6.2984,
+          "max": 7.6344
+        },
+        "CpuMainMs": {
+          "mean": 3.8998,
+          "median": 3.8575,
+          "p95": 4.397,
+          "max": 5.938
+        },
+        "GpuFrameMs": {
+          "mean": 1.8685,
+          "median": 1.7961,
+          "p95": 2.1832,
+          "max": 2.4166
+        },
+        "DrawCalls": {
+          "mean": 653.5,
+          "median": 184.0,
+          "p95": 1662.0,
+          "max": 1662.0
+        },
+        "SetPass": {
+          "mean": 69.5,
+          "median": 56.5,
+          "p95": 104.0,
+          "max": 104.0
+        },
+        "Triangles": {
+          "mean": 603644.0,
+          "median": 91718.0,
+          "p95": 1652340.0,
+          "max": 1652340.0
+        }
+      },
+      "12": {
+        "EditorFrameMs": {
+          "mean": 5.6599,
+          "median": 5.6011,
+          "p95": 6.2338,
+          "max": 7.6189
+        },
+        "CpuFrameMs": {
+          "mean": 5.6565,
+          "median": 5.6002,
+          "p95": 6.2893,
+          "max": 7.6344
+        },
+        "CpuMainMs": {
+          "mean": 3.9229,
+          "median": 3.9003,
+          "p95": 4.4115,
+          "max": 5.938
+        },
+        "GpuFrameMs": {
+          "mean": 1.921,
+          "median": 1.814,
+          "p95": 2.1934,
+          "max": 2.4166
+        },
+        "DrawCalls": {
+          "mean": 631.0,
+          "median": 146.0,
+          "p95": 1619.0,
+          "max": 1619.0
+        },
+        "SetPass": {
+          "mean": 68.6667,
+          "median": 58.0,
+          "p95": 100.0,
+          "max": 100.0
+        },
+        "Triangles": {
+          "mean": 595362.6667,
+          "median": 75578.0,
+          "p95": 1635932.0,
+          "max": 1635932.0
+        }
+      },
+      "23": {
+        "EditorFrameMs": {
+          "mean": 5.57,
+          "median": 5.4438,
+          "p95": 6.5683,
+          "max": 7.2041
+        },
+        "CpuFrameMs": {
+          "mean": 5.5576,
+          "median": 5.4498,
+          "p95": 6.3018,
+          "max": 7.2677
+        },
+        "CpuMainMs": {
+          "mean": 3.8767,
+          "median": 3.7913,
+          "p95": 4.366,
+          "max": 5.005
+        },
+        "GpuFrameMs": {
+          "mean": 1.816,
+          "median": 1.6773,
+          "p95": 2.1432,
+          "max": 2.1688
+        },
+        "DrawCalls": {
+          "mean": 676.0,
+          "median": 222.0,
+          "p95": 1662.0,
+          "max": 1662.0
+        },
+        "SetPass": {
+          "mean": 70.3333,
+          "median": 55.0,
+          "p95": 104.0,
+          "max": 104.0
+        },
+        "Triangles": {
+          "mean": 611925.3333,
+          "median": 107266.0,
+          "p95": 1652340.0,
+          "max": 1652340.0
+        }
+      }
+    }
+  }
+}

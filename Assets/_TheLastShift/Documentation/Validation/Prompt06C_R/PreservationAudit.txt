@@ -1,0 +1,4 @@
+ProtectedSourceFiles=43 Changed=
+Objects=998 Renderers=705 Lights=21 Cameras=1
+ArtVertices=43625 ArtTriangles=42718 SubMeshes=7
+Dirty=False Playing=False

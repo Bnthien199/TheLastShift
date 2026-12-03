@@ -1,0 +1,26 @@
+PASS fresh dormant Watcher on existing NavMesh
+PASS fresh initial world state
+PASS QA setup collects flashlight
+PASS QA setup collects security_keycard
+PASS QA setup collects fuse_01
+PASS QA setup collects fuse_02
+PASS QA setup collects escape_key
+PASS QA setup installs owned fuses
+PASS QA setup uses real generator power transition
+PASS QA setup reads document through existing Inspect
+STATE Patrol at 1.36 pos (-7.50, 4.01, 7.00)
+PASS actual Room202 powered trigger still activates
+STATE Alert at 2.066668 pos (-7.50, 4.01, 6.21)
+STATE Chase at 2.867657 pos (-7.50, 4.01, 6.01)
+PASS confirmed detection passes through Alert
+PASS chase speed 3.8 is below sprint5
+PASS real CC sprint waypoint (-5.50, 4.00, 0.00)
+PASS real CC sprint waypoint (5.00, 4.00, 0.00)
+PASS real CC sprint waypoint (5.00, 4.00, -3.20)
+STATE Search at 6.488658 pos (1.93, 4.01, -0.16)
+PASS real CC sprint waypoint (5.00, 2.00, -13.00)
+PASS real CC sprint waypoint (1.00, 2.00, -13.00)
+PASS real CC sprint waypoint (1.00, 0.00, -3.20)
+STATE Patrol at 12.49182 pos (6.29, 4.01, -2.19)
+RESULT FAIL System.Exception: Timeout stage 2 state=Patrol pos=(-7.50, 4.01, 0.00)
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__6 () [0x00093] in <824d67e4863a4f52bcdedf888d38f555>:0 

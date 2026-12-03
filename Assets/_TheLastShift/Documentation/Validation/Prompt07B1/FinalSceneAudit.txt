@@ -1,0 +1,7 @@
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity dirty=False Play=False
+Objects=998 Renderers=705 Lights=21 AudioSources=16 Cameras=1 Listeners=1 Canvas=2 EventSystem=1
+Missing scripts=0
+Search duration=8
+Powered material emission=True
+Watcher prefab unchanged=True
+AudioClips=0

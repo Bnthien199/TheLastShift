@@ -1,0 +1,29 @@
+Build Development flag=False
+Backend=Mono2x
+Scenes=F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Builds/Windows/ReleaseCandidate/TheLastShift_Data/level0;F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Builds/Windows/ReleaseCandidate/TheLastShift_Data/level1;F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Builds/Windows/ReleaseCandidate/TheLastShift_Data/level1.resS
+PASS Assets/_TheLastShift/Audio/Ambience/ElectricalDevice.wav
+PASS Assets/_TheLastShift/Audio/Ambience/GeneratorLoop.wav
+PASS Assets/_TheLastShift/Audio/Ambience/PsychologicalDrone.wav
+PASS Assets/_TheLastShift/Audio/Cinematic/EndingTransition.wav
+PASS Assets/_TheLastShift/Audio/Cinematic/MemoryTransition.wav
+PASS Assets/_TheLastShift/Audio/Interactions/DoorClose.wav
+PASS Assets/_TheLastShift/Audio/Interactions/DoorOpen.wav
+PASS Assets/_TheLastShift/Audio/Interactions/FuseLatch.wav
+PASS Assets/_TheLastShift/Audio/Interactions/GeneratorEngage.wav
+PASS Assets/_TheLastShift/Audio/Interactions/KeypadFailure.wav
+PASS Assets/_TheLastShift/Audio/Interactions/KeypadSuccess.wav
+PASS Assets/_TheLastShift/Audio/Watcher/AlertCue.wav
+PASS Assets/_TheLastShift/Audio/Watcher/ChaseTension.wav
+PASS Assets/_TheLastShift/Audio/Watcher/ConcreteStep01.wav
+PASS Assets/_TheLastShift/Audio/Watcher/ConcreteStep02.wav
+PASS Assets/_TheLastShift/Audio/Watcher/ConcreteStep03.wav
+PASS Assets/_TheLastShift/Audio/Watcher/ConcreteStep04.wav
+PASS Assets/_TheLastShift/Audio/Watcher/ConcreteStep05.wav
+PASS Assets/_TheLastShift/Audio/Watcher/CreatureBreath.wav
+PASS Assets/_TheLastShift/Audio/Watcher/GameOverSting.wav
+PACKED Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf
+PACKED Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers.ttf
+PACKED Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf
+PACKED Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold.ttf
+PACKED Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+PACKED Assets/_TheLastShift/Settings/Navigation/WatcherFloor02.asset

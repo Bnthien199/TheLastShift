@@ -1,0 +1,18 @@
+{
+    "label": "CorrectedFast_D",
+    "state": "Failed(Child)",
+    "utc": "2026-10-28T06:58:25.7052239Z",
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "seconds": 169.1109139,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.ForwardFast",
+            "state": "Failed",
+            "message": "  304 room-side approach: No proxy-safe pose route; zone=304 root=(-5.00, 8.01, -4.00) goal=(-5.00, 8.01, -5.30) nodes=34\r\n  Expected: not equal to Blocked\r\n  But was:  Blocked\r\n",
+            "stack": "at TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests+<Wait>d__26.MoveNext () [0x001aa] in F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Assets\\_TheLastShift\\Tests\\PlayMode\\Subject017SafeSteering10C2C1PlayTests.cs:68\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n",
+            "seconds": 169.0185284
+        }
+    ]
+}

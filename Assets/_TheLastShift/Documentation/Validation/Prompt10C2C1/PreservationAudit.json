@@ -1,0 +1,25 @@
+{
+  "checkedOriginalFiles": 6149,
+  "changedOriginalFiles": [
+    {
+      "path": "Assets/_TheLastShift/Prefabs/Characters/Subject017_Floor3_QA.prefab",
+      "before": "85d246030c796cbe9a082d75b2c95915ebbee3e55648b91113405b046f0e8546",
+      "after": "7919b1eb8325638eb7bd08668cf74269a65b306505d09617339b81d62c2d500b"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs",
+      "before": "698c8fc692d1e432a074a0716a9c8e38270270cc4e8c4356d5f79c8b72973584",
+      "after": "bb38cba36901ef543ebd5ab520fa0cf561d048fa806d1d0f53624f0c39bd0d65"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/Presentation/Subject017DoorwayAnimator.cs",
+      "before": "e664d41ea94d3a5655286c5fc1ea8245aeeebb695fb7985b3f3731594f22c9af",
+      "after": "059dbd344246a4a34ef4e1f6b88353a3765c507f59eb96820e13327725cb9ff9"
+    }
+  ],
+  "onlyAuthorizedFilesChanged": true,
+  "unchangedOriginalFiles": 6146,
+  "preservedScene": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+  "sceneSha256": "64a475da398bfb97ef832908c581bdc8585eedc6f2b9d669227bf67a30590153",
+  "watcherNavMeshSha256": "84f281d4dbe665cd20ea4bc194cf87223a56298eb65e58baddb39b1098571f88"
+}

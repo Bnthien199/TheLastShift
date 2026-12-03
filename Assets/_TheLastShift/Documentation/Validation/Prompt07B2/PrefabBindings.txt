@@ -1,0 +1,1 @@
+PASS one contact driver, five references nonnull, no solid colliders; source mesh preserved

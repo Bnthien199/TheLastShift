@@ -1,0 +1,15 @@
+File,MeanCenterSrgbLuma,MedianCenterSrgbLuma,CenterPercentAbove0p1
+After_Reception_PowerOff.png,0.02842795,0.02326196,0.1844618
+After_StaffWorkstation_PowerOff.png,0.02460213,0.01934039,0.1085069
+After_Corridor_PowerOff.png,0.02236594,0.02242824,0.1519097
+After_DoorWallDetail_PowerOff.png,0.02006104,0.01934039,0.02170139
+After_StairFloor01_PowerOff.png,0.05348885,0.05408392,11.43663
+After_StairFloor02_PowerOff.png,0.06427004,0.05774275,25.26042
+After_StairFloor03_PowerOff.png,0.0744836,0.06333177,28.1467
+After_Reception_PowerOn.png,0.07858668,0.02718353,35.47092
+After_StaffWorkstation_PowerOn.png,0.0605768,0.02690039,15.07161
+After_Corridor_PowerOn.png,0.09432766,0.0395349,34.89583
+After_DoorWallDetail_PowerOn.png,0.08242468,0.03783137,27.24609
+After_StairFloor01_PowerOn.png,0.1047363,0.1059498,51.88802
+After_StairFloor02_PowerOn.png,0.157178,0.1493388,62.46745
+After_StairFloor03_PowerOn.png,0.1815682,0.1678345,81.32596

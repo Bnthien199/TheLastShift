@@ -1,0 +1,34 @@
+[
+  {
+    "path": "Scripts/Player/FirstPersonController.cs",
+    "sha256": "86885566DA649094E45C06D8AB53B64B26535D7DDCD9E580E194BDC8C401C4EC"
+  },
+  {
+    "path": "Prefabs/Player/Player.prefab",
+    "sha256": "0569A850242CA59FF9CFBDACF6225F5B6897069836CB4A2E53D1B9EC18C841A4"
+  },
+  {
+    "path": "Editor/HospitalGreyboxBuilder.cs",
+    "sha256": "15004C7E61F733624E9F3A04D38A364A45A49261C828334991288986CE8587EF"
+  },
+  {
+    "path": "Editor/HospitalGreyboxBuilder.Architecture.cs",
+    "sha256": "91A634AC913EFC9637D0FAB42269BA726F19F1A7758A65E3B5D967A10302CCE6"
+  },
+  {
+    "path": "Editor/HospitalArchitectureViews.cs",
+    "sha256": "713EFDE2B2AAAA75B6DC1FD95DA7DB73FAFFA7B91AE48561B24C6C4FDF4A4CA6"
+  },
+  {
+    "path": "Tests/EditMode/FoundationTests.cs",
+    "sha256": "D69E6CBCA1BEA1CB54DE2FCAE102356653F15191586ED142485CF980BE74EC54"
+  },
+  {
+    "path": "Tests/EditMode/HospitalGreyboxTests.cs",
+    "sha256": "DAE5EE7A2050638BAF32321DF5392855CB2D91BDAF28705F018CA5A441B609E6"
+  },
+  {
+    "path": "Tests/EditMode/ArchitectureRefinementTests.cs",
+    "sha256": "A074CCE4866D04D108910D17D4855A5A4919422A1CA5BE2708B2AB8859FE906D"
+  }
+]

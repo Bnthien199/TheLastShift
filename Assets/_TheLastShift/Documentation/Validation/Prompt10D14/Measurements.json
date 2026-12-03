@@ -1,0 +1,164 @@
+{
+  "maxAngularDifferenceDegrees": 0.0011203694470307535,
+  "Before": {
+    "EditorPID": "27412",
+    "UnityProcesses": "3",
+    "Quality": "PC",
+    "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "API": "Direct3D12",
+    "FrameTiming": "True",
+    "ActiveRenderers": "903",
+    "TriangleInstances": "18550697",
+    "DistinctMaterials": "93",
+    "EditorFrameMs": {
+      "mean": 5.824,
+      "p95": 7.116,
+      "max": 23.836,
+      "samples": 912
+    },
+    "CpuFrameMs": {
+      "mean": 5.828,
+      "p95": 7.104,
+      "max": 29.258,
+      "samples": 912
+    },
+    "GpuFrameMs": {
+      "mean": 1.892,
+      "p95": 2.333,
+      "max": 3.261,
+      "samples": 911
+    },
+    "DrawCalls": {
+      "mean": 652.158,
+      "p95": 1687.0,
+      "max": 1687.0,
+      "samples": 912
+    },
+    "SetPass": {
+      "mean": 82.263,
+      "p95": 147.0,
+      "max": 147.0,
+      "samples": 912
+    },
+    "Triangles": {
+      "mean": 764375.368,
+      "p95": 1861030.0,
+      "max": 1861030.0,
+      "samples": 912
+    }
+  },
+  "After": {
+    "EditorPID": "27412",
+    "UnityProcesses": "3",
+    "Quality": "PC",
+    "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "API": "Direct3D12",
+    "FrameTiming": "True",
+    "ActiveRenderers": "903",
+    "TriangleInstances": "18553127",
+    "DistinctMaterials": "93",
+    "EditorFrameMs": {
+      "mean": 5.685,
+      "p95": 7.031,
+      "max": 8.305,
+      "samples": 912
+    },
+    "CpuFrameMs": {
+      "mean": 5.683,
+      "p95": 7.065,
+      "max": 8.296,
+      "samples": 912
+    },
+    "GpuFrameMs": {
+      "mean": 1.748,
+      "p95": 2.114,
+      "max": 2.732,
+      "samples": 911
+    },
+    "DrawCalls": {
+      "mean": 652.263,
+      "p95": 1687.0,
+      "max": 1687.0,
+      "samples": 912
+    },
+    "SetPass": {
+      "mean": 82.474,
+      "p95": 147.0,
+      "max": 147.0,
+      "samples": 912
+    },
+    "Triangles": {
+      "mean": 765399.158,
+      "p95": 1865876.0,
+      "max": 1865876.0,
+      "samples": 912
+    }
+  },
+  "upperLitterImageLumaMeanP90": {
+    "Far02": {
+      "region": [
+        1002,
+        471,
+        1038,
+        532
+      ],
+      "Before": [
+        7.92,
+        9.5
+      ],
+      "After": [
+        30.42,
+        51.79
+      ]
+    },
+    "C02": {
+      "region": [
+        1099,
+        433,
+        1161,
+        537
+      ],
+      "Before": [
+        17.79,
+        32.0
+      ],
+      "After": [
+        45.49,
+        74.2
+      ]
+    },
+    "Bench02": {
+      "region": [
+        927,
+        257,
+        1083,
+        495
+      ],
+      "Before": [
+        50.44,
+        86.52
+      ],
+      "After": [
+        93.94,
+        148.82
+      ]
+    },
+    "Pass02": {
+      "region": [
+        811,
+        18,
+        1132,
+        485
+      ],
+      "Before": [
+        43.42,
+        147.0
+      ],
+      "After": [
+        79.24,
+        214.07
+      ]
+    }
+  },
+  "matchedViews": 37
+}

@@ -1,0 +1,41 @@
+scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity checkpoint files=51
+Flashlight type=Spot intensity=3 range=18 pos=(-22.95, 1.58, -4.15) renderMode=Auto
+PowerIndicator type=Point intensity=2 range=2 pos=(19.00, 1.90, 7.78) renderMode=Auto
+Stairwell type=Point intensity=2 range=12 pos=(3.00, 6.80, -9.00) renderMode=Auto
+FixtureRoom_203_Diffuser type=Point intensity=0.48 range=6.5 pos=(5.50, 6.85, 8.25) renderMode=Auto
+Corridor2_3 type=Spot intensity=0.17 range=6.4 pos=(23.00, 6.90, 0.00) renderMode=Auto
+FixtureRoom_103_Diffuser type=Point intensity=0.8 range=6.5 pos=(6.00, 2.85, 7.25) renderMode=Auto
+FixtureRoom_104_Diffuser type=Point intensity=0.72 range=6.5 pos=(18.00, 2.85, 7.25) renderMode=Auto
+FixtureRoom_201_Diffuser type=Point intensity=0.48 range=6.5 pos=(-15.50, 6.85, 8.25) renderMode=Auto
+Corridor1_0 type=Spot intensity=0.23 range=6.8 pos=(-3.00, 2.90, 0.00) renderMode=Auto
+FixtureRoom_102_Diffuser type=Point intensity=0.48 range=6.5 pos=(-6.00, 2.85, 7.25) renderMode=Auto
+FixtureRoom_202_Diffuser type=Point intensity=0.6 range=7 pos=(-5.50, 6.85, 8.25) renderMode=Auto
+Reception type=Point intensity=0.95 range=14 pos=(-20.00, 2.90, -3.00) renderMode=Auto
+FixtureRoom_204_Diffuser type=Point intensity=0.48 range=6.5 pos=(15.50, 6.85, 8.25) renderMode=Auto
+Corridor2_1 type=Spot intensity=0.16 range=6.2 pos=(-3.00, 6.90, 0.00) renderMode=Auto
+PrototypeDirectionalLight type=Directional intensity=0.035 range=10 pos=(0.00, 0.00, 0.00) renderMode=Auto
+Corridor1_1 type=Spot intensity=0.26 range=7.2 pos=(9.00, 2.90, 0.00) renderMode=Auto
+Corridor1_2 type=Spot intensity=0.23 range=6.8 pos=(23.00, 2.90, 0.00) renderMode=Auto
+Corridor2_2 type=Spot intensity=0.21 range=6.8 pos=(9.00, 6.90, 0.00) renderMode=Auto
+Corridor2_0 type=Spot intensity=0.2 range=7 pos=(-15.00, 6.90, 0.00) renderMode=Auto
+FixtureRoom_105_Diffuser type=Point intensity=0.48 range=6.5 pos=(27.00, 2.85, -7.00) renderMode=Auto
+FixtureRoom_205_Diffuser type=Point intensity=0.7 range=6.5 pos=(25.50, 6.85, 9.25) renderMode=Auto
+circuit0 light=Corridor1_0 (UnityEngine.Light) E=0.23 P=0.78 diffuser= shader=null emission=False
+circuit1 light=Corridor1_1 (UnityEngine.Light) E=0.26 P=0.92 diffuser= shader=null emission=False
+circuit2 light=Corridor1_2 (UnityEngine.Light) E=0.23 P=0.78 diffuser= shader=null emission=False
+circuit3 light=Corridor2_0 (UnityEngine.Light) E=0.2 P=0.78 diffuser= shader=null emission=False
+circuit4 light=Corridor2_1 (UnityEngine.Light) E=0.16 P=0.65 diffuser= shader=null emission=False
+circuit5 light=Corridor2_2 (UnityEngine.Light) E=0.21 P=0.84 diffuser= shader=null emission=False
+circuit6 light=Corridor2_3 (UnityEngine.Light) E=0.17 P=0.67 diffuser= shader=null emission=False
+circuit7 light=Reception (UnityEngine.Light) E=0.95 P=1.65 diffuser= shader=null emission=False
+circuit8 light=Stairwell (UnityEngine.Light) E=2 P=2 diffuser= shader=null emission=False
+circuit9 light=FixtureRoom_102_Diffuser (UnityEngine.Light) E=0.48 P=1.65 diffuser=FixtureRoom_102_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit10 light=FixtureRoom_103_Diffuser (UnityEngine.Light) E=0.8 P=1.85 diffuser=FixtureRoom_103_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit11 light=FixtureRoom_104_Diffuser (UnityEngine.Light) E=0.72 P=2.4 diffuser=FixtureRoom_104_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit12 light=FixtureRoom_105_Diffuser (UnityEngine.Light) E=0.48 P=1.65 diffuser=FixtureRoom_105_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit13 light=FixtureRoom_201_Diffuser (UnityEngine.Light) E=0.48 P=1.65 diffuser=FixtureRoom_201_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit14 light=FixtureRoom_202_Diffuser (UnityEngine.Light) E=0.6 P=2.8 diffuser=FixtureRoom_202_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit15 light=FixtureRoom_203_Diffuser (UnityEngine.Light) E=0.48 P=1.65 diffuser=FixtureRoom_203_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit16 light=FixtureRoom_204_Diffuser (UnityEngine.Light) E=0.48 P=1.65 diffuser=FixtureRoom_204_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+circuit17 light=FixtureRoom_205_Diffuser (UnityEngine.Light) E=0.7 P=1.4 diffuser=FixtureRoom_205_Diffuser (UnityEngine.MeshRenderer) shader=Universal Render Pipeline/Lit emission=False
+Ambient=RGBA(0.180, 0.215, 0.240, 1.000) Pipeline=PC_RPAsset (UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset)

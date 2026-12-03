@@ -1,0 +1,298 @@
+TheLastShift.Tests.ArchitectureRefinementTests.RoomSignsAreCompactAndArchitectureHasNoRigidbodies
+  Accepted lower-floor budget; Floor03 and 10B2 art have independent bounded budgets
+  Expected: less than 1000
+  But was:  1675
+
+
+TheLastShift.Tests.ContactAndUI07B2Tests.BaselineTestsRemainByteIdentical
+  Assets/_TheLastShift/Tests\EditMode\ArchitectureRefinementTests.cs
+  Expected is <System.Byte[6623]>, actual is <System.Byte[6950]>
+  Values differ at index [13]
+  Expected: 10
+  But was:  13
+
+
+TheLastShift.Tests.Ending07CEditTests.AllAcceptedBaselineTestSourcesRemainByteIdentical
+  Assets/_TheLastShift/Tests\EditMode\ArchitectureRefinementTests.cs
+  Expected is <System.Byte[6623]>, actual is <System.Byte[6950]>
+  Values differ at index [13]
+  Expected: 10
+  But was:  13
+
+
+TheLastShift.Tests.Ending07CEditTests.ProtectedWorldAndRuntimeSourcesRemainAtAcceptedBaseline
+System.IO.FileNotFoundException : Could not find file "F:\Study\CongNgheMoi\CuoiKy\Phase00_QA_20261202\Assets\_TheLastShift\Documentation\Validation\Prompt07C\Backup\Assets__TheLastShift_Scripts_AI_Subject017Approach.cs.txt"
+
+TheLastShift.Tests.EnvironmentFoundationTests.ShadowAndObjectBudgetsArePreserved
+  Expected: less than 1000
+  But was:  1318
+
+
+TheLastShift.Tests.Floor01Density10B3BTests.EveryOriginalTransformColliderAndRuntimeComponentIsUnchanged
+  EnvironmentRoot/Hospital/Floor02/Room202_Operating/OperatingTable UnityEngine.BoxCollider
+  Expected string length 345 but was 405. Strings differ at index 288.
+  Expected: "...dVersion":"3","m_Size":{"x":1.0,"y":1.0,"z":1.0},"m_Center..."
+  But was:  "...dVersion":"3","m_Size":{"x":1.9374998807907105,"y":1.28888..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor01Density10B3BTests.MeaningfulSceneBudgetsReplaceNoHistoricalGoldenCount
+  Documented editor scene ceiling, not FPS certification
+  Expected: less than or equal to 1200
+  But was:  1243
+
+
+TheLastShift.Tests.Floor01Density10B3BTests.NewComponentsAreOnlyFloorOneVisualsAndSimpleSolidColliders
+  Expected: True
+  But was:  False
+
+
+TheLastShift.Tests.Floor01Density10B3BTests.UpperFloorsAndAllLightingAudioUIAIAreByteIdentical
+  EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment0
+  String lengths are both 1175. Strings differ at index 501.
+  Expected: "...s":[{"fileID":2100000,"guid":"2d834367d432a8b4fb5ea6de5944..."
+  But was:  "...s":[{"fileID":2100000,"guid":"afdf1cb47d6f5ae685b256a900f7..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor02Medical10B4Tests.AllOriginalTransformsAndGameplayOwnersAreByteIdentical
+  EnvironmentRoot/Hospital/ArchitectureRefinement/InspectionLighting/Corridor2_2 UnityEngine.Transform
+  Expected string length 307 but was 339. Strings differ at index 64.
+  Expected: "..."2","m_LocalRotation":{"x":0.7071068286895752,"y":0.0,"z":..."
+  But was:  "..."2","m_LocalRotation":{"x":0.7887414693832398,"y":0.136851..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor02Medical10B4Tests.FloorOneFloorThreeAndAllAcceptedArtRemainUnchanged
+  EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment0
+  String lengths are both 1175. Strings differ at index 501.
+  Expected: "...s":[{"fileID":2100000,"guid":"c83bd7017cf9a4c4cba7fae9a816..."
+  But was:  "...s":[{"fileID":2100000,"guid":"afdf1cb47d6f5ae685b256a900f7..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor02Medical10B4Tests.GlobalBudgetsAreNotIncreasedAndNoLightsOrListenersAreAdded
+  Expected: less than or equal to 1200000
+  But was:  1482807
+
+
+TheLastShift.Tests.Floor02Medical10B4Tests.NewComponentsAreVisualsSimpleCollisionAndJustifiedLocalCarvingOnly
+  Expected: True
+  But was:  False
+
+
+TheLastShift.Tests.Floor02Medical10B4Tests.OriginalCollidersAreRetainedAndOnlyApprovedFurnitureBoundsAreRefined
+  EnvironmentRoot/Hospital/Floor03/Room302_Observation/Landmark302_ControlLedge
+  Expected: True
+  But was:  False
+
+
+TheLastShift.Tests.Floor03FoundationTests.ExistingSceneComponentsPreservedExceptNamedStairCapsAndParentChildList
+  EnvironmentRoot/Hospital/Floor02/Room202_Operating/OperatingTable
+  Expected: instance of <UnityEngine.Transform>
+  But was:  <UnityEngine.BoxCollider>
+
+
+TheLastShift.Tests.Floor03FoundationTests.NewWingHasOnlyGeometryAndHarmlessMarkers
+  Expected: 12
+  But was:  11
+
+
+TheLastShift.Tests.Floor03Power10BTests.First18CircuitReferencesAndValuesAreUnchanged
+  Expected and actual are both <System.String[18]>
+  Values differ at index [8]
+  Expected string length 170 but was 216. Strings differ at index 69.
+  Expected: "...3245feecf4073-1806461113-0|2|10|null|{"r":0.21760000288486..."
+  But was:  "...3245feecf4073-1806461113-0|2|19|GlobalObjectId_V1-2-6d8d8c..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor03Power10BTests.NewLightsAreIsolatedFromEveryLegacyRendererAndHaveNoShadows
+  Expected: 2
+  But was:  3
+
+
+TheLastShift.Tests.Floor03Power10BTests.OneControllerHasOriginal18And12UniqueNewLights
+  Expected: True
+  But was:  False
+
+
+TheLastShift.Tests.Floor03Power10BTests.OriginalTransformsAndStairCollidersMatchCheckpoint
+  EnvironmentRoot/Hospital/Floor02/Room202_Operating/OperatingTable
+  Expected string length 345 but was 405. Strings differ at index 288.
+  Expected: "...dVersion":"3","m_Size":{"x":1.0,"y":1.0,"z":1.0},"m_Center..."
+  But was:  "...dVersion":"3","m_Size":{"x":1.9374998807907105,"y":1.28888..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor03Research10B5Tests.EveryOriginalComponentAndEveryProtectedSystemIsPreserved
+  EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment0 UnityEngine.MeshRenderer
+  String lengths are both 1175. Strings differ at index 501.
+  Expected: "...s":[{"fileID":2100000,"guid":"c83bd7017cf9a4c4cba7fae9a816..."
+  But was:  "...s":[{"fileID":2100000,"guid":"afdf1cb47d6f5ae685b256a900f7..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Floor03Research10B5Tests.GlobalAndOriginalWingBudgetsRemainUnchanged
+  Expected: less than or equal to 1200000
+  But was:  1482807
+
+
+TheLastShift.Tests.Floor03Research10B5Tests.NewComponentsAreOnlyRoomLocalVisualsAndSimpleSolids
+  LandingFixture_Mount10D11
+  Expected: True
+  But was:  False
+
+
+TheLastShift.Tests.Floor03Research10B5Tests.ObservationPaneAndStairCollidersRemainByteIdentical
+  EnvironmentRoot/Hospital/CentralStaircase/Floor_MidLanding
+  String lengths are both 1176. Strings differ at index 502.
+  Expected: "...s":[{"fileID":2100000,"guid":"ee20881c99caf02418e90925fa5c..."
+  But was:  "...s":[{"fileID":2100000,"guid":"31f1684dc746e144abde9dfd26ef..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.GameplayRepair07B1Tests.AllSevenCorridorCircuitsHaveVisiblePoweredDiffusers
+  Expected: 18
+  But was:  30
+
+
+TheLastShift.Tests.HospitalGreyboxTests.ReceptionEntranceAndCorridorConnection_AreRealOpenings
+  Lobby connection: Solid_WaitingBenchExtra
+  Expected: <empty>
+  But was:  < "Solid_WaitingBenchExtra" >
+
+
+TheLastShift.Tests.HospitalPresentationTests.ArtHasNoCollidersRigidbodiesOrAdditionalRendererBudget
+  Expected: 705
+  But was:  1243
+
+
+TheLastShift.Tests.HospitalPresentationTests.EveryPreviousColliderKeepsPoseSizeAndActivation
+System.ArgumentException : An item with the same key has already been added. Key: EnvironmentRoot[0]/Hospital[0]/Floor03[9]/Presentation10B5[10]/Experiment303[0]/BoxCollider
+
+TheLastShift.Tests.HospitalPresentationTests.ExistingSourcesAndTestsAreUnchanged
+  Assets/_TheLastShift\Scripts\Environment\EnvironmentAudioController.cs
+  Expected is <System.Byte[8257]>, actual is <System.Byte[8462]>
+  Values differ at index [1921]
+  Expected: 59
+  But was:  44
+
+
+TheLastShift.Tests.HospitalPresentationTests.OptionalAudioRemainsNullSafeAndSingleOwnersRemain
+  Expected: 21
+  But was:  33
+
+
+TheLastShift.Tests.HospitalPresentationTests.PresentationRestoresTheAuthoritativePoweredLight
+  Expected: 2.79999995f +/- 0.00100000005f
+  But was:  5.0f
+
+
+TheLastShift.Tests.HospitalPresentationTests.WatcherRootPerceptionAndBodyCollisionRemainSeparate
+  Expected string length 14 but was 21. Strings differ at index 0.
+  Expected: "Watcher_Fabric"
+  But was:  "D8_Watcher_AgedFabric"
+  -----------^
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.AllTwelveFloor03SourceComponentsAndTransformsAreUnchanged
+  EnvironmentRoot/Hospital/Floor03/PoweredLighting03/F3_StairWest_Fixture
+  Expected string length 324 but was 297. Strings differ at index 63.
+  Expected: "...:"2","m_LocalRotation":{"x":0.0,"y":0.0,"z":0.707106828689..."
+  But was:  "...:"2","m_LocalRotation":{"x":0.5,"y":-0.5,"z":-0.5,"w":-0.5..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.CollidersMeshesGameplayAudioAndCameraAreByteIdentical
+  EnvironmentRoot/Hospital/Floor02/Corridor/Floor_Corridor / UnityEngine.MeshFilter
+  String lengths are both 95. Strings differ at index 50.
+  Expected: "...4300000,"guid":"f40149f14120ced4e9e647320f0d9eff","type":2}}}"
+  But was:  "...4300000,"guid":"6a83a0a2de8b56f4e9a13684d7213d4c","type":2}}}"
+  ------------------------------^
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.CorrectCoverageAndNativeUrpLayersAreUsedWithoutShadows
+  Expected: Point
+  But was:  Spot
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.NoComponentsAddedRemovedOrAssetsRepositioned
+  Expected: 3787
+  But was:  5353
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.OnlyFiveExistingLightConfigurationsChanged
+  Expected string length 1319 but was 1333. Strings differ at index 194.
+  Expected: "...:0.6000000238418579,"m_Range":7.0,"m_SpotAngle":30.0,"m_In..."
+  But was:  "...:0.6000000238418579,"m_Range":5.199999809265137,"m_SpotAng..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.RendererChangesOnlyAddLocalLayerBitsAndRetainGeometryAndMaterials
+  EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment0
+  String lengths are both 1178. Strings differ at index 504.
+  Expected: "...s":[{"fileID":2100000,"guid":"c83bd7017cf9a4c4cba7fae9a816..."
+  But was:  "...s":[{"fileID":2100000,"guid":"afdf1cb47d6f5ae685b256a900f7..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.PoweredReadability10B2ATests.ThirtyReferencesAllEmergencyValuesAndUnrelatedGainsArePreserved
+  Expected: 10.0f
+  But was:  19.0f
+
+
+TheLastShift.Tests.ReceptionArt10B2Tests.EveryOriginalComponentAndGameplayPropertyRemains
+  EnvironmentRoot/Hospital/Floor02/Room202_Operating/OperatingTable UnityEngine.BoxCollider
+  Expected string length 345 but was 405. Strings differ at index 288.
+  Expected: "...dVersion":"3","m_Size":{"x":1.0,"y":1.0,"z":1.0},"m_Center..."
+  But was:  "...dVersion":"3","m_Size":{"x":1.9374998807907105,"y":1.28888..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.ReceptionArt10B2Tests.Floor03VisualsAreUnchangedFrom10B2Checkpoint
+  EnvironmentRoot/Hospital/Floor03/StairContinuation_02_to_03/Floor02_TransferLanding
+  String lengths are both 1175. Strings differ at index 501.
+  Expected: "...s":[{"fileID":2100000,"guid":"ee20881c99caf02418e90925fa5c..."
+  But was:  "...s":[{"fileID":2100000,"guid":"31f1684dc746e144abde9dfd26ef..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.ReceptionArt10B2Tests.ThirtyCircuitGainsReferencesAndOrderingAreIdentical
+  Expected and actual are both <System.String[30]>
+  Values differ at index [8]
+  Expected string length 170 but was 216. Strings differ at index 69.
+  Expected: "...3245feecf4073-1806461113-0|2|10|null|{"r":0.21760000288486..."
+  But was:  "...3245feecf4073-1806461113-0|2|19|GlobalObjectId_V1-2-6d8d8c..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.Subject01710C1Tests.HospitalStillContainsNoSubject017InstanceAndTheRevealMarkerIsUntouched
+  Expected: <empty>
+  But was:  < <Body (UnityEngine.SkinnedMeshRenderer)> >
+
+
+TheLastShift.Tests.VisualOptimization10B6Tests.HeroesAndEveryWatcherVisualRemainUntouched
+  EnvironmentRoot/Hospital/Floor03/Presentation10B5/Experiment303
+  String lengths are both 1596. Strings differ at index 501.
+  Expected: "...s":[{"fileID":2100000,"guid":"9dba4478cff77d7488842e9d376b..."
+  But was:  "...s":[{"fileID":2100000,"guid":"6851dddb552c69d4ca495bc22f86..."
+  --------------------------------------------^
+
+
+TheLastShift.Tests.VisualOptimization10B6Tests.NoSceneObjectsComponentsCollidersOrRuntimeOwnersAreAdded
+  Expected: 4724
+  But was:  5353
+
+
+TheLastShift.Tests.VisualOptimization10B6Tests.OriginalBudgetHasRealHeadroomWithoutChangingRendererPhysicsLightLimits
+  Expected: less than or equal to 1200000
+  But was:  1482807
+
+
+TheLastShift.Tests.VisualOptimization10B6Tests.OriginalTransformsPhysicsGameplayLightingAndPowerOwnersAreByteIdentical
+  EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment0 UnityEngine.MeshRenderer
+  String lengths are both 1175. Strings differ at index 501.
+  Expected: "...s":[{"fileID":2100000,"guid":"c83bd7017cf9a4c4cba7fae9a816..."
+  But was:  "...s":[{"fileID":2100000,"guid":"afdf1cb47d6f5ae685b256a900f7..."
+  --------------------------------------------^

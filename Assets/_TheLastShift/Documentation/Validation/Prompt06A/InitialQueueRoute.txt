@@ -1,0 +1,14 @@
+PASS fresh live critical path session
+PASS initial emergency lighting
+PASS flashlight cannot turn on before pickup
+STEP PASS 0 06A emergency light and flashlight ownership
+STEP PASS 1 CC (-23.00, 0.00, -7.00)
+STEP PASS 2 CC (-18.00, 0.00, -7.00)
+PASS raycast interaction Pickup_FlashlightPickup_101
+STEP PASS 3 E Pickup_FlashlightPickup_101
+PASS picked-up flashlight illuminates
+PASS inventory suspends F input and preserves beam
+PASS closing overlay restores flashlight toggle
+STEP PASS 4 06A flashlight and inventory overlay gates
+RESULT FAIL System.Exception: Timeout at CC (-23.00, 0.00, -7.00) player=(-21.62, 0.03, -7.00) AI=Dormant
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__12 () [0x000fe] in <9211efdfd81f48ab9a0bdea1f4f220af>:0 

@@ -1,0 +1,7 @@
+Existing Watcher nav highestY=4.97
+Watcher Agent radius=0.32 height=2.1 agentTypeID=-1372625422
+(-4.500, 8.030, 3.000) existingNav=False playerCapsuleBlockers=
+(2.500, 8.030, 5.000) existingNav=False playerCapsuleBlockers=
+(10.500, 8.030, 9.000) existingNav=False playerCapsuleBlockers=
+(-5.000, 8.030, -5.500) existingNav=False playerCapsuleBlockers=
+(5.000, 8.030, -0.500) existingNav=False playerCapsuleBlockers=

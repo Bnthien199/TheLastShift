@@ -1,0 +1,1 @@
+PASS physical CC walk3/sprint5m/s; actual occlusion, walk5*.45=2.25 vs sprint11*.45=4.95m; noise Investigate only

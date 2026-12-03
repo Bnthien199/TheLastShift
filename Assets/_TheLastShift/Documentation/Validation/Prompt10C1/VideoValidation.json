@@ -1,0 +1,18 @@
+{
+  "frames": 648,
+  "fps": 24.0,
+  "durationSeconds": 27.0,
+  "resolution": [
+    960,
+    540
+  ],
+  "codec": "MPEG-4 Part 2 / mp4v",
+  "bytes": 3305705,
+  "sha256": "47bb09e36ed14d566651a5d4ae5f89acff381d5734a2630f19884560f88116b0",
+  "decodedFrames": 648,
+  "nativeFrameIntervals": {
+    "1": 647
+  },
+  "simulatedSecondsBetweenFirstAndLastFrame": 26.9583339,
+  "captureMethod": "Native Unity PlayerLoop and Animator, Time.captureFramerate=24; no audio; not a real-time performance benchmark"
+}

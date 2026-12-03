@@ -1,0 +1,1 @@
+PASS native reveal-marker spawn on Floor3; agent moved from Room303 marker to (10.5,8,5.2); pause freezes root and skin then resumes; Floor2 and unknown-zone commands rejected; no same-agent-type NavMesh sample on Floor2.

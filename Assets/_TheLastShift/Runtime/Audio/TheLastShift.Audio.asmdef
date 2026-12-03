@@ -1,0 +1,8 @@
+{
+  "name": "TheLastShift.Audio",
+  "rootNamespace": "TheLastShift.Audio",
+  "references": [
+    "TheLastShift.Runtime",
+    "Unity.ugui"
+  ]
+}

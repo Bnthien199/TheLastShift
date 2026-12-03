@@ -1,0 +1,10 @@
+objects=1196
+rendererComponents=871
+enabledActiveRenderers=635
+visibleMeshTriangleInstances=270952
+uniqueMaterials=51
+uniqueTextures=58
+EditorTextureRuntimeBytesEstimate=132470732
+lights=33
+circuits=30
+No standalone frame-time measurement. Editor texture estimate includes Editor overhead.

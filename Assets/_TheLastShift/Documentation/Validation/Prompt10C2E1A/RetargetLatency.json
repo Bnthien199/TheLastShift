@@ -1,0 +1,73 @@
+{
+    "positions": [],
+    "requestToSafeMovement": [
+        1.0166664123535157,
+        0.8333320617675781,
+        1.1666679382324219,
+        0.75,
+        6.150001525878906,
+        3.2833328247070314,
+        5.900001525878906
+    ],
+    "appliedRequestStates": [
+        "Investigate",
+        "Chase",
+        "Chase",
+        "Chase",
+        "Chase",
+        "Chase",
+        "Search"
+    ],
+    "stageTicks": [
+        0,
+        224263,
+        2650997,
+        24275,
+        131458,
+        9537,
+        0,
+        10818918,
+        20122
+    ],
+    "stageFrames": [
+        0,
+        294,
+        3154,
+        2,
+        654,
+        334,
+        0,
+        534,
+        201
+    ],
+    "stageMax": [
+        0,
+        99554,
+        39779,
+        15434,
+        4339,
+        212,
+        0,
+        35959,
+        397
+    ],
+    "selectionMeanMs": 0.2129888888888889,
+    "selectionMaxMs": 1.8119,
+    "qaMs": 6377.6081,
+    "selectionCalls": 18,
+    "skinChecks": 5866,
+    "targets": 18,
+    "deferred": 10,
+    "portals": 2,
+    "states": [
+        "42.227 Reveal root=(10.50, 8.01, 9.00)",
+        "45.744 Patrol root=(10.50, 8.01, 9.00)",
+        "46.194 Investigate root=(10.50, 8.01, 9.00)",
+        "46.344 Chase root=(10.50, 8.01, 9.00)",
+        "78.594 Search root=(1.89, 8.01, -0.24)",
+        "87.894 Investigate root=(2.16, 8.01, -0.57)",
+        "88.044 Chase root=(2.17, 8.01, -0.58)",
+        "108.011 Search root=(2.27, 8.01, 2.72)",
+        "138.827 Return root=(2.50, 8.01, 4.30)"
+    ]
+}

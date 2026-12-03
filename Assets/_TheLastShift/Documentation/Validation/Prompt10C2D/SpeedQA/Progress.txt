@@ -1,0 +1,2 @@
+Scale1_5_Forward  16/17 303 return marker root=(10.50, 8.01, 9.00) stage=Settling frames=15480
+Scale2_0_Reverse PASS 17/17 303 return marker root=(10.50, 8.01, 9.00) stage=Idle frames=15480

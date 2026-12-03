@@ -1,0 +1,380 @@
+{
+  "date": "2026-11-05",
+  "recommendation": "CONDITIONAL",
+  "changedOriginalFiles": [
+    "Assets/_TheLastShift/Scripts/AI/Subject017Encounter.cs",
+    "Assets/_TheLastShift/Scripts/AI/Subject017SafeRoute.cs",
+    "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs"
+  ],
+  "checkpointFileCount": 289,
+  "positions": [
+    {
+      "label": "303 doorway-side player",
+      "status": "REACHED_READY",
+      "reason": "Candidate only: range, sight, stopped validated pose and Attack envelope clear",
+      "zone": 303,
+      "targets": 2,
+      "skinChecks": 836,
+      "distance": 2.553457498550415,
+      "yaw": 180.0,
+      "sight": true,
+      "attackSpace": true,
+      "ready": true,
+      "player": {
+        "x": 10.333179473876953,
+        "y": 8.029999732971191,
+        "z": 3.1476879119873047
+      },
+      "creature": {
+        "x": 10.400049209594727,
+        "y": 8.005000114440918,
+        "z": 5.7001471519470215
+      }
+    },
+    {
+      "label": "303 player behind creature",
+      "status": "NOT_REACHED_AFTER_CANDIDATE",
+      "reason": "Not a stopped Chase approach",
+      "zone": 303,
+      "targets": 3,
+      "skinChecks": 12926,
+      "distance": 2.8754758834838867,
+      "yaw": 180.0,
+      "sight": false,
+      "attackSpace": true,
+      "ready": false,
+      "player": {
+        "x": 8.584717750549316,
+        "y": 8.029999732971191,
+        "z": 6.445644855499268
+      },
+      "creature": {
+        "x": 10.499738693237305,
+        "y": 8.005000114440918,
+        "z": 4.300783157348633
+      }
+    },
+    {
+      "label": "302 player",
+      "status": "REACHED_READY",
+      "reason": "Candidate only: range, sight, stopped validated pose and Attack envelope clear",
+      "zone": 302,
+      "targets": 11,
+      "skinChecks": 19562,
+      "distance": 2.408776044845581,
+      "yaw": 161.56504821777344,
+      "sight": true,
+      "attackSpace": true,
+      "ready": true,
+      "player": {
+        "x": 2.00075626373291,
+        "y": 8.029999732971191,
+        "z": 3.166121006011963
+      },
+      "creature": {
+        "x": 1.100000023841858,
+        "y": 8.005000114440918,
+        "z": 5.400000095367432
+      }
+    },
+    {
+      "label": "301 player",
+      "status": "REACHED_READY",
+      "reason": "Candidate only: range, sight, stopped validated pose and Attack envelope clear",
+      "zone": 301,
+      "targets": 22,
+      "skinChecks": 28945,
+      "distance": 2.3851635456085205,
+      "yaw": 251.56503295898438,
+      "sight": true,
+      "attackSpace": true,
+      "ready": true,
+      "player": {
+        "x": -4.999279022216797,
+        "y": 8.029999732971191,
+        "z": 3.1662049293518066
+      },
+      "creature": {
+        "x": -2.700000047683716,
+        "y": 8.005000114440918,
+        "z": 3.799999952316284
+      }
+    },
+    {
+      "label": "304 player",
+      "status": "REACHED_READY",
+      "reason": "Candidate only: range, sight, stopped validated pose and Attack envelope clear",
+      "zone": 304,
+      "targets": 30,
+      "skinChecks": 31972,
+      "distance": 2.3719217777252197,
+      "yaw": 161.56504821777344,
+      "sight": true,
+      "attackSpace": true,
+      "ready": true,
+      "player": {
+        "x": -4.665244102478027,
+        "y": 8.029999732971191,
+        "z": -5.410719394683838
+      },
+      "creature": {
+        "x": -5.200000286102295,
+        "y": 8.005000114440918,
+        "z": -3.1000001430511475
+      }
+    },
+    {
+      "label": "Corridor03 player",
+      "status": "SAFELY_REJECTED_OR_NOT_DETECTED",
+      "reason": "Not a stopped Chase approach",
+      "zone": 0,
+      "targets": 40,
+      "skinChecks": 36219,
+      "distance": 0.20417600870132446,
+      "yaw": 108.43494415283203,
+      "sight": true,
+      "attackSpace": true,
+      "ready": false,
+      "player": {
+        "x": -0.5780683159828186,
+        "y": 8.029999732971191,
+        "z": -0.5013846755027771
+      },
+      "creature": {
+        "x": -0.6001462936401367,
+        "y": 8.005000114440918,
+        "z": -0.2999512553215027
+      }
+    }
+  ],
+  "requestToMovementChaseSeconds": {
+    "n": 5,
+    "mean": 2.4366668701171874,
+    "p95": 6.150001525878906,
+    "max": 6.150001525878906
+  },
+  "motorMs": {
+    "n": 5175,
+    "mean": 0.2682060096618358,
+    "p95": 2.0588,
+    "max": 9.9554
+  },
+  "profiler": {
+    "S017.Steering": {
+      "n": 279,
+      "mean": 0.024964874551971328,
+      "p95": 0.0457,
+      "max": 0.1465
+    },
+    "TheLastShift.Runtime.dll!TheLastShift.Presentation::Subject017DoorwayAnimator.Update() [Invoke]": {
+      "n": 617,
+      "mean": 0.0031364667747163697,
+      "p95": 0.0035,
+      "max": 0.109
+    },
+    "S017.QASkin": {
+      "n": 617,
+      "mean": 1.1118931928687197,
+      "p95": 1.3116,
+      "max": 13.4694
+    },
+    "AnimatorControllerPlayable.PrepareFrame": {
+      "n": 616,
+      "mean": 0.006801136363636363,
+      "p95": 0.0078,
+      "max": 0.0235
+    },
+    "Animators.Update": {
+      "n": 1234,
+      "mean": 0.025749270664505674,
+      "p95": 0.0467,
+      "max": 0.0712
+    },
+    "Animators.PrepareFirstPass": {
+      "n": 617,
+      "mean": 0.002612641815235008,
+      "p95": 0.0031,
+      "max": 0.0294
+    },
+    "Animators.ProcessGraphJob": {
+      "n": 617,
+      "mean": 0.022118962722852513,
+      "p95": 0.042,
+      "max": 0.0624
+    },
+    "Animator.ProcessGraph": {
+      "n": 344,
+      "mean": 0.013040116279069768,
+      "p95": 0.0311,
+      "max": 0.0482
+    },
+    "Animator.PrepareAnimationEvents": {
+      "n": 344,
+      "mean": 0.0006537790697674419,
+      "p95": 0.0009,
+      "max": 0.0014
+    },
+    "Animators.FireAnimationEventsAndBehaviours": {
+      "n": 617,
+      "mean": 0.0003145867098865478,
+      "p95": 0.0005,
+      "max": 0.0009
+    },
+    "Animators.ApplyOnAnimatorMove": {
+      "n": 617,
+      "mean": 0.0012351701782820097,
+      "p95": 0.0015,
+      "max": 0.0023
+    },
+    "Animator.ApplyOnAnimatorMove": {
+      "n": 617,
+      "mean": 0.0007695299837925445,
+      "p95": 0.001,
+      "max": 0.0015
+    },
+    "Animators.PrepareSecondPass": {
+      "n": 617,
+      "mean": 0.0016084278768233387,
+      "p95": 0.0019,
+      "max": 0.0235
+    },
+    "Animators.SortWriteJob": {
+      "n": 1234,
+      "mean": 0.0005371150729335494,
+      "p95": 0.0012,
+      "max": 0.0244
+    },
+    "Animators.ProcessAnimationsJob": {
+      "n": 617,
+      "mean": 0.011141491085899513,
+      "p95": 0.0154,
+      "max": 0.0376
+    },
+    "Animator.ProcessAnimations": {
+      "n": 538,
+      "mean": 0.005091263940520446,
+      "p95": 0.0069,
+      "max": 0.0259
+    },
+    "Animators.WriteJob": {
+      "n": 1851,
+      "mean": 0.002157158292814695,
+      "p95": 0.0086,
+      "max": 0.037
+    },
+    "Animators.WriteProperties": {
+      "n": 617,
+      "mean": 0.0006482982171799027,
+      "p95": 0.0009,
+      "max": 0.0243
+    },
+    "Animator.WriteProperties": {
+      "n": 617,
+      "mean": 0.00042479740680713125,
+      "p95": 0.0007,
+      "max": 0.0012
+    },
+    "TheLastShift.Runtime.dll!TheLastShift.AI::WatcherContactAnimator.LateUpdate() [Invoke]": {
+      "n": 617,
+      "mean": 1.699590599675851,
+      "p95": 1.9272,
+      "max": 2.3371
+    },
+    "Animator.WriteTransforms": {
+      "n": 367,
+      "mean": 0.0020490463215258855,
+      "p95": 0.0027,
+      "max": 0.0118
+    },
+    "S017.TargetSelection": {
+      "n": 5,
+      "mean": 0.41065999999999997,
+      "p95": 1.8732,
+      "max": 1.8732
+    },
+    "S017.Turning": {
+      "n": 10,
+      "mean": 0.00873,
+      "p95": 0.0101,
+      "max": 0.0101
+    },
+    "S017.Settling": {
+      "n": 24,
+      "mean": 0.0025041666666666667,
+      "p95": 0.0048,
+      "max": 0.0054
+    },
+    "Animator.PostProcessGraphChanges": {
+      "n": 3,
+      "mean": 0.0028333333333333335,
+      "p95": 0.003,
+      "max": 0.003
+    },
+    "S017.Preparing": {
+      "n": 21,
+      "mean": 0.0032238095238095238,
+      "p95": 0.0035,
+      "max": 0.006
+    },
+    "S017.Alignment": {
+      "n": 1,
+      "mean": 0.1379,
+      "p95": 0.1379,
+      "max": 0.1379
+    },
+    "S017.Crossing": {
+      "n": 282,
+      "mean": 0.019602482269503545,
+      "p95": 0.0223,
+      "max": 0.0521
+    },
+    "GC.Collect": {
+      "n": 2,
+      "mean": 5.3172,
+      "p95": 7.5429,
+      "max": 7.5429
+    }
+  },
+  "matrixNative": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 377.2838899,
+    "resultState": "Passed"
+  },
+  "finalNative": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 354.5014326,
+    "resultState": "Passed"
+  },
+  "retargetNative": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 80.4431972,
+    "resultState": "Passed"
+  },
+  "edit": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 7.09978,
+    "resultState": "Passed"
+  },
+  "matrixSkinChecks": 36219,
+  "lastChaseSkinChecks": 5929,
+  "speed": 1.066675066947937,
+  "limitations": [
+    "Corridor03 has no validated close standoff; readiness rejected at 0.204m",
+    "Behind-player case not reached, no LOS at 2.875m",
+    "No universal target or dynamic-obstacle-during-committed-segment proof",
+    "Attack is sampled in preview only; not triggered in gameplay",
+    "Profiler window does not explain the historical 12-17ms motor spike conclusively"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+    "label": "FocusedNative_Final",
+    "state": "Passed",
+    "utc": "2026-10-28T07:49:56.2080731Z",
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 169.6616387,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.AudioAcquisition08A1PlayTests.NativePatrolContactsPlayFootstepsAndStationaryWatcherStopsSteps",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 10.6157681
+        },
+        {
+            "name": "TheLastShift.Tests.AudioAcquisition08A1PlayTests.RealInteractionsEmitAuthorizedCuesAndKeepSpatialOwners",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 4.2012073
+        },
+        {
+            "name": "TheLastShift.Tests.Ending07CPlayTests.AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 3.3029753
+        },
+        {
+            "name": "TheLastShift.Tests.Ending07CPlayTests.CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 6.0132814
+        },
+        {
+            "name": "TheLastShift.Tests.EndingEsc10B6PlayTests.ExplicitEditorKeyboardRoutingSkipsEndingAndRetainsCompletionAuthority",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 3.0579987
+        },
+        {
+            "name": "TheLastShift.Tests.EndingEsc10B6PlayTests.QueuedEscapePreservesPauseSettingsAndOverlayPriority",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 2.7105665
+        },
+        {
+            "name": "TheLastShift.Tests.PauseAudio08C1PlayTests.PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 5.3773951
+        },
+        {
+            "name": "TheLastShift.Tests.PauseAudio08C1PlayTests.SlidersScaleRealSourcesPersistAndDoNotAccumulate",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 3.5188069
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.CrawlUsesAgentThroughEveryDoorBothDirections",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 37.2527451
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.FastCrawlUsesAgentThroughEveryDoorBothDirections",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 15.8174687
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.PortalAlignmentHoldsAgentUntilPoseAndHeadingAreReady",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 1.5750886
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.RevealSpawnWithinRoomMovementPauseAndFloorRestriction",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 6.2958561
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.DestinationChangesFinishPortalAndReplanWithoutUnsafeTurn",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 50.1203404
+        },
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.RegularCrawlRemainsAvailableOutsideDoorways",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 19.1397141
+        }
+    ]
+}

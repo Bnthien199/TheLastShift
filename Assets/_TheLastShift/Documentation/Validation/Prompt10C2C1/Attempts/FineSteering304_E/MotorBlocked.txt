@@ -1,0 +1,1 @@
+304 turnaround to room-side approach: Unsafe rotation after planning; two bounded replans exhausted root=(-4.40, 8.01, -4.70) yaw=344.5577 meanMotorMs=0.750853319057816 maxMotorMs=9.4275 nodes=5746

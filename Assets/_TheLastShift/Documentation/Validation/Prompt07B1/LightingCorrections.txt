@@ -1,0 +1,7 @@
+Corridor1_0 -> Fixture_0_Diffuser E=0.018 P=1.8
+Corridor1_1 -> Fixture_1_Diffuser E=0.023 P=2.1
+Corridor1_2 -> Fixture_2_Diffuser E=0.018 P=1.65
+Corridor2_0 -> Fixture_0_Diffuser E=0.017 P=1.8
+Corridor2_1 -> Fixture_1_Diffuser E=0.012 P=1.5
+Corridor2_2 -> Fixture_2_Diffuser E=0.02 P=1.95
+Corridor2_3 -> Fixture_3_Diffuser E=0.014 P=1.55

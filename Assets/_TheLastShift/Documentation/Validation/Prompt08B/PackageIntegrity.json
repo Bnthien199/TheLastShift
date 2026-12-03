@@ -1,0 +1,11 @@
+{
+  "executableMachine": "0x8664",
+  "playerFiles": 199,
+  "playerBytes": 124594162,
+  "zipBytes": 50195009,
+  "zipSHA256": "43e1bf8f975b008f373578b2ff2d223521684c1dd4d365d4fc7050b495bb633b",
+  "exeSHA256": "e0f2357d8e9db65fc9f144e51124e3b366089de2d8496979070510e2282c8596",
+  "zipCRC": "PASS",
+  "allEntrySHA256": "PASS",
+  "excluded": "Unity generated *_BurstDebugInformation_DoNotShip only; original output retained"
+}

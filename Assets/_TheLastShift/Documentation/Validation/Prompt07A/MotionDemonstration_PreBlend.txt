@@ -1,0 +1,7 @@
+CAPTURE 02_Watcher_Patrol native=Patrol actualSpeed=1.102979 phase=0.4103354 root=(-7.50, 4.01, 6.88) arm=(-0.31, 0.41, 0.12) leg=(-0.16, 0.12, 0.24)
+CAPTURE 02B_Watcher_Patrol_PhaseB native=Patrol actualSpeed=1.400051 phase=1.18931 root=(-7.50, 4.01, 6.47) arm=(-0.30, 0.43, -0.05) leg=(-0.16, 0.16, 0.39)
+PATROL armDelta=0.1796355 legDelta=0.1561763
+CAPTURE 04_Watcher_Chase native=Chase actualSpeed=2.714468 phase=2.053265 root=(-5.90, 4.01, 2.07) arm=(-0.30, 0.54, -0.33) leg=(-0.16, 0.23, 0.48)
+CAPTURE 04B_Watcher_Chase_PhaseB native=Chase actualSpeed=3.799976 phase=3.333625 root=(-6.29, 4.01, 1.48) arm=(-0.31, 0.39, 0.27) leg=(-0.16, 0.09, 0.08)
+CHASE armDelta=0.6192694 legDelta=0.4203795
+RESULT PASS supplemental three-quarter actual NavMesh locomotion; controlled power/activation/player poses, not a native-route replay

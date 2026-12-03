@@ -1,0 +1,16 @@
+ConcreteFloor_PBR|Assets/_TheLastShift/Art/Prompt10B/Materials/ConcreteFloor_PBR.mat|Universal Render Pipeline/Lit|1
+Plastic_Yellowed|Assets/_TheLastShift/Art/Prompt06B/Materials/Plastic_Yellowed.mat|Universal Render Pipeline/Lit|0.13
+Metal_Dark|Assets/_TheLastShift/Art/Prompt06B/Materials/Metal_Dark.mat|Universal Render Pipeline/Lit|0.2
+painted_plaster_wall|Assets/_TheLastShift/Art/Prompt10B2/Materials/painted_plaster_wall.mat|Universal Render Pipeline/Lit|0.22
+GreyboxLabels|Assets/_TheLastShift/Materials/Greybox/GreyboxLabels.mat|TheLastShift/GreyboxDepthText|-
+LightDiffuser|Assets/_TheLastShift/Materials/Greybox/LightDiffuser.mat|Universal Render Pipeline/Lit|0.5
+Ceiling_AgedWhite|Assets/_TheLastShift/Art/Prompt06B/Materials/Ceiling_AgedWhite.mat|Universal Render Pipeline/Lit|0.13
+Facade|Assets/_TheLastShift/Materials/Greybox/Facade.mat|Universal Render Pipeline/Lit|0.5
+Floor|Assets/_TheLastShift/Art/Prompt10A/Floor.mat|Universal Render Pipeline/Lit|0.15
+Wing03_AgedPaint|Assets/_TheLastShift/Art/Prompt10B/Materials/Wing03_AgedPaint.mat|Universal Render Pipeline/Lit|0.13
+Dark|Assets/_TheLastShift/Art/Prompt10A/Dark.mat|Universal Render Pipeline/Lit|0.15
+Floor03_StaticDepthSigns|Assets/_TheLastShift/Art/Prompt10B/Materials/Floor03_StaticDepthSigns.mat|TheLastShift/GreyboxDepthText|-
+StairSoffit_Concrete|Assets/_TheLastShift/Art/Prompt10B/Materials/StairSoffit_Concrete.mat|Universal Render Pipeline/Lit|1
+RailAndFixtureMetal|Assets/_TheLastShift/Art/Prompt10B/Materials/RailAndFixtureMetal.mat|Universal Render Pipeline/Lit|0.36
+PoweredDiffuser|Assets/_TheLastShift/Art/Prompt10B/Materials/PoweredDiffuser.mat|Universal Render Pipeline/Lit|0.5
+PuzzleCyan|Assets/_TheLastShift/Materials/Greybox/PuzzleCyan.mat|Universal Render Pipeline/Lit|0.5

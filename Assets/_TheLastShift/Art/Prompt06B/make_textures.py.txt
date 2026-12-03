@@ -1,0 +1,55 @@
+from PIL import Image,ImageDraw,ImageFont,ImageFilter
+import numpy as np, pathlib, random
+root=pathlib.Path(__file__).parent/'Textures';root.mkdir(exist_ok=True)
+rng=np.random.default_rng(6172014); n=512
+Y,X=np.mgrid[:n,:n]
+for kind,base in [('AgedPaint',(173,181,169)),('StainedPaint',(135,154,147)),('OldVinyl',(115,130,126)),('DirtyTile',(151,157,144)),('Ceiling',(175,175,158)),('BrushedMetal',(132,141,143)),('WornWood',(106,84,60)),('FadedFabric',(114,134,124))]:
+ noise=rng.normal(0,2,(n,n)); low=np.zeros((n,n))
+ for f,a in [(1,6),(2,4),(4,2),(8,1)]:
+  low+=a*np.sin(2*np.pi*(X*f/n)+.6)*np.cos(2*np.pi*(Y*f/n)+.3)
+ v=np.array(base)[None,None,:]+noise[:,:,None]+low[:,:,None]
+ if kind=='AgedPaint':
+  v[Y>358]*=np.array([.64,.76,.72]);v[(Y>352)&(Y<359)]*=.60
+ if kind in ('OldVinyl','DirtyTile','Ceiling'):
+  step=128
+  seam=((X%step)<2)|((Y%step)<2);v[seam]-=26
+  if kind=='OldVinyl':v+=(((X//128+Y//128)%2)*6-3)[:,:,None]
+ if kind=='WornWood':v+=(np.sin(X*.34+np.sin(Y*.026)*.9)*5+np.sin(X*.08)*7)[:,:,None]
+ if kind=='BrushedMetal':v+=rng.normal(0,3,(n,1))[:,:,None]
+ if kind=='FadedFabric':v+=((X%3==0)*-4+(Y%3==0)*-3)[:,:,None]
+ im=Image.fromarray(np.uint8(np.clip(v,0,255)));im.save(root/(kind+'.png'))
+# An original, deterministic hospital print/display atlas. No portrait or external images.
+atlas=Image.new('RGB',(1024,1024),(188,189,166));d=ImageDraw.Draw(atlas)
+font=lambda s:ImageFont.truetype('C:/Windows/Fonts/arial.ttf',s)
+bold=lambda s:ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf',s)
+labels=[('AN BÌNH','TIẾP NHẬN / RECEPTION'),('ECHO RESEARCH','WARNING / MEMORY SIGNAL'),('RỬA TAY','KIỂM SOÁT NHIỄM KHUẨN'),('DANGER','GENERATOR / HIGH VOLTAGE'),('ECHO - 017','ISOLATION / 14.08.2014'),('PHÒNG MỔ 202','VÔ TRÙNG / STERILE AREA'),('ECHO TERMINAL','LAB 203 / SIGNAL LOST'),('SECURITY / CCTV','CAM 01   CAM 02   CAM 03'),('PATIENT MONITOR','HR  --     SpO2  --'),('ECHO CONTROL','MEMORY RECONSTRUCTION'),('HỒ SƠ 2014','AN BÌNH / ARCHIVE'),('BỆNH VIỆN AN BÌNH','CA TRỰC CUỐI CÙNG'),('KHU CÁCH LY','AUTHORIZED PERSONNEL ONLY'),('EXIT / LỐI THOÁT','GIỮ LỐI ĐI THÔNG THOÁNG'),('CA TRỰC ĐÊM','14 / 08 / 2014'),('MAINTENANCE','SERVICE / POWER 01')]
+for i,(title,sub) in enumerate(labels):
+ x=(i%4)*256;y=(i//4)*256;screen=i in (1,6,7,8,9)
+ bg=(14,29,30) if screen else (194,191,161);fg=(112,160,151) if screen else (41,58,54)
+ d.rectangle((x+3,y+3,x+252,y+252),fill=bg,outline=(80,96,87),width=3)
+ d.rectangle((x+14,y+15,x+242,y+45),fill=(50,77,71) if screen else (60,82,73))
+ d.text((x+21,y+22),'AN BÌNH   /   2014',font=bold(14),fill=(208,212,185))
+ # fit heading
+ size=23
+ while d.textbbox((0,0),title,font=bold(size))[2]>222:size-=1
+ d.text((x+17,y+65),title,font=bold(size),fill=fg)
+ d.text((x+17,y+105),sub,font=font(10),fill=fg)
+ if screen:
+  for gx in range(20,241,20):d.line((x+gx,y+132,x+gx,y+230),fill=(27,48,45))
+  for gy in range(132,231,20):d.line((x+20,y+gy,x+240,y+gy),fill=(27,48,45))
+  pts=[(x+18+j,y+180+(0 if j%62<39 else (-26 if j%62<44 else 18 if j%62<48 else 0))) for j in range(222)]
+  d.line(pts,fill=(102,151,124),width=2)
+  d.text((x+19,y+234),'ECHO / CONNECTION INTERRUPTED',font=font(9),fill=(151,104,75))
+ elif i==3:
+  d.polygon([(x+128,y+128),(x+76,y+216),(x+180,y+216)],fill=(164,136,55),outline=(45,46,35),width=4)
+  d.line([(x+134,y+148),(x+114,y+178),(x+141,y+176),(x+124,y+202)],fill=(36,37,29),width=6)
+ else:
+  for line in range(4):
+   d.rectangle((x+20,y+143+line*17,x+225-(line%3)*28,y+145+line*17),fill=(128,137,114))
+  d.text((x+20,y+226),'BỆNH VIỆN AN BÌNH  •  LƯU TRỮ',font=font(10),fill=fg)
+ for j in range(35):
+  px=x+random.Random(i*100+j).randrange(12,243);py=y+random.Random(i*200+j).randrange(122,243)
+  if not screen:d.line((px,py,px+2,py+1),fill=(147,147,123))
+atlas.save(root/'HospitalAtlas.png')
+print('9 original deterministic textures generated')
+

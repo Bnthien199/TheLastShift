@@ -1,0 +1,74 @@
+{
+  "beforeSha256": "a2efbf9dce20eb62120380ee929745980adf2a8da13684b13a1f0ab6b86cee75",
+  "currentSha256": "a984f453421ddb75ed91dbafd0ec95ae9edab49206cb09de177206c58855e7cb",
+  "finalSha256": "a984f453421ddb75ed91dbafd0ec95ae9edab49206cb09de177206c58855e7cb",
+  "yamlBlocks": 5241,
+  "changedSceneBlocks": {
+    "1377063367": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26,2 +26,2 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n-  - {fileID: 2100000, guid: 821d21d968d9ac14e9db6df22d30b71f, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}\n+  - {fileID: 2100000, guid: 5617387cabf062849b7cbcbe25866892, type: 2}"
+    },
+    "1401109988": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}"
+    },
+    "1539622612": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}"
+    },
+    "1773601595": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 92b938f712428484399af28fc622e488, type: 2}\n+  - {fileID: 2100000, guid: d6e3ab7eb78d0a5479dd3d00a5707441, type: 2}"
+    },
+    "180074586": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 2ea02e8b42fc72a47a8a97210a4ebada, type: 2}\n+  - {fileID: 2100000, guid: c4422f1ca6b9b4f47bff606dcc6b6cbe, type: 2}"
+    },
+    "1842153437": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}"
+    },
+    "1988346851": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26,2 +26,2 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n-  - {fileID: 2100000, guid: 821d21d968d9ac14e9db6df22d30b71f, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}\n+  - {fileID: 2100000, guid: 5617387cabf062849b7cbcbe25866892, type: 2}"
+    },
+    "2030523323": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 2ea02e8b42fc72a47a8a97210a4ebada, type: 2}\n+  - {fileID: 2100000, guid: c4422f1ca6b9b4f47bff606dcc6b6cbe, type: 2}"
+    },
+    "377200170": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26,2 +26,2 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n-  - {fileID: 2100000, guid: 821d21d968d9ac14e9db6df22d30b71f, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}\n+  - {fileID: 2100000, guid: 5617387cabf062849b7cbcbe25866892, type: 2}"
+    },
+    "408162163": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26,3 +26,3 @@\n\n-  - {fileID: 2100000, guid: 60e96b9930509694da912644c29bf10d, type: 2}\n-  - {fileID: 2100000, guid: df3c0798b9b979c478ec12a104a51e10, type: 2}\n-  - {fileID: 2100000, guid: b5c764cc83151264bbf4cc0667156c75, type: 2}\n+  - {fileID: 2100000, guid: 6539482ca39fa504cab0603517dc252e, type: 2}\n+  - {fileID: 2100000, guid: aa39d58a0d568a947a29813b769d9fbf, type: 2}\n+  - {fileID: 2100000, guid: b8aea8e413c74864a995d9b1c0b8d1cf, type: 2}"
+    },
+    "543149414": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26,3 +26,3 @@\n\n-  - {fileID: 2100000, guid: 9dba4478cff77d7488842e9d376bc63e, type: 2}\n-  - {fileID: 2100000, guid: 821d21d968d9ac14e9db6df22d30b71f, type: 2}\n-  - {fileID: 2100000, guid: 592136c533162494da3af7ba51768ac2, type: 2}\n+  - {fileID: 2100000, guid: 6851dddb552c69d4ca495bc22f86f9a6, type: 2}\n+  - {fileID: 2100000, guid: 5617387cabf062849b7cbcbe25866892, type: 2}\n+  - {fileID: 2100000, guid: 893d36a2f2bebdb45a41c31050945944, type: 2}"
+    },
+    "76173945": {
+      "classId": "23",
+      "delta": "--- \n\n+++ \n\n@@ -26 +26 @@\n\n-  - {fileID: 2100000, guid: 92b938f712428484399af28fc622e488, type: 2}\n+  - {fileID: 2100000, guid: d6e3ab7eb78d0a5479dd3d00a5707441, type: 2}"
+    },
+    "803802722": {
+      "classId": "114",
+      "delta": "--- \n\n+++ \n\n@@ -87 +87 @@\n\n-    poweredIntensity: 3.15\n+    poweredIntensity: 5\n@@ -152 +152 @@\n\n-    poweredIntensity: 12\n+    poweredIntensity: 10.2"
+    },
+    "895623581": {
+      "classId": "4",
+      "delta": "--- \n\n+++ \n\n@@ -9 +9 @@\n\n-  m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}\n+  m_LocalRotation: {x: 0.46437082, y: 0.09967008, z: 0.18467572, w: 0.8604188}"
+    },
+    "895623582": {
+      "classId": "108",
+      "delta": "--- \n\n+++ \n\n@@ -11 +11 @@\n\n-  m_Color: {r: 0.72, g: 0.84, b: 0.82, a: 1}\n+  m_Color: {r: 0.78, g: 0.9, b: 0.92, a: 1}\n@@ -13,2 +13,2 @@\n\n-  m_Range: 4.5\n-  m_SpotAngle: 150\n+  m_Range: 5.8\n+  m_SpotAngle: 140\n@@ -50 +50 @@\n\n-  m_RenderingLayerMask: 2\n+  m_RenderingLayerMask: 3"
+    },
+    "895623583": {
+      "classId": "114",
+      "delta": "--- \n\n+++ \n\n@@ -21 +21 @@\n\n-    m_Bits: 2\n+    m_Bits: 3"
+    }
+  },
+  "otherCheckpointFilesChanged": [],
+  "temporaryTestSettingsDiff": []
+}

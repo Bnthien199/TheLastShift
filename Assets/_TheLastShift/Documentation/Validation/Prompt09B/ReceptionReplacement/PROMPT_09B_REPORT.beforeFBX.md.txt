@@ -1,0 +1,44 @@
+# PROMPT 09B — Tiếp nhận asset người dùng
+23/10/2026. **PARTIAL: đã chuẩn bị PBR; thay mesh Reception đang chờ FBX hoặc Blender. Chưa có ART QUALITY PASS.**
+
+## File thực tế đã nhận
+Nguồn người dùng đặt trong Assets/metal_office_desk_4k.blend/:
+- metal_office_desk_4k.blend — 233.808 bytes.
+- textures/metal_office_desk_diff_4k.jpg.
+- textures/metal_office_desk_metal_4k.exr.
+- textures/metal_office_desk_nor_gl_4k.exr.
+- textures/metal_office_desk_rough_4k.exr.
+Archive Assets/metal_office_desk_4k.blend.zip có đủ năm tệp, kiểm tra CRC archive không lỗi.
+Asset: Metal Office Desk; creator Ulan Cabanilla; https://polyhaven.com/a/metal_office_desk. License CC0 1.0 xác nhận tại https://polyhaven.com/license; https://creativecommons.org/publicdomain/zero/1.0/. Người dùng tải file; không nhận công tự tải thành công. Không thấy AO trong bộ này.
+
+## Import và PBR thực hiện
+- Unity nhận importer .blend nhưng LoadAssetAtPath<GameObject> trả null; subasset chỉ có ImportLog. Console báo **Blender could not be found**. Chưa tìm thấy Blender trong PATH hoặc các thư mục cài đặt thông dụng đã kiểm tra.
+- Người dùng đồng ý tải thêm bản FBX. Tại lần kiểm tra cuối chưa thấy FBX/OBJ/glTF/GLB trong Assets. Không nói rằng mesh đã import thành công.
+- Đã tạo các bản sao texture làm việc trong Art/Prompt09B/MetalOfficeDesk/Textures, giữ nguyên file và meta nguồn người dùng.
+- Tạo NormalGL_1k.png từ normal EXR tuyến tính; importer NormalMap, sRGB off, max 1024, mipmaps và BC7.
+- Tạo MetalSmooth_1k.png: R = metallic.r, A = 1−roughness.r, sRGB off, mipmaps, BC7. Nguồn roughness đo được khoảng 0,0352..0,9141, metallic 0..1.
+- Material Materials/MetalOfficeDesk_URP.mat dùng Universal Render Pipeline/Lit, BaseColor trắng, BaseMap sRGB, normal GL, MetallicGlossMap, smoothness multiplier 1, smoothness channel metallic alpha; bật NORMALMAP/METALLICSPECGLOSSMAP và instancing.
+- BaseMap/Normal/MetalSmooth thực tế đều 1024×1024. Không giả AO; chưa thêm map AO.
+- Ba texture tham chiếu đo bằng Profiler trong Editor khoảng 8,52 MB tổng, bao gồm chi phí Editor; không coi đây là bộ nhớ GPU standalone hay chứng nhận FPS.
+- **Chưa gán material/mesh vào scene. Objects replaced: 0.** Không chồng một Cube hoặc vật liệu mới lên đồ cũ để giả thay asset.
+
+## Checkpoint và an toàn
+- Checkpoint cũ tại Validation/Prompt09B/Checkpoint còn nguyên.
+- Thêm ResumeCheckpoint: HospitalLevel trước lượt này, JSON 3.145 component và SHA256 của source người dùng. Bản báo cáo trước cũng được lưu.
+- Scene vẫn ở 999 object / 706 renderer; chỉ tạo asset chưa dùng trong scene.
+- Không đổi anchors, collider, trigger, puzzle, NavMesh/AI, Pause, audio, lighting, story/timing hoặc Windows package.
+- Không chạy lại gameplay tests vì production scene/code chưa đổi; không tuyên bố PASS mới cho gameplay. Lỗi import Blender được ghi rõ, không che bằng xóa Console.
+- Vật liệu/shader đã kiểm tra tồn tại, keywords đúng và map linear/NormalMap đúng. Model UV/proportions/rendering chưa kiểm tra được vì chưa có GameObject importable.
+
+## Audit và ảnh hiện có
+MaterialAudit.csv / FurnitureAudit.txt và 10 ảnh 1920×1080 OriginalLighting/Diagnostic của lượt audit trước vẫn ở Validation/Prompt09B. Đây là baseline 09A, không phải after thay asset.
+Audit đã xác nhận quầy/màn hình/tủ/giường còn primitive; 221 renderer dùng Metal_Dark, vật liệu chính thiếu normal/metallic maps. Mesh ghép lớn 06B/09A cần tách hoặc lọc đúng vùng visual khi thay, giữ nguyên component gameplay.
+Đèn diagnostic trước đã xóa, light gốc và scene trên đĩa đã được xác nhận giữ nguyên. Không chỉnh sáng toàn game.
+Historical test exact 705 renderer so với 706 thuộc 09A vẫn chưa sửa; không xóa art để làm test qua.
+
+## Tiếp theo
+Cần FBX của cùng asset (có thể ZIP kèm texture) đặt trong Assets, hoặc đường dẫn Blender thực tế. Không cần tải lại texture đang có.
+Khi đọc được model: đo bounds/UV/material slots, thử Reception trước, bỏ đúng visual cũ và phần mesh ghép lỗi thời; giữ collider/anchors và chiều cao mặt tương tác. Không kéo giãn bàn 2m thành cả quầy L. Chụp matched before/after gameplay và diagnostic; chạy focused tests và tuyến tương tác. Chưa tiến sang 202/205/corridors khi Reception chưa có cải thiện thật. Chỉ người dùng duyệt mới công nhận VISUAL ACCEPTANCE.
+
+## Tệp thay đổi lượt tiếp nhận
+Art/Prompt09B/MetalOfficeDesk/Textures/*, Materials/MetalOfficeDesk_URP.mat và metadata; báo cáo này; AssetAcquisition.csv; Validation/Prompt09B/ResumeCheckpoint/*. Không thay source gameplay hay gói phát hành.

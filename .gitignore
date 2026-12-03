@@ -1,0 +1,93 @@
+# Unity and IDE output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Cc]ache/
+/Checkpoints/
+/Artifacts/
+/ProfilerCaptures/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.log
+*.log.meta
+.DS_Store
+Thumbs.db
+sysinfo.txt
+crashlytics-build.properties
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local credentials and audit report
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*service-account*.json
+*serviceAccountKey*.json
+/PHASE00_G_GITHUB_REPORT.md
+
+# Local downloads and Unity recovery
+/Assets/*.zip
+/Assets/*.zip.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+/Assets/InitTestScene*.unity
+/Assets/InitTestScene*.unity.meta
+
+# QA media, capture payloads and machine-specific output.
+# Keep reference fixtures (JSON and source snapshots) for checked-in tests.
+/Assets/_TheLastShift/Documentation/Validation/**/*.png
+/Assets/_TheLastShift/Documentation/Validation/**/*.png.meta
+/Assets/_TheLastShift/Documentation/Validation/**/*.jpg
+/Assets/_TheLastShift/Documentation/Validation/**/*.jpg.meta
+/Assets/_TheLastShift/Documentation/Validation/**/*.mp4
+/Assets/_TheLastShift/Documentation/Validation/**/*.mp4.meta
+/Assets/_TheLastShift/Documentation/Validation/**/*.raw
+/Assets/_TheLastShift/Documentation/Validation/**/*.raw.meta
+/Assets/_TheLastShift/Documentation/Validation/Phase001/
+/Assets/_TheLastShift/Documentation/Validation/Phase001.meta
+
+# Upstream demos, duplicate source archive and saved source webpages.
+/Assets/TextMesh Pro/Examples & Extras/
+/Assets/TextMesh Pro/Examples & Extras.meta
+/Assets/_TheLastShift/Art/Subject017/Source/LesserCyclops_DM913.zip
+/Assets/_TheLastShift/Art/Subject017/Source/LesserCyclops_DM913.zip.meta
+/Assets/_TheLastShift/Documentation/Validation/**/*.html.txt
+/Assets/_TheLastShift/Documentation/Validation/**/*.html.txt.meta
+
+# Generated skinned-mesh samples used for offline analysis.
+/Assets/_TheLastShift/Documentation/Validation/Prompt10C2/SkinSamples.bin
+/Assets/_TheLastShift/Documentation/Validation/Prompt10C2/SkinSamples.bin.meta
+/Assets/_TheLastShift/Documentation/Validation/Prompt10C2A/DoorwaySkinSamples.bin
+/Assets/_TheLastShift/Documentation/Validation/Prompt10C2A/DoorwaySkinSamples.bin.meta
+/PHASE00_G_FINAL_HANDOVER_REPORT.md

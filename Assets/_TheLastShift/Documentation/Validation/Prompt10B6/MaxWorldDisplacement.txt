@@ -1,0 +1,2 @@
+drawer_cabinet max world vertex shift metres=0.000460712647
+binder_notebook max world vertex shift metres=0.0005212443

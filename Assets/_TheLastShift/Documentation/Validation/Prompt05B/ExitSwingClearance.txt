@@ -1,0 +1,1 @@
+Exit safe standing pose(-23.6,.03,-.8): state=Open blocked=False angle=-90

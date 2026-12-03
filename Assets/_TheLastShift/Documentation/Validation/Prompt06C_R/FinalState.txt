@@ -1,0 +1,6 @@
+06C-R scope PASS
+194/194 EditMode;114 focused checks;13 Retry checks PASS
+HospitalLevel saved/clean;Play=False
+998objects/705renderers/21Lights/18circuits
+Scene validator0issues;Console0errors/1MCP transport warning
+Final-art06B/audio/platform QA pending

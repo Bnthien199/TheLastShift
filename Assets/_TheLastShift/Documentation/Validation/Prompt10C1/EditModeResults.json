@@ -1,0 +1,248 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "63199b5c83a841bd92d50363aa5415b5",
+    "status": "succeeded",
+    "mode": "EditMode",
+    "started_unix_ms": 1793141000287,
+    "finished_unix_ms": 1793141012916,
+    "last_update_unix_ms": 1793141012916,
+    "progress": {
+      "completed": 23,
+      "total": 23,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": 1793141010177,
+      "last_finished_test_full_name": "TheLastShift.Tests.VisualOptimization10B6Tests.ZeroAreaRemovalPreservesEveryNonzeroSurfaceAndItsUvNormalsAndTangents",
+      "last_finished_unix_ms": 1793141012762,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "EditMode",
+      "summary": {
+        "total": 23,
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 8.1439887,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Idle\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Idle\")",
+          "state": "Passed",
+          "durationSeconds": 0.3436716,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Crawl\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Crawl\")",
+          "state": "Passed",
+          "durationSeconds": 0.1773763,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"FastCrawl\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"FastCrawl\")",
+          "state": "Passed",
+          "durationSeconds": 0.1329825,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Investigate\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Investigate\")",
+          "state": "Passed",
+          "durationSeconds": 0.1785254,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Reveal\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Reveal\")",
+          "state": "Passed",
+          "durationSeconds": 0.1298319,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Attack\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.EveryStateDeformsFiniteSkinWithoutDetachedSegmentsOrGroundPenetration(\"Attack\")",
+          "state": "Passed",
+          "durationSeconds": 0.2054997,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "HospitalStillContainsNoSubject017InstanceAndTheRevealMarkerIsUntouched",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.HospitalStillContainsNoSubject017InstanceAndTheRevealMarkerIsUntouched",
+          "state": "Passed",
+          "durationSeconds": 0.5854603,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ImportedModelHasRealUvNormalizedWeightsAndCompletePositiveScaleRig",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.ImportedModelHasRealUvNormalizedWeightsAndCompletePositiveScaleRig",
+          "state": "Passed",
+          "durationSeconds": 0.0230076,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LoopBoundariesHaveNoPoseSnap(\"Idle\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.LoopBoundariesHaveNoPoseSnap(\"Idle\")",
+          "state": "Passed",
+          "durationSeconds": 0.0052172,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LoopBoundariesHaveNoPoseSnap(\"Crawl\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.LoopBoundariesHaveNoPoseSnap(\"Crawl\")",
+          "state": "Passed",
+          "durationSeconds": 0.0039389,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LoopBoundariesHaveNoPoseSnap(\"FastCrawl\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.LoopBoundariesHaveNoPoseSnap(\"FastCrawl\")",
+          "state": "Passed",
+          "durationSeconds": 0.0041877,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "LoopBoundariesHaveNoPoseSnap(\"Investigate\")",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.LoopBoundariesHaveNoPoseSnap(\"Investigate\")",
+          "state": "Passed",
+          "durationSeconds": 0.0036731,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "PrefabIsIndependentGenericPresentationWithNoGameplayOwners",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.PrefabIsIndependentGenericPresentationWithNoGameplayOwners",
+          "state": "Passed",
+          "durationSeconds": 0.0047076,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "StanceContactsStayPlantedAtTheDocumentedPreviewTravel(\"Crawl\",0.48f)",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.StanceContactsStayPlantedAtTheDocumentedPreviewTravel(\"Crawl\",0.48f)",
+          "state": "Passed",
+          "durationSeconds": 0.005908,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "StanceContactsStayPlantedAtTheDocumentedPreviewTravel(\"FastCrawl\",0.72f)",
+          "fullName": "TheLastShift.Tests.Subject01710C1Tests.StanceContactsStayPlantedAtTheDocumentedPreviewTravel(\"FastCrawl\",0.72f)",
+          "state": "Passed",
+          "durationSeconds": 0.0036294,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "FloorThreeMarkersDoorwaysAndReservedFutureRouteRemainClear",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.FloorThreeMarkersDoorwaysAndReservedFutureRouteRemainClear",
+          "state": "Passed",
+          "durationSeconds": 0.2901861,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "HeroesAndEveryWatcherVisualRemainUntouched",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.HeroesAndEveryWatcherVisualRemainUntouched",
+          "state": "Passed",
+          "durationSeconds": 0.3669529,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "MicroOptimizationsKeepOriginalShadingUvsAndSubmillimetrePositions",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.MicroOptimizationsKeepOriginalShadingUvsAndSubmillimetrePositions",
+          "state": "Passed",
+          "durationSeconds": 1.098086,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "NoSceneObjectsComponentsCollidersOrRuntimeOwnersAreAdded",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.NoSceneObjectsComponentsCollidersOrRuntimeOwnersAreAdded",
+          "state": "Passed",
+          "durationSeconds": 0.2876772,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "OriginalBudgetHasRealHeadroomWithoutChangingRendererPhysicsLightLimits",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.OriginalBudgetHasRealHeadroomWithoutChangingRendererPhysicsLightLimits",
+          "state": "Passed",
+          "durationSeconds": 0.3202011,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "OriginalTransformsPhysicsGameplayLightingAndPowerOwnersAreByteIdentical",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.OriginalTransformsPhysicsGameplayLightingAndPowerOwnersAreByteIdentical",
+          "state": "Passed",
+          "durationSeconds": 0.3770861,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "RejectedPartitionDoesNotAddDrawSlotsOrAlterGlobalVisualOwners",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.RejectedPartitionDoesNotAddDrawSlotsOrAlterGlobalVisualOwners",
+          "state": "Passed",
+          "durationSeconds": 0.2372393,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "ZeroAreaRemovalPreservesEveryNonzeroSurfaceAndItsUvNormalsAndTangents",
+          "fullName": "TheLastShift.Tests.VisualOptimization10B6Tests.ZeroAreaRemovalPreservesEveryNonzeroSurfaceAndItsUvNormalsAndTangents",
+          "state": "Passed",
+          "durationSeconds": 2.5850187,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "hint": null
+}

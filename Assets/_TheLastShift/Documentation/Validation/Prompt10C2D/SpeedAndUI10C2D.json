@@ -1,0 +1,74 @@
+{
+  "result": {
+    "success": true,
+    "message": "Test job status retrieved.",
+    "error": null,
+    "data": {
+      "job_id": "2ed0eab744f141718c2d67bc66dd01b3",
+      "status": "succeeded",
+      "mode": "PlayMode",
+      "started_unix_ms": 1793194535810,
+      "finished_unix_ms": 1793194766493,
+      "last_update_unix_ms": 1793194766493,
+      "progress": {
+        "completed": 3,
+        "total": 3,
+        "current_test_full_name": null,
+        "current_test_started_unix_ms": 1793194549138,
+        "last_finished_test_full_name": "TheLastShift.Tests.Subject017Speed10C2DPlayTests.SeparateSpeedVariantsKeepStrideAndContinuousClearance",
+        "last_finished_unix_ms": 1793194766442,
+        "stuck_suspected": false,
+        "editor_is_focused": false,
+        "run_in_background": null,
+        "focus_nudge_attempts": null,
+        "focus_nudge_limit": null,
+        "focus_nudge_status": null,
+        "blocked_reason": null,
+        "failures_so_far": [],
+        "failures_capped": false
+      },
+      "error": null,
+      "result": {
+        "mode": "PlayMode",
+        "summary": {
+          "total": 3,
+          "passed": 3,
+          "failed": 0,
+          "skipped": 0,
+          "durationSeconds": 224.6211947,
+          "resultState": "Passed"
+        },
+        "results": [
+          {
+            "name": "CreditsKeepTeamAudioAndCharacterAttributionWithinPanel",
+            "fullName": "TheLastShift.Tests.Subject017Encounter10C2DPlayTests.CreditsKeepTeamAudioAndCharacterAttributionWithinPanel",
+            "state": "Passed",
+            "durationSeconds": 2.4223213,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "ExistingRetryAndConfirmedMenuCreateFreshDormantEncounter",
+            "fullName": "TheLastShift.Tests.Subject017Encounter10C2DPlayTests.ExistingRetryAndConfirmedMenuCreateFreshDormantEncounter",
+            "state": "Passed",
+            "durationSeconds": 4.824039,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SeparateSpeedVariantsKeepStrideAndContinuousClearance",
+            "fullName": "TheLastShift.Tests.Subject017Speed10C2DPlayTests.SeparateSpeedVariantsKeepStrideAndContinuousClearance",
+            "state": "Passed",
+            "durationSeconds": 217.3030552,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          }
+        ]
+      }
+    },
+    "hint": null
+  }
+}

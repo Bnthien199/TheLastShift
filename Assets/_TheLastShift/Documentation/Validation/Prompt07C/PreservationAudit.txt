@@ -1,0 +1,11 @@
+NEW Assets/_TheLastShift/Scripts\UI\EchoEndingSequence.cs
+CHANGED Assets/_TheLastShift/Scripts\UI\LevelCompletionView.cs
+NEW Assets/_TheLastShift/Tests\EditMode\Ending07CEditTests.cs
+NEW Assets/_TheLastShift/Tests\PlayMode\Ending07CPlayTests.cs
+World byte-identical=True Scenes/HospitalLevel.unity
+World byte-identical=True Scenes/MainMenu.unity
+World byte-identical=True Prefabs/Enemies/TheWatcher.prefab
+World byte-identical=True Settings/Navigation/WatcherFloor02.asset
+same=56 changed=1 new=3 baselineTestFilesUnchanged=18
+GO=998 renderers=705 lights=21 sources=16 cameras=1 listeners=1 canvas=2 ES=1
+AudioClips=0 dirty=False playing=False

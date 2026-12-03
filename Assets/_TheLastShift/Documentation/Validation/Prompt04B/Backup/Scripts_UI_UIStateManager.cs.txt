@@ -1,0 +1,103 @@
+using System;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using TheLastShift.Player;
+using TheLastShift.Interaction;
+using TheLastShift.Inspect;
+
+namespace TheLastShift.UI
+{
+    // Future PUZZLE/PAUSED/GAME_OVER require explicit transitions, not overlay-local flags.
+    public enum UIState { Gameplay, Inventory, Inspect }
+
+    [DefaultExecutionOrder(-200), DisallowMultipleComponent]
+    public sealed class UIStateManager : MonoBehaviour
+    {
+        [SerializeField] private FirstPersonController firstPersonController;
+        [SerializeField] private PlayerInteraction interaction;
+        [SerializeField] private FlashlightController flashlight;
+        [SerializeField] private InventoryPanel inventoryPanel;
+        [SerializeField] private InspectPanel inspectPanel;
+        [SerializeField] private GameplayHUD gameplayHUD;
+        [SerializeField] private InputActionAsset inputActions;
+        [SerializeField] private UnityEngine.EventSystems.EventSystem eventSystem;
+        private InputAction inventoryAction, cancelAction;
+        private bool restoreMovement, restoreInteraction, restoreFlashlight;
+        public UIState State { get; private set; } = UIState.Gameplay;
+        public event Action<UIState> StateChanged;
+
+        private void Awake()
+        {
+            inventoryAction = inputActions != null ? inputActions.FindAction("UI/Inventory")?.Clone() : null;
+            cancelAction = inputActions != null ? inputActions.FindAction("UI/Cancel")?.Clone() : null;
+            if (inventoryPanel != null && inventoryPanel.CloseButton != null)
+                inventoryPanel.CloseButton.onClick.AddListener(CloseFromButton);
+            if (inspectPanel != null && inspectPanel.CloseButton != null)
+                inspectPanel.CloseButton.onClick.AddListener(CloseFromButton);
+            if (inventoryPanel != null) inventoryPanel.Hide();
+            if (inspectPanel != null) inspectPanel.Hide();
+        }
+        private void OnEnable() { inventoryAction?.Enable(); cancelAction?.Enable(); }
+        private void OnDisable()
+        {
+            inventoryAction?.Disable(); cancelAction?.Disable();
+            if (State != UIState.Gameplay) CloseOverlay();
+        }
+        private void OnDestroy() { inventoryAction?.Dispose(); cancelAction?.Dispose(); }
+        private void Update()
+        {
+            if (cancelAction != null && cancelAction.WasPressedThisFrame() && HandleCancel()) return;
+            if (inventoryAction != null && inventoryAction.WasPressedThisFrame()) HandleTab();
+        }
+        private void CloseFromButton() => CloseOverlay();
+        public bool HandleTab()
+        {
+            if (State == UIState.Inspect) return false;
+            return State == UIState.Inventory ? CloseOverlay() : TryOpenInventory();
+        }
+        public bool HandleCancel() => State != UIState.Gameplay && CloseOverlay();
+        public bool TryOpenInventory()
+        {
+            if (!isActiveAndEnabled || State != UIState.Gameplay || inventoryPanel == null) return false;
+            BeginOverlay(UIState.Inventory);
+            inventoryPanel.Show();
+            if (eventSystem != null) eventSystem.SetSelectedGameObject(inventoryPanel.CloseButton.gameObject);
+            return true;
+        }
+        public bool TryOpenInspect(DocumentDefinition document)
+        {
+            if (!isActiveAndEnabled || State != UIState.Gameplay || inspectPanel == null ||
+                document == null || !document.IsValid) return false;
+            BeginOverlay(UIState.Inspect);
+            inspectPanel.Show(document);
+            if (eventSystem != null) eventSystem.SetSelectedGameObject(inspectPanel.CloseButton.gameObject);
+            return true;
+        }
+        private void BeginOverlay(UIState state)
+        {
+            restoreMovement = firstPersonController != null && firstPersonController.GameplayInputEnabled;
+            restoreInteraction = interaction != null && interaction.enabled;
+            restoreFlashlight = flashlight != null && flashlight.enabled;
+            State = state;
+            if (firstPersonController != null) firstPersonController.SetGameplayInputEnabled(false);
+            if (interaction != null) interaction.enabled = false;
+            if (flashlight != null) flashlight.enabled = false;
+            if (gameplayHUD != null) gameplayHUD.SetGameplayVisible(false);
+            StateChanged?.Invoke(State);
+        }
+        public bool CloseOverlay()
+        {
+            if (State == UIState.Gameplay) return false;
+            if (inventoryPanel != null) inventoryPanel.Hide();
+            if (inspectPanel != null) inspectPanel.Hide();
+            State = UIState.Gameplay;
+            if (eventSystem != null) eventSystem.SetSelectedGameObject(null);
+            if (firstPersonController != null) firstPersonController.SetGameplayInputEnabled(restoreMovement);
+            if (interaction != null) interaction.enabled = restoreInteraction;
+            if (flashlight != null) flashlight.enabled = restoreFlashlight;
+            if (gameplayHUD != null) gameplayHUD.SetGameplayVisible(true);
+            StateChanged?.Invoke(State);
+            return true;
+        }
+    }
+}

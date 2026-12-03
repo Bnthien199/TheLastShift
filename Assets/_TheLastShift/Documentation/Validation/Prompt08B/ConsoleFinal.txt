@@ -1,0 +1,1 @@
+Final Editor Console query:0error/0warning at end of08B; build report separately has1CS0108 warning. Standalone logs separately contain NavMesh agent initialization message, unresolved; do not equate Editor console with clean standalone QA.

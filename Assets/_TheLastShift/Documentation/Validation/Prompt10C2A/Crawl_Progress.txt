@@ -1,0 +1,1 @@
+1320 native frames; 4.061604 m; 64 live animation probes

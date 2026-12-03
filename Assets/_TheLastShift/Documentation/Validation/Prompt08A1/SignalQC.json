@@ -1,0 +1,182 @@
+[
+  {
+    "file": "Ambience\\ElectricalDevice.wav",
+    "duration": 1.5184895833333334,
+    "rate": 96000,
+    "channels": 1,
+    "peak": 0.618499755859375,
+    "rms": 0.15135717337799812,
+    "finite": true
+  },
+  {
+    "file": "Ambience\\GeneratorLoop.wav",
+    "duration": 5.186077097505669,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.56683349609375,
+    "rms": 0.2103701393199195,
+    "finite": true
+  },
+  {
+    "file": "Ambience\\PsychologicalDrone.wav",
+    "duration": 129.22916099773244,
+    "rate": 44100,
+    "channels": 2,
+    "peak": 0.283477783203125,
+    "rms": 0.040920863811470407,
+    "finite": true
+  },
+  {
+    "file": "Cinematic\\EndingTransition.wav",
+    "duration": 3.4375056689342403,
+    "rate": 44100,
+    "channels": 2,
+    "peak": 0.75,
+    "rms": 0.1364701043579486,
+    "finite": true
+  },
+  {
+    "file": "Cinematic\\MemoryTransition.wav",
+    "duration": 1.6875056689342403,
+    "rate": 44100,
+    "channels": 2,
+    "peak": 0.75,
+    "rms": 0.15758399699255546,
+    "finite": true
+  },
+  {
+    "file": "Interactions\\DoorClose.wav",
+    "duration": 0.6124791666666667,
+    "rate": 48000,
+    "channels": 1,
+    "peak": 0.735687255859375,
+    "rms": 0.10187743535686584,
+    "finite": true
+  },
+  {
+    "file": "Interactions\\DoorOpen.wav",
+    "duration": 0.9189583333333333,
+    "rate": 48000,
+    "channels": 1,
+    "peak": 0.75,
+    "rms": 0.06490444386515386,
+    "finite": true
+  },
+  {
+    "file": "Interactions\\FuseLatch.wav",
+    "duration": 0.2613333333333333,
+    "rate": 48000,
+    "channels": 1,
+    "peak": 0.75,
+    "rms": 0.05929827155208206,
+    "finite": true
+  },
+  {
+    "file": "Interactions\\GeneratorEngage.wav",
+    "duration": 5.436077097505669,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.56683349609375,
+    "rms": 0.19898660639713678,
+    "finite": true
+  },
+  {
+    "file": "Interactions\\KeypadFailure.wav",
+    "duration": 0.1645578231292517,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.71697998046875,
+    "rms": 0.08149977040768304,
+    "finite": true
+  },
+  {
+    "file": "Interactions\\KeypadSuccess.wav",
+    "duration": 0.28984126984126984,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.705352783203125,
+    "rms": 0.21995649437902082,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\AlertCue.wav",
+    "duration": 1.8124943310657597,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.75,
+    "rms": 0.1447139978420617,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\ChaseTension.wav",
+    "duration": 7.537256235827664,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.74639892578125,
+    "rms": 0.12365035424486258,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\ConcreteStep01.wav",
+    "duration": 0.10591836734693877,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.183685302734375,
+    "rms": 0.029826401259154485,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\ConcreteStep02.wav",
+    "duration": 0.10764172335600906,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.16259765625,
+    "rms": 0.026484247385686315,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\ConcreteStep03.wav",
+    "duration": 0.1127891156462585,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.169219970703125,
+    "rms": 0.024956989515186156,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\ConcreteStep04.wav",
+    "duration": 0.11049886621315193,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.169647216796875,
+    "rms": 0.027550695291977657,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\ConcreteStep05.wav",
+    "duration": 0.11435374149659865,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.18292236328125,
+    "rms": 0.0299512603083418,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\CreatureBreath.wav",
+    "duration": 3.1657083333333333,
+    "rate": 96000,
+    "channels": 1,
+    "peak": 0.40142822265625,
+    "rms": 0.0795072732524955,
+    "finite": true
+  },
+  {
+    "file": "Watcher\\GameOverSting.wav",
+    "duration": 1.395827664399093,
+    "rate": 44100,
+    "channels": 1,
+    "peak": 0.75,
+    "rms": 0.17377768886333816,
+    "finite": true
+  }
+]

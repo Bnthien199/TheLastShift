@@ -1,0 +1,1 @@
+Sampled original Attack and early joint blends in preview only; samples=745 length=1.45 localMin=(-1.21, 0.01, -0.69) localMax=(1.02, 1.61, 2.28) margin=0.015m; whole-skin conservative OBB. Runtime does not play Attack.

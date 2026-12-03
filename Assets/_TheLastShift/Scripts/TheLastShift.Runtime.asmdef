@@ -1,0 +1,10 @@
+{
+  "name": "TheLastShift.Runtime",
+  "rootNamespace": "TheLastShift",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.ugui",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime"
+  ]
+}

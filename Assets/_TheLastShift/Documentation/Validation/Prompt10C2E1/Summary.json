@@ -1,0 +1,90 @@
+{
+  "finalized": "2026-11-05",
+  "status": "PARTIAL",
+  "statuses": {
+    "DETECTION": "PASS (tested cases)",
+    "CHASE": "PARTIAL (central lane / room staging subset)",
+    "ESCAPE": "PASS (tested cases)",
+    "NAVIGATION SAFETY": "PASS (tested samples)",
+    "REGRESSION": "PASS focused; initial flaky critical wait retained",
+    "PERFORMANCE": "PARTIAL"
+  },
+  "chase": {
+    "status": "PASS",
+    "chaseStarts": 2,
+    "targets": 6,
+    "losses": 2,
+    "portals": 2,
+    "skinChecks": 5028,
+    "contacts": 1590,
+    "cacheHits": 1,
+    "cacheMisses": 11,
+    "replans": 0,
+    "safeStops": 5,
+    "peakSpeed": 1.066675066947937,
+    "slipRatio": 0.010370451956987381
+  },
+  "motorMs": {
+    "count": 3691,
+    "mean": 0.0906458141425088,
+    "p95": 0.0487,
+    "max": 12.1438
+  },
+  "qaFrameMs": {
+    "count": 7524,
+    "mean": 6.7374373072833595,
+    "p95": 7.8155,
+    "max": 25.1021
+  },
+  "chaseMotorCommandToMovementSeconds": {
+    "count": 8,
+    "mean": 0.4499988555908203,
+    "p95": 0.5499954223632812,
+    "max": 0.5499954223632812
+  },
+  "allMotorCommandToMovementSeconds": {
+    "count": 10,
+    "mean": 0.7099990844726562,
+    "p95": 2.5333328247070312,
+    "max": 2.5333328247070312
+  },
+  "targetIntervalSeconds": {
+    "count": 5,
+    "mean": 9.480000305175782,
+    "p95": 29.25,
+    "max": 29.25
+  },
+  "routeBenchmarkPeakMs": 16.8957,
+  "continuousSkinChecks": 34700,
+  "changedOriginalFiles": [
+    "Assets/_TheLastShift/Scripts/AI/Subject017Encounter.cs",
+    "Assets/_TheLastShift/Scripts/AI/Subject017SafeRoute.cs",
+    "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs",
+    "Assets/_TheLastShift/Tests/EditMode/Subject017Encounter10C2DEditTests.cs"
+  ],
+  "checkpointFiles": 281,
+  "native": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 79.3227207,
+    "resultState": "Passed"
+  },
+  "edit": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 7.2008852,
+    "resultState": "Passed"
+  },
+  "critical": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 168.721359,
+    "resultState": "Passed"
+  }
+}

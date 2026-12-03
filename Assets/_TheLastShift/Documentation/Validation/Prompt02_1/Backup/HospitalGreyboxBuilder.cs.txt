@@ -1,0 +1,386 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.AI;
+using UnityEngine.SceneManagement;
+using Object = UnityEngine.Object;
+
+namespace TheLastShift.Editor
+{
+    public static class HospitalGreyboxBuilder
+    {
+        public const string ScenePath = "Assets/_TheLastShift/Scenes/HospitalLevel.unity";
+        public const string AssetRoot = "Assets/_TheLastShift/";
+        public const string Owner = "Ownership_Prompt02_Generator";
+        public sealed class Room
+        {
+            public int id, floor; public string name; public float x0,x1,z0,z1,door;
+            public float elevation => floor == 1 ? 0f : 4f;
+            public Room(int id,int floor,string name,float x0,float x1,float z0,float z1,float door)
+            {this.id=id;this.floor=floor;this.name=name;this.x0=x0;this.x1=x1;this.z0=z0;this.z1=z1;this.door=door;}
+        }
+        public static readonly Room[] Rooms = {
+            new Room(101,1,"Reception",-26,-12,-15,7,0),
+            new Room(102,1,"Security",-11,-1,2.5f,12,-6),
+            new Room(103,1,"Archive",1,11,2.5f,12,6),
+            new Room(104,1,"Engineering",13,23,2.5f,12,18),
+            new Room(105,1,"OldWard",24,30,-12,2.5f,27),
+            new Room(201,2,"PatientWard",-20,-11,2.5f,14,-15.5f),
+            new Room(202,2,"Operating",-10,-1,2.5f,14,-5.5f),
+            new Room(203,2,"Laboratory",1,10,2.5f,14,5.5f),
+            new Room(204,2,"Control",11,20,2.5f,14,15.5f),
+            new Room(205,2,"Isolation",21,30,2.5f,16,25.5f)
+        };
+        public static readonly string[] RequiredMarkers = {
+            "FlashlightPickup_101","SecurityKeycard_102","Fuse01_103","Fuse02_104",
+            "Generator_104","FuseBox_104","NarrativeNote_105","PlayerSpawn_101","FinalExit_101",
+            "PatientRecord_201","MonsterReveal_202","Keypad_203","ControlConsole_204","AudioLog_204",
+            "IsolationUnlock_204","EscapeKey_205","Photograph017_205","FinalChaseTrigger_205",
+            "Patrol_01","Patrol_02","Patrol_03","Patrol_04"
+        };
+        static readonly Dictionary<string,Material> Materials = new Dictionary<string,Material>();
+        static GameObject unit;
+        static Font font;
+        static Transform gameplay;
+        static Transform Group(Transform p,string name)
+        {var g=new GameObject(name); if(p!=null)g.transform.SetParent(p,false);return g.transform;}
+        public static void Folder(string path)
+        {
+            var current="Assets"; foreach(var segment in path.Substring(7).Split('/'))
+            {var next=current+"/"+segment;if(!AssetDatabase.IsValidFolder(next))AssetDatabase.CreateFolder(current,segment);current=next;}
+        }
+        static Material Mat(string name,Color color)
+        {
+            if(Materials.TryGetValue(name,out var cached)&&cached!=null)return cached;
+            string path=AssetRoot+"Materials/Greybox/"+name+".mat";
+            var m=AssetDatabase.LoadAssetAtPath<Material>(path);
+            if(m==null){m=new Material(Shader.Find("Universal Render Pipeline/Lit"));m.name=name;m.color=color;AssetDatabase.CreateAsset(m,path);}
+            Materials[name]=m;return m;
+        }
+        static void PrepareAssets()
+        {
+            Folder(AssetRoot+"Materials/Greybox");Folder(AssetRoot+"Prefabs/Environment/Greybox");
+            Mat("StructureGrey",new Color(.56f,.59f,.61f));Mat("Floor01BlueGrey",new Color(.30f,.41f,.48f));
+            Mat("Floor02ClinicalGreen",new Color(.36f,.51f,.45f));Mat("ReceptionWarm",new Color(.62f,.53f,.40f));
+            Mat("FrameDark",new Color(.13f,.18f,.21f));Mat("ObjectiveYellow",new Color(1f,.76f,.08f));
+            Mat("PuzzleCyan",new Color(.05f,.8f,.9f));Mat("DangerRed",new Color(.8f,.13f,.15f));
+            Mat("SafeGreen",new Color(.2f,.85f,.35f));Mat("PropGrey",new Color(.36f,.39f,.42f));
+            Mat("Mattress",new Color(.68f,.74f,.71f));Mat("Screen",new Color(.13f,.42f,.44f));
+            foreach(string n in new[]{"UnitWall","UnitFloor","UnitProp"})
+            {
+                string path=AssetRoot+"Prefabs/Environment/Greybox/"+n+".prefab";
+                if(AssetDatabase.LoadAssetAtPath<GameObject>(path)!=null)continue;
+                var g=GameObject.CreatePrimitive(PrimitiveType.Cube);g.name=n;g.GetComponent<Renderer>().sharedMaterial=Materials["StructureGrey"];
+                PrefabUtility.SaveAsPrefabAsset(g,path);Object.DestroyImmediate(g);
+            }
+            font=Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+            var labelMat=AssetDatabase.LoadAssetAtPath<Material>(AssetRoot+"Materials/Greybox/GreyboxLabels.mat");
+            if(labelMat==null){labelMat=new Material(Shader.Find("TheLastShift/GreyboxDepthText"));labelMat.mainTexture=font.material.mainTexture;AssetDatabase.CreateAsset(labelMat,AssetRoot+"Materials/Greybox/GreyboxLabels.mat");}
+            Materials["LabelDepth"]=labelMat;
+        }
+        static GameObject Box(Transform parent,string name,Vector3 position,Vector3 scale,string material="StructureGrey",bool collision=true)
+        {
+            string module=name.StartsWith("Floor")?"UnitFloor":name.StartsWith("Wall")||name.StartsWith("Frame")?"UnitWall":"UnitProp";
+            unit=AssetDatabase.LoadAssetAtPath<GameObject>(AssetRoot+"Prefabs/Environment/Greybox/"+module+".prefab");
+            var go=(GameObject)PrefabUtility.InstantiatePrefab(unit,parent);
+            go.name=name;go.transform.position=position;go.transform.localScale=scale;go.GetComponent<Renderer>().sharedMaterial=Materials[material];
+            go.GetComponent<BoxCollider>().enabled=collision;go.isStatic=true;return go;
+        }
+        static void Slab(Transform p,string n,float x0,float x1,float z0,float z1,float y,string mat)
+        {Box(p,n,new Vector3((x0+x1)/2,y-.125f,(z0+z1)/2),new Vector3(x1-x0,.25f,z1-z0),mat);}
+        static void Label(Transform p,string name,string text,Vector3 position,float size=.11f,bool floor=false)
+        {
+            var g=Group(p,name);g.position=position;if(floor)g.rotation=Quaternion.Euler(90,0,0);
+            var t=g.gameObject.AddComponent<TextMesh>();t.text=text;t.font=font;t.fontSize=64;t.characterSize=size;t.anchor=TextAnchor.MiddleCenter;t.alignment=TextAlignment.Center;t.color=Color.white;
+            g.GetComponent<MeshRenderer>().sharedMaterial=Materials["LabelDepth"];
+        }
+        static void WallX(Transform p,string name,float x0,float x1,float z,float y,params Vector2[] openings)
+        {
+            float start=x0;int i=0;
+            foreach(var gap in openings.OrderBy(v=>v.x))
+            {
+                if(gap.x>start)Box(p,name+"_Segment"+i++,new Vector3((start+gap.x)/2,y+1.75f,z),new Vector3(gap.x-start,3.5f,.25f));
+                Box(p,name+"_Header"+i,new Vector3((gap.x+gap.y)/2,y+3,z),new Vector3(gap.y-gap.x,1,.25f));
+                start=gap.y;
+            }
+            if(start<x1)Box(p,name+"_Segment"+i,new Vector3((start+x1)/2,y+1.75f,z),new Vector3(x1-start,3.5f,.25f));
+        }
+        static void WallZ(Transform p,string name,float x,float z0,float z1,float y,params Vector2[] gaps)
+        {
+            float start=z0;int i=0;
+            foreach(var gap in gaps.OrderBy(v=>v.x))
+            {
+                if(gap.x>start)Box(p,name+"_Segment"+i++,new Vector3(x,y+1.75f,(start+gap.x)/2),new Vector3(.25f,3.5f,gap.x-start));
+                Box(p,name+"_Header"+i,new Vector3(x,y+3,(gap.x+gap.y)/2),new Vector3(.25f,1,gap.y-gap.x));start=gap.y;
+            }
+            if(start<z1)Box(p,name+"_Segment"+i,new Vector3(x,y+1.75f,(start+z1)/2),new Vector3(.25f,3.5f,z1-start));
+        }
+        static void Door(Transform parent,string name,Vector3 center,float width=1.8f,bool alongZ=false)
+        {
+            var p=Group(parent,name);p.position=center;
+            // Center stores finished floor; no door leaf and no invisible collider in the clear opening.
+            var d=alongZ?Vector3.forward:Vector3.right;
+            foreach(int side in new[]{-1,1})
+                Box(p,"FramePost_"+side,center+d*(width/2+.05f)*side+Vector3.up*1.25f,alongZ?new Vector3(.32f,2.5f,.1f):new Vector3(.1f,2.5f,.32f),"FrameDark");
+            Box(p,"FrameLintel",center+Vector3.up*2.55f,alongZ?new Vector3(.32f,.1f,width+.2f):new Vector3(width+.2f,.1f,.32f),"FrameDark");
+            Group(p,"ClearOpening_"+width.ToString("F1",System.Globalization.CultureInfo.InvariantCulture)+"x2.5");
+        }
+        static void Prop(Transform p,string n,float x,float y,float z,float w,float h,float depth,string mat="PropGrey")
+        {Box(p,n,new Vector3(x,y+h/2,z),new Vector3(w,h,depth),mat);}
+        static void Bed(Transform p,string n,float x,float y,float z,bool red=false)
+        {
+            var b=Group(p,n);
+            Prop(b,"MetalFrame",x,y+.35f,z,1.45f,.15f,2.8f,"FrameDark");
+            Prop(b,"Mattress",x,y+.5f,z,1.35f,.2f,2.65f,"Mattress");
+            Prop(b,"Headboard",x,y,z+1.35f,1.5f,1.1f,.12f,red?"DangerRed":"FrameDark");
+            foreach(float dx in new[]{-.55f,.55f})foreach(float dz in new[]{-1.1f,1.1f})Prop(b,"Leg",x+dx,y,z+dz,.1f,.4f,.1f,"FrameDark");
+        }
+        static Transform OwnedMarkers(string group)
+        {
+            var root=gameplay.Find(group);if(root==null)root=Group(gameplay,group);
+            var owned=root.Find("Prompt02Generated");if(owned!=null)Object.DestroyImmediate(owned.gameObject);
+            return Group(root,"Prompt02Generated");
+        }
+        static void Marker(Transform p,string n,float x,float y,float z,string mat)
+        {
+            var t=Group(p,n);t.position=new Vector3(x,y,z);
+            var g=GameObject.CreatePrimitive(PrimitiveType.Sphere);g.name="MarkerVisual";g.transform.SetParent(t,false);g.transform.localScale=Vector3.one*.22f;Object.DestroyImmediate(g.GetComponent<Collider>());g.GetComponent<Renderer>().sharedMaterial=Materials[mat];
+            Label(t,"MarkerLabel",n,t.position+Vector3.up*.25f,.038f);
+        }
+        [MenuItem("The Last Shift/Greybox/Rebuild Hospital Prompt 02")]
+        public static void Build()
+        {
+            var scene=SceneManager.GetActiveScene();
+            if(scene.path!=ScenePath||Application.dataPath.Replace('\\','/')!="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Assets")
+                throw new InvalidOperationException("Builder only supports the intended HospitalLevel project/scene.");
+            if(EditorApplication.isPlayingOrWillChangePlaymode)throw new InvalidOperationException("Stop Play Mode first.");
+            if(scene.isDirty)throw new InvalidOperationException("Save/review user changes before rebuild.");
+            var roots=scene.GetRootGameObjects();var environment=roots.Single(g=>g.name=="EnvironmentRoot").transform;
+            gameplay=roots.Single(g=>g.name=="GameplayRoot").transform;
+            var hospital=environment.Find("Hospital");
+            if(hospital!=null&&hospital.Find(Owner)==null)throw new InvalidOperationException("Hospital is not generator-owned.");
+            PrepareAssets();
+            // Preserve Prompt 01 prototype geometry as inactive scene content, never delete it.
+            string[] oldNames={"Floor","WallNorth","WallSouth","WallEast","WallWest","CollisionTestBlock"};
+            var old=oldNames.Select(n=>environment.Find(n)).Where(t=>t!=null).ToArray();
+            if(old.Length>0)
+            {
+                if(old.Length!=6||old.Any(t=>t.GetComponent<BoxCollider>()==null))throw new InvalidOperationException("Unexpected prototype content; inspect manually.");
+                var archive=roots.Single(g=>g.name=="DebugRoot").transform.Find("Prompt01Prototype_Archived");
+                if(archive!=null)throw new InvalidOperationException("Archive conflict.");
+                archive=Group(roots.Single(g=>g.name=="DebugRoot").transform,"Prompt01Prototype_Archived");
+                foreach(var t in old)t.SetParent(archive,true);archive.gameObject.SetActive(false);
+            }
+            if(hospital!=null)Object.DestroyImmediate(hospital.gameObject);
+            hospital=Group(environment,"Hospital");Group(hospital,Owner);
+            for(int f=1;f<=2;f++)
+            {
+                float y=f==1?0:4;var floor=Group(hospital,"Floor0"+f);
+                var structure=Group(floor,"Structure");var corridor=Group(floor,"Corridor");var service=Group(floor,"ServiceSpaces");
+                float west=f==1?-12:-20;
+                Slab(corridor,"Floor_Corridor",west,30,-2.5f,2.5f,y,f==1?"Floor01BlueGrey":"Floor02ClinicalGreen");
+                var northDoors=Rooms.Where(r=>r.floor==f&&r.id!=101&&r.id!=105).Select(r=>new Vector2(r.door-.9f,r.door+.9f)).ToArray();
+                WallX(structure,"WallNorthCorridor",west,30,2.625f,y,northDoors);
+                var southGaps=new List<Vector2>{f==1?new Vector2(-.5f,2.5f):new Vector2(3.5f,6.5f),new Vector2(-8,-6),new Vector2(12,14)};
+                if(f==1)southGaps.Add(new Vector2(26.1f,27.9f));
+                WallX(structure,"WallSouthCorridor",west,30,-2.625f,y,southGaps.ToArray());
+                WallZ(structure,"WallEastEnd",29.875f,-2.5f,2.5f,y);
+                if(f==2)WallZ(structure,"WallWestEnd",-19.875f,-2.5f,2.5f,y);
+                foreach(var r in Rooms.Where(r=>r.floor==f))
+                {
+                    var room=Group(floor,"Room"+r.id+"_"+r.name);
+                    if(r.id==101)
+                    {
+                        Slab(room,"Floor_Reception",r.x0,r.x1,r.z0,r.z1,y,"ReceptionWarm");
+                        WallX(room,"WallLobbyNorth",-26,-12,6.875f,y);WallX(room,"WallLobbySouth",-26,-12,-14.875f,y);
+                        WallZ(room,"WallLobbyWest",-25.875f,-15,7,y,new Vector2(-1.2f,1.2f));
+                        WallZ(room,"WallLobbyEast",-12.125f,-15,7,y,new Vector2(-2.5f,2.5f));
+                        Door(room,"Door_MainWestEntrance",new Vector3(-25.875f,y,0),2.4f,true);
+                        Door(room,"Door_ReceptionToCorridor",new Vector3(-12.125f,y,0),5,true);
+                        Prop(room,"ReceptionCounter_Long",-18,y,-9,7,1.2f,1.1f,"ReceptionWarm");
+                        Prop(room,"ReceptionCounter_Return",-15,y,-6.6f,1.1f,1.2f,4.8f,"ReceptionWarm");
+                        Prop(room,"Countertop_Long",-18,y+1.2f,-9,7.2f,.12f,1.3f,"FrameDark");
+                        Prop(room,"Countertop_Return",-15,y+1.2f,-6.6f,1.3f,.12f,4.8f,"FrameDark");
+                        Prop(room,"DeskMonitor",-18,y+1.32f,-9,.8f,.6f,.15f,"Screen");
+                        foreach(float x in new[]{-23f,-19f}){Prop(room,"WaitingBench",x,y,4,2.8f,.5f,.8f);Prop(room,"BenchBack",x,y+.5f,4.35f,2.8f,.5f,.15f);}
+                        foreach(float z in new[]{-9f,-7f})Prop(room,"QueuePost",-22,y,z,.1f,.9f,.1f,"FrameDark");
+                        Label(room,"HospitalSign","AN BINH HOSPITAL\nRECEPTION 101",new Vector3(-19,y+2.7f,6.7f),.14f);
+                    }
+                    else if(r.id==105)
+                    {
+                        // 105's northern 5m band is a shared end-corridor connector, not overlapping slabs.
+                        Slab(room,"Floor_OldWard",24,30,-12,-2.5f,y,"Floor01BlueGrey");
+                        WallX(room,"WallWardSouth",24,30,-11.875f,y);
+                        WallZ(room,"WallWardWest",24.125f,-12,-2.75f,y);WallZ(room,"WallWardEast",29.875f,-12,-2.5f,y);
+                        Door(room,"Door_105",new Vector3(27,y,-2.625f));Bed(room,"Bed_A",25.8f,y,-8.5f);Bed(room,"Bed_B",28.7f,y,-8.5f);
+                        Prop(room,"BedsideCabinet",27.2f,y,-10.7f,.7f,.8f,.6f);Prop(room,"MedicalStand",28.9f,y,-5,.35f,1.6f,.35f);
+                    }
+                    else
+                    {
+                        Slab(room,"Floor_Room",r.x0,r.x1,r.z0,r.z1,y,f==1?"Floor01BlueGrey":"Floor02ClinicalGreen");
+                        WallZ(room,"WallRoomWest",r.x0+.125f,2.75f,r.z1,y);WallZ(room,"WallRoomEast",r.x1-.125f,2.75f,r.z1,y);WallX(room,"WallRoomNorth",r.x0,r.x1,r.z1-.125f,y);
+                        Door(room,"Door_"+r.id,new Vector3(r.door,y,2.625f));
+                    }
+                    Label(room,"RoomFloorLabel",r.id+"\n"+r.name,new Vector3((r.x0+r.x1)/2,y+.015f,r.id==105?-4.5f:r.id==101?0:5),.13f,true);
+                    if(r.id!=101&&r.id!=105)Label(room,"RoomDoorSign",r.id+"  "+r.name,new Vector3(r.door,y+2.95f,2.47f),.075f);
+                    switch(r.id)
+                    {
+                        case 102:
+                            Prop(room,"SecurityDesk",-6,y,8,3,.85f,1.3f);foreach(float x in new[]{-6.7f,-5.4f})Prop(room,"Monitor",x,y+.85f,8.1f,.9f,.65f,.15f,"Screen");Prop(room,"Cabinet",-2,y,10.5f,1.2f,1.8f,.7f);break;
+                        case 103:
+                            foreach(float x in new[]{2.3f,9.7f})for(int s=0;s<3;s++){Prop(room,"Shelf",x,y+.3f+s*.65f,8,1.2f,.1f,4);for(int k=0;k<3;k++)Prop(room,"ArchiveBox",x,y+.4f+s*.65f,6.7f+k*1.2f,.75f,.4f,.7f,"ReceptionWarm");}
+                            Prop(room,"FuseCrate",6,y,9,1,.8f,.8f);break;
+                        case 104:
+                            Prop(room,"GeneratorProxy",19,y,9,3,1.5f,2);Prop(room,"GeneratorTop",19,y+1.5f,9,2,.4f,1,"FrameDark");Prop(room,"ElectricalPanel",22.6f,y+.6f,7,.35f,1.4f,2,"FrameDark");Prop(room,"FuseBoxProxy",22.6f,y+1,5,.3f,.8f,.9f,"PuzzleCyan");Prop(room,"Fuse02Crate",15,y,9,1,.8f,.8f);break;
+                        case 201:
+                            Bed(room,"Bed_A",-17.8f,y,10);Bed(room,"Bed_B",-13.2f,y,10);Prop(room,"MedicalCabinet",-18.9f,y,6,1,1.6f,.7f);Prop(room,"RecordTable",-15.5f,y,12.5f,1.5f,.9f,.7f);break;
+                        case 202:
+                            Prop(room,"OperatingTable",-5.5f,y,9,2,.9f,3,"Mattress");Prop(room,"SurgicalCart",-8,y,11,1,.85f,.8f);Prop(room,"MedicalLightingProxy",-5.5f,y+2.6f,9,1.2f,.2f,1.2f,"ObjectiveYellow",false);break;
+                        case 203:
+                            Prop(room,"LaboratoryBench_W",2.5f,y,9,1.5f,.95f,5);Prop(room,"LaboratoryBench_E",8.5f,y,9,1.5f,.95f,5);foreach(float z in new[]{7.5f,10.5f})Prop(room,"LabEquipment",2.5f,y+.95f,z,.7f,.6f,.7f,"Screen");break;
+                        case 204:
+                            Prop(room,"ControlConsole",15.5f,y,12,6,1,1.3f);foreach(float x in new[]{13.5f,15.5f,17.5f})Prop(room,"Monitor",x,y+1,12.2f,1.3f,.8f,.2f,"Screen");Prop(room,"UnlockPanel",19.5f,y+1,9,.3f,.8f,1,"PuzzleCyan");break;
+                        case 205:
+                            Bed(room,"MetalIsolationBed",26,y,10,true);Prop(room,"MedicalMonitor",29.6f,y+1.2f,10,.25f,1,1.1f,"Screen");Prop(room,"RestraintEquipment",27.2f,y+.8f,10,.2f,.5f,1.8f,"DangerRed");Prop(room,"EscapeKeyCabinet",23,y,12,1.2f,.8f,.8f);
+                            Prop(room,"RedIsolationBand",25.5f,y+2.7f,15.65f,8.5f,.25f,.12f,"DangerRed");Label(room,"IsolationSign","205  ISOLATION\nECHO - SUBJECT 017",new Vector3(25.5f,y+2.1f,15.55f),.11f);break;
+                    }
+                }
+                foreach(var interval in new[]{new Vector2(-10,-4),new Vector2(10,16)})
+                {
+                    var alcove=Group(service,interval.x<0?"ServiceAlcove_W":"ServiceAlcove_E");
+                    Slab(alcove,"Floor_Alcove",interval.x,interval.y,-6,-2.5f,y,f==1?"Floor01BlueGrey":"Floor02ClinicalGreen");
+                    WallX(alcove,"WallAlcoveSouth",interval.x,interval.y,-5.875f,y);WallZ(alcove,"WallAlcoveWest",interval.x+.125f,-6,-2.75f,y);WallZ(alcove,"WallAlcoveEast",interval.y-.125f,-6,-2.75f,y);
+                    Prop(alcove,"UtilityCabinet",interval.x+1,y,-5,1.2f,1.4f,.6f);
+                }
+                Label(corridor,"CorridorDirection",f==1?"FLOOR 01   /   CENTRAL STAIRS":"FLOOR 02   /   ISOLATION 205  >>>",new Vector3(8,y+.02f,0),.1f,true);
+            }
+            BuildStairs(hospital);
+            var exterior=Group(hospital,"ExteriorStructure");
+            // Structural piers support Floor02 overhangs; these are not extra gameplay rooms.
+            foreach(var point in new[]{new Vector2(-19.5f,13.5f),new Vector2(-11.5f,13.5f),new Vector2(-9.5f,13.5f),new Vector2(9.5f,13.5f),new Vector2(19.5f,13.5f),new Vector2(21.5f,15.5f),new Vector2(29.5f,15.5f)})
+            {
+                Prop(exterior,"StructuralPier",point.x,0,point.y,.4f,3.75f,.4f,"StructureGrey");
+                Slab(exterior,"Floor_PierFooting",point.x-.4f,point.x+.4f,point.y-.4f,point.y+.4f,0,"FrameDark");
+            }
+            Slab(exterior,"Floor_WestEntrancePorch",-28,-26,-2,2,0,"ReceptionWarm");
+            Prop(exterior,"PorchGuardWest",-27.9f,0,0,.12f,1.1f,3.8f,"FrameDark");
+            foreach(float z in new[]{-1.9f,1.9f})Prop(exterior,"PorchGuardSide",-27,0,z,2,1.1f,.12f,"FrameDark");
+            BuildMarkers();
+            var spawn=gameplay.Find("PlayerSpawn");if(spawn==null)throw new InvalidOperationException("Original PlayerSpawn missing.");
+            spawn.SetPositionAndRotation(new Vector3(-23,.05f,-4),Quaternion.Euler(0,120,0));
+            var spawnAlias=spawn.Find("PlayerSpawn_101");if(spawnAlias==null)spawnAlias=Group(spawn,"PlayerSpawn_101");spawnAlias.localPosition=Vector3.zero;spawnAlias.localRotation=Quaternion.identity;
+            var player=roots.Single(g=>g.name=="PlayerRoot").GetComponentInChildren<TheLastShift.Player.FirstPersonController>(true);
+            if(player==null)throw new InvalidOperationException("Existing player missing.");
+            player.transform.SetPositionAndRotation(spawn.position,spawn.rotation);PrefabUtility.RecordPrefabInstancePropertyModifications(player.transform);
+            RenderSettings.ambientMode=UnityEngine.Rendering.AmbientMode.Flat;RenderSettings.ambientLight=new Color(.55f,.57f,.6f);
+            Physics.SyncTransforms();EditorSceneManager.MarkSceneDirty(scene);
+            if(!EditorSceneManager.SaveScene(scene))throw new InvalidOperationException("Save failed.");
+            AssetDatabase.SaveAssets();
+        }
+        static void Prop(Transform p,string n,float x,float y,float z,float w,float h,float depth,string mat,bool collision)
+        {Box(p,n,new Vector3(x,y+h/2,z),new Vector3(w,h,depth),mat,collision);}
+        static void BuildStairs(Transform hospital)
+        {
+            var stair=Group(hospital,"CentralStaircase");
+            Slab(stair,"Floor_StairBase",-1,7,-15,-2.5f,0,"Floor01BlueGrey");
+            Slab(stair,"Floor_MidLanding",-.75f,6.75f,-14.75f,-12,2,"FrameDark");
+            Slab(stair,"Floor_UpperLanding",3.5f,6.5f,-4,-2.5f,4,"Floor02ClinicalGreen");
+            for(int i=0;i<10;i++)
+            {
+                float top=(i+1)*.2f,z=-4-(i+.5f)*.8f;
+                Box(stair,"StairWest_"+i,new Vector3(1,top/2,z),new Vector3(3,top,.8f),"PropGrey");
+                float upper=2+(i+1)*.2f,uz=-12+(i+.5f)*.8f;
+                Box(stair,"StairEast_"+i,new Vector3(5,(2+upper)/2,uz),new Vector3(3,upper-2,.8f),"PropGrey");
+                Prop(stair,"RailWest_"+i,2.65f,top,z,.12f,.9f,.8f,"FrameDark");
+                Prop(stair,"RailEast_"+i,3.35f,upper,uz,.12f,.9f,.8f,"FrameDark");
+            }
+            Box(stair,"WallStairWest",new Vector3(-.875f,3.75f,-8.75f),new Vector3(.25f,7.5f,12.5f));
+            Box(stair,"WallStairEast",new Vector3(6.875f,3.75f,-8.75f),new Vector3(.25f,7.5f,12.5f));
+            Box(stair,"WallStairSouth",new Vector3(3,3.75f,-14.875f),new Vector3(8,7.5f,.25f));
+            Prop(stair,"LandingGuardSouth",3,2,-14.55f,7,.95f,.12f,"FrameDark");
+            Door(stair,"Door_StairFloor01",new Vector3(1,0,-2.625f),3);
+            Door(stair,"Door_StairFloor02",new Vector3(5,4,-2.625f),3);
+            Label(stair,"StairLabel","CENTRAL STAIRS\nFLOOR 01  /  FLOOR 02",new Vector3(3,6.8f,-14.7f),.1f);
+        }
+        static void BuildMarkers()
+        {
+            var item=OwnedMarkers("ItemMarkers");var puzzle=OwnedMarkers("PuzzleMarkers");var narrative=OwnedMarkers("NarrativeMarkers");var monster=OwnedMarkers("MonsterMarkers");var checkpoint=OwnedMarkers("CheckpointMarkers");
+            Marker(item,"FlashlightPickup_101",-18,1.55f,-9,"ObjectiveYellow");Marker(item,"SecurityKeycard_102",-6,1.05f,8,"ObjectiveYellow");Marker(item,"Fuse01_103",6,1,9,"ObjectiveYellow");Marker(item,"Fuse02_104",15,1,9,"ObjectiveYellow");Marker(item,"EscapeKey_205",23,5,12,"ObjectiveYellow");
+            Marker(puzzle,"Generator_104",19,1.9f,9,"PuzzleCyan");Marker(puzzle,"FuseBox_104",22.3f,1.4f,5,"PuzzleCyan");Marker(puzzle,"KeycardLock_104",19.2f,1.4f,2.42f,"PuzzleCyan");
+            Marker(puzzle,"Keypad_203",1.4f,5.4f,4.5f,"PuzzleCyan");Marker(puzzle,"ControlConsole_204",15.5f,5.3f,12,"PuzzleCyan");Marker(puzzle,"IsolationUnlock_204",19.3f,5.4f,9,"PuzzleCyan");
+            Marker(puzzle,"FuturePuzzleLockedDoor_204",16.7f,5.4f,2.4f,"PuzzleCyan");Marker(puzzle,"FutureIsolationLockedDoor_205",26.7f,5.4f,2.4f,"DangerRed");
+            Marker(narrative,"IntroductoryNote_101",-16,1.5f,-6,"ObjectiveYellow");Marker(narrative,"SecurityNotice_102",-3,1.4f,11,"ObjectiveYellow");Marker(narrative,"MaintenanceNote_103",6,1.15f,10.5f,"ObjectiveYellow");
+            Marker(narrative,"NarrativeNote_105",27.2f,1,-10.7f,"ObjectiveYellow");Marker(narrative,"PatientRecord_201",-15.5f,5.1f,12.5f,"ObjectiveYellow");Marker(narrative,"KeypadClue_201",-12,5.4f,12.8f,"ObjectiveYellow");
+            Marker(narrative,"ResearchNote_203",8.5f,5.15f,10,"ObjectiveYellow");Marker(narrative,"AudioLog_204",13.5f,5.25f,12,"ObjectiveYellow");Marker(narrative,"Photograph017_205",28,5.4f,15.4f,"ObjectiveYellow");
+            Marker(monster,"MonsterReveal_202",-5.5f,4.15f,4.5f,"DangerRed");Marker(monster,"HorrorEvent105",27,.15f,-5,"DangerRed");Marker(monster,"FinalChaseTrigger_205",25.5f,4.15f,4.5f,"DangerRed");
+            foreach(var pair in new[]{(-16f,"Patrol_01"),(-4f,"Patrol_02"),(9f,"Patrol_03"),(24f,"Patrol_04")})Marker(monster,pair.Item2,pair.Item1,4.15f,0,"DangerRed");
+            Marker(checkpoint,"Checkpoint_Reception_101",-23,.15f,-4,"SafeGreen");Marker(checkpoint,"Checkpoint_StairFloor2",5,4.15f,-1,"SafeGreen");
+            Marker(checkpoint,"FinalExit_101",-25.55f,1,0,"SafeGreen");
+        }
+
+        public static string NavigationAudit()
+        {
+            var hospital=SceneManager.GetActiveScene().GetRootGameObjects().Single(g=>g.name=="EnvironmentRoot").transform.Find("Hospital");
+            var sources=new List<NavMeshBuildSource>();
+            NavMeshBuilder.CollectSources(hospital,~0,NavMeshCollectGeometry.PhysicsColliders,0,new List<NavMeshBuildMarkup>(),sources);
+            var settings=NavMesh.GetSettingsByIndex(0);settings.agentRadius=.3f;settings.agentHeight=1.8f;settings.agentClimb=.25f;settings.agentSlope=45;settings.overrideVoxelSize=true;settings.voxelSize=.08f;
+            var data=NavMeshBuilder.BuildNavMeshData(settings,sources,new Bounds(new Vector3(2,4,1),new Vector3(65,14,40)),Vector3.zero,Quaternion.identity);
+            if(data==null)throw new InvalidOperationException("NavMesh bake returned null.");
+            var instance=NavMesh.AddNavMeshData(data);
+            try
+            {
+                var output=new List<string>();var start=new Vector3(-23,0,-4);
+                var targets=Rooms.Select(r=>new Vector3(r.id==101?-20:r.door,r.elevation,r.id==101?0:r.id==105?-5:4.3f)).Concat(new[]{new Vector3(23,4,10.5f)}).ToArray();
+                foreach(var target in targets)
+                {
+                    if(!NavMesh.SamplePosition(start,out var a,1,NavMesh.AllAreas)||!NavMesh.SamplePosition(target,out var b,1,NavMesh.AllAreas))
+                    {output.Add(target+": SAMPLE_FAILED");continue;}
+                    var path=new NavMeshPath();bool ok=NavMesh.CalculatePath(a.position,b.position,NavMesh.AllAreas,path);
+                    output.Add(target+": "+(ok?path.status.ToString():"FAILED")+" corners="+path.corners.Length);
+                }
+                return string.Join("\n",output);
+            }
+            finally{instance.Remove();Object.DestroyImmediate(data);}
+        }
+
+        // Drives the unchanged real CharacterController, not keyboard/mouse input.
+        public static string TraverseExistingPlayer(float metresPerSecond=3f)
+        {
+            if(!EditorApplication.isPlaying)throw new InvalidOperationException("Play Mode required.");
+            var player=SceneManager.GetActiveScene().GetRootGameObjects().Single(g=>g.name=="PlayerRoot").GetComponentInChildren<TheLastShift.Player.FirstPersonController>();
+            var cc=player.GetComponent<CharacterController>();var oldPosition=player.transform.position;var oldRotation=player.transform.rotation;bool oldEnabled=player.enabled;
+            var points=new List<Vector3>{new Vector3(-23,0,-4),new Vector3(-20,0,0)};
+            foreach(var r in Rooms.Where(r=>r.floor==1&&r.id!=101&&r.id!=105)){points.Add(new Vector3(r.door,0,0));points.Add(new Vector3(r.door,0,5));points.Add(new Vector3(r.door,0,0));}
+            points.Add(new Vector3(27,0,0));points.Add(new Vector3(27,0,-5));points.Add(new Vector3(27,0,0));points.Add(new Vector3(1,0,0));
+            points.Add(new Vector3(1,0,-4));points.Add(new Vector3(1,2,-13));points.Add(new Vector3(5,2,-13));points.Add(new Vector3(5,4,-3.2f));points.Add(new Vector3(5,4,0));
+            foreach(var r in Rooms.Where(r=>r.floor==2)){points.Add(new Vector3(r.door,4,0));points.Add(new Vector3(r.door,4,5));points.Add(new Vector3(r.door,4,0));}
+            points.Add(new Vector3(25.5f,4,4.5f));points.Add(new Vector3(23,4,6));points.Add(new Vector3(23,4,10.5f));points.Add(new Vector3(23,4,6));points.Add(new Vector3(25.5f,4,4.5f));points.Add(new Vector3(25.5f,4,0));
+            points.Add(new Vector3(5,4,0));points.Add(new Vector3(5,4,-3.2f));points.Add(new Vector3(5,2,-13));points.Add(new Vector3(1,2,-13));points.Add(new Vector3(1,0,-3.2f));points.Add(new Vector3(1,0,0));points.Add(new Vector3(-20,0,0));points.Add(new Vector3(-23,0,0));
+            try
+            {
+                player.enabled=false;cc.enabled=false;player.transform.position=points[0]+Vector3.up*.05f;cc.enabled=true;Physics.SyncTransforms();
+                int reached=0;float minY=100,maxY=-100;
+                foreach(var target in points.Skip(1))
+                {
+                    int step=0;float vertical=0;
+                    while(step++<1800)
+                    {
+                        var d=target-player.transform.position;d.y=0;
+                        if(d.magnitude<.12f&&Mathf.Abs(player.transform.position.y-target.y)<.35f)break;
+                        if(cc.isGrounded&&vertical<0)vertical=-2;vertical=Mathf.Max(vertical-20/60f,-50);
+                        cc.Move(d.normalized*Mathf.Min(metresPerSecond/60f,d.magnitude)+Vector3.up*vertical/60f);
+                        minY=Mathf.Min(minY,player.transform.position.y);maxY=Mathf.Max(maxY,player.transform.position.y);
+                        if(player.transform.position.y<-.5f)throw new InvalidOperationException("Fell below floor near "+target);
+                    }
+                    if(step>=1800)throw new InvalidOperationException("Blocked target "+target+" actual "+player.transform.position);
+                    reached++;
+                }
+                return "PASS at "+metresPerSecond+" m/s: reached "+reached+" route waypoints; room entrances 101-205, ascent/descent and return; feet range "+minY.ToString("F2")+".."+maxY.ToString("F2")+". No keyboard or mouse simulated.";
+            }
+            finally {cc.enabled=false;player.transform.SetPositionAndRotation(oldPosition,oldRotation);cc.enabled=true;player.enabled=oldEnabled;Physics.SyncTransforms();}
+        }
+    }
+}

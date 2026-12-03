@@ -1,0 +1,45 @@
+#if UNITY_EDITOR
+using System;
+using System.IO;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.TestTools.TestRunner.Api;
+
+namespace TheLastShift.Tests
+{
+    // Editor-only QA fallback when Unity MCP is unavailable. Executes actual Unity Test Framework jobs.
+    [InitializeOnLoad] public static class Subject017NativeTestBridge10C2C
+    {
+        const string RequestPath="Temp/Subject01710C2C.request.json",StatePath="Temp/Subject01710C2C.state.json",E="Assets/_TheLastShift/Documentation/Validation/Prompt10C2C/";
+        static TestRunnerApi api;static double nextHeartbeat;
+        [Serializable]sealed class Request{public string label,mode;public string[] tests;}
+        [Serializable]sealed class State{public bool playing,compiling,busy,dirty;public string scene,utc;public int errors;}
+        [Serializable]sealed class Row{public string name,state,message,stack;public double seconds;}
+        [Serializable]sealed class Results{public string label,state,utc;public int passed,failed,skipped;public double seconds;public List<Row> tests=new List<Row>();}
+        static Subject017NativeTestBridge10C2C(){api=ScriptableObject.CreateInstance<TestRunnerApi>();api.RegisterCallbacks(new Callbacks());EditorApplication.update+=Tick;}
+        static void Tick()
+        {
+            if(EditorApplication.timeSinceStartup>nextHeartbeat){nextHeartbeat=EditorApplication.timeSinceStartup+.5;var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();File.WriteAllText(StatePath,JsonUtility.ToJson(new State{playing=EditorApplication.isPlaying,compiling=EditorApplication.isCompiling,busy=SessionState.GetBool("10C2C_TestBusy",false),dirty=scene.isDirty,scene=scene.path,utc=DateTime.UtcNow.ToString("o")}));}
+            if(EditorApplication.isPlaying)EditorApplication.QueuePlayerLoopUpdate();
+            if(EditorApplication.isCompiling||EditorApplication.isPlayingOrWillChangePlaymode||SessionState.GetBool("10C2C_TestBusy",false)||!File.Exists(RequestPath))return;
+            var request=JsonUtility.FromJson<Request>(File.ReadAllText(RequestPath));File.Delete(RequestPath);Directory.CreateDirectory(E);
+            if(UnityEngine.SceneManagement.SceneManager.GetActiveScene().isDirty){File.WriteAllText(E+request.label+"_Rejected.txt","Unsaved scene; no test started.");return;}
+            SessionState.SetString("10C2C_TestLabel",request.label);SessionState.SetBool("10C2C_TestBusy",true);
+            api.Execute(new ExecutionSettings(new Filter{testMode=request.mode=="EditMode"?TestMode.EditMode:TestMode.PlayMode,testNames=request.tests}));
+        }
+        sealed class Callbacks:ICallbacks
+        {
+            public void RunStarted(ITestAdaptor testsToRun){}
+            public void TestStarted(ITestAdaptor test){if(SessionState.GetBool("10C2C_TestBusy",false))File.WriteAllText(E+"ActiveTest.txt",test.FullName);}
+            public void TestFinished(ITestResultAdaptor result){}
+            public void RunFinished(ITestResultAdaptor result)
+            {
+                if(!SessionState.GetBool("10C2C_TestBusy",false))return;string label=SessionState.GetString("10C2C_TestLabel","Unlabelled");SessionState.SetBool("10C2C_TestBusy",false);
+                var data=new Results{label=label,state=result.ResultState,utc=DateTime.UtcNow.ToString("o"),passed=result.PassCount,failed=result.FailCount,skipped=result.SkipCount,seconds=result.Duration};Collect(result,data.tests);File.WriteAllText(E+label+"_TestResults.json",JsonUtility.ToJson(data,true));
+            }
+            static void Collect(ITestResultAdaptor r,List<Row> rows){if(r.HasChildren){foreach(var child in r.Children)Collect(child,rows);}else rows.Add(new Row{name=r.FullName,state=r.ResultState,message=r.Message,stack=r.StackTrace,seconds=r.Duration});}
+        }
+    }
+}
+#endif

@@ -1,0 +1,18 @@
+{
+  "frames": 172,
+  "seconds": 8.6,
+  "fps": 20,
+  "size": [
+    960,
+    594
+  ],
+  "sourceSize": [
+    1366,
+    768
+  ],
+  "heldFrames": 0,
+  "decodedEveryFrame": true,
+  "audio": false,
+  "sha256": "37caead2c9598fe434782732852ab43c117d3526a251289c6922a035b0492502",
+  "capture": "Unity Game View, original player camera and flashlight, one cut between Reveal and Chase"
+}

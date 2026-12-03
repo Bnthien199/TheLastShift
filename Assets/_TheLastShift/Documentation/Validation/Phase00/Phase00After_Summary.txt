@@ -1,0 +1,16 @@
+Editor1920x1080; scene load/setup and15warmupframes excluded;60samples/scenario. Editor/MCP/SceneView/probe overhead included; not standalone FPS.
+CPU=AMD Ryzen 7 7735HS with Radeon Graphics  GPU=NVIDIA GeForce RTX 4050 Laptop GPU RAMMB=31994
+Recorder validity main=True render=True gc=True memory=True canvas=True; zero render/GPU unavailable, not measured zero workload.
+A_Menu n=60 meanFrameMs=4.00135499270012 p95FrameMs=4.71520004794002 meanMainMs=3.998725 meanRenderMs=2.90673666666667 meanGCBytes=9599.46666666667 meanPoseMs=0 meanDrawCalls=13 AI=NA
+B_Reception n=60 meanFrameMs=9.77832327286402 p95FrameMs=10.4740997776389 meanMainMs=9.76921166666667 meanRenderMs=6.75415666666667 meanGCBytes=9637.46666666667 meanPoseMs=1.54171333333333 meanDrawCalls=1660 AI=Dormant
+C_Corridor_Off n=60 meanFrameMs=9.70454999866585 p95FrameMs=10.5879958719015 meanMainMs=9.69212166666667 meanRenderMs=6.57504333333334 meanGCBytes=9610.1 meanPoseMs=1.55620666666667 meanDrawCalls=1612 AI=Dormant
+C_Corridor_On n=60 meanFrameMs=9.48553499765694 p95FrameMs=10.2823982015252 meanMainMs=9.46741333333334 meanRenderMs=6.452985 meanGCBytes=9922.26666666667 meanPoseMs=1.54070333333333 meanDrawCalls=1612 AI=Dormant
+D_Engineering_Power n=60 meanFrameMs=7.37201494630426 p95FrameMs=8.0839991569519 meanMainMs=7.36282166666667 meanRenderMs=4.2918316 meanGCBytes=9661.26666666667 meanPoseMs=1.57596 meanDrawCalls=257 AI=Dormant
+E_Operating_Active n=60 meanFrameMs=7.7246266650036 p95FrameMs=8.6516011506319 meanMainMs=7.72720333333333 meanRenderMs=4.609135 meanGCBytes=9659.43333333333 meanPoseMs=1.54735333333333 meanDrawCalls=417.166666666667 AI=Patrol
+F_Patrol n=60 meanFrameMs=8.06297831392537 p95FrameMs=8.83409846574068 meanMainMs=8.08886 meanRenderMs=4.88153166666667 meanGCBytes=9907.83333333333 meanPoseMs=1.55426 meanDrawCalls=457.416666666667 AI=Patrol
+G_Chase n=60 meanFrameMs=7.97203336066256 p95FrameMs=8.53550154715776 meanMainMs=7.96472166666667 meanRenderMs=4.81284333333333 meanGCBytes=9639.06666666667 meanPoseMs=1.55270833333333 meanDrawCalls=558.55 AI=Chase
+H_Inventory n=60 meanFrameMs=11.2214766287555 p95FrameMs=12.7361956983805 meanMainMs=11.22058 meanRenderMs=7.83676661666666 meanGCBytes=9923.26666666667 meanPoseMs=1.58094166666667 meanDrawCalls=2251 AI=Chase
+H_Inspect n=60 meanFrameMs=11.0740267671645 p95FrameMs=12.333900667727 meanMainMs=11.1167716666667 meanRenderMs=7.70191663333333 meanGCBytes=9650.93333333333 meanPoseMs=1.54551166666667 meanDrawCalls=2251 AI=Search
+I_Cinematic n=60 meanFrameMs=8.74547335940103 p95FrameMs=9.66109707951546 meanMainMs=8.73629 meanRenderMs=7.37321665 meanGCBytes=9958.46666666667 meanPoseMs=1.5347 meanDrawCalls=2256 AI=Search
+I_Credits n=60 meanFrameMs=8.46090998190145 p95FrameMs=9.19340271502733 meanMainMs=8.44748666666667 meanRenderMs=7.2968933 meanGCBytes=9914.66666666667 meanPoseMs=1.5347 meanDrawCalls=2256 AI=Search
+GC recorder known64KiB warmup allocation peak=74446 calibrationPassed=True (Editor-wide, probe allocations included)

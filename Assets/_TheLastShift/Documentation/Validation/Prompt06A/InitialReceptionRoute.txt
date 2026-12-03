@@ -1,0 +1,6 @@
+PASS fresh live critical path session
+PASS initial emergency lighting
+PASS flashlight cannot turn on before pickup
+STEP PASS 0 06A emergency light and flashlight ownership
+RESULT FAIL System.Exception: Timeout at CC (-20.00, 0.00, -6.00) player=(-20.00, 0.03, -4.66) AI=Dormant
+  at MCPDynamicCode+<Execute>c__AnonStorey0.<>m__12 () [0x000fe] in <22e6418535d241b89d9190ea5d9eb55a>:0 

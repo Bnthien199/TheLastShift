@@ -1,0 +1,9 @@
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity
+Dirty=False
+Playing=False
+Report=PARTIAL final-art; technical PASS
+EditMode=186/186
+CriticalRoute=110/110
+Behavior=45/45
+RetryInput=27/27
+Documents=4/4

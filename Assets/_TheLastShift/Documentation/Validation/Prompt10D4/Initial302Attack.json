@@ -1,0 +1,43 @@
+{
+  "test": "Actual302AttackEligibilityAndEnvironmentClearance",
+  "state": "Chase",
+  "issue": "Aim/Attack swept envelope obstructed",
+  "starts": 0,
+  "hits": 0,
+  "misses": 0,
+  "cancels": 0,
+  "hitTests": 0,
+  "blocked": 0,
+  "vertex": -1,
+  "skinChecks": 4603,
+  "uiPresentations": 0,
+  "clipTime": -1.0,
+  "peakSpeed": 1.066667914390564,
+  "playerPosition": {
+    "x": 2.750023365020752,
+    "y": 8.029999732971191,
+    "z": 4.749736785888672
+  },
+  "creaturePosition": {
+    "x": 2.5999488830566406,
+    "y": 8.005000114440918,
+    "z": 2.400153875350952
+  },
+  "playerRoom": 302,
+  "creatureRoom": 302,
+  "initiationMeanMs": 0.0375,
+  "initiationMaxMs": 0.0375,
+  "hitMeanMs": 0.0,
+  "hitMaxMs": 0.0,
+  "envelopeMeanMs": 0.004333333333333333,
+  "envelopeMaxMs": 0.0061,
+  "motorMaxMs": 2.7041,
+  "aiMaxMs": 2.812,
+  "terminalMs": 0.0,
+  "events": [
+    "248.375 Reveal root=(10.50, 8.01, 9.00)",
+    "251.891 Patrol root=(10.50, 8.01, 9.00)",
+    "304.908 Investigate root=(4.65, 8.01, -1.30)",
+    "311.891 Chase root=(2.50, 8.01, -1.30)"
+  ]
+}

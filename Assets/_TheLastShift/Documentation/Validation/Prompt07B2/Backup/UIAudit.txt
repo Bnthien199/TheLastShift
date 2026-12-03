@@ -1,0 +1,110 @@
+GameplayCanvas parent=UIRoot anchors=(0.00, 0.00)/(0.00, 0.00) pos=(1280.00, 720.00) size=(1920.00, 1080.00)
+InteractionPrompt parent=GameplayCanvas anchors=(0.50, 0.17)/(0.50, 0.17) pos=(0.00, 0.00) size=(420.00, 48.00)
+PromptText parent=InteractionPrompt anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(-24.00, -8.00) font=LegacyRuntime size=22 text=
+Crosshair parent=GameplayCanvas anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(4.00, 4.00)
+PickupNotification parent=GameplayCanvas anchors=(0.50, 0.10)/(0.50, 0.10) pos=(0.00, 0.00) size=(520.00, 42.00)
+Text parent=PickupNotification anchors=(0.02, 0.00)/(0.98, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=20 text=
+ChaseWarning parent=GameplayCanvas anchors=(0.00, 1.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 10.00)
+ChaseWarningText parent=ChaseWarning anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -32.00) size=(620.00, 45.00) font=LegacyRuntime size=24 text=THE WATCHER ĐANG TRUY ĐUỔI
+OverlayCanvas parent=UIRoot anchors=(0.00, 0.00)/(0.00, 0.00) pos=(1280.00, 720.00) size=(1920.00, 1080.00)
+InventoryRoot parent=OverlayCanvas anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+BackgroundOverlay parent=InventoryRoot anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+InventoryPanel parent=InventoryRoot anchors=(0.13, 0.14)/(0.87, 0.86) pos=(0.00, 0.00) size=(0.00, 0.00)
+Header parent=InventoryPanel anchors=(0.04, 0.84)/(0.73, 0.95) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=42 text=INVENTORY
+Subtitle parent=InventoryPanel anchors=(0.04, 0.78)/(0.60, 0.84) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=PERSONAL BELONGINGS
+HeaderRule parent=InventoryPanel anchors=(0.04, 0.76)/(0.96, 0.76) pos=(0.00, 0.00) size=(0.00, 0.00)
+CloseButton parent=InventoryPanel anchors=(0.84, 0.86)/(0.96, 0.94) pos=(0.00, 0.00) size=(0.00, 0.00)
+Label parent=CloseButton anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=20 text=ĐÓNG  ×
+CloseHint parent=InventoryPanel anchors=(0.75, 0.06)/(0.96, 0.13) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=[TAB] CLOSE
+InventoryGrid parent=InventoryPanel anchors=(0.04, 0.20)/(0.61, 0.73) pos=(0.00, 0.00) size=(0.00, 0.00)
+Slot_0 parent=InventoryGrid anchors=(0.00, 0.00)/(0.00, 0.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+Fallback parent=Slot_0 anchors=(0.10, 0.36)/(0.90, 0.92) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=48 text=
+Icon parent=Slot_0 anchors=(0.30, 0.40)/(0.70, 0.88) pos=(0.00, 0.00) size=(0.00, 0.00)
+ItemName parent=Slot_0 anchors=(0.07, 0.06)/(0.93, 0.34) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=
+Slot_1 parent=InventoryGrid anchors=(0.00, 0.00)/(0.00, 0.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+Fallback parent=Slot_1 anchors=(0.10, 0.36)/(0.90, 0.92) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=48 text=
+Icon parent=Slot_1 anchors=(0.30, 0.40)/(0.70, 0.88) pos=(0.00, 0.00) size=(0.00, 0.00)
+ItemName parent=Slot_1 anchors=(0.07, 0.06)/(0.93, 0.34) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=
+Slot_2 parent=InventoryGrid anchors=(0.00, 0.00)/(0.00, 0.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+Fallback parent=Slot_2 anchors=(0.10, 0.36)/(0.90, 0.92) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=48 text=
+Icon parent=Slot_2 anchors=(0.30, 0.40)/(0.70, 0.88) pos=(0.00, 0.00) size=(0.00, 0.00)
+ItemName parent=Slot_2 anchors=(0.07, 0.06)/(0.93, 0.34) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=
+Slot_3 parent=InventoryGrid anchors=(0.00, 0.00)/(0.00, 0.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+Fallback parent=Slot_3 anchors=(0.10, 0.36)/(0.90, 0.92) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=48 text=
+Icon parent=Slot_3 anchors=(0.30, 0.40)/(0.70, 0.88) pos=(0.00, 0.00) size=(0.00, 0.00)
+ItemName parent=Slot_3 anchors=(0.07, 0.06)/(0.93, 0.34) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=
+Slot_4 parent=InventoryGrid anchors=(0.00, 0.00)/(0.00, 0.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+Fallback parent=Slot_4 anchors=(0.10, 0.36)/(0.90, 0.92) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=48 text=
+Icon parent=Slot_4 anchors=(0.30, 0.40)/(0.70, 0.88) pos=(0.00, 0.00) size=(0.00, 0.00)
+ItemName parent=Slot_4 anchors=(0.07, 0.06)/(0.93, 0.34) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=
+Slot_5 parent=InventoryGrid anchors=(0.00, 0.00)/(0.00, 0.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+Fallback parent=Slot_5 anchors=(0.10, 0.36)/(0.90, 0.92) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=48 text=
+Icon parent=Slot_5 anchors=(0.30, 0.40)/(0.70, 0.88) pos=(0.00, 0.00) size=(0.00, 0.00)
+ItemName parent=Slot_5 anchors=(0.07, 0.06)/(0.93, 0.34) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=
+EmptyState parent=InventoryPanel anchors=(0.04, 0.28)/(0.61, 0.66) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=28 text=Chưa thu thập vật phẩm nào.
+DetailsRule parent=InventoryPanel anchors=(0.64, 0.20)/(0.64, 0.73) pos=(0.00, 0.00) size=(0.00, 0.00)
+DetailCategory parent=InventoryPanel anchors=(0.69, 0.66)/(0.95, 0.73) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=VẬT PHẨM NHIỆM VỤ
+DetailName parent=InventoryPanel anchors=(0.69, 0.48)/(0.95, 0.64) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=34 text=CHƯA CÓ VẬT PHẨM
+DetailDescription parent=InventoryPanel anchors=(0.69, 0.20)/(0.95, 0.46) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=24 text=Vật phẩm thu thập trong bệnh viện sẽ xuất hiện tại đây.
+ItemCount parent=InventoryPanel anchors=(0.04, 0.06)/(0.50, 0.13) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=00 / VẬT PHẨM
+InspectRoot parent=OverlayCanvas anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+BackgroundOverlay parent=InspectRoot anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00)
+DocumentPanel parent=InspectRoot anchors=(0.18, 0.10)/(0.82, 0.90) pos=(0.00, 0.00) size=(0.00, 0.00)
+DocumentIdentifier parent=DocumentPanel anchors=(0.06, 0.93)/(0.70, 0.98) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=
+Confidential parent=DocumentPanel anchors=(0.70, 0.93)/(0.94, 0.98) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=CONFIDENTIAL
+DocumentTitle parent=DocumentPanel anchors=(0.06, 0.78)/(0.94, 0.91) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=36 text=
+TitleRule parent=DocumentPanel anchors=(0.06, 0.77)/(0.94, 0.77) pos=(0.00, 0.00) size=(0.00, 0.00)
+BodyViewport parent=DocumentPanel anchors=(0.06, 0.17)/(0.94, 0.76) pos=(0.00, 0.00) size=(0.00, 0.00)
+DocumentContent parent=BodyViewport anchors=(0.00, 1.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=26 text=
+OptionalDocumentImage parent=DocumentPanel anchors=(0.68, 0.22)/(0.94, 0.74) pos=(0.00, 0.00) size=(0.00, 0.00)
+PhotographPlaceholder parent=DocumentPanel anchors=(0.68, 0.22)/(0.94, 0.74) pos=(0.00, 0.00) size=(0.00, 0.00)
+PlaceholderText parent=PhotographPlaceholder anchors=(0.08, 0.10)/(0.92, 0.90) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=22 text=ECHO / 017||ẢNH TẠM||Chưa có chân dung|được duyệt.
+CloseButton parent=DocumentPanel anchors=(0.06, 0.05)/(0.32, 0.12) pos=(0.00, 0.00) size=(0.00, 0.00)
+Label parent=CloseButton anchors=(0.00, 0.00)/(1.00, 1.00) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=20 text=ĐÓNG TÀI LIỆU
+EscapeHint parent=DocumentPanel anchors=(0.65, 0.05)/(0.94, 0.12) pos=(0.00, 0.00) size=(0.00, 0.00) font=LegacyRuntime size=18 text=[ESC] CLOSE
+PuzzleRoot parent=OverlayCanvas anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(620.00, 800.00)
+PuzzleTitle parent=PuzzleRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(-20.00, 340.00) size=(480.00, 60.00) font=LegacyRuntime size=24 text=ECHO
+PuzzleFeedback parent=PuzzleRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -330.00) size=(540.00, 105.00) font=LegacyRuntime size=24 text=
+PuzzleClose parent=PuzzleRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(260.00, 340.00) size=(50.00, 50.00)
+Label parent=PuzzleClose anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(50.00, 50.00) font=LegacyRuntime size=22 text=×
+FuseControls parent=PuzzleRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(580.00, 620.00)
+InstallFuse01 parent=FuseControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 80.00) size=(480.00, 85.00)
+Label parent=InstallFuse01 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(480.00, 85.00) font=LegacyRuntime size=22 text=FUSE 01
+InstallFuse02 parent=FuseControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -35.00) size=(480.00, 85.00)
+Label parent=InstallFuse02 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(480.00, 85.00) font=LegacyRuntime size=22 text=FUSE 02
+FuseHint parent=FuseControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -170.00) size=(500.00, 100.00) font=LegacyRuntime size=24 text=Lắp hai cầu chì, sau đó đóng bảng|và khởi động máy phát bằng E.
+KeypadControls parent=PuzzleRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(580.00, 620.00)
+EnteredDigits parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 240.00) size=(460.00, 75.00) font=LegacyRuntime size=24 text=____
+Digit0 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -170.00) size=(116.00, 66.00)
+Label parent=Digit0 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=0
+Digit1 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(-150.00, 100.00) size=(116.00, 66.00)
+Label parent=Digit1 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=1
+Digit2 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 100.00) size=(116.00, 66.00)
+Label parent=Digit2 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=2
+Digit3 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(150.00, 100.00) size=(116.00, 66.00)
+Label parent=Digit3 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=3
+Digit4 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(-150.00, 10.00) size=(116.00, 66.00)
+Label parent=Digit4 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=4
+Digit5 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 10.00) size=(116.00, 66.00)
+Label parent=Digit5 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=5
+Digit6 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(150.00, 10.00) size=(116.00, 66.00)
+Label parent=Digit6 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=6
+Digit7 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(-150.00, -80.00) size=(116.00, 66.00)
+Label parent=Digit7 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=7
+Digit8 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -80.00) size=(116.00, 66.00)
+Label parent=Digit8 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=8
+Digit9 parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(150.00, -80.00) size=(116.00, 66.00)
+Label parent=Digit9 anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(116.00, 66.00) font=LegacyRuntime size=22 text=9
+Clear parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(-150.00, -170.00) size=(136.00, 66.00)
+Label parent=Clear anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(136.00, 66.00) font=LegacyRuntime size=22 text=XÓA HẾT
+Delete parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(150.00, -170.00) size=(136.00, 66.00)
+Label parent=Delete anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(136.00, 66.00) font=LegacyRuntime size=22 text=XÓA SỐ
+Confirm parent=KeypadControls anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, -250.00) size=(436.00, 58.00)
+Label parent=Confirm anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(436.00, 58.00) font=LegacyRuntime size=22 text=XÁC NHẬN
+GameOverRoot parent=OverlayCanvas anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(650.00, 420.00)
+GameOverTitle parent=GameOverRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 120.00) size=(590.00, 75.00) font=LegacyRuntime size=32 text=CA TRỰC KẾT THÚC
+GameOverBody parent=GameOverRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 25.00) size=(560.00, 120.00) font=LegacyRuntime size=24 text=Bạn đã bị The Watcher bắt.|Thử lại sẽ bắt đầu bệnh viện từ đầu.
+RetryHospital parent=GameOverRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(-145.00, -125.00) size=(260.00, 60.00)
+Label parent=RetryHospital anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(260.00, 60.00) font=LegacyRuntime size=22 text=THỬ LẠI TỪ ĐẦU
+ReturnMainMenu parent=GameOverRoot anchors=(0.50, 0.50)/(0.50, 0.50) pos=(145.00, -125.00) size=(260.00, 60.00)
+Label parent=ReturnMainMenu anchors=(0.50, 0.50)/(0.50, 0.50) pos=(0.00, 0.00) size=(260.00, 60.00) font=LegacyRuntime size=22 text=VỀ MENU

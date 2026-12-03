@@ -1,0 +1,18 @@
+{
+    "label": "OriginalContinuous_Final2",
+    "state": "Passed",
+    "utc": "2026-10-28T07:42:34.4625044Z",
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 214.9128593,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017ContinuousRoute10C2CPlayTests.Continuous303To302To301To304To303WithoutWarps",
+            "state": "Passed",
+            "message": "",
+            "stack": "",
+            "seconds": 214.8095298
+        }
+    ]
+}

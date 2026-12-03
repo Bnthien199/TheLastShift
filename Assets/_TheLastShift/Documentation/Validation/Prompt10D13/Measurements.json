@@ -1,0 +1,98 @@
+{
+  "Before": {
+    "EditorPID": "18268",
+    "UnityProcesses": "3",
+    "Quality": "PC",
+    "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "API": "Direct3D12",
+    "FrameTiming": "True",
+    "ActiveRenderers": "903",
+    "TriangleInstances": "18534884",
+    "DistinctMaterials": "92",
+    "CpuFrameMs": {
+      "avg": 5.258,
+      "p95": 5.794,
+      "max": 8.907,
+      "samples": 912
+    },
+    "GpuFrameMs": {
+      "avg": 1.85,
+      "p95": 2.196,
+      "max": 2.523,
+      "samples": 911
+    },
+    "DrawCalls": {
+      "avg": 650.947,
+      "p95": 1684.0,
+      "max": 1684.0,
+      "samples": 912
+    },
+    "SetPass": {
+      "avg": 82.211,
+      "p95": 152.0,
+      "max": 152.0,
+      "samples": 912
+    },
+    "Triangles": {
+      "avg": 754832.842,
+      "p95": 1835309.0,
+      "max": 1835309.0,
+      "samples": 912
+    },
+    "EditorFrameMs": {
+      "avg": 5.26,
+      "p95": 5.78,
+      "max": 8.67,
+      "samples": 912
+    }
+  },
+  "After": {
+    "EditorPID": "18268",
+    "UnityProcesses": "3",
+    "Quality": "PC",
+    "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "API": "Direct3D12",
+    "FrameTiming": "True",
+    "ActiveRenderers": "903",
+    "TriangleInstances": "18550697",
+    "DistinctMaterials": "93",
+    "CpuFrameMs": {
+      "avg": 5.576,
+      "p95": 6.329,
+      "max": 7.49,
+      "samples": 912
+    },
+    "GpuFrameMs": {
+      "avg": 1.885,
+      "p95": 2.241,
+      "max": 2.424,
+      "samples": 912
+    },
+    "DrawCalls": {
+      "avg": 652.263,
+      "p95": 1687.0,
+      "max": 1687.0,
+      "samples": 912
+    },
+    "SetPass": {
+      "avg": 82.526,
+      "p95": 150.0,
+      "max": 150.0,
+      "samples": 912
+    },
+    "Triangles": {
+      "avg": 764377.184,
+      "p95": 1861030.0,
+      "max": 1861030.0,
+      "samples": 912
+    },
+    "EditorFrameMs": {
+      "avg": 5.58,
+      "p95": 6.314,
+      "max": 7.756,
+      "samples": 912
+    }
+  },
+  "pairedCaptures": 31,
+  "maxCameraDifferenceDegrees": 2.4148365394514667e-06
+}

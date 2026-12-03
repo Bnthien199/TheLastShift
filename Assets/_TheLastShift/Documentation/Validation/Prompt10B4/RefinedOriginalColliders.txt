@@ -1,0 +1,13 @@
+EnvironmentRoot/Hospital/Floor02/Room202_Operating/OperatingTable
+EnvironmentRoot/Hospital/Floor02/Room202_Operating/SurgicalCart
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LaboratoryBench_W
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LaboratoryBench_E
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LabEquipment
+EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LabEquipment
+EnvironmentRoot/Hospital/Floor02/Room204_Control/ControlConsole
+EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor
+EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor
+EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor
+EnvironmentRoot/Hospital/Floor02/Room204_Control/UnlockPanel
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MedicalMonitor
+EnvironmentRoot/Hospital/Floor02/Room205_Isolation/EscapeKeyCabinet

@@ -1,0 +1,4 @@
+{
+  "maxCumulativeStanceXZDriftMeters": 0.001352000000000686,
+  "method": "Rendered sole marker per contiguous stance; excludes >0.5m QA Warp boundaries; samples speed >0.2m/s"
+}

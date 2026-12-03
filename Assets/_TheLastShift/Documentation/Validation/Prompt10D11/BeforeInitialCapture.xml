@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Failed(Child)" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.2858749">
+  <test-suite type="TestSuite" id="1193" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="142" result="Failed" site="Child" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.285875" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1187" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="142" result="Failed" site="Child" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.271239" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15812" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1188" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="142" result="Failed" site="Child" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.268232" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1189" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="142" result="Failed" site="Child" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.266306" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1060" name="Stairwell10D11PlayTests" fullname="TheLastShift.Tests.Stairwell10D11PlayTests" classname="TheLastShift.Tests.Stairwell10D11PlayTests" runstate="Runnable" testcasecount="1" result="Failed" site="Child" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.262954" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1061" name="MatchedFirstPersonStairwells" fullname="TheLastShift.Tests.Stairwell10D11PlayTests.MatchedFirstPersonStairwells" methodname="MatchedFirstPersonStairwells" classname="TheLastShift.Tests.Stairwell10D11PlayTests" runstate="Runnable" seed="1060072430" result="Failed" label="Error" start-time="2026-11-09 12:52:22Z" end-time="2026-11-09 12:52:24Z" duration="2.245036" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="240000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[UnityEngine.MissingComponentException : There is no 'MeshFilter' attached to the "Text_102" game object, but a script is trying to access it.
+You probably need to add a MeshFilter to the game object "Text_102". Or your script needs to check if the component is attached before using it.]]></message>
+                <stack-trace><![CDATA[  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x000b4] in <ad78ec25e30a41adb27f06b0ae6b00c9>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x0000a] in <ad78ec25e30a41adb27f06b0ae6b00c9>:0 
+  at UnityEngine.MeshFilter.get_sharedMesh () [0x00006] in <ad78ec25e30a41adb27f06b0ae6b00c9>:0 
+  at TheLastShift.Tests.Stairwell10D11PlayTests+<MatchedFirstPersonStairwells>d__18.MoveNext () [0x002a0] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Stairwell10D11PlayTests.cs:131 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

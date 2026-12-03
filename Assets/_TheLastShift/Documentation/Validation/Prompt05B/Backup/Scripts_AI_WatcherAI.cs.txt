@@ -1,0 +1,130 @@
+using System;
+using UnityEngine;
+using UnityEngine.AI;
+namespace TheLastShift.AI
+{
+    public enum WatcherState { Dormant, Patrol, Alert }
+    [DisallowMultipleComponent,RequireComponent(typeof(NavMeshAgent))]
+    public sealed class WatcherAI : MonoBehaviour
+    {
+        [SerializeField] private NavMeshAgent agent;
+        [SerializeField] private WatcherPerception perception;
+        [SerializeField] private Transform[] waypoints;
+        [SerializeField,Min(.05f)] private float arrivalDistance=.25f;
+        [SerializeField,Min(0)] private float waypointWait=.8f;
+        [SerializeField,Min(.1f)] private float alertLostSeconds=2.5f;
+        [SerializeField,Min(.02f)] private float perceptionInterval=.1f;
+        [SerializeField,Min(.2f)] private float navigationRetry=1.5f;
+        [SerializeField,Min(1)] private float stuckSeconds=8f;
+        [SerializeField] private WatcherState currentState=WatcherState.Dormant;
+        [SerializeField] private string lastNavigationIssue="";
+        private NavMeshPath path;
+        private bool legActive,warningLogged;
+        private float waitRemaining,sightElapsed,lostElapsed,stuckElapsed;
+        private Vector3 lastProgressPosition;
+        public WatcherState State=>currentState;
+        public int WaypointIndex {get;private set;}
+        public int ReachedWaypointCount {get;private set;}
+        public int DestinationRequests {get;private set;}
+        public string LastNavigationIssue=>lastNavigationIssue;
+        public event Action<WatcherState> StateChanged;
+        private bool AgentReady=>agent!=null&&agent.enabled&&agent.isOnNavMesh;
+        private void Awake(){currentState=WatcherState.Dormant;}
+        private void Start(){StopAgent();}
+        private void OnDisable(){StopAgent();}
+        private void StopAgent(){if(AgentReady)agent.isStopped=true;}
+        public bool TryActivate()
+        {
+            if(!isActiveAndEnabled||currentState!=WatcherState.Dormant)return false;
+            ChangeState(WatcherState.Patrol);waitRemaining=0;legActive=false;lastProgressPosition=transform.position;return true;
+        }
+        private void ChangeState(WatcherState next){if(currentState==next)return;currentState=next;StateChanged?.Invoke(next);}
+        private void Update()=>Tick(Time.deltaTime);
+        public void Tick(float deltaTime)
+        {
+            if(!isActiveAndEnabled||deltaTime<=0||float.IsNaN(deltaTime)||float.IsInfinity(deltaTime))return;
+            if(currentState==WatcherState.Dormant){StopAgent();return;}
+            float dt=Mathf.Min(deltaTime,1f);
+            sightElapsed+=dt;
+            if(sightElapsed>=perceptionInterval)
+            {
+                bool confirmed=perception!=null&&perception.Observe(sightElapsed);
+                if(currentState==WatcherState.Patrol&&confirmed)
+                {
+                    ChangeState(WatcherState.Alert);StopAgent();if(AgentReady)agent.updateRotation=false;lostElapsed=0;
+                }
+                if(currentState==WatcherState.Alert)
+                {
+                    lostElapsed=perception!=null&&perception.HasLineOfSight?0:lostElapsed+sightElapsed;
+                    if(lostElapsed>=alertLostSeconds)
+                    {
+                        perception?.ResetConfirmation();if(AgentReady)agent.updateRotation=true;
+                        legActive=false;waitRemaining=0;ChangeState(WatcherState.Patrol);
+                    }
+                }
+                sightElapsed=0;
+            }
+            if(currentState==WatcherState.Alert)
+            {
+                StopAgent();
+                if(perception!=null){var look=perception.LastSeenPoint-transform.position;look.y=0;if(look.sqrMagnitude>.001f)transform.rotation=Quaternion.RotateTowards(transform.rotation,Quaternion.LookRotation(look),agent!=null?agent.angularSpeed*dt:240*dt);}
+                return;
+            }
+            if(waitRemaining>0){waitRemaining-=dt;return;}
+            if(!legActive){BeginLeg();return;}
+            if(!AgentReady){FailLeg("Agent chưa nằm trên NavMesh.");return;}
+            if(agent.pathPending)return;
+            if(agent.pathStatus!=NavMeshPathStatus.PathComplete||agent.isPathStale){FailLeg("Đường tuần tra không hoàn chỉnh.");return;}
+            if(agent.remainingDistance<=Mathf.Max(arrivalDistance,agent.stoppingDistance))
+            {
+                ReachedWaypointCount++;StopAgent();legActive=false;AdvanceIndex();waitRemaining=waypointWait;return;
+            }
+            var direction=agent.steeringTarget-transform.position;direction.y=0;
+            // Agent movement stays authoritative; a short physical sweep also respects dynamic solids.
+            bool blocked=false;
+            if(direction.sqrMagnitude>.001f)
+            {
+                RaycastHit hit;float radius=agent.radius;
+                blocked=Physics.CapsuleCast(transform.position+Vector3.up*(radius+.05f),transform.position+Vector3.up*(agent.height-radius),
+                    radius,direction.normalized,out hit,Mathf.Max(.15f,agent.speed*dt+.12f),Physics.AllLayers,QueryTriggerInteraction.Ignore);
+            }
+            agent.isStopped=blocked;
+            if(Vector3.Distance(lastProgressPosition,transform.position)>.06f){lastProgressPosition=transform.position;stuckElapsed=0;}
+            else stuckElapsed+=dt;
+            if(stuckElapsed>=stuckSeconds)FailLeg("Tuần tra bị chặn; chuyển điểm và thử lại.");
+        }
+        private void AdvanceIndex(){WaypointIndex=waypoints!=null&&waypoints.Length>0?(WaypointIndex+1)%waypoints.Length:0;}
+        public bool TryGetWaypoint(int index,out Vector3 position)
+        {
+            position=Vector3.zero;
+            if(agent==null||waypoints==null||index<0||index>=waypoints.Length||waypoints[index]==null)return false;
+            NavMeshHit hit;var filter=new NavMeshQueryFilter{agentTypeID=agent.agentTypeID,areaMask=agent.areaMask};
+            if(!NavMesh.SamplePosition(waypoints[index].position,out hit,.6f,filter))return false;
+            position=hit.position;return true;
+        }
+        private void BeginLeg()
+        {
+            if(!AgentReady){FailLeg("Agent chưa nằm trên NavMesh.");return;}
+            Vector3 target;
+            if(path==null)path=new NavMeshPath();
+            if(!TryGetWaypoint(WaypointIndex,out target)||!agent.CalculatePath(target,path)||path.status!=NavMeshPathStatus.PathComplete)
+            {FailLeg("Waypoint ngoài NavMesh hoặc không có đường an toàn.");return;}
+            if(!agent.SetPath(path)){FailLeg("Không thể nhận đường tuần tra.");return;}
+            DestinationRequests++;agent.updateRotation=true;agent.isStopped=false;legActive=true;stuckElapsed=0;lastProgressPosition=transform.position;
+            lastNavigationIssue="";warningLogged=false;
+        }
+        private void FailLeg(string issue)
+        {
+            StopAgent();legActive=false;lastNavigationIssue=issue;AdvanceIndex();waitRemaining=navigationRetry;stuckElapsed=0;
+            if(!warningLogged){Debug.LogWarning("Watcher: "+issue,this);warningLogged=true;}
+        }
+        private void OnDrawGizmosSelected()
+        {
+            Gizmos.color=new Color(.4f,.7f,.8f);Gizmos.DrawWireSphere(transform.position,.4f);
+            if(waypoints!=null)for(int i=0;i<waypoints.Length;i++){var point=waypoints[i];if(point==null)continue;Gizmos.DrawWireSphere(point.position,.2f);var next=waypoints[(i+1)%waypoints.Length];if(next!=null)Gizmos.DrawLine(point.position,next.position);}
+#if UNITY_EDITOR
+            UnityEditor.Handles.Label(transform.position+Vector3.up*2.4f,"WATCHER / "+currentState);
+#endif
+        }
+    }
+}

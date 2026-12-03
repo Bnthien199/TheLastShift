@@ -1,0 +1,65 @@
+collider=Wall03_CorridorSouth_0 min=(-9.000, 8.000, -2.600) max=(-6.100, 11.500, -2.400)
+collider=Wall03_304_West min=(-8.100, 8.000, -7.000) max=(-7.900, 11.000, -2.500)
+collider=Landmark304_FileStorage_-7.25 min=(-7.720, 8.000, -6.375) max=(-6.780, 10.700, -4.125)
+collider=Landmark304_FileStorage_-2.75 min=(-3.220, 8.000, -6.375) max=(-2.280, 10.700, -4.125)
+collider=Wall03_304_East min=(-2.100, 8.000, -7.000) max=(-1.900, 11.000, -2.500)
+collider=Doorway304_Jamb-1 min=(-6.200, 8.000, -2.640) max=(-6.100, 10.700, -2.360)
+collider=Wall03_CorridorSouth_1 min=(-3.900, 8.000, -2.600) max=(3.300, 11.500, -2.400)
+collider=Wall03_304_Back_0 min=(-8.000, 8.000, -7.100) max=(-2.000, 11.000, -6.900)
+collider=Doorway304_Jamb1 min=(-3.900, 8.000, -2.640) max=(-3.800, 10.700, -2.360)
+old idx=0 group=old@-3.9 root=(-4.800, 8.005, -3.100) yaw=198.44 gate=startOBB colliders=Doorway304_Jamb1
+old idx=1 group=old@-3.9 root=(-4.700, 8.005, -2.900) yaw=198.44 gate=locomotion colliders=
+old idx=2 group=old@-3.9 root=(-3.400, 8.000, -4.300) yaw=0.00 gate=offmesh colliders=
+old idx=3 group=old@-3.9 root=(-3.200, 8.000, -4.200) yaw=0.00 gate=offmesh colliders=
+old idx=4 group=old@-3.9 root=(-3.200, 8.000, -6.200) yaw=0.00 gate=offmesh colliders=
+old idx=5 group=old@-3.9 root=(-3.000, 8.000, -6.200) yaw=0.00 gate=offmesh colliders=
+old idx=6 group=old@-3.9 root=(-4.400, 8.000, -7.600) yaw=0.00 gate=out colliders=
+old idx=7 group=old@-3.9 root=(-4.300, 8.000, -7.700) yaw=0.00 gate=out colliders=
+old idx=8 group=old@-3.9 root=(-6.200, 8.000, -7.700) yaw=0.00 gate=out colliders=
+old idx=9 group=old@-3.9 root=(-6.300, 8.000, -7.900) yaw=0.00 gate=out colliders=
+old idx=10 group=old@-3.9 root=(-7.600, 8.000, -6.500) yaw=0.00 gate=offmesh colliders=
+old idx=11 group=old@-3.9 root=(-7.800, 8.000, -6.600) yaw=0.00 gate=offmesh colliders=
+old idx=12 group=old@-3.9 root=(-7.800, 8.000, -4.700) yaw=0.00 gate=offmesh colliders=
+old idx=13 group=old@-3.9 root=(-8.000, 8.000, -4.600) yaw=0.00 gate=out colliders=
+old idx=14 group=old@-3.9 root=(-6.600, 8.005, -3.300) yaw=153.44 gate=locomotion colliders=
+old idx=15 group=old@-3.9 root=(-6.700, 8.000, -3.100) yaw=0.00 gate=offmesh colliders=
+SOURCE (-5.499, 8.030, -5.416): old@-3.9/startOBB=1 old@-3.9/locomotion=2 old@-3.9/offmesh=8 old@-3.9/out=5 grid/locomotion=103 grid/range=700 grid/startOBB=22 grid/aimOBB=8 grid/pass=11 grid/sweep=1
+grid (-4.40, 8.01, -3.30) d=2.384 yaw=206.57 aim=198.44
+grid (-4.30, 8.01, -3.40) d=2.345 yaw=213.69 aim=201.74
+grid (-4.50, 8.01, -3.30) d=2.339 yaw=206.57 aim=196.27
+grid (-4.30, 8.01, -3.30) d=2.432 yaw=206.57 aim=200.53
+grid (-4.60, 8.01, -3.30) d=2.299 yaw=206.57 aim=194.01
+grid (-4.40, 8.01, -3.40) d=2.296 yaw=206.57 aim=199.59
+grid (-4.70, 8.01, -3.30) d=2.261 yaw=198.44 aim=191.68
+grid (-4.50, 8.01, -3.40) d=2.249 yaw=206.57 aim=197.35
+grid (-4.80, 8.01, -3.30) d=2.228 yaw=198.44 aim=189.27
+grid (-4.40, 8.01, -3.50) d=2.208 yaw=206.57 aim=200.83
+old idx=0 group=old@-3.9 root=(-5.000, 8.005, -3.900) yaw=198.44 gate=pass colliders=
+old idx=1 group=old@-3.9 root=(-5.000, 8.005, -3.700) yaw=198.44 gate=pass colliders=
+old idx=2 group=old@-3.9 root=(-3.500, 8.000, -4.900) yaw=0.00 gate=offmesh colliders=
+old idx=3 group=old@-3.9 root=(-3.300, 8.000, -4.800) yaw=0.00 gate=offmesh colliders=
+old idx=4 group=old@-3.9 root=(-3.200, 8.000, -6.700) yaw=0.00 gate=offmesh colliders=
+old idx=5 group=old@-3.9 root=(-3.000, 8.000, -6.800) yaw=0.00 gate=offmesh colliders=
+old idx=6 group=old@-3.9 root=(-4.200, 8.000, -8.300) yaw=0.00 gate=out colliders=
+old idx=7 group=old@-3.9 root=(-4.100, 8.000, -8.400) yaw=0.00 gate=out colliders=
+old idx=8 group=old@-3.9 root=(-6.000, 8.000, -8.600) yaw=0.00 gate=out colliders=
+old idx=9 group=old@-3.9 root=(-6.000, 8.000, -8.800) yaw=0.00 gate=out colliders=
+old idx=10 group=old@-3.9 root=(-7.500, 8.000, -7.600) yaw=0.00 gate=out colliders=
+old idx=11 group=old@-3.9 root=(-7.700, 8.000, -7.700) yaw=0.00 gate=out colliders=
+old idx=12 group=old@-3.9 root=(-7.800, 8.000, -5.800) yaw=0.00 gate=offmesh colliders=
+old idx=13 group=old@-3.9 root=(-8.000, 8.000, -5.700) yaw=0.00 gate=out colliders=
+old idx=14 group=old@-3.9 root=(-6.800, 8.000, -4.200) yaw=0.00 gate=offmesh colliders=
+old idx=15 group=old@-3.9 root=(-6.900, 8.000, -4.100) yaw=0.00 gate=offmesh colliders=
+SOURCE (-5.499, 8.030, -6.249): old@-3.9/pass=2 old@-3.9/offmesh=7 old@-3.9/out=7 grid/range=688 grid/locomotion=63 grid/pass=71 grid/startOBB=20 grid/sweep=3
+grid (-4.70, 8.01, -4.00) d=2.387 yaw=198.44 aim=190.56
+grid (-5.20, 8.01, -3.90) d=2.368 yaw=180.00 aim=178.26
+old@-3.9 (-5.00, 8.01, -3.90) d=2.402 yaw=198.44 aim=183.00
+grid (-5.00, 8.01, -3.90) d=2.402 yaw=198.44 aim=183.00
+grid (-5.70, 8.01, -3.90) d=2.358 yaw=180.00 aim=166.12
+grid (-5.30, 8.01, -3.90) d=2.357 yaw=180.00 aim=175.85
+grid (-4.80, 8.01, -4.00) d=2.355 yaw=198.44 aim=188.27
+grid (-5.60, 8.01, -3.90) d=2.351 yaw=180.00 aim=168.54
+grid (-5.40, 8.01, -3.90) d=2.351 yaw=180.00 aim=173.42
+grid (-5.50, 8.01, -3.90) d=2.349 yaw=180.00 aim=170.98
+old@-3.9 (-5.00, 8.01, -3.90) d=2.402 yaw=198.44 aim=183.00
+old@-3.9 (-5.00, 8.01, -3.70) d=2.597 yaw=198.44 aim=182.08

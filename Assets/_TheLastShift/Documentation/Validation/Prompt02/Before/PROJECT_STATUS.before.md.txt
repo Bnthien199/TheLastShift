@@ -1,0 +1,30 @@
+# THE LAST SHIFT — Trạng thái dự án
+Ngày: 16/10/2026 (Asia/Bangkok). Giai đoạn: Prompt 01 — nền tảng prototype.
+Trạng thái: PARTIAL — đã triển khai; cần xác minh điều khiển bằng bàn phím/chuột trong Game view.
+
+## Đã hoàn thành
+- Unity 6000.5.6f1; URP 17.5.0; Windows StandaloneWindows64.
+- Cấu trúc Assets/_TheLastShift; MainMenu, HospitalLevel; sàn 12 × 12 m, tường cao 3 m, một khối thử va chạm.
+- Player prefab dùng CharacterController; camera cao 1.65 m so với chân player.
+- WASD, Shift, mouse-look, gravity, khóa con trỏ, Escape thả con trỏ và click trái bắt lại đã được cài trong mã và Input Actions.
+- Một runtime assembly, một test assembly; 6/6 EditMode checks đạt.
+- Đã vào/thoát Play Mode cả hai scene; HospitalLevel có player enabled, grounded và input clone; không thấy runtime exception ở các lần đọc Console.
+- ForceText và Visible Meta Files đã có từ đầu; tạo .gitignore, chưa git init/commit/push.
+
+## Còn lại
+- Xác minh thực tế WASD, Shift, mouse-look, va chạm khi di chuyển, Escape/click và mất/khôi phục focus.
+- MainMenu chỉ có nền và camera; chưa có nút Start hay chuyển scene.
+- Các hệ thống tương lai: interaction, inventory, doors, flashlight, 2 puzzles, objectives, checkpoint/respawn, Watcher FSM/navigation, UI và ending.
+- Thiết kế bệnh viện 2 tầng, 10 phòng, reception tầng 1 và progression tới phòng 205 sẽ làm ở prompt sau.
+
+## Kiểm thử đã xác minh
+- EditMode job ff8c01652b0f42d78cea6c9583e523b5: 6 passed, 0 failed, 0 skipped.
+- Compiler: isCompiling=false, scriptCompilationFailed=false sau sửa test.
+- HospitalLevel: 7 roots; không missing script/broken prefab theo scene validator.
+- Player Play Mode: position (0, 0.03, -3), grounded=true, height=1.8, radius=0.3, camera local Y=1.65.
+- MainMenu Play Mode: 1 Camera, 1 AudioListener.
+- Windows module supported; CHƯA chạy build, chưa chứng minh build thành công.
+
+## Blocker và milestone kế tiếp
+Không có blocker môi trường hiện tại. Điều khiển trực tiếp chưa được nghiệm thu; chưa thể nâng trạng thái lên PASS.
+Tiếp theo: hoàn tất checklist thủ công trong PROMPT_01_REPORT.md, sau đó Prompt 02 thiết kế greybox hai tầng/mười phòng.

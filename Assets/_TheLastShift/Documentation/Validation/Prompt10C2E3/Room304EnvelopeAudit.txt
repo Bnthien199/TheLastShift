@@ -1,0 +1,165 @@
+collider=Wall03_304_West min=(-8.100, 8.000, -7.000) max=(-7.900, 11.000, -2.500)
+collider=Wall03_304_East min=(-2.100, 8.000, -7.000) max=(-1.900, 11.000, -2.500)
+collider=Wall03_CorridorSouth_0 min=(-9.000, 8.000, -2.600) max=(-6.100, 11.500, -2.400)
+collider=Doorway304_Jamb-1 min=(-6.200, 8.000, -2.640) max=(-6.100, 10.700, -2.360)
+collider=Wall03_304_Back_0 min=(-8.000, 8.000, -7.100) max=(-2.000, 11.000, -6.900)
+collider=Doorway304_Jamb1 min=(-3.900, 8.000, -2.640) max=(-3.800, 10.700, -2.360)
+collider=Landmark304_FileStorage_-7.25 min=(-7.720, 8.000, -6.375) max=(-6.780, 10.700, -4.125)
+collider=Wall03_CorridorSouth_1 min=(-3.900, 8.000, -2.600) max=(3.300, 11.500, -2.400)
+collider=Landmark304_FileStorage_-2.75 min=(-3.220, 8.000, -6.375) max=(-2.280, 10.700, -4.125)
+old idx=0 group=old@-2.6 root=(-5.100, 8.005, -3.100) yaw=198.44 gate=startOBB colliders=Landmark304_FileStorage_-7.25
+old idx=1 group=old@-2.6 root=(-5.000, 8.005, -2.900) yaw=198.44 gate=startOBB colliders=Doorway304_Jamb1+Wall03_CorridorSouth_1
+old idx=2 group=old@-2.6 root=(-3.500, 8.000, -4.000) yaw=0.00 gate=offmesh colliders=
+old idx=3 group=old@-2.6 root=(-3.400, 8.000, -3.900) yaw=0.00 gate=offmesh colliders=
+old idx=4 group=old@-2.6 root=(-3.100, 8.000, -5.800) yaw=0.00 gate=offmesh colliders=
+old idx=5 group=old@-2.6 root=(-2.900, 8.000, -5.900) yaw=0.00 gate=offmesh colliders=
+old idx=6 group=old@-2.6 root=(-4.100, 8.000, -7.400) yaw=0.00 gate=out colliders=
+old idx=7 group=old@-2.6 root=(-4.000, 8.000, -7.600) yaw=0.00 gate=out colliders=
+old idx=8 group=old@-2.6 root=(-5.900, 8.000, -7.800) yaw=0.00 gate=out colliders=
+old idx=9 group=old@-2.6 root=(-6.000, 8.000, -8.000) yaw=0.00 gate=out colliders=
+old idx=10 group=old@-2.6 root=(-7.500, 8.000, -6.800) yaw=0.00 gate=offmesh colliders=
+old idx=11 group=old@-2.6 root=(-7.600, 8.000, -6.900) yaw=0.00 gate=offmesh colliders=
+old idx=12 group=old@-2.6 root=(-7.900, 8.000, -5.000) yaw=0.00 gate=offmesh colliders=
+old idx=13 group=old@-2.6 root=(-8.100, 8.000, -5.000) yaw=0.00 gate=out colliders=
+old idx=14 group=old@-2.6 root=(-6.900, 8.000, -3.500) yaw=0.00 gate=offmesh colliders=
+old idx=15 group=old@-2.6 root=(-7.000, 8.005, -3.300) yaw=146.31 gate=locomotion colliders=
+old idx=16 group=old@-3.8 root=(-4.800, 8.005, -3.100) yaw=198.44 gate=startOBB colliders=Doorway304_Jamb1
+old idx=17 group=old@-3.8 root=(-4.700, 8.005, -2.900) yaw=198.44 gate=locomotion colliders=
+old idx=18 group=old@-3.8 root=(-3.400, 8.000, -4.300) yaw=0.00 gate=offmesh colliders=
+old idx=19 group=old@-3.8 root=(-3.200, 8.000, -4.200) yaw=0.00 gate=offmesh colliders=
+old idx=20 group=old@-3.8 root=(-3.200, 8.000, -6.100) yaw=0.00 gate=offmesh colliders=
+old idx=21 group=old@-3.8 root=(-3.000, 8.000, -6.200) yaw=0.00 gate=offmesh colliders=
+old idx=22 group=old@-3.8 root=(-4.400, 8.000, -7.500) yaw=0.00 gate=out colliders=
+old idx=23 group=old@-3.8 root=(-4.300, 8.000, -7.700) yaw=0.00 gate=out colliders=
+old idx=24 group=old@-3.8 root=(-6.200, 8.000, -7.700) yaw=0.00 gate=out colliders=
+old idx=25 group=old@-3.8 root=(-6.300, 8.000, -7.900) yaw=0.00 gate=out colliders=
+old idx=26 group=old@-3.8 root=(-7.600, 8.000, -6.500) yaw=0.00 gate=offmesh colliders=
+old idx=27 group=old@-3.8 root=(-7.800, 8.000, -6.600) yaw=0.00 gate=offmesh colliders=
+old idx=28 group=old@-3.8 root=(-7.800, 8.000, -4.700) yaw=0.00 gate=offmesh colliders=
+old idx=29 group=old@-3.8 root=(-8.000, 8.000, -4.700) yaw=0.00 gate=out colliders=
+old idx=30 group=old@-3.8 root=(-6.600, 8.005, -3.300) yaw=153.44 gate=locomotion colliders=
+old idx=31 group=old@-3.8 root=(-6.700, 8.000, -3.100) yaw=0.00 gate=offmesh colliders=
+old idx=32 group=old@-5.5 root=(-3.100, 8.000, -5.800) yaw=0.00 gate=offmesh colliders=
+old idx=33 group=old@-5.5 root=(-2.900, 8.000, -5.800) yaw=0.00 gate=offmesh colliders=
+old idx=34 group=old@-5.5 root=(-4.100, 8.000, -7.400) yaw=0.00 gate=out colliders=
+old idx=35 group=old@-5.5 root=(-4.000, 8.000, -7.500) yaw=0.00 gate=out colliders=
+old idx=36 group=old@-5.5 root=(-5.900, 8.000, -7.800) yaw=0.00 gate=out colliders=
+old idx=37 group=old@-5.5 root=(-5.900, 8.000, -8.000) yaw=0.00 gate=out colliders=
+old idx=38 group=old@-5.5 root=(-7.400, 8.000, -6.800) yaw=0.00 gate=offmesh colliders=
+old idx=39 group=old@-5.5 root=(-7.600, 8.000, -6.900) yaw=0.00 gate=offmesh colliders=
+old idx=40 group=old@-5.5 root=(-7.900, 8.000, -5.000) yaw=0.00 gate=offmesh colliders=
+old idx=41 group=old@-5.5 root=(-8.100, 8.000, -5.000) yaw=0.00 gate=out colliders=
+old idx=42 group=old@-5.5 root=(-6.900, 8.000, -3.500) yaw=0.00 gate=offmesh colliders=
+old idx=43 group=old@-5.5 root=(-7.000, 8.005, -3.300) yaw=146.31 gate=locomotion colliders=
+old idx=44 group=old@-5.5 root=(-5.100, 8.005, -3.100) yaw=198.44 gate=startOBB colliders=Landmark304_FileStorage_-7.25
+old idx=45 group=old@-5.5 root=(-5.100, 8.005, -2.900) yaw=180.00 gate=locomotion colliders=
+old idx=46 group=old@-5.5 root=(-3.600, 8.000, -4.000) yaw=0.00 gate=offmesh colliders=
+old idx=47 group=old@-5.5 root=(-3.400, 8.000, -3.900) yaw=0.00 gate=offmesh colliders=
+SOURCE (-5.500, 8.030, -5.420): old@-2.6/startOBB=2 old@-2.6/offmesh=8 old@-2.6/out=5 old@-2.6/locomotion=1 old@-3.8/startOBB=1 old@-3.8/locomotion=2 old@-3.8/offmesh=8 old@-3.8/out=5 old@-5.5/offmesh=8 old@-5.5/out=5 old@-5.5/locomotion=2 old@-5.5/startOBB=1 grid/locomotion=103 grid/range=699 grid/startOBB=22 grid/aimOBB=8 grid/pass=12 grid/sweep=1
+grid (-4.40, 8.01, -3.30) d=2.388 yaw=206.57 aim=198.42
+grid (-4.30, 8.01, -3.40) d=2.350 yaw=213.69 aim=201.71
+grid (-4.50, 8.01, -3.30) d=2.344 yaw=206.57 aim=196.25
+grid (-4.30, 8.01, -3.30) d=2.436 yaw=206.57 aim=200.51
+grid (-4.60, 8.01, -3.30) d=2.303 yaw=206.57 aim=194.00
+grid (-4.40, 8.01, -3.40) d=2.300 yaw=206.57 aim=199.57
+grid (-4.70, 8.01, -3.30) d=2.266 yaw=198.44 aim=191.67
+grid (-4.50, 8.01, -3.40) d=2.254 yaw=206.57 aim=197.34
+grid (-4.80, 8.01, -3.30) d=2.233 yaw=198.44 aim=189.27
+grid (-4.40, 8.01, -3.50) d=2.213 yaw=206.57 aim=200.81
+SOURCE (-5.420, 8.030, -5.420): old@-2.6/locomotion=2 old@-2.6/startOBB=1 old@-2.6/offmesh=7 old@-2.6/out=6 old@-3.8/startOBB=2 old@-3.8/offmesh=9 old@-3.8/out=4 old@-3.8/locomotion=1 old@-5.5/offmesh=7 old@-5.5/out=5 old@-5.5/locomotion=2 old@-5.5/aimOBB=1 old@-5.5/startOBB=1 grid/locomotion=108 grid/range=699 grid/startOBB=20 grid/aimOBB=9 grid/pass=8 grid/turn=1
+grid (-4.40, 8.01, -3.30) d=2.353 yaw=206.57 aim=196.69
+grid (-4.50, 8.01, -3.30) d=2.311 yaw=206.57 aim=194.46
+grid (-4.30, 8.01, -3.40) d=2.310 yaw=206.57 aim=200.01
+grid (-4.60, 8.01, -3.30) d=2.273 yaw=198.44 aim=192.15
+grid (-4.40, 8.01, -3.40) d=2.263 yaw=206.57 aim=197.79
+grid (-4.70, 8.01, -3.30) d=2.239 yaw=198.44 aim=189.76
+grid (-4.50, 8.01, -3.40) d=2.220 yaw=206.57 aim=195.49
+grid (-4.80, 8.01, -3.30) d=2.209 yaw=198.44 aim=187.30
+SOURCE (-5.000, 8.030, -6.300): old@-2.6/pass=2 old@-2.6/offmesh=8 old@-2.6/out=6 old@-3.8/pass=2 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/pass=2 old@-5.5/offmesh=8 old@-5.5/out=6 grid/range=699 grid/locomotion=55 grid/sweep=2 grid/startOBB=12 grid/aimOBB=3 grid/pass=74
+grid (-5.60, 8.01, -4.00) d=2.377 yaw=161.57 aim=156.38
+old@-2.6 (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+old@-3.8 (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+old@-5.5 (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+grid (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+grid (-5.10, 8.01, -3.90) d=2.402 yaw=180.00 aim=168.61
+grid (-4.90, 8.01, -3.90) d=2.402 yaw=180.00 aim=173.39
+grid (-5.50, 8.01, -4.00) d=2.354 yaw=161.57 aim=158.74
+grid (-5.20, 8.01, -3.90) d=2.408 yaw=180.00 aim=166.24
+grid (-4.80, 8.01, -3.90) d=2.408 yaw=180.00 aim=175.76
+old@-2.6 (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+old@-2.6 (-5.00, 8.01, -3.70) d=2.600 yaw=180.00 aim=171.00
+old@-3.8 (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+old@-3.8 (-5.00, 8.01, -3.70) d=2.600 yaw=180.00 aim=171.00
+old@-5.5 (-5.00, 8.01, -3.90) d=2.400 yaw=180.00 aim=171.00
+old@-5.5 (-5.00, 8.01, -3.70) d=2.600 yaw=180.00 aim=171.00
+SOURCE (-5.000, 8.030, -6.100): old@-2.6/pass=1 old@-2.6/aimOBB=1 old@-2.6/offmesh=8 old@-2.6/out=6 old@-3.8/pass=1 old@-3.8/aimOBB=1 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/pass=1 old@-5.5/aimOBB=1 old@-5.5/offmesh=8 old@-5.5/out=6 grid/range=692 grid/locomotion=56 grid/startOBB=11 grid/sweep=3 grid/pass=71 grid/aimOBB=12
+grid (-5.60, 8.01, -3.80) d=2.377 yaw=161.57 aim=156.38
+old@-2.6 (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+old@-3.8 (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+old@-5.5 (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+grid (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+grid (-5.10, 8.01, -3.70) d=2.402 yaw=180.00 aim=168.61
+grid (-4.90, 8.01, -3.70) d=2.402 yaw=180.00 aim=173.39
+grid (-5.70, 8.01, -3.80) d=2.404 yaw=161.57 aim=154.07
+grid (-5.50, 8.01, -3.80) d=2.354 yaw=161.57 aim=158.74
+grid (-4.50, 8.01, -3.80) d=2.354 yaw=198.44 aim=183.26
+old@-2.6 (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+old@-3.8 (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+old@-5.5 (-5.00, 8.01, -3.70) d=2.400 yaw=180.00 aim=171.00
+SOURCE (-5.000, 8.030, -5.900): old@-2.6/aimOBB=1 old@-2.6/startOBB=1 old@-2.6/offmesh=8 old@-2.6/out=6 old@-3.8/aimOBB=1 old@-3.8/startOBB=1 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/aimOBB=1 old@-5.5/startOBB=1 old@-5.5/offmesh=8 old@-5.5/out=6 grid/range=679 grid/locomotion=70 grid/startOBB=27 grid/sweep=5 grid/pass=51 grid/turn=1 grid/aimOBB=12
+grid (-5.60, 8.01, -3.60) d=2.377 yaw=161.57 aim=156.38
+grid (-5.10, 8.01, -3.50) d=2.402 yaw=180.00 aim=168.61
+grid (-5.70, 8.01, -3.60) d=2.404 yaw=161.57 aim=154.07
+grid (-5.50, 8.01, -3.60) d=2.354 yaw=161.57 aim=158.74
+grid (-4.50, 8.01, -3.60) d=2.354 yaw=198.44 aim=183.26
+grid (-5.20, 8.01, -3.50) d=2.408 yaw=180.00 aim=166.24
+grid (-4.80, 8.01, -3.50) d=2.408 yaw=180.00 aim=175.76
+grid (-5.30, 8.01, -3.50) d=2.419 yaw=180.00 aim=163.88
+grid (-4.70, 8.01, -3.50) d=2.419 yaw=180.00 aim=178.13
+grid (-5.40, 8.01, -3.60) d=2.335 yaw=161.57 aim=161.13
+SOURCE (-4.650, 8.030, -6.300): old@-2.6/pass=2 old@-2.6/offmesh=8 old@-2.6/out=6 old@-3.8/pass=2 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/aimOBB=2 old@-5.5/offmesh=6 old@-5.5/out=8 grid/range=698 grid/locomotion=72 grid/aimOBB=46 grid/pass=15 grid/startOBB=8 grid/sweep=6
+grid (-5.50, 8.01, -4.10) d=2.358 yaw=161.57 aim=149.88
+old@-2.6 (-4.90, 8.01, -3.90) d=2.413 yaw=180.00 aim=165.05
+old@-3.8 (-5.00, 8.01, -3.90) d=2.425 yaw=180.00 aim=162.70
+grid (-5.50, 8.01, -4.00) d=2.452 yaw=161.57 aim=150.72
+grid (-5.60, 8.01, -4.00) d=2.488 yaw=161.57 aim=148.56
+grid (-5.40, 8.01, -3.90) d=2.514 yaw=161.57 aim=153.65
+grid (-5.50, 8.01, -3.90) d=2.546 yaw=161.57 aim=151.50
+grid (-5.60, 8.01, -3.90) d=2.581 yaw=161.57 aim=149.40
+grid (-5.40, 8.01, -3.80) d=2.610 yaw=161.57 aim=154.30
+old@-2.6 (-4.90, 8.01, -3.70) d=2.612 yaw=180.00 aim=165.51
+old@-2.6 (-4.90, 8.01, -3.90) d=2.413 yaw=180.00 aim=165.05
+old@-2.6 (-4.90, 8.01, -3.70) d=2.612 yaw=180.00 aim=165.51
+old@-3.8 (-5.00, 8.01, -3.90) d=2.425 yaw=180.00 aim=162.70
+old@-3.8 (-5.00, 8.01, -3.70) d=2.623 yaw=180.00 aim=163.33
+SOURCE (-5.350, 8.030, -6.300): old@-2.6/pass=2 old@-2.6/offmesh=8 old@-2.6/out=6 old@-3.8/pass=2 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/startOBB=2 old@-5.5/offmesh=6 old@-5.5/out=8 grid/range=697 grid/locomotion=54 grid/startOBB=15 grid/pass=75 grid/aimOBB=1 grid/sweep=3
+grid (-4.70, 8.01, -4.00) d=2.390 yaw=198.44 aim=186.78
+grid (-4.80, 8.01, -4.00) d=2.365 yaw=198.44 aim=184.45
+grid (-5.40, 8.01, -3.90) d=2.401 yaw=180.00 aim=169.81
+grid (-5.30, 8.01, -3.90) d=2.401 yaw=180.00 aim=172.19
+grid (-5.50, 8.01, -3.90) d=2.405 yaw=180.00 aim=167.42
+grid (-5.20, 8.01, -3.90) d=2.405 yaw=180.00 aim=174.58
+old@-2.6 (-5.10, 8.01, -3.90) d=2.413 yaw=180.00 aim=176.95
+grid (-5.60, 8.01, -3.90) d=2.413 yaw=180.00 aim=165.05
+grid (-5.10, 8.01, -3.90) d=2.413 yaw=180.00 aim=176.95
+grid (-4.90, 8.01, -4.00) d=2.344 yaw=198.44 aim=182.07
+old@-2.6 (-5.10, 8.01, -3.90) d=2.413 yaw=180.00 aim=176.95
+old@-2.6 (-5.10, 8.01, -3.70) d=2.612 yaw=180.00 aim=176.49
+old@-3.8 (-5.00, 8.01, -3.90) d=2.425 yaw=180.00 aim=179.30
+old@-3.8 (-5.00, 8.01, -3.70) d=2.623 yaw=180.00 aim=178.67
+SOURCE (-4.300, 8.030, -5.400): old@-2.6/startOBB=2 old@-2.6/locomotion=1 old@-2.6/offmesh=7 old@-2.6/out=6 old@-3.8/startOBB=2 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/offmesh=7 old@-5.5/locomotion=2 old@-5.5/out=7 grid/range=701 grid/locomotion=93 grid/aimOBB=17 grid/pass=1 grid/sweep=2 grid/startOBB=31
+grid (-5.80, 8.01, -3.50) d=2.421 yaw=146.31 aim=132.71
+SOURCE (-5.700, 8.030, -5.400): old@-2.6/startOBB=1 old@-2.6/locomotion=2 old@-2.6/offmesh=7 old@-2.6/out=6 old@-3.8/pass=1 old@-3.8/startOBB=1 old@-3.8/offmesh=8 old@-3.8/out=6 old@-5.5/offmesh=7 old@-5.5/out=7 old@-5.5/locomotion=2 grid/locomotion=93 grid/range=702 grid/startOBB=23 grid/pass=17 grid/aimOBB=5 grid/sweep=5
+grid (-4.80, 8.01, -3.20) d=2.377 yaw=198.44 aim=193.25
+grid (-4.40, 8.01, -3.40) d=2.385 yaw=213.69 aim=204.02
+grid (-4.60, 8.01, -3.30) d=2.371 yaw=206.57 aim=198.65
+old@-3.8 (-4.70, 8.01, -3.20) d=2.417 yaw=206.57 aim=195.44
+grid (-4.70, 8.01, -3.20) d=2.417 yaw=206.57 aim=195.44
+grid (-4.50, 8.01, -3.30) d=2.419 yaw=206.57 aim=200.74
+grid (-4.50, 8.01, -3.40) d=2.332 yaw=213.69 aim=201.96
+grid (-4.70, 8.01, -3.30) d=2.326 yaw=206.57 aim=196.46
+grid (-4.30, 8.01, -3.40) d=2.441 yaw=213.69 aim=205.99
+grid (-4.40, 8.01, -3.50) d=2.302 yaw=213.69 aim=205.38
+old@-3.8 (-4.70, 8.01, -3.20) d=2.417 yaw=206.57 aim=195.44
+SOURCE (-4.000, 8.030, -4.600): old@-2.6/out=9 old@-2.6/offmesh=5 old@-2.6/locomotion=2 old@-3.8/offmesh=9 old@-3.8/out=7 old@-5.5/locomotion=1 old@-5.5/offmesh=9 old@-5.5/out=6 grid/range=765 grid/locomotion=80
+SOURCE (-6.000, 8.030, -4.600): old@-2.6/out=9 old@-2.6/offmesh=6 old@-2.6/locomotion=1 old@-3.8/offmesh=9 old@-3.8/out=7 old@-5.5/locomotion=1 old@-5.5/offmesh=9 old@-5.5/out=6 grid/range=765 grid/startOBB=3 grid/locomotion=77

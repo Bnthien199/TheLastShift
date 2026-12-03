@@ -1,0 +1,7 @@
+QA-only hashes; not release approval.
+New Runtime DLL: 059cc03873e9345ff8c522f052f95be4b2595b09d8a5f909414f22f7cb28a65e
+Old Runtime DLL: 7f6aa8d17af9f3b019affa67e2cfcdeb88597b1c5c91e3b8e0ca45e00869b532
+New Audio DLL: be5a1070168b537c0798c4a6f2a14bf8009668a20749a7645ae5bbfc7da2db3b
+Old Audio DLL: 6f69a1f7d026c6cd6c3ab39b4c8a5166fe737c832927ad66a798fa9aaa6c8c3d
+Existing final ZIP unchanged: 43e1bf8f975b008f373578b2ff2d223521684c1dd4d365d4fc7050b495bb633b
+ZIP bytes: 50195009

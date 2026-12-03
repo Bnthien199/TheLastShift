@@ -1,0 +1,106 @@
+[
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Inspect\\DocumentDefinition.cs",
+    "hash": "489BC9B71123802554EA2325FB65382D8E78E9C4A1A39A9F01B1AB31CDD8390C"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Inspect\\DocumentInteractable.cs",
+    "hash": "351D0444898183320A0A8B14C74A68568FECFC2ECF2C87A183DDBAA5ACE7A133"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Interaction\\IInteractable.cs",
+    "hash": "DE4655E89EA0EBA0DECBF79506086402C2C02F457F7BA81F64C9B7709354638B"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Interaction\\PickupItem.cs",
+    "hash": "F386B5BCD1AECE00B5B2E59EC4FD0BD80CEE4D191E1F7E11E2E7F15C0F0C07DC"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Interaction\\PlayerInteraction.cs",
+    "hash": "4BFF0700681B55A02C1A5696C02F917C9074433F11244E59C4E9E222DF4BAF70"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Inventory\\ItemDefinition.cs",
+    "hash": "D4CE6DCAA5B0FA0CE4063682FC0442C6897B46CA0EEF8DE9E35A29383E6FDD51"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Inventory\\PlayerInventory.cs",
+    "hash": "72A7790E4C09B964382C61DD54D485BF387910615006A66529813142213469C0"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Player\\FirstPersonController.cs",
+    "hash": "FD65B53AC6B259B781D233F59EB795E237708AB16EB11B3E69CEF62BB2950442"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\Player\\FlashlightController.cs",
+    "hash": "B1B3DE7FE806D10E7AFA16C96EE09E8A2DA1BC4C38659FB589E4F50585A3D29E"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\UI\\GameplayHUD.cs",
+    "hash": "FD0366C8C2F89E9BCE89030F8FE7DD67780729F62489B6775BAA79CBEAFBE92D"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\UI\\InspectPanel.cs",
+    "hash": "535B28D7EEBD2C5B85B7A82A6C4674984BDA75834F876FF11058AEB4BDF310C4"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\UI\\InteractionPromptView.cs",
+    "hash": "455193BDE59A1B6F0367BF2B909DFCE5D93BFB6E2950E1EB178FE744519C409F"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\UI\\InventoryPanel.cs",
+    "hash": "4A2614F55DBC4A30B8E4470B00771848F5B748C0A5B2995C20E9D384A5741F76"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\UI\\InventorySlotView.cs",
+    "hash": "CDB8DA5B29AEC8D5A5E66DF36EBBDE5EEC9F7190234939FFAE25C9FB17EC08DF"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts\\UI\\UIStateManager.cs",
+    "hash": "41EC77104AAA12BC69387E464D91EB12F26E75B75AC5A699C12E40FFB5AE8A5A"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests\\EditMode\\ArchitectureRefinementTests.cs",
+    "hash": "A074CCE4866D04D108910D17D4855A5A4919422A1CA5BE2708B2AB8859FE906D"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests\\EditMode\\FoundationTests.cs",
+    "hash": "D69E6CBCA1BEA1CB54DE2FCAE102356653F15191586ED142485CF980BE74EC54"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests\\EditMode\\HospitalGreyboxTests.cs",
+    "hash": "DAE5EE7A2050638BAF32321DF5392855CB2D91BDAF28705F018CA5A441B609E6"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests\\EditMode\\InteractionInventoryTests.cs",
+    "hash": "E3C8DD0BAC980BAF0FB0EA97DAEF5CEFD1B8E7E9F079DECE0CCBAA6345C5C17F"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests\\EditMode\\PlayerSelfOcclusionTests.cs",
+    "hash": "68183BABB6124D24FD5DBE8FB6F8D8160BA291DCFFFB8CB8E3D2FE4E85E945CE"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests\\EditMode\\UIInventoryInspectTests.cs",
+    "hash": "52A7716CC7E9F56EE357A6AB59E36E95E6EA22875C4834DE8A45AF63F1FA1D2C"
+  },
+  {
+    "path": "Assets/_TheLastShift/Settings/TheLastShiftControls.inputactions",
+    "hash": "077417E37515618064777E641BAA18001CE53AA488A73BA1C105AA20B2718569"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/Player/Player.prefab",
+    "hash": "0569A850242CA59FF9CFBDACF6225F5B6897069836CB4A2E53D1B9EC18C841A4"
+  },
+  {
+    "path": "Assets/_TheLastShift/Editor/HospitalGreyboxBuilder.cs",
+    "hash": "15004C7E61F733624E9F3A04D38A364A45A49261C828334991288986CE8587EF"
+  },
+  {
+    "path": "Assets/_TheLastShift/Editor/HospitalGreyboxBuilder.Architecture.cs",
+    "hash": "91A634AC913EFC9637D0FAB42269BA726F19F1A7758A65E3B5D967A10302CCE6"
+  },
+  {
+    "path": "Assets/_TheLastShift/Editor/HospitalArchitectureViews.cs",
+    "hash": "713EFDE2B2AAAA75B6DC1FD95DA7DB73FAFFA7B91AE48561B24C6C4FDF4A4CA6"
+  }
+]

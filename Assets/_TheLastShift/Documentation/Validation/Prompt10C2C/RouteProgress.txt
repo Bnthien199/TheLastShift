@@ -1,0 +1,1 @@
+Corridor03 to 302 approach / 960 frames / root=(2.84, 8.01, -1.24) / stage=Moving

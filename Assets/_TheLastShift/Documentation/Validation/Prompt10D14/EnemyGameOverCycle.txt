@@ -1,0 +1,5 @@
+Subject 017 (real route) -> Retry -> The Watcher (controlled start, live AI) -> Menu -> New Game -> Subject 017 (real route). Each accepted one catch and rejected replacement with the other cause. TimeScale=1.
+Bạn đã bị Subject 017 bắt.
+Thử lại sẽ bắt đầu bệnh viện từ đầu.
+Bạn đã bị The Watcher bắt.
+Thử lại sẽ bắt đầu bệnh viện từ đầu.

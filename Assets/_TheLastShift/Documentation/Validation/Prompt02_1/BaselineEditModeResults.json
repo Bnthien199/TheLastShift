@@ -1,0 +1,237 @@
+{
+  "job_id": "45c6ae9ad37048ceb92725321f493761",
+  "status": "succeeded",
+  "mode": "EditMode",
+  "started_unix_ms": 1792101203018,
+  "finished_unix_ms": 1792101211036,
+  "last_update_unix_ms": 1792101211036,
+  "progress": {
+    "completed": 22,
+    "total": 22,
+    "current_test_full_name": null,
+    "current_test_started_unix_ms": 1792101210817,
+    "last_finished_test_full_name": "TheLastShift.Tests.HospitalGreyboxTests.TwoFloors_HaveExactlyTenUniqueNumberedRooms",
+    "last_finished_unix_ms": 1792101210876,
+    "stuck_suspected": false,
+    "editor_is_focused": false,
+    "run_in_background": null,
+    "focus_nudge_attempts": null,
+    "focus_nudge_limit": null,
+    "focus_nudge_status": null,
+    "blocked_reason": null,
+    "failures_so_far": [],
+    "failures_capped": false
+  },
+  "error": null,
+  "result": {
+    "mode": "EditMode",
+    "summary": {
+      "total": 22,
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0,
+      "durationSeconds": 1.9620865,
+      "resultState": "Passed"
+    },
+    "results": [
+      {
+        "name": "ActiveBuildSceneList_StartsWithMenuThenHospital",
+        "fullName": "TheLastShift.Tests.FoundationTests.ActiveBuildSceneList_StartsWithMenuThenHospital",
+        "state": "Passed",
+        "durationSeconds": 0.019282,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles",
+        "fullName": "TheLastShift.Tests.FoundationTests.HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles",
+        "state": "Passed",
+        "durationSeconds": 0.0749379,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "InputAsset_HasRequiredKeyboardAndMouseBindings",
+        "fullName": "TheLastShift.Tests.FoundationTests.InputAsset_HasRequiredKeyboardAndMouseBindings",
+        "state": "Passed",
+        "durationSeconds": 0.0075282,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "PlayerPrefab_HasExplicitLocalReferencesAndHumanScale",
+        "fullName": "TheLastShift.Tests.FoundationTests.PlayerPrefab_HasExplicitLocalReferencesAndHumanScale",
+        "state": "Passed",
+        "durationSeconds": 0.0031135,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"MainMenu\")",
+        "fullName": "TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"MainMenu\")",
+        "state": "Passed",
+        "durationSeconds": 0.0058242,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"HospitalLevel\")",
+        "fullName": "TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(\"HospitalLevel\")",
+        "state": "Passed",
+        "durationSeconds": 0.1377942,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0652214,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0546006,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0629946,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0658035,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0545682,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0616425,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0554263,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0691896,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)",
+        "state": "Passed",
+        "durationSeconds": 0.0785401,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap",
+        "state": "Passed",
+        "durationSeconds": 0.0723515,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "MainCorridorCenterline_IsUnobstructedOnBothFloors",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.MainCorridorCenterline_IsUnobstructedOnBothFloors",
+        "state": "Passed",
+        "durationSeconds": 0.2146263,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "ReceptionEntranceAndCorridorConnection_AreRealOpenings",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.ReceptionEntranceAndCorridorConnection_AreRealOpenings",
+        "state": "Passed",
+        "durationSeconds": 0.0592168,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor",
+        "state": "Passed",
+        "durationSeconds": 0.0630068,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "SingleActivePlayerCameraAndListener_AndPrototypeIsArchived",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.SingleActivePlayerCameraAndListener_AndPrototypeIsArchived",
+        "state": "Passed",
+        "durationSeconds": 0.0553176,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid",
+        "state": "Passed",
+        "durationSeconds": 0.0692989,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      },
+      {
+        "name": "TwoFloors_HaveExactlyTenUniqueNumberedRooms",
+        "fullName": "TheLastShift.Tests.HospitalGreyboxTests.TwoFloors_HaveExactlyTenUniqueNumberedRooms",
+        "state": "Passed",
+        "durationSeconds": 0.0594679,
+        "message": null,
+        "stackTrace": null,
+        "output": ""
+      }
+    ]
+  }
+}

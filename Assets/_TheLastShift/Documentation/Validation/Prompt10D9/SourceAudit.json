@@ -1,0 +1,25 @@
+{
+  "changedViews": [
+    "Assets/_TheLastShift/Runtime/Preferences/AudioSettingsPanel.cs",
+    "Assets/_TheLastShift/Runtime/Preferences/PauseSettingsView.cs",
+    "Assets/_TheLastShift/Scripts/Progression/PuzzlePanel.cs",
+    "Assets/_TheLastShift/Scripts/UI/EchoEndingSequence.cs",
+    "Assets/_TheLastShift/Scripts/UI/HospitalUIStyle.cs",
+    "Assets/_TheLastShift/Scripts/UI/InventorySlotView.cs",
+    "Assets/_TheLastShift/Scripts/UI/MainMenuView.cs"
+  ],
+  "newAssets": [
+    "Assets/_TheLastShift/Scripts/UI/EchoDossierLayout.cs",
+    "Assets/_TheLastShift/Scripts/UI/EchoHospitalDossier.cs",
+    "Assets/_TheLastShift/Resources/DossierMenuPlate.jpg",
+    "Assets/_TheLastShift/Tests/PlayMode/DossierUi10D9PlayTests.cs"
+  ],
+  "temporaryTestSettings": [],
+  "unchangedCheckpointFiles": 406,
+  "sceneSha256": {
+    "HospitalLevel": "e7a13e4cbc9d971cd2f4dd61e0fab6aa2b12cc6c3e8f7e43a0bde0de577d0638",
+    "MainMenu": "f98a066be531796f3a856b5cca6a213646fb64d036b8a191587bafedd2aa8b42"
+  },
+  "creditsSha256": "f05d86383c8749e97c2153597ff62b6fd2891fd437db235fcd2c598d16ee3f48",
+  "plateSha256": "68733c8ea6490a9d7d993aaf6148069e0c9143b4c34f1b19215ea2a5aac2d42f"
+}

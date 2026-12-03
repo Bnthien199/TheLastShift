@@ -1,0 +1,498 @@
+[
+  {
+    "path": "Assets/InputSystem_Actions.inputactions",
+    "hash": "1C6CBB519D65ECFE19A29231735B7F54741A20AC1A8AD4F46A18E1BFB28A3C39"
+  },
+  {
+    "path": "Assets/InputSystem_Actions.inputactions.meta",
+    "hash": "3B4E424A80F5B4FA76B6ABD774884A24285EAA61F22FF9BB20E5AD505FD8B569"
+  },
+  {
+    "path": "Assets/Readme.asset",
+    "hash": "6D098604E909B6A0E64FE5910C2719704864D49678BCF5413BD47B67E5490107"
+  },
+  {
+    "path": "Assets/Readme.asset.meta",
+    "hash": "46C6B89AC1D47BD0C0D1A8B141AE3E32CD95D3E74C49381F0D9F942488C254CE"
+  },
+  {
+    "path": "Assets/Scenes.meta",
+    "hash": "31F4E60984E13D75C81678310A3A1B1E92D25796DAE2067E3A85418DD8475525"
+  },
+  {
+    "path": "Assets/Scripts.meta",
+    "hash": "F5C8BB93AF5BBD2994F9DF9C42315414214C8E8137571201A67D70CB63A6AEB8"
+  },
+  {
+    "path": "Assets/Settings.meta",
+    "hash": "73C8E19843240273FACB0AF6BDBF430D719E397ADED705629594060CE25CE7AD"
+  },
+  {
+    "path": "Assets/TutorialInfo.meta",
+    "hash": "07F022E5932C833D026E020B27D73452EBD781993B616D76003494AF1E140946"
+  },
+  {
+    "path": "Assets/_TheLastShift.meta",
+    "hash": "6388069E4FDF8C6C43D8B8682655C7046BC3CDFF587565C3BB8069E79DDBAD47"
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity",
+    "hash": "023937ABF8AB56D7A05A20E98B9580EDF55C47B284A6A3E47539D2A07E6B2F7A"
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity.meta",
+    "hash": "B5815A6B12AFAF810577BC89041C4CE46516C7CD6609693F8DB616F8E5584D80"
+  },
+  {
+    "path": "Assets/Settings/DefaultVolumeProfile.asset",
+    "hash": "3A6F825E8D07FE8B9F3B52E7D4E2DFA0E22C555B22335ADB19F0ECC66DFA38DD"
+  },
+  {
+    "path": "Assets/Settings/DefaultVolumeProfile.asset.meta",
+    "hash": "EFBCB026CEE6B8E32FDF27018C06B0515296A6CCBB43969E792FEA270310700A"
+  },
+  {
+    "path": "Assets/Settings/Mobile_Renderer.asset",
+    "hash": "AA93274C9521FA941170BECEC9E87C5FA36B8587EEFD5EEB5C0EED0D1D4B1DBE"
+  },
+  {
+    "path": "Assets/Settings/Mobile_Renderer.asset.meta",
+    "hash": "A148EE2B4987B05B8FF7AE5F9BF84916184F77AEFDDC821DCEB551F5A69F8179"
+  },
+  {
+    "path": "Assets/Settings/Mobile_RPAsset.asset",
+    "hash": "BA642B95FE751D42A081A346B4DEE94CED67B3E7C8ED8C4F2929F6EB51D55B18"
+  },
+  {
+    "path": "Assets/Settings/Mobile_RPAsset.asset.meta",
+    "hash": "53EA46647712C615FD1A3F2E0DDDFA8559EEEDC649E9A1DBF93FF913DE28544C"
+  },
+  {
+    "path": "Assets/Settings/PC_Renderer.asset",
+    "hash": "3D0B01D8DED3327263B6690BE128A3DE58D17C514943AE42FE743A3E084A9C79"
+  },
+  {
+    "path": "Assets/Settings/PC_Renderer.asset.meta",
+    "hash": "B5DF8DDB2708C6ED4C133A5FF9EE95A75CC20E4EE3ED6181366A61AEDBAF31EC"
+  },
+  {
+    "path": "Assets/Settings/PC_RPAsset.asset",
+    "hash": "7CFA894E760F2AA087D24B2FA260E2EFA497B58B89D52E4C2B28371CF6336AAF"
+  },
+  {
+    "path": "Assets/Settings/PC_RPAsset.asset.meta",
+    "hash": "BB469B9B6F318E9E9BED29C3B2E73E79371C04743C6F95DD6603941F1CD3E53E"
+  },
+  {
+    "path": "Assets/Settings/SampleSceneProfile.asset",
+    "hash": "A8677D4BAC051D24CAA11CD622E39F968155EE277BFCE132274F1DE225692FE9"
+  },
+  {
+    "path": "Assets/Settings/SampleSceneProfile.asset.meta",
+    "hash": "2E23ABC214069F0ADBF2B2207F1DB54BE7876629EC2A3681D0F4AA5B61622EF0"
+  },
+  {
+    "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+    "hash": "A6EBCF9F0F0D3643FE5752FDAE1F4DB5FB572EC922D045F7DABC6D0D217D20A1"
+  },
+  {
+    "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta",
+    "hash": "F61661D8BC8DBE531DAF09F6211EF978C7BA145C9207C8E76524396AE0722D7C"
+  },
+  {
+    "path": "Assets/TutorialInfo/Icons.meta",
+    "hash": "546E7D7AF6B4D5E17D284C8F1188D05472E681911B8359905EE9B9E20769A106"
+  },
+  {
+    "path": "Assets/TutorialInfo/Layout.wlt",
+    "hash": "0A18BF035AA7CE914F19F7CE6B60A5A2D33E2371AF6F492A8EA7A1BC78755B8B"
+  },
+  {
+    "path": "Assets/TutorialInfo/Layout.wlt.meta",
+    "hash": "B8745A251DF078FFA75DBAAC0C4C6DEBECB61AB306B5B119A490CE6C635A11D8"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts.meta",
+    "hash": "930D0C8276CEA1559A3E315F8500EA6CA8B58D980EEE3B44AAA1D461742C47E0"
+  },
+  {
+    "path": "Assets/_TheLastShift/Audio.meta",
+    "hash": "BFD14D759AD09A95A186F321BB3100437625BC3CF8FB9FF28620E7BA0BA3F0A3"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation.meta",
+    "hash": "42E8F2ADB3439E60991B80253D66F5880C216E66FB9AD30C46CDA790DEB80408"
+  },
+  {
+    "path": "Assets/_TheLastShift/Lighting.meta",
+    "hash": "6CC28D89504A521573E44C3D6C6AB1240A0208399C90BA49EF25C9156E91C06D"
+  },
+  {
+    "path": "Assets/_TheLastShift/Materials.meta",
+    "hash": "FF5CCA7526914279C33AE7672F2B4950687BBB089A4C05E06018B463D885D90A"
+  },
+  {
+    "path": "Assets/_TheLastShift/Models.meta",
+    "hash": "E2B144532143B381AF2BD1D91078BCBD0016DB5436DB650FB8B21CAF03799DCF"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs.meta",
+    "hash": "605BA126A45A0706FEEC167257D6F9EF8BB3BFAB7FEE1F79ED3EDB203DDA041E"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scenes.meta",
+    "hash": "3D279830545392527FBA4BE8407BB8C3737CAA4A8003949A0BA492585E4A693B"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts.meta",
+    "hash": "A35E116BEECD20275F27B73B8C3E04852C44B1B01FDB1C0016E9E2EC385C4B89"
+  },
+  {
+    "path": "Assets/_TheLastShift/Settings.meta",
+    "hash": "4F74A0F23A41FB9D887976D4D3E4F989D67B1DBF22B146A2DB7A82A8723C4650"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests.meta",
+    "hash": "2D9BE626B5E7B2815DB2B9BD549F40C5B27338E47F242E31E3B89F48C54FE101"
+  },
+  {
+    "path": "Assets/_TheLastShift/Textures.meta",
+    "hash": "E91103DBCA09BF64C9775D03F90B571ECFEC46D530446DC2A4E128B22B5165B1"
+  },
+  {
+    "path": "Assets/TutorialInfo/Icons/URP.png",
+    "hash": "1D17A9FF3537859ABE2C008603D29D90CF43191AE77AA386167CC65E53BA03D9"
+  },
+  {
+    "path": "Assets/TutorialInfo/Icons/URP.png.meta",
+    "hash": "B330F1FCFC4E6CECCC95FC34A38434141603469B135633E1C4E8A03C19F9FDBC"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Editor.meta",
+    "hash": "7036BDBC8AF05799B5FD508484343B35C28A68B390198DA4673D34357D7D667F"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Readme.cs",
+    "hash": "C09C93844F93EB252A6FB39C222D169C63A63E96008FD040B9E7628C3E7CCC2E"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Readme.cs.meta",
+    "hash": "80A3DF9969FAB6E656583EE9BBCA884D0507E2B7DE3417F6EA3118FBA901CD60"
+  },
+  {
+    "path": "Assets/_TheLastShift/Audio/Ambience.meta",
+    "hash": "C1C29AA56129B3FA8725953DAC0A6148F61EFD7CB27A847DC833418CF2962C46"
+  },
+  {
+    "path": "Assets/_TheLastShift/Audio/Music.meta",
+    "hash": "725796C55DD365370E90F23AD89365700664A3560C08DDF6F29CAA613C4804AD"
+  },
+  {
+    "path": "Assets/_TheLastShift/Audio/SFX.meta",
+    "hash": "C20C8AF4AF95D2332B2140E1D4A27D15665B7CB6015BA3C28E55AB47BB2DCEF3"
+  },
+  {
+    "path": "Assets/_TheLastShift/Audio/Voice.meta",
+    "hash": "3717509EFBA93E986DA0E2799ED7DF6C35CC81E144C873AC51172AA344708135"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/ARCHITECTURE.md",
+    "hash": "70CC91D778BEC30FA6802C9D35178FBB09F6798F5B2B812F0530554FDE201F30"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/ARCHITECTURE.md.meta",
+    "hash": "975E584E607B35FDCAA4734DAD9922B2FF386EC7B341FC19B91849798DE380CB"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/PROJECT_STATUS.md",
+    "hash": "16CBD88E4816CF983CEAB8D9F4214A143293A277E2C231FFDECE79D7830695AE"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/PROJECT_STATUS.md.meta",
+    "hash": "FB7F5298D73B1E0D3A0BDA5D3EAAE063D4F0F89FD762D4849CA2E777AA197A71"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/PROMPT_01_REPORT.md",
+    "hash": "7BB3029AA7C50CFDB05CCBEE9D74CA499AB52C8F51A527C2FA160D959802948B"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/PROMPT_01_REPORT.md.meta",
+    "hash": "98F15E4CFCD80456FD5D733F04D0091404A4FF6086F18A82BCA1E82EEAE729C3"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/TEAM_WORKFLOW.md",
+    "hash": "1E48C309A71CD0E734D92D8E7AC29126D81C773917FAFF2B2FAFB822569E12AF"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/TEAM_WORKFLOW.md.meta",
+    "hash": "63B431CDC824B2E523454A6F4A3538E5CAE4B1EB779A23BFBE5FC1AC79F95F81"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/Validation.meta",
+    "hash": "419DB72199B48EED12A838EFEDE53C3466A09E7EDDE58F93DE38729A7F03D0E6"
+  },
+  {
+    "path": "Assets/_TheLastShift/Materials/PrototypeFloor.mat",
+    "hash": "74C7A281A13E926982A84BCA23DFCAAAC019BAABA3263C5088197D51C1B08C69"
+  },
+  {
+    "path": "Assets/_TheLastShift/Materials/PrototypeFloor.mat.meta",
+    "hash": "8392623DAEA5D8A8CA344EA4B06D9BAFBB8C3836B3F2C6F10F90369376E5C3A7"
+  },
+  {
+    "path": "Assets/_TheLastShift/Materials/PrototypeWall.mat",
+    "hash": "38A6F76F7B73AF7394F58BF41E5A14E6E2B30DE9FA198F306BE4CD1E79755ECC"
+  },
+  {
+    "path": "Assets/_TheLastShift/Materials/PrototypeWall.mat.meta",
+    "hash": "01CBB704FDF231FA6B5A3716977703836B5E546B41945BEB2D9770E88DB97373"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/Environment.meta",
+    "hash": "9592542D6585A203D92818F608D1ECE4BFBF025F9C5F84A5D6367A4DFA49EDBA"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/Interactables.meta",
+    "hash": "702B8CF8029F7E0B3BEE2179C4AAA4DBF754BB4D1141002FFF83B2A8E57B7DB6"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/Player.meta",
+    "hash": "C1E0CA3DE0B0A316E702C5AEF4A5692AED85611ACD5E31652E1B63EDBBFB93A1"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/UI.meta",
+    "hash": "73FE2E1F5D7D7416D56A167727FDF2455671387C7CC1737D72EAEB5046318F89"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+    "hash": "8412109B3E2982A91969A4F05C62731FF3ABAA01EBDD48A516B10ADA01257EA9"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scenes/HospitalLevel.unity.meta",
+    "hash": "8C77166576D90F52664DBD1D310038A93FB83203AF519069C43206E1245777B4"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scenes/MainMenu.unity",
+    "hash": "63FAFB7E9222187991101ABA6C284A186C3E677028A6B3003A9B980CBA5A8D8D"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scenes/MainMenu.unity.meta",
+    "hash": "E63AA2BA4D92CDF2D3AD43E0D9735CF7AA09EEB06D612795D3F81DA6DD36D929"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/AI.meta",
+    "hash": "47695D825BCE03DECDB4BB1B205CDC6B2C0A30FEDF4BCCC947AF7E421435D48E"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Core.meta",
+    "hash": "73056A3DBEE155E789ECC5089AC2CA23FA8E1BE23AB53C3172487A3D20F97921"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Interaction.meta",
+    "hash": "D24812BB9445FBE5430D204F666A67C0F65573AC448B0B21818870EE064EE137"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Inventory.meta",
+    "hash": "C9F6BAA7504A7949F1AEA1341C220EF289D0BC74F58609909F30AE6CC0AAC654"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Objectives.meta",
+    "hash": "D0AA901BBA4A07AC920FBC73F79189E8E89FAFC94D1C6AEB2499A1D96C896FE8"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Player.meta",
+    "hash": "7A31974AFCCD11FC611786B0F118C192A28FF72040C96ADFEEAAEEC012CEE86A"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Puzzles.meta",
+    "hash": "7B4AEDA0C67EA10A5120100FB22A2171F24BF57B8E1083497AC6864E4D96C5D1"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/TheLastShift.Runtime.asmdef",
+    "hash": "28159C86827D09D5A212AA499C4E82996076415346D86F72EA01D44B853B7766"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/TheLastShift.Runtime.asmdef.meta",
+    "hash": "DA99DBBDB952506134149E9D2DE27F9B690F0675607C693EF887D273422F5470"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/UI.meta",
+    "hash": "DE2DDE474C1C277B22C877D72832E5998231659FAE30E600042C9F442D693CA5"
+  },
+  {
+    "path": "Assets/_TheLastShift/Settings/TheLastShiftControls.inputactions",
+    "hash": "14F77C6201B4EC8321BDC06FFBE8235ADA266C69844847D0F830A9776FC31391"
+  },
+  {
+    "path": "Assets/_TheLastShift/Settings/TheLastShiftControls.inputactions.meta",
+    "hash": "807B29C16D8D59153C9396F52C62DCDA35A3C0B79F784871FE39C4BFE74B70BC"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests/EditMode.meta",
+    "hash": "F2D9C7202E88544B5802937601AD5460A37C76D7A7E6D36673EBC04509333E6D"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs",
+    "hash": "D2023934BC2BE23AF69CD930ADE85EFF41C5DB0A6F6666B05324B975BEFDB5B5"
+  },
+  {
+    "path": "Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs.meta",
+    "hash": "F59080B424C16FA13EDD105BF006FDBAD98C11FCE0C921043E63C8877F144CD9"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/Validation/screenshot-20261016-001135.png",
+    "hash": "00F4168DE102F0CB1AED15AFB8B5A5026DD320C2E66617FC4E74FB95B813F733"
+  },
+  {
+    "path": "Assets/_TheLastShift/Documentation/Validation/screenshot-20261016-001135.png.meta",
+    "hash": "C45B278F961373A7908F5591FCEABD7B115E1070B5DB3090E8763892A9E24A8D"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/Player/Player.prefab",
+    "hash": "0569A850242CA59FF9CFBDACF6225F5B6897069836CB4A2E53D1B9EC18C841A4"
+  },
+  {
+    "path": "Assets/_TheLastShift/Prefabs/Player/Player.prefab.meta",
+    "hash": "D6FA9CF1C79C477CDE57255B462A2C72FC7E76EAE7EC38D92257A3C11B7DB592"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Player/FirstPersonController.cs",
+    "hash": "86885566DA649094E45C06D8AB53B64B26535D7DDCD9E580E194BDC8C401C4EC"
+  },
+  {
+    "path": "Assets/_TheLastShift/Scripts/Player/FirstPersonController.cs.meta",
+    "hash": "31738E172B070AF48ACD2825D5C19494CE744FABCA484A49A7EBB28CF560CF81"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests/EditMode/FoundationTests.cs",
+    "hash": "51FE1108BDED291D55B796F77613A60C52CB3C9328CDA5B956A4DA4BBC29B9A0"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests/EditMode/FoundationTests.cs.meta",
+    "hash": "475CCBE98B9F55B6C330095528E97E44101901C4ABC9E79106DF876C42C8241A"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests/EditMode/TheLastShift.EditModeTests.asmdef",
+    "hash": "57FFE1A24E52F8F13D790756D1314187715A972F4AB472C5DEC797D84FD6F3C6"
+  },
+  {
+    "path": "Assets/_TheLastShift/Tests/EditMode/TheLastShift.EditModeTests.asmdef.meta",
+    "hash": "BDBED303D4AF9C6689F2D9B4150959EB965E682FC8290344970C6EA449756E32"
+  },
+  {
+    "path": "Packages/manifest.json",
+    "hash": "8931130CAC4E605CC1E8D8436E605B153D9A94E98885FF2101C041F93EEECBBF"
+  },
+  {
+    "path": "Packages/packages-lock.json",
+    "hash": "EA7ABAAF82ED321950789EC66FC928AAB76A9ADA8793D22EE3CCFEB9A6F59CE3"
+  },
+  {
+    "path": "ProjectSettings/AudioManager.asset",
+    "hash": "AEEDEB3243F07B61DBBE854AA08B5EF6F0B5274DD9852AD9F6129DDE3E105A31"
+  },
+  {
+    "path": "ProjectSettings/ClusterInputManager.asset",
+    "hash": "40E65DD214BF254955D2C8829CA8CE2130FD3510485560CE012E9A1DDD93E623"
+  },
+  {
+    "path": "ProjectSettings/DynamicsManager.asset",
+    "hash": "B7C9A9DC08B98990109D4346F68745E15E238DE400F96C583E53E1C83C743A78"
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "hash": "C8BC3BAC4AF518A754C4463C55F9B3424AB4C7D98EBB34A11D966D018CC5B05A"
+  },
+  {
+    "path": "ProjectSettings/EditorSettings.asset",
+    "hash": "20E7399984B858EF7485C4E58F26A42345169749CF0D3A63EFAAA82B33F8A883"
+  },
+  {
+    "path": "ProjectSettings/GraphicsSettings.asset",
+    "hash": "4AC0D402C463FC830A46A1DDFAB132E617BB2EE00DBC9834784D6DF415014768"
+  },
+  {
+    "path": "ProjectSettings/InputManager.asset",
+    "hash": "7A1BB836A1008D26D0860D143E9D9DF7CA41731D30A72901B518063819C62DF2"
+  },
+  {
+    "path": "ProjectSettings/MemorySettings.asset",
+    "hash": "1E8379A461B10AE09F3F696911088C16875D63E87ED5F2D95DF9E1892703F9FD"
+  },
+  {
+    "path": "ProjectSettings/MultiplayerManager.asset",
+    "hash": "ABA89FD1A1DDAD182727AD82727E536D27372E90328A8196DA2A4560398983DD"
+  },
+  {
+    "path": "ProjectSettings/NavMeshAreas.asset",
+    "hash": "80106CFA7E6181A1928B142C075F3E510D527441E3D79BC83590E4AC91E7CD66"
+  },
+  {
+    "path": "ProjectSettings/PackageManagerSettings.asset",
+    "hash": "A7715216FA872AA66E4C6D5FF4EE3F3EE47F536608D26A7C83532388FCEBC9FC"
+  },
+  {
+    "path": "ProjectSettings/Physics2DSettings.asset",
+    "hash": "E3CBDBF0BE15244B7B67D2F07BDB8E8981911C11A8C7FE8035F5261272FEC658"
+  },
+  {
+    "path": "ProjectSettings/PhysicsCoreProjectSettings2D.asset",
+    "hash": "BEDC5339A832C60DC3F11B84ABC4F4384DBFA20B0CD9AD6C444B907E751FC35E"
+  },
+  {
+    "path": "ProjectSettings/PresetManager.asset",
+    "hash": "29C125923FE6E29F90190D4FCE1C82D660E7051546E2C9D02908D18C9CF2436C"
+  },
+  {
+    "path": "ProjectSettings/ProjectAuditorSettings.asset",
+    "hash": "5E40807B54A51F2FAFB156C8DEEBA785328010EC5D296C089CFA74F146B751F4"
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "hash": "8E389A472493D3E2961F59483D7DD8643180320431FA76C8C8E7638554563072"
+  },
+  {
+    "path": "ProjectSettings/ProjectVersion.txt",
+    "hash": "8284F48272E6FE38BCD0D71625AFCCDD9E4B52753441BCBE25056219E4167D63"
+  },
+  {
+    "path": "ProjectSettings/QualitySettings.asset",
+    "hash": "6814D6CC3EB850DD7D2A069A8B17BA9F7591DEBA8B1758A855978BD9C8627643"
+  },
+  {
+    "path": "ProjectSettings/SceneTemplateSettings.json",
+    "hash": "BB9098B3BFCDE78D93E264B96F7B77B5430E64E8C57A7AAD7F5A5D9C3945E16A"
+  },
+  {
+    "path": "ProjectSettings/ShaderGraphSettings.asset",
+    "hash": "CDBA1E5D65BCF6E3269D76ED3E60B6C21F98322002996642C9D74F1EB89F6B91"
+  },
+  {
+    "path": "ProjectSettings/TagManager.asset",
+    "hash": "23FC56B484AA3D7EDF5914CD3591F7A823CCEF5E3F3496F8A51F30388EAD63DC"
+  },
+  {
+    "path": "ProjectSettings/TimeManager.asset",
+    "hash": "1A83E54ADBBDA7C9F4851103A0C6AB7F6448A3343D4EA5B7620452FA08416ECD"
+  },
+  {
+    "path": "ProjectSettings/UnityConnectSettings.asset",
+    "hash": "B7DD1E8290598F5CE86919BA1C98B42B766C8C42191A30FA2C4D12195C4ECD00"
+  },
+  {
+    "path": "ProjectSettings/URPProjectSettings.asset",
+    "hash": "C317FE22B9488785C0611F0642429922E5D324430D929BFFB41648130F30C218"
+  },
+  {
+    "path": "ProjectSettings/VersionControlSettings.asset",
+    "hash": "E7BDA45BF7A394745FEE1316E6C71FA676004D591AD1F3AA247FD3E4CEB86071"
+  },
+  {
+    "path": "ProjectSettings/VFXManager.asset",
+    "hash": "F066C6483919961332415EE64204F74FE52F38C02E82892EB02B7A5B2E381F0E"
+  },
+  {
+    "path": "ProjectSettings/XRSettings.asset",
+    "hash": "EDD2BEB4A2E388312B4B7DA241AA51070434005D82C59363F1237DD2E567585F"
+  }
+]

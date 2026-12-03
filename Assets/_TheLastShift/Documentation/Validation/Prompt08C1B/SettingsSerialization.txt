@@ -1,0 +1,1 @@
+Unity Input System build hook inserted Assets/InputSystem_Actions.inputactions into preloadedAssets. No other byte difference vs pre-build checkpoint. Restored original settings bytes after build; generated build copy retained. Before/after restored SHA256: DC88B01D885175F1F74E6C5B093B0321837BCC2DF07EF8FB19D919363F7FF851

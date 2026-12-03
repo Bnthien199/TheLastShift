@@ -1,0 +1,1 @@
+PASS actual CC movement after legitimate reveal; noise target moved while crossing, exit/re-entry completed before investigation arrival. heard=2 deferred=2 portals=2 skinChecks=4107 invalidFloorTargetRejected=Target outside Floor3

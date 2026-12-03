@@ -1,0 +1,117 @@
+{
+  "sceneBefore": "2633bdb502ab84403946dbc6230708653df1967b6dd031fc65df4682c9028d1e",
+  "sceneAfter": "ae1a787750e923685b2e6365a3818e7d976c4637f029171ebc6d617e8128ca9f",
+  "changedBlocks": {
+    "1001": 4,
+    "23": 9,
+    "33": 15
+  },
+  "sceneBlocksAdded": 0,
+  "transformEdits": 0,
+  "newRenderer": 0,
+  "colliderEdits": 0,
+  "lightEdits": 0,
+  "baselineFilesVerified": 121,
+  "stats": {
+    "meshes": {
+      "C02_Objects": [
+        284,
+        4148
+      ],
+      "C02_Traces": [
+        6,
+        230
+      ],
+      "S12_Objects": [
+        80,
+        1252
+      ],
+      "S12_Traces": [
+        8,
+        38
+      ],
+      "S23_Objects": [
+        80,
+        1704
+      ],
+      "S23_Traces": [
+        8,
+        38
+      ],
+      "202_Traces": [
+        23,
+        197
+      ],
+      "205_Objects": [
+        764,
+        1082
+      ],
+      "205_Traces": [
+        21,
+        654
+      ],
+      "303_Objects": [
+        740,
+        1092
+      ],
+      "303_Traces": [
+        44,
+        188
+      ],
+      "203_Objects": [
+        920,
+        5920
+      ],
+      "203_Traces": [
+        4,
+        4
+      ],
+      "301_Objects": [
+        648,
+        2896
+      ],
+      "301_Traces": [
+        29,
+        29
+      ]
+    },
+    "quiet": [
+      "EnvironmentRoot/Hospital/Floor02/Room202_Operating/WallRoomEast_Segment0",
+      "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/WallRoomWest_Segment0",
+      "EnvironmentRoot/Hospital/Floor02_Ceilings/Ceiling_Room203",
+      "EnvironmentRoot/Hospital/Floor03/Room301_EchoResearchLab/Wall03_301_East",
+      "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/WallRoomWest_Segment0"
+    ],
+    "changedBlocks": [
+      101795982,
+      409515186,
+      846629191,
+      1202309385,
+      2051368976,
+      2048010060,
+      2048010061,
+      2048010065,
+      2048020020,
+      2048020021,
+      2048020029,
+      2048020032,
+      2048020033,
+      2048020044,
+      2048020045,
+      2048020049,
+      2048020052,
+      2048020053,
+      2048020057,
+      2048030012,
+      2048030013,
+      2048030017,
+      2048030028,
+      2048030029,
+      2048030033,
+      2048030052,
+      2048030053,
+      2048030057
+    ],
+    "triDelta": 15813
+  }
+}

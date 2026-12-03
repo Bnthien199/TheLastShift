@@ -1,0 +1,17 @@
+{
+  "baselineFiles": 1540,
+  "unchanged": 1538,
+  "changes": [
+    {
+      "Path": "Packages/manifest.json",
+      "Before": "8931130CAC4E605CC1E8D8436E605B153D9A94E98885FF2101C041F93EEECBBF",
+      "After": "4BAB6B60736055CFCB4945E12123CCB0A34EFC43187D1B2CB1A5A031C9BBFEFC"
+    },
+    {
+      "Path": "Packages/packages-lock.json",
+      "Before": "EA7ABAAF82ED321950789EC66FC928AAB76A9ADA8793D22EE3CCFEB9A6F59CE3",
+      "After": "A9F43DDA6A7737C4C4BCF618F7CDB82611DAD4CAA2BA2D9F5D3DF8FAA65D5F43"
+    }
+  ],
+  "result": "PASS: production scenes, Watcher, gameplay, lighting, audio, UI, ending, build settings and pre-existing tests remain byte-identical; package changes are documented import support"
+}

@@ -1,0 +1,18 @@
+{
+    "label": "FineSteering304_E",
+    "state": "Failed(Child)",
+    "utc": "2026-10-28T07:03:44.5500192Z",
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "seconds": 24.5419332,
+    "tests": [
+        {
+            "name": "TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests.Room304TurnaroundAtRealPortalExit",
+            "state": "Failed",
+            "message": "  304 turnaround to room-side approach: Unsafe rotation after planning; two bounded replans exhausted\r\n  Expected: not equal to Blocked\r\n  But was:  Blocked\r\n",
+            "stack": "at TheLastShift.Tests.Subject017SafeSteering10C2C1PlayTests+<Wait>d__27.MoveNext () [0x001aa] in F:\\Study\\CongNgheMoi\\CuoiKy\\TheLastShift\\Assets\\_TheLastShift\\Tests\\PlayMode\\Subject017SafeSteering10C2C1PlayTests.cs:74\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@1405238725ab\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n",
+            "seconds": 24.450579
+        }
+    ]
+}

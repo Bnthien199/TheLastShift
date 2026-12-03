@@ -1,0 +1,126 @@
+{
+  "method": "Before enabled inventory reconstructed from unchanged scene renderers plus exactly five disabled old visual renderers and original Observation302 mesh. Excludes inactive GO. Triangle instances sum MeshFilter triangles, separate from UnityStats submitted geometry.",
+  "before": {
+    "loadedRenderers": 1112,
+    "enabledRenderers": 800,
+    "triangleInstances": 1128021,
+    "materials": 61
+  },
+  "after": {
+    "loadedRenderers": 1135,
+    "enabledRenderers": 818,
+    "triangleInstances": 1390413,
+    "materials": 70
+  },
+  "allColliders": 557,
+  "newActiveColliders": [
+    {
+      "path": "204_PowerAndRecordingEquipment/worn_metal_rack/SolidFurniture",
+      "center": "(12.0000, 4.9500, 10.2500)",
+      "size": "(0.6000, 1.9000, 0.9154)"
+    },
+    {
+      "path": "204_PowerAndRecordingEquipment/ElectricalServiceBench_PolyHaven/SolidFurniture",
+      "center": "(18.8054, 4.4725, 8.1000)",
+      "size": "(1.1367, 0.9450, 2.4000)"
+    }
+  ],
+  "newInactiveColliderCount": 3,
+  "lights": 33,
+  "missingScripts": 0,
+  "listeners": 1,
+  "powerCircuits": 30,
+  "sceneDirty": false,
+  "prefabAudits": [
+    {
+      "id": "industrial_microscope",
+      "parts": [
+        {
+          "vertices": 15679,
+          "uv": 15679,
+          "normals": 15679,
+          "bounds": "Center: (0.00000, 0.23087, 0.00000), Extents: (0.10727, 0.23087, 0.24905)"
+        }
+      ],
+      "urp": true
+    },
+    {
+      "id": "chemistry_set",
+      "parts": [
+        {
+          "vertices": 12898,
+          "uv": 12898,
+          "normals": 12898,
+          "bounds": "Center: (0.00000, 0.16529, 0.00312), Extents: (0.53918, 0.15626, 0.17385)"
+        },
+        {
+          "vertices": 15872,
+          "uv": 15872,
+          "normals": 15872,
+          "bounds": "Center: (0.00188, 0.21451, -0.00526), Extents: (0.53518, 0.21451, 0.17170)"
+        }
+      ],
+      "urp": true
+    },
+    {
+      "id": "television_02",
+      "parts": [
+        {
+          "vertices": 2119,
+          "uv": 2119,
+          "normals": 2119,
+          "bounds": "Center: (0.00000, 0.20571, 0.00000), Extents: (0.19987, 0.20571, 0.17510)"
+        }
+      ],
+      "urp": true
+    },
+    {
+      "id": "vintage_radio_transceiver",
+      "parts": [
+        {
+          "vertices": 14749,
+          "uv": 14749,
+          "normals": 14749,
+          "bounds": "Center: (-0.04784, 0.06970, -0.07821), Extents: (0.15776, 0.06821, 0.13072)"
+        },
+        {
+          "vertices": 28972,
+          "uv": 28972,
+          "normals": 28972,
+          "bounds": "Center: (-0.00635, 0.21720, 0.02049), Extents: (0.28698, 0.21720, 0.18366)"
+        }
+      ],
+      "urp": true
+    },
+    {
+      "id": "retro_multimeter",
+      "parts": [
+        {
+          "vertices": 6653,
+          "uv": 6653,
+          "normals": 6653,
+          "bounds": "Center: (0.00000, 0.13932, 0.00000), Extents: (0.10799, 0.13932, 0.10132)"
+        },
+        {
+          "vertices": 4,
+          "uv": 4,
+          "normals": 4,
+          "bounds": "Center: (-0.02744, 0.18514, -0.04147), Extents: (0.05800, 0.02802, 0.00000)"
+        }
+      ],
+      "urp": true
+    },
+    {
+      "id": "worn_metal_rack",
+      "parts": [
+        {
+          "vertices": 7224,
+          "uv": 7224,
+          "normals": 7224,
+          "bounds": "Center: (0.00000, 0.95000, 0.00000), Extents: (0.45771, 0.95000, 0.30000)"
+        }
+      ],
+      "urp": true
+    }
+  ]
+}

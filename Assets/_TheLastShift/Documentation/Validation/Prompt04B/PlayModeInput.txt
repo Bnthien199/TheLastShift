@@ -1,0 +1,10 @@
+PASS virtual E opens actual fuse panel
+PASS puzzle releases cursor through FPS owner
+PASS held W cannot move during puzzle
+PASS mouse delta cannot change camera during puzzle
+PASS F cannot toggle owned flashlight
+PASS Tab cannot stack inventory
+PASS E world interaction remains suspended
+PASS virtual Escape closes puzzle
+PASS Escape restores gameplay controls
+PASS Escape restores FPS cursor capture

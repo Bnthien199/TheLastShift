@@ -1,0 +1,16 @@
+{
+  "originalFiles": 6337,
+  "changedOriginalFiles": [
+    "Assets/_TheLastShift/Resources/EndingCredits.json",
+    "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+    "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs",
+    "Assets/_TheLastShift/Scripts/UI/EchoEndingSequence.cs",
+    "ProjectSettings/EditorSettings.asset"
+  ],
+  "originalSceneDocumentCount": 4319,
+  "changedOriginalSceneDocuments": [
+    "9223372036854775807"
+  ],
+  "addedSceneDocuments": 5,
+  "onlySceneRootsListChanged": true
+}

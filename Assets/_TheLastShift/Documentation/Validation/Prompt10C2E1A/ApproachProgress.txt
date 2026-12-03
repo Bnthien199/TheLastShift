@@ -1,0 +1,1 @@
+Corridor03 player state=Chase motor=Moving root=(-0.61, 8.01, -0.30) player=(-0.58, 8.03, -0.50) close=False why=Not a stopped Chase approach

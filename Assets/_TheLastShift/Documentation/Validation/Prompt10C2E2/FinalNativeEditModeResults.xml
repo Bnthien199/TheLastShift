@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:37Z" duration="10.2800794">
+  <test-suite type="TestSuite" id="1000" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:37Z" duration="10.280079" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1420" name="TheLastShift.EditModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.EditModeTests.dll" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:37Z" duration="10.182864" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25668" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1421" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:37Z" duration="10.089395" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1422" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="357" result="Passed" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:37Z" duration="9.989397" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1317" name="Subject017Encounter10C2DEditTests" fullname="TheLastShift.Tests.Subject017Encounter10C2DEditTests" classname="TheLastShift.Tests.Subject017Encounter10C2DEditTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:29Z" duration="2.015359" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1318" name="SavedEncounterUsesExistingDormantActorAndSupportedCombatStates" fullname="TheLastShift.Tests.Subject017Encounter10C2DEditTests.SavedEncounterUsesExistingDormantActorAndSupportedCombatStates" methodname="SavedEncounterUsesExistingDormantActorAndSupportedCombatStates" classname="TheLastShift.Tests.Subject017Encounter10C2DEditTests" runstate="Runnable" seed="6067618" result="Passed" start-time="2026-11-05 16:07:27Z" end-time="2026-11-05 16:07:29Z" duration="1.763860" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1321" name="SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges" fullname="TheLastShift.Tests.Subject017Encounter10C2DEditTests.SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges" classname="TheLastShift.Tests.Subject017Encounter10C2DEditTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-05 16:07:29Z" end-time="2026-11-05 16:07:29Z" duration="0.137441" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1319" name="SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(&quot;Subject017_SpeedQA_1_5&quot;,1.5f)" fullname="TheLastShift.Tests.Subject017Encounter10C2DEditTests.SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(&quot;Subject017_SpeedQA_1_5&quot;,1.5f)" methodname="SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges" classname="TheLastShift.Tests.Subject017Encounter10C2DEditTests" runstate="Runnable" seed="935656471" result="Passed" start-time="2026-11-05 16:07:29Z" end-time="2026-11-05 16:07:29Z" duration="0.015959" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1320" name="SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(&quot;Subject017_SpeedQA_2_0&quot;,2.0f)" fullname="TheLastShift.Tests.Subject017Encounter10C2DEditTests.SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(&quot;Subject017_SpeedQA_2_0&quot;,2.0f)" methodname="SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges" classname="TheLastShift.Tests.Subject017Encounter10C2DEditTests" runstate="Runnable" seed="1313026619" result="Passed" start-time="2026-11-05 16:07:29Z" end-time="2026-11-05 16:07:29Z" duration="0.003848" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1322" name="Subject017Navigation10C2BTests" fullname="TheLastShift.Tests.Subject017Navigation10C2BTests" classname="TheLastShift.Tests.Subject017Navigation10C2BTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-05 16:07:29Z" end-time="2026-11-05 16:07:31Z" duration="1.667105" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1324" name="SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners" fullname="TheLastShift.Tests.Subject017Navigation10C2BTests.SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners" methodname="SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners" classname="TheLastShift.Tests.Subject017Navigation10C2BTests" runstate="Runnable" seed="2027837746" result="Passed" start-time="2026-11-05 16:07:29Z" end-time="2026-11-05 16:07:30Z" duration="0.840123" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1323" name="SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths" fullname="TheLastShift.Tests.Subject017Navigation10C2BTests.SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths" methodname="SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths" classname="TheLastShift.Tests.Subject017Navigation10C2BTests" runstate="Runnable" seed="226567954" result="Passed" start-time="2026-11-05 16:07:30Z" end-time="2026-11-05 16:07:31Z" duration="0.821828" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1325" name="Subject017Planning10C2D1EditTests" fullname="TheLastShift.Tests.Subject017Planning10C2D1EditTests" classname="TheLastShift.Tests.Subject017Planning10C2D1EditTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-05 16:07:31Z" end-time="2026-11-05 16:07:32Z" duration="0.893780" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1326" name="ExactCacheAndBroadphaseMatchOriginalClearance" fullname="TheLastShift.Tests.Subject017Planning10C2D1EditTests.ExactCacheAndBroadphaseMatchOriginalClearance" methodname="ExactCacheAndBroadphaseMatchOriginalClearance" classname="TheLastShift.Tests.Subject017Planning10C2D1EditTests" runstate="Runnable" seed="1712097926" result="Passed" start-time="2026-11-05 16:07:31Z" end-time="2026-11-05 16:07:32Z" duration="0.863749" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1327" name="Subject017SafeSteering10C2C1Tests" fullname="TheLastShift.Tests.Subject017SafeSteering10C2C1Tests" classname="TheLastShift.Tests.Subject017SafeSteering10C2C1Tests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-05 16:07:32Z" end-time="2026-11-05 16:07:33Z" duration="0.846028" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1328" name="SweptProxyRejectsTheRecordedHeadWallCollisionPose" fullname="TheLastShift.Tests.Subject017SafeSteering10C2C1Tests.SweptProxyRejectsTheRecordedHeadWallCollisionPose" methodname="SweptProxyRejectsTheRecordedHeadWallCollisionPose" classname="TheLastShift.Tests.Subject017SafeSteering10C2C1Tests" runstate="Runnable" seed="1061601550" result="Passed" start-time="2026-11-05 16:07:32Z" end-time="2026-11-05 16:07:33Z" duration="0.814393" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1329" name="Subject017VerifiedRoutes10C2D2EditTests" fullname="TheLastShift.Tests.Subject017VerifiedRoutes10C2D2EditTests" classname="TheLastShift.Tests.Subject017VerifiedRoutes10C2D2EditTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-05 16:07:33Z" end-time="2026-11-05 16:07:37Z" duration="4.468860" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1331" name="SavedRoutesAreUnmodifiedOriginalPlannerResults" fullname="TheLastShift.Tests.Subject017VerifiedRoutes10C2D2EditTests.SavedRoutesAreUnmodifiedOriginalPlannerResults" methodname="SavedRoutesAreUnmodifiedOriginalPlannerResults" classname="TheLastShift.Tests.Subject017VerifiedRoutes10C2D2EditTests" runstate="Runnable" seed="973008112" result="Passed" start-time="2026-11-05 16:07:33Z" end-time="2026-11-05 16:07:36Z" duration="3.596040" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1330" name="SavedWaypointsRoundTripAndCertificateMatchesCurrentScene" fullname="TheLastShift.Tests.Subject017VerifiedRoutes10C2D2EditTests.SavedWaypointsRoundTripAndCertificateMatchesCurrentScene" methodname="SavedWaypointsRoundTripAndCertificateMatchesCurrentScene" classname="TheLastShift.Tests.Subject017VerifiedRoutes10C2D2EditTests" runstate="Runnable" seed="1037690720" result="Passed" start-time="2026-11-05 16:07:36Z" end-time="2026-11-05 16:07:37Z" duration="0.823171" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

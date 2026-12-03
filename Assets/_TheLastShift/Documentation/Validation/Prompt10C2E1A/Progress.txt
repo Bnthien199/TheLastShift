@@ -1,0 +1,1 @@
+Search Return Patrol state=Return motor=Idle root=(2.50, 8.01, 4.30) player=(-5.00, 8.03, -5.42) sight=False age=38.49958

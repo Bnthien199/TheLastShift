@@ -1,0 +1,1 @@
+Only 0.5mm local grid for non-hero cabinet/book and exactly zero-area triangle removal. Original meshes/textures/colliders untouched.

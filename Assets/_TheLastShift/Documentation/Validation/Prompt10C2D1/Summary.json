@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-04",
+  "before": {
+    "planning": {
+      "mean": 5.209268307934205,
+      "p95": 11.749992370605469,
+      "max": 11.749992370605469,
+      "count": 18
+    },
+    "response": {
+      "mean": 3.3053902685642242,
+      "p95": 12.183334350585938,
+      "max": 12.199996948242188,
+      "count": 34
+    },
+    "cpu": {
+      "mean": 0.4241037955842223,
+      "p95": 2.8561,
+      "max": 38.9615,
+      "count": 40310
+    },
+    "nodes": 37465,
+    "replans": 0,
+    "skinChecks": 40310,
+    "localHits": 190510,
+    "localMisses": 103003
+  },
+  "after": {
+    "planning": {
+      "mean": 1.5175925609138277,
+      "p95": 4.583337783813477,
+      "max": 4.583337783813477,
+      "count": 18
+    },
+    "response": {
+      "mean": 1.3509880514705883,
+      "p95": 4.98333740234375,
+      "max": 5.0333251953125,
+      "count": 34
+    },
+    "cpu": {
+      "mean": 0.10715285081078105,
+      "p95": 0.0707,
+      "max": 2.5906,
+      "count": 36323
+    },
+    "nodes": 37465,
+    "replans": 0,
+    "skinChecks": 36323,
+    "localHits": 190510,
+    "localMisses": 103003
+  },
+  "encounterCpuMs": {
+    "mean": 0.0035245207737011016,
+    "p95": 0.0039,
+    "max": 2.4287,
+    "count": 23058
+  },
+  "sharedCache": {
+    "hits": 4717,
+    "misses": 133353,
+    "rate": 0.03416382994133411
+  },
+  "changedOriginalFiles": [
+    {
+      "path": "Assets/_TheLastShift/Scripts/AI/Subject017SafeRoute.cs",
+      "before": "3edd4c77a3eb398ac839aaa2033b2d871f73c7d269ab1c26f859dde3a42614f6",
+      "after": "faf4f7de1cacff00350b13711be6527341a2937b498b5fecd98c5abc534b6d15"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/Navigation/Subject017ClearanceProfile.cs",
+      "before": "7171a5e8caaa228322591fd8683396720f7d3e2b41877396e82e3d5e1ceb7406",
+      "after": "b148983f18c59e929d4cd8d6524b4ec7cb21d08bb8ac38b86de2e294cf8af3a3"
+    },
+    {
+      "path": "Assets/_TheLastShift/Scripts/Navigation/Subject017Floor3Motor.cs",
+      "before": "f9a8b08654a9adf0973d8b253397e6a16679820a996d4cc615950048e2b58b61",
+      "after": "c2a05b7449aae322b99a1df9998a2eb79f7797058c0b326f25e421ebb48a1815"
+    }
+  ],
+  "checkedOriginalFiles": 262,
+  "native": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 624.7283534,
+    "resultState": "Passed"
+  },
+  "edit": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 4.2648664,
+    "resultState": "Passed"
+  }
+}

@@ -1,0 +1,1 @@
+Actual non-Development executable launched PID29836(windowed1080),31440(fullscreen1080),13892(windowed1366x768). Genuine menu/help/reception captures saved. Help mouse/close/Quit/Start smoke PASS. Physical keyboard and full gameplay NOT VERIFIED. Log has NavMesh initialization message. PresentMon capture exit1/noCSV. No invented standalone power/chase/ending screenshots.

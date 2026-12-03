@@ -1,0 +1,34 @@
+# PROJECT STATUS — THE LAST SHIFT
+
+Ngày:16/10/2026 (Asia/Bangkok).
+Mốc:Prompt05B — The Watcher Chase/Search/Caught & Horror Integration.
+Trạng thái:**PASS trong scope05B**.
+
+## Hoàn thành
+
+- Giữ Watcher/prefab/NavMesh/trigger202/patrol05A, sáu cửa và toàn bộ04B.
+- FSM:Dormant→Patrol→Alert→Chase→Search→Patrol; Search→Chase khi thấy và reachable; Chase→Caught terminal.
+- Chase3.8m/s <sprint5; repath.4s/ngưỡng.5m, theo vị trí đã thấy; lost2.5s/path invalid/solid block→Search.
+- Search6s ở vùng last known/reachable, không đọc target ẩn để bám theo; timeout về Patrol.
+- Caught≤1.3m và ray/contact không xuyên solid/floor; dừng path/velocity, event một lần.
+- GameOver dùng UIStateManager/Canvas/EventSystem hiện có, chặn controls vàEscape/Tab; có Retry/Về Menu, cảnh báo chase đỏ nhẹ.
+- **Retry load lại HospitalLevel từ đầu đã kiểm thử. Checkpoint giữa màn DEFERRED**; không tuyên bố snapshot restoration.
+
+## Kiểm chứng cuối
+
+- **154/154 EditMode PASS**,0fail/skip:138 trước+16 mới. Hai kỳ vọng05A enum/transition được cập nhật theo scope05B; không xóa case,120 test04B trở về trước giữ nguyên byte.
+- **45 behavior checks PASS**: trigger, chase/memory/repath,8CC sprint/stair escape points, bounded Search/Patrol/reacquire/Caught/GameOver.
+- **23 Retry/Input/Menu checks PASS**: phím/chuột ảo bị chặn, Retry thật chỉ1load khi double-click; world/inventory/pickups/flags/fuses/documents/doors/Watcher/UI reset coherent; Menu thật hoạt động.
+- **101/101 full critical path steps PASS trong118.2782s**, AI chạy liên tục, có Chase/Search/escape rồi quay lại keypad/204/205/key/exit. Không item/flag injection hoặc actor Warp trong lượt full route.
+- **988/988 object cũ giữ identity/pose/activation**; scene997,6doors,1Watcher,2Canvas,1EventSystem.
+- Không đổi DoorController/conditions/GameProgressionManager/Player/Input/Inventory/Inspect/puzzle/NavMesh hoặc hình học.
+- Scene validator0issues/missing scripts/broken prefab. Console cuối trả0error/warning entries; không quan sát critical gameplay/compile error còn lại.
+- Scene saved,Play stopped.
+
+## Handoff
+
+Xem PROMPT_05B_REPORT.md và Documentation/Validation/Prompt05B cho exact params/files, backup, result JSON, native-loop probes, screenshot và manual QA.
+Retry resets toàn màn tại Reception; phải nhặt/làm lại progression. Không có checkpoint sau điện.
+AI navigation vẫn giới hạn vùng tầng2 của05A, không mở cửa hoặc xuống thang/vào204/205; không hearing/disk save/final art/animation/audio/death cinematic.
+Prototype body không có solid collider; caught dùng proximity+ray. Chưa physical keyboard/focus/Windows build/performance QA.
+Sẵn sàng final horror/art pass và manual balance trên loop đã kiểm chứng; không coi là release-ready.

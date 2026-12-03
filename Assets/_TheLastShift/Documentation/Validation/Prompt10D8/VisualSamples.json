@@ -1,0 +1,170 @@
+{
+  "revealHead": {
+    "image": "Reveal",
+    "coordinates": [
+      775,
+      416,
+      793,
+      441
+    ],
+    "luma": {
+      "Before": {
+        "mean": 12.72,
+        "p95": 31,
+        "max": 35
+      },
+      "After": {
+        "mean": 79.75,
+        "p95": 110,
+        "max": 118
+      }
+    }
+  },
+  "revealShoulder": {
+    "image": "Reveal",
+    "coordinates": [
+      812,
+      492,
+      833,
+      515
+    ],
+    "luma": {
+      "Before": {
+        "mean": 17.92,
+        "p95": 31,
+        "max": 37
+      },
+      "After": {
+        "mean": 54.23,
+        "p95": 81,
+        "max": 86
+      }
+    }
+  },
+  "revealArm": {
+    "image": "Reveal",
+    "coordinates": [
+      719,
+      588,
+      738,
+      636
+    ],
+    "luma": {
+      "Before": {
+        "mean": 8.35,
+        "p95": 22,
+        "max": 26
+      },
+      "After": {
+        "mean": 26.85,
+        "p95": 40,
+        "max": 44
+      }
+    }
+  },
+  "revealHand": {
+    "image": "Reveal",
+    "coordinates": [
+      716,
+      740,
+      729,
+      763
+    ],
+    "luma": {
+      "Before": {
+        "mean": 16.97,
+        "p95": 29,
+        "max": 31
+      },
+      "After": {
+        "mean": 25.87,
+        "p95": 42,
+        "max": 44
+      }
+    }
+  },
+  "revealBody": {
+    "image": "Reveal",
+    "coordinates": [
+      773,
+      535,
+      798,
+      658
+    ],
+    "luma": {
+      "Before": {
+        "mean": 3.55,
+        "p95": 10,
+        "max": 24
+      },
+      "After": {
+        "mean": 15.86,
+        "p95": 34,
+        "max": 44
+      }
+    }
+  },
+  "table": {
+    "image": "Reveal",
+    "coordinates": [
+      1010,
+      490,
+      1190,
+      655
+    ],
+    "luma": {
+      "Before": {
+        "mean": 24.79,
+        "p95": 83,
+        "max": 223
+      },
+      "After": {
+        "mean": 14.94,
+        "p95": 63,
+        "max": 131
+      }
+    }
+  },
+  "blackoutFrame": {
+    "image": "PowerOff_TorchOff",
+    "coordinates": [
+      0,
+      0,
+      1920,
+      930
+    ],
+    "luma": {
+      "Before": {
+        "mean": 15.4,
+        "p95": 40,
+        "max": 245
+      },
+      "After": {
+        "mean": 15.69,
+        "p95": 47,
+        "max": 245
+      }
+    }
+  },
+  "blackoutHead": {
+    "image": "PowerOff_TorchOff",
+    "coordinates": [
+      775,
+      416,
+      793,
+      441
+    ],
+    "luma": {
+      "Before": {
+        "mean": 3.66,
+        "p95": 7,
+        "max": 8
+      },
+      "After": {
+        "mean": 26.16,
+        "p95": 39,
+        "max": 42
+      }
+    }
+  }
+}

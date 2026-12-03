@@ -1,0 +1,2 @@
+EnvironmentArt_06B PASS identical vertices/UV/normals; exact retained triangle order; removed only allowed Floor01 furniture regions=11066; protected retained=29022
+EnvironmentArt_09A PASS identical vertices/UV/normals; exact retained triangle order; removed only allowed Floor01 furniture regions=208; protected retained=21238

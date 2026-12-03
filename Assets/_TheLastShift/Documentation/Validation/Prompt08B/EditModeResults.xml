@@ -1,0 +1,1659 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="254" result="Passed" total="254" passed="254" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:41:00Z" duration="46.7665845">
+  <test-suite type="TestSuite" id="1000" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="254" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:41:00Z" duration="46.766585" total="254" passed="254" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1292" name="TheLastShift.EditModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.EditModeTests.dll" runstate="Runnable" testcasecount="254" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:41:00Z" duration="46.662511" total="254" passed="254" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="8520" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1293" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="254" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:41:00Z" duration="46.564103" total="254" passed="254" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1294" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="254" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:41:00Z" duration="46.454231" total="254" passed="254" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1002" name="ArchitectureRefinementTests" fullname="TheLastShift.Tests.ArchitectureRefinementTests" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:40:17Z" duration="2.883727" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1015" name="CorridorsAndStairwellHaveCeilingsAndRoofIsActive" fullname="TheLastShift.Tests.ArchitectureRefinementTests.CorridorsAndStairwellHaveCeilingsAndRoofIsActive" methodname="CorridorsAndStairwellHaveCeilingsAndRoofIsActive" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="1088844632" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:40:14Z" duration="0.332168" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive" fullname="TheLastShift.Tests.ArchitectureRefinementTests.DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive" methodname="DeveloperGraphicsDoNotRenderButTheirObjectsRemainActive" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="1348594970" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:40:14Z" duration="0.140503" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged" methodname="EveryBaselineObjectStillExists_AndStructuralTransformsAreUnchanged" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="719136779" result="Passed" start-time="2026-10-21 20:40:14Z" end-time="2026-10-21 20:40:15Z" duration="0.154988" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1014" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:16Z" duration="1.582436" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1004" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(101,1)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(101,1)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="80417198" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:15Z" duration="0.195340" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(102,1)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(102,1)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="494282530" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:15Z" duration="0.152343" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1006" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(103,1)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(103,1)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="748842824" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:15Z" duration="0.140250" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(104,1)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(104,1)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="114330660" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:15Z" duration="0.140225" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(105,1)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(105,1)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="1409657744" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:15Z" duration="0.158159" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(201,2)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(201,2)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="2075319146" result="Passed" start-time="2026-10-21 20:40:15Z" end-time="2026-10-21 20:40:16Z" duration="0.149328" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(202,2)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(202,2)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="1805078286" result="Passed" start-time="2026-10-21 20:40:16Z" end-time="2026-10-21 20:40:16Z" duration="0.138834" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(203,2)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(203,2)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="816950850" result="Passed" start-time="2026-10-21 20:40:16Z" end-time="2026-10-21 20:40:16Z" duration="0.136451" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(204,2)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(204,2)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="736885336" result="Passed" start-time="2026-10-21 20:40:16Z" end-time="2026-10-21 20:40:16Z" duration="0.167905" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(205,2)" fullname="TheLastShift.Tests.ArchitectureRefinementTests.EveryRoomHasAnActiveCeilingAtThreePointFiveMetres(205,2)" methodname="EveryRoomHasAnActiveCeilingAtThreePointFiveMetres" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="696547080" result="Passed" start-time="2026-10-21 20:40:16Z" end-time="2026-10-21 20:40:16Z" duration="0.197177" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1017" name="MarkersKeepTheirOriginalPositionsParentsAndActivation" fullname="TheLastShift.Tests.ArchitectureRefinementTests.MarkersKeepTheirOriginalPositionsParentsAndActivation" methodname="MarkersKeepTheirOriginalPositionsParentsAndActivation" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="2044020726" result="Passed" start-time="2026-10-21 20:40:16Z" end-time="2026-10-21 20:40:16Z" duration="0.190673" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="RoomSignsAreCompactAndArchitectureHasNoRigidbodies" fullname="TheLastShift.Tests.ArchitectureRefinementTests.RoomSignsAreCompactAndArchitectureHasNoRigidbodies" methodname="RoomSignsAreCompactAndArchitectureHasNoRigidbodies" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="419244640" result="Passed" start-time="2026-10-21 20:40:16Z" end-time="2026-10-21 20:40:17Z" duration="0.179895" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="StairFlightsRetainFullBodyClearance" fullname="TheLastShift.Tests.ArchitectureRefinementTests.StairFlightsRetainFullBodyClearance" methodname="StairFlightsRetainFullBodyClearance" classname="TheLastShift.Tests.ArchitectureRefinementTests" runstate="Runnable" seed="1896267023" result="Passed" start-time="2026-10-21 20:40:17Z" end-time="2026-10-21 20:40:17Z" duration="0.183441" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1020" name="AudioAcquisition08A1EditTests" fullname="TheLastShift.Tests.AudioAcquisition08A1EditTests" classname="TheLastShift.Tests.AudioAcquisition08A1EditTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-21 20:40:17Z" end-time="2026-10-21 20:40:18Z" duration="0.719652" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1023" name="ImportedAudioHasUsableMetadataAndShortContactFootfalls" fullname="TheLastShift.Tests.AudioAcquisition08A1EditTests.ImportedAudioHasUsableMetadataAndShortContactFootfalls" methodname="ImportedAudioHasUsableMetadataAndShortContactFootfalls" classname="TheLastShift.Tests.AudioAcquisition08A1EditTests" runstate="Runnable" seed="1586156007" result="Passed" start-time="2026-10-21 20:40:17Z" end-time="2026-10-21 20:40:17Z" duration="0.035436" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="LibraryReferencesAllTwentyAuthorizedClipsWithoutMissingSlots" fullname="TheLastShift.Tests.AudioAcquisition08A1EditTests.LibraryReferencesAllTwentyAuthorizedClipsWithoutMissingSlots" methodname="LibraryReferencesAllTwentyAuthorizedClipsWithoutMissingSlots" classname="TheLastShift.Tests.AudioAcquisition08A1EditTests" runstate="Runnable" seed="1934523900" result="Passed" start-time="2026-10-21 20:40:17Z" end-time="2026-10-21 20:40:17Z" duration="0.006887" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="ManifestMatchesEveryImportedFileAndVerifiedChecksum" fullname="TheLastShift.Tests.AudioAcquisition08A1EditTests.ManifestMatchesEveryImportedFileAndVerifiedChecksum" methodname="ManifestMatchesEveryImportedFileAndVerifiedChecksum" classname="TheLastShift.Tests.AudioAcquisition08A1EditTests" runstate="Runnable" seed="306485277" result="Passed" start-time="2026-10-21 20:40:17Z" end-time="2026-10-21 20:40:18Z" duration="0.672397" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1024" name="ContactAndUI07B2Tests" fullname="TheLastShift.Tests.ContactAndUI07B2Tests" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-10-21 20:40:18Z" end-time="2026-10-21 20:40:26Z" duration="8.428996" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="BaselineTestsRemainByteIdentical" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.BaselineTestsRemainByteIdentical" methodname="BaselineTestsRemainByteIdentical" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="502752329" result="Passed" start-time="2026-10-21 20:40:18Z" end-time="2026-10-21 20:40:18Z" duration="0.447010" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1030" name="BothFeetAlternateStanceAndSwingWithGroundClearance" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.BothFeetAlternateStanceAndSwingWithGroundClearance" methodname="BothFeetAlternateStanceAndSwingWithGroundClearance" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1010240946" result="Passed" start-time="2026-10-21 20:40:18Z" end-time="2026-10-21 20:40:19Z" duration="0.548471" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="ChaseUsesLongerStrideAndFasterFootfalls" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.ChaseUsesLongerStrideAndFasterFootfalls" methodname="ChaseUsesLongerStrideAndFasterFootfalls" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="767378426" result="Passed" start-time="2026-10-21 20:40:19Z" end-time="2026-10-21 20:40:19Z" duration="0.674243" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1043" name="ContactDriverActuallyDeformsRenderedArmsAndShoes" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.ContactDriverActuallyDeformsRenderedArmsAndShoes" methodname="ContactDriverActuallyDeformsRenderedArmsAndShoes" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1668337009" result="Passed" start-time="2026-10-21 20:40:19Z" end-time="2026-10-21 20:40:19Z" duration="0.226126" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="ContactDriverDoesNotMoveRootDetectionOrAgent" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.ContactDriverDoesNotMoveRootDetectionOrAgent" methodname="ContactDriverDoesNotMoveRootDetectionOrAgent" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1150343784" result="Passed" start-time="2026-10-21 20:40:19Z" end-time="2026-10-21 20:40:20Z" duration="0.183115" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1050" name="FixedPanelsFitTargetResolutions" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.FixedPanelsFitTargetResolutions" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-21 20:40:20Z" end-time="2026-10-21 20:40:20Z" duration="0.589938" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1047" name="FixedPanelsFitTargetResolutions(1920,1080)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.FixedPanelsFitTargetResolutions(1920,1080)" methodname="FixedPanelsFitTargetResolutions" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1049934761" result="Passed" start-time="2026-10-21 20:40:20Z" end-time="2026-10-21 20:40:20Z" duration="0.187543" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1048" name="FixedPanelsFitTargetResolutions(1600,900)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.FixedPanelsFitTargetResolutions(1600,900)" methodname="FixedPanelsFitTargetResolutions" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1128583896" result="Passed" start-time="2026-10-21 20:40:20Z" end-time="2026-10-21 20:40:20Z" duration="0.197465" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="FixedPanelsFitTargetResolutions(1366,768)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.FixedPanelsFitTargetResolutions(1366,768)" methodname="FixedPanelsFitTargetResolutions" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1752060520" result="Passed" start-time="2026-10-21 20:40:20Z" end-time="2026-10-21 20:40:20Z" duration="0.200850" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1029" name="IdleAndCaughtDoNotPublishWalkingFootfalls" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.IdleAndCaughtDoNotPublishWalkingFootfalls" methodname="IdleAndCaughtDoNotPublishWalkingFootfalls" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="706469248" result="Passed" start-time="2026-10-21 20:40:20Z" end-time="2026-10-21 20:40:21Z" duration="0.400670" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="KneeSolverKeepsTargetsInsideBoneReach" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.KneeSolverKeepsTargetsInsideBoneReach" methodname="KneeSolverKeepsTargetsInsideBoneReach" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1973205127" result="Passed" start-time="2026-10-21 20:40:21Z" end-time="2026-10-21 20:40:21Z" duration="0.522470" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1051" name="MainMenuUsesVerifiedBindingsAndSceneReference" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.MainMenuUsesVerifiedBindingsAndSceneReference" methodname="MainMenuUsesVerifiedBindingsAndSceneReference" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="251806681" result="Passed" start-time="2026-10-21 20:40:21Z" end-time="2026-10-21 20:40:21Z" duration="0.194417" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="NullContactReferencesFailClosed" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.NullContactReferencesFailClosed" methodname="NullContactReferencesFailClosed" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1842685183" result="Passed" start-time="2026-10-21 20:40:21Z" end-time="2026-10-21 20:40:22Z" duration="0.190283" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1042" name="PatrolToChaseToSearchKeepsVertexContinuity" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.PatrolToChaseToSearchKeepsVertexContinuity" methodname="PatrolToChaseToSearchKeepsVertexContinuity" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1080522801" result="Passed" start-time="2026-10-21 20:40:22Z" end-time="2026-10-21 20:40:22Z" duration="0.270303" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="PhaseRequiresActualDisplacement" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.PhaseRequiresActualDisplacement" methodname="PhaseRequiresActualDisplacement" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="286657718" result="Passed" start-time="2026-10-21 20:40:22Z" end-time="2026-10-21 20:40:22Z" duration="0.332093" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="RenderedShoeVerticesAgreeWithGroundContact" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.RenderedShoeVerticesAgreeWithGroundContact" methodname="RenderedShoeVerticesAgreeWithGroundContact" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1137606592" result="Passed" start-time="2026-10-21 20:40:22Z" end-time="2026-10-21 20:40:22Z" duration="0.347397" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="ShortStopSettlesWithoutIdleFootstepsOrTeleport" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.ShortStopSettlesWithoutIdleFootstepsOrTeleport" methodname="ShortStopSettlesWithoutIdleFootstepsOrTeleport" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="641009835" result="Passed" start-time="2026-10-21 20:40:22Z" end-time="2026-10-21 20:40:23Z" duration="0.402197" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1037" name="StanceFootRemainsPlantedAtDifferentFrameRates" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-10-21 20:40:23Z" end-time="2026-10-21 20:40:25Z" duration="2.260304" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1031" name="StanceFootRemainsPlantedAtDifferentFrameRates(15,1.4f)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates(15,1.4f)" methodname="StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="644488340" result="Passed" start-time="2026-10-21 20:40:23Z" end-time="2026-10-21 20:40:23Z" duration="0.265192" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="StanceFootRemainsPlantedAtDifferentFrameRates(30,1.4f)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates(30,1.4f)" methodname="StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1333532571" result="Passed" start-time="2026-10-21 20:40:23Z" end-time="2026-10-21 20:40:23Z" duration="0.353948" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="StanceFootRemainsPlantedAtDifferentFrameRates(60,1.4f)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates(60,1.4f)" methodname="StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1732772511" result="Passed" start-time="2026-10-21 20:40:23Z" end-time="2026-10-21 20:40:24Z" duration="0.532153" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="StanceFootRemainsPlantedAtDifferentFrameRates(15,3.8f)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates(15,3.8f)" methodname="StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1366673541" result="Passed" start-time="2026-10-21 20:40:24Z" end-time="2026-10-21 20:40:24Z" duration="0.268221" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="StanceFootRemainsPlantedAtDifferentFrameRates(30,3.8f)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates(30,3.8f)" methodname="StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="923699958" result="Passed" start-time="2026-10-21 20:40:24Z" end-time="2026-10-21 20:40:25Z" duration="0.333064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="StanceFootRemainsPlantedAtDifferentFrameRates(60,3.8f)" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.StanceFootRemainsPlantedAtDifferentFrameRates(60,3.8f)" methodname="StanceFootRemainsPlantedAtDifferentFrameRates" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="990135282" result="Passed" start-time="2026-10-21 20:40:25Z" end-time="2026-10-21 20:40:25Z" duration="0.502876" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1038" name="SwingLiftOffHasNoInstantFootTeleport" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.SwingLiftOffHasNoInstantFootTeleport" methodname="SwingLiftOffHasNoInstantFootTeleport" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1580928272" result="Passed" start-time="2026-10-21 20:40:25Z" end-time="2026-10-21 20:40:26Z" duration="0.488709" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1045" name="UIDoesNotReplaceOverlayAuthorityOrDuplicateCanvas" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.UIDoesNotReplaceOverlayAuthorityOrDuplicateCanvas" methodname="UIDoesNotReplaceOverlayAuthorityOrDuplicateCanvas" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="2068748158" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.182506" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1046" name="VietnameseFontAndDocumentScrollRemainAvailable" fullname="TheLastShift.Tests.ContactAndUI07B2Tests.VietnameseFontAndDocumentScrollRemainAvailable" methodname="VietnameseFontAndDocumentScrollRemainAvailable" classname="TheLastShift.Tests.ContactAndUI07B2Tests" runstate="Runnable" seed="1719804048" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.156816" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1052" name="DoorAccessTests" fullname="TheLastShift.Tests.DoorAccessTests" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:27Z" duration="0.761106" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1057" name="CompleteCycle_UsesConsistentStatesAndPrompts" fullname="TheLastShift.Tests.DoorAccessTests.CompleteCycle_UsesConsistentStatesAndPrompts" methodname="CompleteCycle_UsesConsistentStatesAndPrompts" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="121317289" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.009692" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1058" name="ComponentSuspension_RetainsAndResumesDoorState" fullname="TheLastShift.Tests.DoorAccessTests.ComponentSuspension_RetainsAndResumesDoorState" methodname="ComponentSuspension_RetainsAndResumesDoorState" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1612807709" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.001723" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1060" name="EmptyFlagRequirement_IsInvalid" fullname="TheLastShift.Tests.DoorAccessTests.EmptyFlagRequirement_IsInvalid" methodname="EmptyFlagRequirement_IsInvalid" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="348992553" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.002122" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1069" name="FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks" fullname="TheLastShift.Tests.DoorAccessTests.FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks" methodname="FutureConditions_AreValidDataOnlyAndDoNotCreateActiveLocks" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="404370455" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.001711" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1061" name="InjectedFlagProvider_WorksWithoutGlobalFramework" fullname="TheLastShift.Tests.DoorAccessTests.InjectedFlagProvider_WorksWithoutGlobalFramework" methodname="InjectedFlagProvider_WorksWithoutGlobalFramework" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1812113936" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.002117" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1059" name="InvalidItemRequirement_FailsClosed" fullname="TheLastShift.Tests.DoorAccessTests.InvalidItemRequirement_FailsClosed" methodname="InvalidItemRequirement_FailsClosed" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="56181491" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.001193" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1054" name="MissingKeycard_DeniesWithoutAnimationAndGivesReason" fullname="TheLastShift.Tests.DoorAccessTests.MissingKeycard_DeniesWithoutAnimationAndGivesReason" methodname="MissingKeycard_DeniesWithoutAnimationAndGivesReason" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1871271602" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.001376" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1067" name="Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction" fullname="TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:27Z" duration="0.546444" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1065" name="Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inventory)" fullname="TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inventory)" methodname="Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="2027049484" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:26Z" duration="0.209664" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inspect)" fullname="TheLastShift.Tests.DoorAccessTests.Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction(Inspect)" methodname="Overlay_BlocksBothRaycastEntryAndDirectDoorInteraction" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1327692031" result="Passed" start-time="2026-10-21 20:40:26Z" end-time="2026-10-21 20:40:27Z" duration="0.250190" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1055" name="OwnedKeycard_UnlocksOpensAndIsNotConsumed" fullname="TheLastShift.Tests.DoorAccessTests.OwnedKeycard_UnlocksOpensAndIsNotConsumed" methodname="OwnedKeycard_UnlocksOpensAndIsNotConsumed" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="948386659" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.002342" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1064" name="PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes" fullname="TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.007338" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1062" name="PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(False)" fullname="TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(False)" methodname="PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1015097247" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.003944" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(True)" fullname="TheLastShift.Tests.DoorAccessTests.PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes(True)" methodname="PlayerInSwingPath_PausesWithoutMovingPlayerThenResumes" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1723621557" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.002351" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1056" name="RepeatedInputWhileMoving_DoesNotRestartTransition" fullname="TheLastShift.Tests.DoorAccessTests.RepeatedInputWhileMoving_DoesNotRestartTransition" methodname="RepeatedInputWhileMoving_DoesNotRestartTransition" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="235772245" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.001934" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1068" name="SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences" fullname="TheLastShift.Tests.DoorAccessTests.SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences" methodname="SavedDoor_AuthorsOpenButInitializesClosedAndHasExplicitSceneReferences" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="462949123" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.175191" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1053" name="UnlockedDoor_AllowsOpening" fullname="TheLastShift.Tests.DoorAccessTests.UnlockedDoor_AllowsOpening" methodname="UnlockedDoor_AllowsOpening" classname="TheLastShift.Tests.DoorAccessTests" runstate="Runnable" seed="1087329305" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.002244" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1070" name="Ending07CEditTests" fullname="TheLastShift.Tests.Ending07CEditTests" classname="TheLastShift.Tests.Ending07CEditTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:30Z" duration="3.122880" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1073" name="AllAcceptedBaselineTestSourcesRemainByteIdentical" fullname="TheLastShift.Tests.Ending07CEditTests.AllAcceptedBaselineTestSourcesRemainByteIdentical" methodname="AllAcceptedBaselineTestSourcesRemainByteIdentical" classname="TheLastShift.Tests.Ending07CEditTests" runstate="Runnable" seed="768178237" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.234658" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1075" name="CompletionRetainsTheOnlyProgressionSubscription" fullname="TheLastShift.Tests.Ending07CEditTests.CompletionRetainsTheOnlyProgressionSubscription" methodname="CompletionRetainsTheOnlyProgressionSubscription" classname="TheLastShift.Tests.Ending07CEditTests" runstate="Runnable" seed="103667427" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.002005" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1071" name="CreditsHaveThreeExplicitEditableMembersAndNoInventedSoundAttributions" fullname="TheLastShift.Tests.Ending07CEditTests.CreditsHaveThreeExplicitEditableMembersAndNoInventedSoundAttributions" methodname="CreditsHaveThreeExplicitEditableMembersAndNoInventedSoundAttributions" classname="TheLastShift.Tests.Ending07CEditTests" runstate="Runnable" seed="1563388847" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.004027" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1072" name="CreditsRemainReadableWithMissingTeamOrMembers" fullname="TheLastShift.Tests.Ending07CEditTests.CreditsRemainReadableWithMissingTeamOrMembers" methodname="CreditsRemainReadableWithMissingTeamOrMembers" classname="TheLastShift.Tests.Ending07CEditTests" runstate="Runnable" seed="192038748" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:27Z" duration="0.000330" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1074" name="ProtectedWorldAndRuntimeSourcesRemainAtAcceptedBaseline" fullname="TheLastShift.Tests.Ending07CEditTests.ProtectedWorldAndRuntimeSourcesRemainAtAcceptedBaseline" methodname="ProtectedWorldAndRuntimeSourcesRemainAtAcceptedBaseline" classname="TheLastShift.Tests.Ending07CEditTests" runstate="Runnable" seed="1447930906" result="Passed" start-time="2026-10-21 20:40:27Z" end-time="2026-10-21 20:40:30Z" duration="2.879234" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1076" name="EnvironmentFoundationTests" fullname="TheLastShift.Tests.EnvironmentFoundationTests" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-10-21 20:40:30Z" end-time="2026-10-21 20:40:33Z" duration="2.829828" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1093" name="AllSerializedSceneReferencesAreValid" fullname="TheLastShift.Tests.EnvironmentFoundationTests.AllSerializedSceneReferencesAreValid" methodname="AllSerializedSceneReferencesAreValid" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="1244051525" result="Passed" start-time="2026-10-21 20:40:30Z" end-time="2026-10-21 20:40:30Z" duration="0.166130" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1080" name="AlreadyPoweredManagerIsHandledOnInitialization" fullname="TheLastShift.Tests.EnvironmentFoundationTests.AlreadyPoweredManagerIsHandledOnInitialization" methodname="AlreadyPoweredManagerIsHandledOnInitialization" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="1502064157" result="Passed" start-time="2026-10-21 20:40:30Z" end-time="2026-10-21 20:40:30Z" duration="0.170379" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1081" name="DuplicatePowerFlagDoesNotChangeLighting" fullname="TheLastShift.Tests.EnvironmentFoundationTests.DuplicatePowerFlagDoesNotChangeLighting" methodname="DuplicatePowerFlagDoesNotChangeLighting" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="120507649" result="Passed" start-time="2026-10-21 20:40:30Z" end-time="2026-10-21 20:40:30Z" duration="0.203383" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1082" name="EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill" fullname="TheLastShift.Tests.EnvironmentFoundationTests.EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill" methodname="EmergencyLightsRemainPositiveAndStairwellKeepsSafeFill" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="642795646" result="Passed" start-time="2026-10-21 20:40:30Z" end-time="2026-10-21 20:40:31Z" duration="0.164551" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1094" name="EveryAudioSourceHasSafeStartupAndBoundedDistance" fullname="TheLastShift.Tests.EnvironmentFoundationTests.EveryAudioSourceHasSafeStartupAndBoundedDistance" methodname="EveryAudioSourceHasSafeStartupAndBoundedDistance" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="872030401" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:31Z" duration="0.164984" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1091" name="ExactlyOneListenerCameraAndEventSystem" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ExactlyOneListenerCameraAndEventSystem" methodname="ExactlyOneListenerCameraAndEventSystem" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="275550286" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:31Z" duration="0.160266" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1078" name="LightingStartsInEmergencyState" fullname="TheLastShift.Tests.EnvironmentFoundationTests.LightingStartsInEmergencyState" methodname="LightingStartsInEmergencyState" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="1784762447" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:31Z" duration="0.149011" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1084" name="MissingOptionalClipsDoNotThrowOrPlay" fullname="TheLastShift.Tests.EnvironmentFoundationTests.MissingOptionalClipsDoNotThrowOrPlay" methodname="MissingOptionalClipsDoNotThrowOrPlay" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="698201171" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:31Z" duration="0.159787" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1083" name="OneAudioFoundationWithFourReferencedZones" fullname="TheLastShift.Tests.EnvironmentFoundationTests.OneAudioFoundationWithFourReferencedZones" methodname="OneAudioFoundationWithFourReferencedZones" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="79766299" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:31Z" duration="0.147390" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1077" name="OneLightingControllerAndEighteenUniqueCircuits" fullname="TheLastShift.Tests.EnvironmentFoundationTests.OneLightingControllerAndEighteenUniqueCircuits" methodname="OneLightingControllerAndEighteenUniqueCircuits" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="834224747" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:31Z" duration="0.171357" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1090" name="OutsideHospitalHasNoZone" fullname="TheLastShift.Tests.EnvironmentFoundationTests.OutsideHospitalHasNoZone" methodname="OutsideHospitalHasNoZone" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="2018728811" result="Passed" start-time="2026-10-21 20:40:31Z" end-time="2026-10-21 20:40:32Z" duration="0.181649" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1079" name="PowerEventChangesEverySwitchedCircuit" fullname="TheLastShift.Tests.EnvironmentFoundationTests.PowerEventChangesEverySwitchedCircuit" methodname="PowerEventChangesEverySwitchedCircuit" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="2060889034" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:32Z" duration="0.148344" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1092" name="ShadowAndObjectBudgetsArePreserved" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ShadowAndObjectBudgetsArePreserved" methodname="ShadowAndObjectBudgetsArePreserved" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="330019682" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:32Z" duration="0.144118" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1089" name="ZoneSelectionUsesFloorAndSpecificRoomPriority" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:33Z" duration="0.691457" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1085" name="ZoneSelectionUsesFloorAndSpecificRoomPriority(0,1.7f,0,0)" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(0,1.7f,0,0)" methodname="ZoneSelectionUsesFloorAndSpecificRoomPriority" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="2072961163" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:32Z" duration="0.168996" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1086" name="ZoneSelectionUsesFloorAndSpecificRoomPriority(0,5.7f,0,1)" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(0,5.7f,0,1)" methodname="ZoneSelectionUsesFloorAndSpecificRoomPriority" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="255987005" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:32Z" duration="0.160619" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1087" name="ZoneSelectionUsesFloorAndSpecificRoomPriority(18,1.7f,7,2)" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(18,1.7f,7,2)" methodname="ZoneSelectionUsesFloorAndSpecificRoomPriority" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="1599816770" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:32Z" duration="0.152885" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1088" name="ZoneSelectionUsesFloorAndSpecificRoomPriority(-5.5f,5.7f,8,3)" fullname="TheLastShift.Tests.EnvironmentFoundationTests.ZoneSelectionUsesFloorAndSpecificRoomPriority(-5.5f,5.7f,8,3)" methodname="ZoneSelectionUsesFloorAndSpecificRoomPriority" classname="TheLastShift.Tests.EnvironmentFoundationTests" runstate="Runnable" seed="1018209468" result="Passed" start-time="2026-10-21 20:40:32Z" end-time="2026-10-21 20:40:33Z" duration="0.193202" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1095" name="FoundationTests" fullname="TheLastShift.Tests.FoundationTests" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.556115" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1102" name="ActiveBuildSceneList_StartsWithMenuThenHospital" fullname="TheLastShift.Tests.FoundationTests.ActiveBuildSceneList_StartsWithMenuThenHospital" methodname="ActiveBuildSceneList_StartsWithMenuThenHospital" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" seed="79359479" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.001806" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1101" name="HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles" fullname="TheLastShift.Tests.FoundationTests.HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles" methodname="HospitalSpawn_IsInsideFloorAndOutsideSolidObstacles" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" seed="993920904" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.184171" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1096" name="InputAsset_HasRequiredKeyboardAndMouseBindings" fullname="TheLastShift.Tests.FoundationTests.InputAsset_HasRequiredKeyboardAndMouseBindings" methodname="InputAsset_HasRequiredKeyboardAndMouseBindings" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" seed="353605393" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.004898" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1097" name="PlayerPrefab_HasExplicitLocalReferencesAndHumanScale" fullname="TheLastShift.Tests.FoundationTests.PlayerPrefab_HasExplicitLocalReferencesAndHumanScale" methodname="PlayerPrefab_HasExplicitLocalReferencesAndHumanScale" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" seed="1215164554" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.002310" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1100" name="SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences" fullname="TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.360541" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1098" name="SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(&quot;MainMenu&quot;)" fullname="TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(&quot;MainMenu&quot;)" methodname="SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" seed="1617831734" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.007040" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1099" name="SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(&quot;HospitalLevel&quot;)" fullname="TheLastShift.Tests.FoundationTests.SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences(&quot;HospitalLevel&quot;)" methodname="SavedScenes_HaveNoMissingScriptsOrBrokenObjectReferences" classname="TheLastShift.Tests.FoundationTests" runstate="Runnable" seed="2075605331" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.351955" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1103" name="GameplayRepair07B1Tests" fullname="TheLastShift.Tests.GameplayRepair07B1Tests" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:35Z" duration="1.491556" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1109" name="AllSevenCorridorCircuitsHaveVisiblePoweredDiffusers" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.AllSevenCorridorCircuitsHaveVisiblePoweredDiffusers" methodname="AllSevenCorridorCircuitsHaveVisiblePoweredDiffusers" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="1114355177" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:33Z" duration="0.153140" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1106" name="CaughtCannotBecomeSuccessfulCompletion" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CaughtCannotBecomeSuccessfulCompletion" methodname="CaughtCannotBecomeSuccessfulCompletion" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="1409242710" result="Passed" start-time="2026-10-21 20:40:33Z" end-time="2026-10-21 20:40:34Z" duration="0.145386" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1108" name="CompletionClosesAnExistingInventoryOverlay" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CompletionClosesAnExistingInventoryOverlay" methodname="CompletionClosesAnExistingInventoryOverlay" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="1200691149" result="Passed" start-time="2026-10-21 20:40:34Z" end-time="2026-10-21 20:40:34Z" duration="0.162204" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1104" name="CompletionHasDistinctTerminalStateAndBlocksAllInput" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CompletionHasDistinctTerminalStateAndBlocksAllInput" methodname="CompletionHasDistinctTerminalStateAndBlocksAllInput" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="308671337" result="Passed" start-time="2026-10-21 20:40:34Z" end-time="2026-10-21 20:40:34Z" duration="0.152446" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1105" name="CompletionIsIdempotentAndCannotBecomeGameOver" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CompletionIsIdempotentAndCannotBecomeGameOver" methodname="CompletionIsIdempotentAndCannotBecomeGameOver" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="2017022679" result="Passed" start-time="2026-10-21 20:40:34Z" end-time="2026-10-21 20:40:34Z" duration="0.147845" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1110" name="CompletionReferencesMenuAndFreshSceneResetAreValid" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.CompletionReferencesMenuAndFreshSceneResetAreValid" methodname="CompletionReferencesMenuAndFreshSceneResetAreValid" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="1961493544" result="Passed" start-time="2026-10-21 20:40:34Z" end-time="2026-10-21 20:40:34Z" duration="0.195368" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1111" name="ConservativeBalancePreservesEscapeSpeedAndDetectionLimits" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.ConservativeBalancePreservesEscapeSpeedAndDetectionLimits" methodname="ConservativeBalancePreservesEscapeSpeedAndDetectionLimits" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="1455657803" result="Passed" start-time="2026-10-21 20:40:34Z" end-time="2026-10-21 20:40:34Z" duration="0.176475" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1107" name="InvalidCompletionRootDoesNotSuspendGameplay" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.InvalidCompletionRootDoesNotSuspendGameplay" methodname="InvalidCompletionRootDoesNotSuspendGameplay" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="173591917" result="Passed" start-time="2026-10-21 20:40:34Z" end-time="2026-10-21 20:40:35Z" duration="0.144587" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1112" name="WatcherLogicAndAnimationRemainAtRecoverable07ABaseline" fullname="TheLastShift.Tests.GameplayRepair07B1Tests.WatcherLogicAndAnimationRemainAtRecoverable07ABaseline" methodname="WatcherLogicAndAnimationRemainAtRecoverable07ABaseline" classname="TheLastShift.Tests.GameplayRepair07B1Tests" runstate="Runnable" seed="949827867" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.209554" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1113" name="HorrorPolish06CRTests" fullname="TheLastShift.Tests.HorrorPolish06CRTests" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:36Z" duration="0.898607" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1116" name="AuthoritativePowerAndEventRefreshReplaceTheBaseline" fullname="TheLastShift.Tests.HorrorPolish06CRTests.AuthoritativePowerAndEventRefreshReplaceTheBaseline" methodname="AuthoritativePowerAndEventRefreshReplaceTheBaseline" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="805820544" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.001963" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1122" name="CorrectedVisualStaysInsideItsInteractionVolume" fullname="TheLastShift.Tests.HorrorPolish06CRTests.CorrectedVisualStaysInsideItsInteractionVolume" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.685691" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1118" name="CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_FlashlightPickup_101&quot;,0.25f,0.32f)" fullname="TheLastShift.Tests.HorrorPolish06CRTests.CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_FlashlightPickup_101&quot;,0.25f,0.32f)" methodname="CorrectedVisualStaysInsideItsInteractionVolume" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="1724226256" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.141198" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1119" name="CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_SecurityKeycard_102&quot;,0.085f,0.09f)" fullname="TheLastShift.Tests.HorrorPolish06CRTests.CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_SecurityKeycard_102&quot;,0.085f,0.09f)" methodname="CorrectedVisualStaysInsideItsInteractionVolume" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="1672846360" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.145625" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1120" name="CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_Fuse01_103&quot;,0.11f,0.13f)" fullname="TheLastShift.Tests.HorrorPolish06CRTests.CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_Fuse01_103&quot;,0.11f,0.13f)" methodname="CorrectedVisualStaysInsideItsInteractionVolume" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="224597628" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.142196" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1121" name="CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_Fuse02_104&quot;,0.11f,0.13f)" fullname="TheLastShift.Tests.HorrorPolish06CRTests.CorrectedVisualStaysInsideItsInteractionVolume(&quot;Pickup_Fuse02_104&quot;,0.11f,0.13f)" methodname="CorrectedVisualStaysInsideItsInteractionVolume" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="1178274362" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.158064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1114" name="InstabilityIsBoundedSlowAndUnsynchronised" fullname="TheLastShift.Tests.HorrorPolish06CRTests.InstabilityIsBoundedSlowAndUnsynchronised" methodname="InstabilityIsBoundedSlowAndUnsynchronised" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="1655430886" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:35Z" duration="0.023032" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1117" name="InstabilityTargetsOnlyFourApprovedCorridorSources" fullname="TheLastShift.Tests.HorrorPolish06CRTests.InstabilityTargetsOnlyFourApprovedCorridorSources" methodname="InstabilityTargetsOnlyFourApprovedCorridorSources" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="1490625068" result="Passed" start-time="2026-10-21 20:40:35Z" end-time="2026-10-21 20:40:36Z" duration="0.171063" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1115" name="RepeatedTicksNeverAccumulateDimming" fullname="TheLastShift.Tests.HorrorPolish06CRTests.RepeatedTicksNeverAccumulateDimming" methodname="RepeatedTicksNeverAccumulateDimming" classname="TheLastShift.Tests.HorrorPolish06CRTests" runstate="Runnable" seed="1158759033" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:36Z" duration="0.012956" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1123" name="HospitalGreyboxTests" fullname="TheLastShift.Tests.HospitalGreyboxTests" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:39Z" duration="2.951928" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1136" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:37Z" duration="1.594536" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1127" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(102,-6.0f,0.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="707238015" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:36Z" duration="0.170602" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(103,6.0f,0.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1484376062" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:36Z" duration="0.181873" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1129" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(104,18.0f,0.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="132400104" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:36Z" duration="0.150136" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1130" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(105,27.0f,0.0f,-2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="456054015" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:36Z" duration="0.154828" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1131" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(201,-15.5f,4.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="613673847" result="Passed" start-time="2026-10-21 20:40:36Z" end-time="2026-10-21 20:40:37Z" duration="0.162000" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1132" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(202,-5.5f,4.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1769383779" result="Passed" start-time="2026-10-21 20:40:37Z" end-time="2026-10-21 20:40:37Z" duration="0.187011" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1133" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(203,5.5f,4.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1407309714" result="Passed" start-time="2026-10-21 20:40:37Z" end-time="2026-10-21 20:40:37Z" duration="0.169851" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1134" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(204,15.5f,4.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1714954096" result="Passed" start-time="2026-10-21 20:40:37Z" end-time="2026-10-21 20:40:37Z" duration="0.156978" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1135" name="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)" fullname="TheLastShift.Tests.HospitalGreyboxTests.Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance(205,25.5f,4.0f,2.625f)" methodname="Doorways_HaveAtLeastOnePointThreeByTwoPointThreeClearance" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1445496867" result="Passed" start-time="2026-10-21 20:40:37Z" end-time="2026-10-21 20:40:37Z" duration="0.157711" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1125" name="FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap" fullname="TheLastShift.Tests.HospitalGreyboxTests.FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap" methodname="FloorSurfaces_AreAtZeroAndFour_AndRoomSlabsDoNotOverlap" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="547953254" result="Passed" start-time="2026-10-21 20:40:37Z" end-time="2026-10-21 20:40:37Z" duration="0.160421" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1138" name="MainCorridorCenterline_IsUnobstructedOnBothFloors" fullname="TheLastShift.Tests.HospitalGreyboxTests.MainCorridorCenterline_IsUnobstructedOnBothFloors" methodname="MainCorridorCenterline_IsUnobstructedOnBothFloors" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1687879937" result="Passed" start-time="2026-10-21 20:40:37Z" end-time="2026-10-21 20:40:38Z" duration="0.332966" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1137" name="ReceptionEntranceAndCorridorConnection_AreRealOpenings" fullname="TheLastShift.Tests.HospitalGreyboxTests.ReceptionEntranceAndCorridorConnection_AreRealOpenings" methodname="ReceptionEntranceAndCorridorConnection_AreRealOpenings" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="498930874" result="Passed" start-time="2026-10-21 20:40:38Z" end-time="2026-10-21 20:40:38Z" duration="0.163028" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1126" name="RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor" fullname="TheLastShift.Tests.HospitalGreyboxTests.RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor" methodname="RequiredMarkers_AreUniqueAndPatrolsStayInFloorTwoCorridor" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="2114194989" result="Passed" start-time="2026-10-21 20:40:38Z" end-time="2026-10-21 20:40:38Z" duration="0.197798" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1140" name="SingleActivePlayerCameraAndListener_AndPrototypeIsArchived" fullname="TheLastShift.Tests.HospitalGreyboxTests.SingleActivePlayerCameraAndListener_AndPrototypeIsArchived" methodname="SingleActivePlayerCameraAndListener_AndPrototypeIsArchived" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1698424543" result="Passed" start-time="2026-10-21 20:40:38Z" end-time="2026-10-21 20:40:38Z" duration="0.170607" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1139" name="Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid" fullname="TheLastShift.Tests.HospitalGreyboxTests.Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid" methodname="Stairwell_IsCentralSouth_HasTwentyRisersAndNoUpperFloorOverItsVoid" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="836577053" result="Passed" start-time="2026-10-21 20:40:38Z" end-time="2026-10-21 20:40:38Z" duration="0.169235" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1124" name="TwoFloors_HaveExactlyTenUniqueNumberedRooms" fullname="TheLastShift.Tests.HospitalGreyboxTests.TwoFloors_HaveExactlyTenUniqueNumberedRooms" methodname="TwoFloors_HaveExactlyTenUniqueNumberedRooms" classname="TheLastShift.Tests.HospitalGreyboxTests" runstate="Runnable" seed="1516601889" result="Passed" start-time="2026-10-21 20:40:38Z" end-time="2026-10-21 20:40:39Z" duration="0.159344" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1141" name="HospitalPresentationTests" fullname="TheLastShift.Tests.HospitalPresentationTests" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-10-21 20:40:39Z" end-time="2026-10-21 20:40:45Z" duration="6.015670" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1145" name="ArtHasNoCollidersRigidbodiesOrAdditionalRendererBudget" fullname="TheLastShift.Tests.HospitalPresentationTests.ArtHasNoCollidersRigidbodiesOrAdditionalRendererBudget" methodname="ArtHasNoCollidersRigidbodiesOrAdditionalRendererBudget" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="522664308" result="Passed" start-time="2026-10-21 20:40:39Z" end-time="2026-10-21 20:40:39Z" duration="0.350925" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1148" name="DormantAndLockedAreasDoNotFireEvents" fullname="TheLastShift.Tests.HospitalPresentationTests.DormantAndLockedAreasDoNotFireEvents" methodname="DormantAndLockedAreasDoNotFireEvents" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="394322659" result="Passed" start-time="2026-10-21 20:40:39Z" end-time="2026-10-21 20:40:39Z" duration="0.316115" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1152" name="EventsNeverSetProgressionFlagsOrOpenOverlays" fullname="TheLastShift.Tests.HospitalPresentationTests.EventsNeverSetProgressionFlagsOrOpenOverlays" methodname="EventsNeverSetProgressionFlagsOrOpenOverlays" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="1148496610" result="Passed" start-time="2026-10-21 20:40:39Z" end-time="2026-10-21 20:40:40Z" duration="0.338987" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1143" name="EveryPreviousColliderKeepsPoseSizeAndActivation" fullname="TheLastShift.Tests.HospitalPresentationTests.EveryPreviousColliderKeepsPoseSizeAndActivation" methodname="EveryPreviousColliderKeepsPoseSizeAndActivation" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="251221101" result="Passed" start-time="2026-10-21 20:40:40Z" end-time="2026-10-21 20:40:40Z" duration="0.328268" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1142" name="ExistingSourcesAndTestsAreUnchanged" fullname="TheLastShift.Tests.HospitalPresentationTests.ExistingSourcesAndTestsAreUnchanged" methodname="ExistingSourcesAndTestsAreUnchanged" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="22917678" result="Passed" start-time="2026-10-21 20:40:40Z" end-time="2026-10-21 20:40:41Z" duration="0.915149" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1144" name="InteractionTransformsAndBoundsArePreserved" fullname="TheLastShift.Tests.HospitalPresentationTests.InteractionTransformsAndBoundsArePreserved" methodname="InteractionTransformsAndBoundsArePreserved" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="195498952" result="Passed" start-time="2026-10-21 20:40:41Z" end-time="2026-10-21 20:40:41Z" duration="0.450607" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1151" name="IsolationRequiresFlagAndFiresExactlyOnce" fullname="TheLastShift.Tests.HospitalPresentationTests.IsolationRequiresFlagAndFiresExactlyOnce" methodname="IsolationRequiresFlagAndFiresExactlyOnce" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="1011864585" result="Passed" start-time="2026-10-21 20:40:41Z" end-time="2026-10-21 20:40:42Z" duration="0.310664" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1150" name="LabRequiresRevealAndFiresExactlyOnce" fullname="TheLastShift.Tests.HospitalPresentationTests.LabRequiresRevealAndFiresExactlyOnce" methodname="LabRequiresRevealAndFiresExactlyOnce" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="701762018" result="Passed" start-time="2026-10-21 20:40:42Z" end-time="2026-10-21 20:40:42Z" duration="0.329240" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1146" name="NavMeshAssetIsByteIdenticalAndPatrolRemainsComplete" fullname="TheLastShift.Tests.HospitalPresentationTests.NavMeshAssetIsByteIdenticalAndPatrolRemainsComplete" methodname="NavMeshAssetIsByteIdenticalAndPatrolRemainsComplete" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="1335952831" result="Passed" start-time="2026-10-21 20:40:42Z" end-time="2026-10-21 20:40:42Z" duration="0.377891" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1155" name="OptionalAudioRemainsNullSafeAndSingleOwnersRemain" fullname="TheLastShift.Tests.HospitalPresentationTests.OptionalAudioRemainsNullSafeAndSingleOwnersRemain" methodname="OptionalAudioRemainsNullSafeAndSingleOwnersRemain" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="724041034" result="Passed" start-time="2026-10-21 20:40:42Z" end-time="2026-10-21 20:40:43Z" duration="0.309211" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1154" name="PresentationRestoresTheAuthoritativePoweredLight" fullname="TheLastShift.Tests.HospitalPresentationTests.PresentationRestoresTheAuthoritativePoweredLight" methodname="PresentationRestoresTheAuthoritativePoweredLight" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="1644971631" result="Passed" start-time="2026-10-21 20:40:43Z" end-time="2026-10-21 20:40:43Z" duration="0.309797" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1149" name="RevealRequiresPowerAndRemainsOneShot" fullname="TheLastShift.Tests.HospitalPresentationTests.RevealRequiresPowerAndRemainsOneShot" methodname="RevealRequiresPowerAndRemainsOneShot" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="1742652865" result="Passed" start-time="2026-10-21 20:40:43Z" end-time="2026-10-21 20:40:43Z" duration="0.348870" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1153" name="SceneReloadHasNoFiredEvents" fullname="TheLastShift.Tests.HospitalPresentationTests.SceneReloadHasNoFiredEvents" methodname="SceneReloadHasNoFiredEvents" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="493764590" result="Passed" start-time="2026-10-21 20:40:43Z" end-time="2026-10-21 20:40:44Z" duration="0.502866" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1156" name="SerializedEventReferencesAndSceneScriptsAreValid" fullname="TheLastShift.Tests.HospitalPresentationTests.SerializedEventReferencesAndSceneScriptsAreValid" methodname="SerializedEventReferencesAndSceneScriptsAreValid" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="131266975" result="Passed" start-time="2026-10-21 20:40:44Z" end-time="2026-10-21 20:40:44Z" duration="0.491779" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1147" name="WatcherRootPerceptionAndBodyCollisionRemainSeparate" fullname="TheLastShift.Tests.HospitalPresentationTests.WatcherRootPerceptionAndBodyCollisionRemainSeparate" methodname="WatcherRootPerceptionAndBodyCollisionRemainSeparate" classname="TheLastShift.Tests.HospitalPresentationTests" runstate="Runnable" seed="657302740" result="Passed" start-time="2026-10-21 20:40:44Z" end-time="2026-10-21 20:40:45Z" duration="0.327707" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1157" name="InteractionInventoryTests" fullname="TheLastShift.Tests.InteractionInventoryTests" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.263276" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1173" name="DestroyedTargetAndMissingCamera_AreSafe" fullname="TheLastShift.Tests.InteractionInventoryTests.DestroyedTargetAndMissingCamera_AreSafe" methodname="DestroyedTargetAndMissingCamera_AreSafe" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="2146060674" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.006381" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1176" name="DisabledInteraction_CannotCollect" fullname="TheLastShift.Tests.InteractionInventoryTests.DisabledInteraction_CannotCollect" methodname="DisabledInteraction_CannotCollect" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1364194656" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001714" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1159" name="DuplicateStableId_IsRejectedWithoutChangeEvent" fullname="TheLastShift.Tests.InteractionInventoryTests.DuplicateStableId_IsRejectedWithoutChangeEvent" methodname="DuplicateStableId_IsRejectedWithoutChangeEvent" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1616641377" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.002206" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1171" name="DuplicateWorldPickup_DoesNotConsumeOnFailedAdd" fullname="TheLastShift.Tests.InteractionInventoryTests.DuplicateWorldPickup_DoesNotConsumeOnFailedAdd" methodname="DuplicateWorldPickup_DoesNotConsumeOnFailedAdd" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1365989059" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.002356" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1174" name="Flashlight_RejectsToggleWithoutOwnership" fullname="TheLastShift.Tests.InteractionInventoryTests.Flashlight_RejectsToggleWithoutOwnership" methodname="Flashlight_RejectsToggleWithoutOwnership" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="158860039" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001706" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1175" name="Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight" fullname="TheLastShift.Tests.InteractionInventoryTests.Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight" methodname="Flashlight_TogglesAfterOwnershipAndSuspendsInputWithoutLosingLight" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="53894744" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.002326" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1172" name="FocusedTarget_IsRecheckedAfterMovingOutOfRange" fullname="TheLastShift.Tests.InteractionInventoryTests.FocusedTarget_IsRecheckedAfterMovingOutOfRange" methodname="FocusedTarget_IsRecheckedAfterMovingOutOfRange" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="979274556" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.002255" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1178" name="HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring" fullname="TheLastShift.Tests.InteractionInventoryTests.HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring" methodname="HospitalScene_HasFiveOwnedPickupsAndExplicitPlayerWiring" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1224082405" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.209019" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1163" name="Inventory_SurvivesComponentAndObjectSuspension" fullname="TheLastShift.Tests.InteractionInventoryTests.Inventory_SurvivesComponentAndObjectSuspension" methodname="Inventory_SurvivesComponentAndObjectSuspension" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="891701677" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001124" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1169" name="NearestWall_PreventsInteractionWithPickupBehindIt" fullname="TheLastShift.Tests.InteractionInventoryTests.NearestWall_PreventsInteractionWithPickupBehindIt" methodname="NearestWall_PreventsInteractionWithPickupBehindIt" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="546595285" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.002121" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1161" name="NullEmptyAndDestroyedItems_AreSafelyRejected" fullname="TheLastShift.Tests.InteractionInventoryTests.NullEmptyAndDestroyedItems_AreSafelyRejected" methodname="NullEmptyAndDestroyedItems_AreSafelyRejected" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1218341112" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001387" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1160" name="OwnershipQuery_UsesExactStableIds" fullname="TheLastShift.Tests.InteractionInventoryTests.OwnershipQuery_UsesExactStableIds" methodname="OwnershipQuery_UsesExactStableIds" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1864075673" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001198" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1170" name="Pickup_ResolvesParentAndConsumesOnlyOnce" fullname="TheLastShift.Tests.InteractionInventoryTests.Pickup_ResolvesParentAndConsumesOnlyOnce" methodname="Pickup_ResolvesParentAndConsumesOnlyOnce" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1985622361" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001746" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1168" name="Raycast_EnforcesMaximumRangeAtColliderSurface" fullname="TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.007499" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1164" name="Raycast_EnforcesMaximumRangeAtColliderSurface(2.4f,True)" fullname="TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.4f,True)" methodname="Raycast_EnforcesMaximumRangeAtColliderSurface" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="513125371" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.002192" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1165" name="Raycast_EnforcesMaximumRangeAtColliderSurface(2.59f,True)" fullname="TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.59f,True)" methodname="Raycast_EnforcesMaximumRangeAtColliderSurface" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1668781245" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001327" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1166" name="Raycast_EnforcesMaximumRangeAtColliderSurface(2.61f,False)" fullname="TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(2.61f,False)" methodname="Raycast_EnforcesMaximumRangeAtColliderSurface" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1394995837" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001486" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1167" name="Raycast_EnforcesMaximumRangeAtColliderSurface(3.0f,False)" fullname="TheLastShift.Tests.InteractionInventoryTests.Raycast_EnforcesMaximumRangeAtColliderSurface(3.0f,False)" methodname="Raycast_EnforcesMaximumRangeAtColliderSurface" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="718480557" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001051" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1162" name="ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates" fullname="TheLastShift.Tests.InteractionInventoryTests.ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates" methodname="ReadOnlyItems_CannotBeMutatedAndRetainLiveUpdates" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1204787372" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.003012" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1177" name="RequiredDefinitionsAndNewInputBindings_AreConfigured" fullname="TheLastShift.Tests.InteractionInventoryTests.RequiredDefinitionsAndNewInputBindings_AreConfigured" methodname="RequiredDefinitionsAndNewInputBindings_AreConfigured" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="1137953323" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.007601" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1158" name="UniqueItem_AddsOnceAndNotifiesListeners" fullname="TheLastShift.Tests.InteractionInventoryTests.UniqueItem_AddsOnceAndNotifiesListeners" methodname="UniqueItem_AddsOnceAndNotifiesListeners" classname="TheLastShift.Tests.InteractionInventoryTests" runstate="Runnable" seed="825226488" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.001888" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1179" name="PlayerSelfOcclusionTests" fullname="TheLastShift.Tests.PlayerSelfOcclusionTests" classname="TheLastShift.Tests.PlayerSelfOcclusionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.199098" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1182" name="OwnedCollider_IsIgnoredButNearestWallStillBlocks" fullname="TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks" classname="TheLastShift.Tests.PlayerSelfOcclusionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.116397" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1180" name="OwnedCollider_IsIgnoredButNearestWallStillBlocks(False,True)" fullname="TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks(False,True)" methodname="OwnedCollider_IsIgnoredButNearestWallStillBlocks" classname="TheLastShift.Tests.PlayerSelfOcclusionTests" runstate="Runnable" seed="1594888154" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.004725" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1181" name="OwnedCollider_IsIgnoredButNearestWallStillBlocks(True,False)" fullname="TheLastShift.Tests.PlayerSelfOcclusionTests.OwnedCollider_IsIgnoredButNearestWallStillBlocks(True,False)" methodname="OwnedCollider_IsIgnoredButNearestWallStillBlocks" classname="TheLastShift.Tests.PlayerSelfOcclusionTests" runstate="Runnable" seed="1623323748" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.000979" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1183" name="ProgressionPuzzleTests" fullname="TheLastShift.Tests.ProgressionPuzzleTests" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" testcasecount="25" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:50Z" duration="5.222051" total="25" passed="25" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1211" name="AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider" fullname="TheLastShift.Tests.ProgressionPuzzleTests.AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider" methodname="AllSixDoors_ReuseFiveAuthoritativeAssetsAndExplicitProvider" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1038224599" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:45Z" duration="0.187888" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1206" name="CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation" fullname="TheLastShift.Tests.ProgressionPuzzleTests.CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation" methodname="CorrectKeypad_IsIdempotent_AndDoesNotUnlockIsolation" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="2070476271" result="Passed" start-time="2026-10-21 20:40:45Z" end-time="2026-10-21 20:40:46Z" duration="0.177036" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1194" name="CorrespondingFuseOnly_AndNoConsumption" fullname="TheLastShift.Tests.ProgressionPuzzleTests.CorrespondingFuseOnly_AndNoConsumption" methodname="CorrespondingFuseOnly_AndNoConsumption" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1112041092" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:46Z" duration="0.179866" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1195" name="DuplicateFuse_DoesNotPublishTwice" fullname="TheLastShift.Tests.ProgressionPuzzleTests.DuplicateFuse_DoesNotPublishTwice" methodname="DuplicateFuse_DoesNotPublishTwice" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1181035475" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:46Z" duration="0.209264" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1210" name="Existing104_StillRequiresSecurityKeycard" fullname="TheLastShift.Tests.ProgressionPuzzleTests.Existing104_StillRequiresSecurityKeycard" methodname="Existing104_StillRequiresSecurityKeycard" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1411472147" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:46Z" duration="0.186288" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1209" name="FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent" fullname="TheLastShift.Tests.ProgressionPuzzleTests.FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent" methodname="FinalExit_RequiresActualKeyAndPhysicalOpenBeforeEvent" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="561899790" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:46Z" duration="0.179574" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1196" name="Generator_RequiresInstallationNotJustOwnership" fullname="TheLastShift.Tests.ProgressionPuzzleTests.Generator_RequiresInstallationNotJustOwnership" methodname="Generator_RequiresInstallationNotJustOwnership" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1839976624" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:46Z" duration="0.183788" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1205" name="InvalidKeypad_DoesNotUnlock" fullname="TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:47Z" duration="0.953979" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1200" name="InvalidKeypad_DoesNotUnlock(&quot;&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(&quot;&quot;)" methodname="InvalidKeypad_DoesNotUnlock" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="706621558" result="Passed" start-time="2026-10-21 20:40:46Z" end-time="2026-10-21 20:40:47Z" duration="0.183088" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1201" name="InvalidKeypad_DoesNotUnlock(&quot;140&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(&quot;140&quot;)" methodname="InvalidKeypad_DoesNotUnlock" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="197413402" result="Passed" start-time="2026-10-21 20:40:47Z" end-time="2026-10-21 20:40:47Z" duration="0.176437" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1202" name="InvalidKeypad_DoesNotUnlock(&quot;14080&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(&quot;14080&quot;)" methodname="InvalidKeypad_DoesNotUnlock" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="651280454" result="Passed" start-time="2026-10-21 20:40:47Z" end-time="2026-10-21 20:40:47Z" duration="0.182623" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1203" name="InvalidKeypad_DoesNotUnlock(&quot;14a8&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(&quot;14a8&quot;)" methodname="InvalidKeypad_DoesNotUnlock" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1325474927" result="Passed" start-time="2026-10-21 20:40:47Z" end-time="2026-10-21 20:40:47Z" duration="0.207726" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1204" name="InvalidKeypad_DoesNotUnlock(&quot;0000&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.InvalidKeypad_DoesNotUnlock(&quot;0000&quot;)" methodname="InvalidKeypad_DoesNotUnlock" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="95131837" result="Passed" start-time="2026-10-21 20:40:47Z" end-time="2026-10-21 20:40:47Z" duration="0.201705" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1208" name="KeypadAndConsole_GateReal204And205WithoutConsumption" fullname="TheLastShift.Tests.ProgressionPuzzleTests.KeypadAndConsole_GateReal204And205WithoutConsumption" methodname="KeypadAndConsole_GateReal204And205WithoutConsumption" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1416290233" result="Passed" start-time="2026-10-21 20:40:47Z" end-time="2026-10-21 20:40:48Z" duration="0.204560" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1212" name="KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState" fullname="TheLastShift.Tests.ProgressionPuzzleTests.KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState" methodname="KeypadView_FourDigitLimitDeleteClearAndConfirmUseRealState" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="622742447" result="Passed" start-time="2026-10-21 20:40:48Z" end-time="2026-10-21 20:40:48Z" duration="0.217297" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1187" name="KnownFlag_ImplementsExistingProviderAndPublishesOnce" fullname="TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-21 20:40:48Z" end-time="2026-10-21 20:40:48Z" duration="0.607107" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1184" name="KnownFlag_ImplementsExistingProviderAndPublishesOnce(&quot;POWER_RESTORED&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(&quot;POWER_RESTORED&quot;)" methodname="KnownFlag_ImplementsExistingProviderAndPublishesOnce" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="475870293" result="Passed" start-time="2026-10-21 20:40:48Z" end-time="2026-10-21 20:40:48Z" duration="0.197941" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1185" name="KnownFlag_ImplementsExistingProviderAndPublishesOnce(&quot;KEYPAD_SOLVED&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(&quot;KEYPAD_SOLVED&quot;)" methodname="KnownFlag_ImplementsExistingProviderAndPublishesOnce" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1881707902" result="Passed" start-time="2026-10-21 20:40:48Z" end-time="2026-10-21 20:40:48Z" duration="0.196280" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1186" name="KnownFlag_ImplementsExistingProviderAndPublishesOnce(&quot;ISOLATION_UNLOCKED&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.KnownFlag_ImplementsExistingProviderAndPublishesOnce(&quot;ISOLATION_UNLOCKED&quot;)" methodname="KnownFlag_ImplementsExistingProviderAndPublishesOnce" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1973004480" result="Passed" start-time="2026-10-21 20:40:48Z" end-time="2026-10-21 20:40:48Z" duration="0.210222" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1193" name="MissingFuse_IsRejectedWithApprovedFeedback" fullname="TheLastShift.Tests.ProgressionPuzzleTests.MissingFuse_IsRejectedWithApprovedFeedback" methodname="MissingFuse_IsRejectedWithApprovedFeedback" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1204108894" result="Passed" start-time="2026-10-21 20:40:48Z" end-time="2026-10-21 20:40:49Z" duration="0.198350" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1207" name="Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores" fullname="TheLastShift.Tests.ProgressionPuzzleTests.Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores" methodname="Puzzle_BlocksAllGameplayAndOverlayStacking_AndEscapeRestores" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="16320212" result="Passed" start-time="2026-10-21 20:40:49Z" end-time="2026-10-21 20:40:49Z" duration="0.249033" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1199" name="StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks" fullname="TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-10-21 20:40:49Z" end-time="2026-10-21 20:40:49Z" duration="0.536517" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1197" name="StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(&quot;StairPowerGate_West&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(&quot;StairPowerGate_West&quot;)" methodname="StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1458637604" result="Passed" start-time="2026-10-21 20:40:49Z" end-time="2026-10-21 20:40:49Z" duration="0.239964" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1198" name="StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(&quot;StairPowerGate_East&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks(&quot;StairPowerGate_East&quot;)" methodname="StairLeaf_DeniesBeforePowerThenOpensAndNeverRelocks" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="240025362" result="Passed" start-time="2026-10-21 20:40:49Z" end-time="2026-10-21 20:40:49Z" duration="0.295186" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1192" name="UnknownFlag_CannotBeStored" fullname="TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 20:40:49Z" end-time="2026-10-21 20:40:50Z" duration="0.843107" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1188" name="UnknownFlag_CannotBeStored(null)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(null)" methodname="UnknownFlag_CannotBeStored" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="1355787461" result="Passed" start-time="2026-10-21 20:40:49Z" end-time="2026-10-21 20:40:50Z" duration="0.208206" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1189" name="UnknownFlag_CannotBeStored(&quot;&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(&quot;&quot;)" methodname="UnknownFlag_CannotBeStored" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="503557840" result="Passed" start-time="2026-10-21 20:40:50Z" end-time="2026-10-21 20:40:50Z" duration="0.220235" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1190" name="UnknownFlag_CannotBeStored(&quot;KEY PAD_SOLVED&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(&quot;KEY PAD_SOLVED&quot;)" methodname="UnknownFlag_CannotBeStored" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="864846734" result="Passed" start-time="2026-10-21 20:40:50Z" end-time="2026-10-21 20:40:50Z" duration="0.199893" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1191" name="UnknownFlag_CannotBeStored(&quot;escape_key&quot;)" fullname="TheLastShift.Tests.ProgressionPuzzleTests.UnknownFlag_CannotBeStored(&quot;escape_key&quot;)" methodname="UnknownFlag_CannotBeStored" classname="TheLastShift.Tests.ProgressionPuzzleTests" runstate="Runnable" seed="2074143890" result="Passed" start-time="2026-10-21 20:40:50Z" end-time="2026-10-21 20:40:50Z" duration="0.212512" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1213" name="UIInventoryInspectTests" fullname="TheLastShift.Tests.UIInventoryInspectTests" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-10-21 20:40:50Z" end-time="2026-10-21 20:40:54Z" duration="3.748465" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1218" name="ConflictingTransitions_AreRejected" fullname="TheLastShift.Tests.UIInventoryInspectTests.ConflictingTransitions_AreRejected" methodname="ConflictingTransitions_AreRejected" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="528888886" result="Passed" start-time="2026-10-21 20:40:50Z" end-time="2026-10-21 20:40:50Z" duration="0.187973" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1225" name="DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce" fullname="TheLastShift.Tests.UIInventoryInspectTests.DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce" methodname="DocumentRepeatRead_GrantsRelatedItemAndFirstReadOnlyOnce" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1872642389" result="Passed" start-time="2026-10-21 20:40:50Z" end-time="2026-10-21 20:40:51Z" duration="0.183884" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1224" name="EmptyInventory_ShowsEmptyStateAndNoOwnedSlots" fullname="TheLastShift.Tests.UIInventoryInspectTests.EmptyInventory_ShowsEmptyStateAndNoOwnedSlots" methodname="EmptyInventory_ShowsEmptyStateAndNoOwnedSlots" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="957032334" result="Passed" start-time="2026-10-21 20:40:51Z" end-time="2026-10-21 20:40:51Z" duration="0.181530" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1216" name="GameplayToInspect_BindsTitleAndBody" fullname="TheLastShift.Tests.UIInventoryInspectTests.GameplayToInspect_BindsTitleAndBody" methodname="GameplayToInspect_BindsTitleAndBody" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="2093637696" result="Passed" start-time="2026-10-21 20:40:51Z" end-time="2026-10-21 20:40:51Z" duration="0.189066" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1214" name="GameplayToInventory_SuspendsInputsButPreservesControllerAndPose" fullname="TheLastShift.Tests.UIInventoryInspectTests.GameplayToInventory_SuspendsInputsButPreservesControllerAndPose" methodname="GameplayToInventory_SuspendsInputsButPreservesControllerAndPose" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="779634231" result="Passed" start-time="2026-10-21 20:40:51Z" end-time="2026-10-21 20:40:51Z" duration="0.189524" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1217" name="InspectEscape_ClosesOnlyTheActiveOverlay" fullname="TheLastShift.Tests.UIInventoryInspectTests.InspectEscape_ClosesOnlyTheActiveOverlay" methodname="InspectEscape_ClosesOnlyTheActiveOverlay" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1001024135" result="Passed" start-time="2026-10-21 20:40:51Z" end-time="2026-10-21 20:40:51Z" duration="0.194880" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1223" name="Inventory_DisplaysOnlyOwnedItems" fullname="TheLastShift.Tests.UIInventoryInspectTests.Inventory_DisplaysOnlyOwnedItems" methodname="Inventory_DisplaysOnlyOwnedItems" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="267402718" result="Passed" start-time="2026-10-21 20:40:51Z" end-time="2026-10-21 20:40:52Z" duration="0.183805" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1220" name="InventoryEscape_RestoresGameplay" fullname="TheLastShift.Tests.UIInventoryInspectTests.InventoryEscape_RestoresGameplay" methodname="InventoryEscape_RestoresGameplay" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1905721542" result="Passed" start-time="2026-10-21 20:40:52Z" end-time="2026-10-21 20:40:52Z" duration="0.186685" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1215" name="InventoryTab_ReturnsToGameplayAndRestoresInputs" fullname="TheLastShift.Tests.UIInventoryInspectTests.InventoryTab_ReturnsToGameplayAndRestoresInputs" methodname="InventoryTab_ReturnsToGameplayAndRestoresInputs" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1121978296" result="Passed" start-time="2026-10-21 20:40:52Z" end-time="2026-10-21 20:40:52Z" duration="0.183905" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1227" name="MissingIcon_UsesVisibleFallback" fullname="TheLastShift.Tests.UIInventoryInspectTests.MissingIcon_UsesVisibleFallback" methodname="MissingIcon_UsesVisibleFallback" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="560007589" result="Passed" start-time="2026-10-21 20:40:52Z" end-time="2026-10-21 20:40:52Z" duration="0.177721" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1230" name="NewUIBindings_PreserveGameplayEAndF" fullname="TheLastShift.Tests.UIInventoryInspectTests.NewUIBindings_PreserveGameplayEAndF" methodname="NewUIBindings_PreserveGameplayEAndF" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="2033036803" result="Passed" start-time="2026-10-21 20:40:52Z" end-time="2026-10-21 20:40:52Z" duration="0.198195" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1222" name="Overlay_BlocksFlashlightToggleWithoutExtinguishingIt" fullname="TheLastShift.Tests.UIInventoryInspectTests.Overlay_BlocksFlashlightToggleWithoutExtinguishingIt" methodname="Overlay_BlocksFlashlightToggleWithoutExtinguishingIt" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1883378415" result="Passed" start-time="2026-10-21 20:40:52Z" end-time="2026-10-21 20:40:53Z" duration="0.196196" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1221" name="Overlay_BlocksGameplayInteraction" fullname="TheLastShift.Tests.UIInventoryInspectTests.Overlay_BlocksGameplayInteraction" methodname="Overlay_BlocksGameplayInteraction" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="793814189" result="Passed" start-time="2026-10-21 20:40:53Z" end-time="2026-10-21 20:40:53Z" duration="0.178924" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1232" name="Overlay_PreservesPriorDisabledGameplayInputs" fullname="TheLastShift.Tests.UIInventoryInspectTests.Overlay_PreservesPriorDisabledGameplayInputs" methodname="Overlay_PreservesPriorDisabledGameplayInputs" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1026299018" result="Passed" start-time="2026-10-21 20:40:53Z" end-time="2026-10-21 20:40:53Z" duration="0.173845" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1231" name="Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait" fullname="TheLastShift.Tests.UIInventoryInspectTests.Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait" methodname="Photograph_UsesExplicitPlaceholderAndNoUnapprovedPortrait" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1128968026" result="Passed" start-time="2026-10-21 20:40:53Z" end-time="2026-10-21 20:40:53Z" duration="0.188590" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1229" name="SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases" fullname="TheLastShift.Tests.UIInventoryInspectTests.SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases" methodname="SingleEventSystem_UsesPersistentInputSystemActionsAndTwoCanvases" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1097415591" result="Passed" start-time="2026-10-21 20:40:53Z" end-time="2026-10-21 20:40:53Z" duration="0.194603" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1228" name="SlotButtonSelection_UpdatesNameAndDescription" fullname="TheLastShift.Tests.UIInventoryInspectTests.SlotButtonSelection_UpdatesNameAndDescription" methodname="SlotButtonSelection_UpdatesNameAndDescription" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="2079518233" result="Passed" start-time="2026-10-21 20:40:53Z" end-time="2026-10-21 20:40:53Z" duration="0.183720" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1219" name="TabDuringInspect_IsIgnored" fullname="TheLastShift.Tests.UIInventoryInspectTests.TabDuringInspect_IsIgnored" methodname="TabDuringInspect_IsIgnored" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="125623832" result="Passed" start-time="2026-10-21 20:40:53Z" end-time="2026-10-21 20:40:54Z" duration="0.189343" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1233" name="TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges" fullname="TheLastShift.Tests.UIInventoryInspectTests.TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges" methodname="TransparencyAndScrollRect_AreConfiguredWithinApprovedRanges" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="2034101245" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.198880" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1226" name="VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue" fullname="TheLastShift.Tests.UIInventoryInspectTests.VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue" methodname="VietnameseDocuments_PreserveApprovedStoryAndIncidentDatePuzzleClue" classname="TheLastShift.Tests.UIInventoryInspectTests" runstate="Runnable" seed="1919286471" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.178226" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1234" name="WatcherChaseTests" fullname="TheLastShift.Tests.WatcherChaseTests" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:55Z" duration="0.841671" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1235" name="AlertToChase_IsExplicitAndBelowPlayerSprintSpeed" fullname="TheLastShift.Tests.WatcherChaseTests.AlertToChase_IsExplicitAndBelowPlayerSprintSpeed" methodname="AlertToChase_IsExplicitAndBelowPlayerSprintSpeed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1438140691" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.006947" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1245" name="Caught_IsTerminalAndPublishesOnlyOnce" fullname="TheLastShift.Tests.WatcherChaseTests.Caught_IsTerminalAndPublishesOnlyOnce" methodname="Caught_IsTerminalAndPublishesOnlyOnce" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="310605940" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.002607" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1242" name="Caught_RejectsDistanceOutsideConfiguredRadius" fullname="TheLastShift.Tests.WatcherChaseTests.Caught_RejectsDistanceOutsideConfiguredRadius" methodname="Caught_RejectsDistanceOutsideConfiguredRadius" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="737708398" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.002130" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1241" name="Caught_RequiresActiveChase" fullname="TheLastShift.Tests.WatcherChaseTests.Caught_RequiresActiveChase" methodname="Caught_RequiresActiveChase" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1687824740" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.001891" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1243" name="ClosedDoor_BlocksCaughtEvenInsideRadius" fullname="TheLastShift.Tests.WatcherChaseTests.ClosedDoor_BlocksCaughtEvenInsideRadius" methodname="ClosedDoor_BlocksCaughtEvenInsideRadius" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="755174284" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.002129" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1251" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:55Z" duration="0.806686" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1247" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Gameplay)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="2068944759" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.188067" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1248" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inventory)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="172727942" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:54Z" duration="0.170584" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1249" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Inspect)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="509424674" result="Passed" start-time="2026-10-21 20:40:54Z" end-time="2026-10-21 20:40:55Z" duration="0.177006" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1250" name="GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)" fullname="TheLastShift.Tests.WatcherChaseTests.GameOver_TakesOverAnyOverlayAndCannotBeDismissed(Puzzle)" methodname="GameOver_TakesOverAnyOverlayAndCannotBeDismissed" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1272775771" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.173911" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1237" name="HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter" fullname="TheLastShift.Tests.WatcherChaseTests.HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter" methodname="HiddenMovement_DoesNotUpdateLastKnownOrSearchCenter" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1404766917" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.004189" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1246" name="MissingTarget_CannotCatch" fullname="TheLastShift.Tests.WatcherChaseTests.MissingTarget_CannotCatch" methodname="MissingTarget_CannotCatch" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1401543134" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001474" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1236" name="ObservedPosition_IsPlayerGroundPosition" fullname="TheLastShift.Tests.WatcherChaseTests.ObservedPosition_IsPlayerGroundPosition" methodname="ObservedPosition_IsPlayerGroundPosition" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="457804766" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001507" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1244" name="SeparateFloor_BlocksCaughtDespiteSameXZ" fullname="TheLastShift.Tests.WatcherChaseTests.SeparateFloor_BlocksCaughtDespiteSameXZ" methodname="SeparateFloor_BlocksCaughtDespiteSameXZ" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1505844474" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001369" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1239" name="UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol" fullname="TheLastShift.Tests.WatcherChaseTests.UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol" methodname="UnreachablePursuit_EntersBoundedSearchThenReturnsToPatrol" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="314180430" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001241" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1240" name="VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation" fullname="TheLastShift.Tests.WatcherChaseTests.VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation" methodname="VisibleButUnreachableTarget_DoesNotCauseSearchChaseOscillation" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="1246684048" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001680" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1238" name="VisibleMovement_UpdatesLastKnownBeforeNavigationDecision" fullname="TheLastShift.Tests.WatcherChaseTests.VisibleMovement_UpdatesLastKnownBeforeNavigationDecision" methodname="VisibleMovement_UpdatesLastKnownBeforeNavigationDecision" classname="TheLastShift.Tests.WatcherChaseTests" runstate="Runnable" seed="795215368" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001615" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1252" name="WatcherFoundationTests" fullname="TheLastShift.Tests.WatcherFoundationTests" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.334325" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1254" name="Activation_IsOneTime_AndSixApprovedStatesExist" fullname="TheLastShift.Tests.WatcherFoundationTests.Activation_IsOneTime_AndSixApprovedStatesExist" methodname="Activation_IsOneTime_AndSixApprovedStatesExist" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="440572751" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.004500" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1268" name="ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol" fullname="TheLastShift.Tests.WatcherFoundationTests.ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol" methodname="ConfirmedSight_EntersAlert_ThenChaseSearchReturnsToPatrol" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1867432933" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.002643" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1253" name="DormantStartup_DoesNotRequestMovementOrPerception" fullname="TheLastShift.Tests.WatcherFoundationTests.DormantStartup_DoesNotRequestMovementOrPerception" methodname="DormantStartup_DoesNotRequestMovementOrPerception" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1152565116" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.002182" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1257" name="ExitedUnpoweredRoom_WaitsForNextRealEntry" fullname="TheLastShift.Tests.WatcherFoundationTests.ExitedUnpoweredRoom_WaitsForNextRealEntry" methodname="ExitedUnpoweredRoom_WaitsForNextRealEntry" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1750820306" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.002878" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1265" name="Floor_BlocksCrossFloorDetection" fullname="TheLastShift.Tests.WatcherFoundationTests.Floor_BlocksCrossFloorDetection" methodname="Floor_BlocksCrossFloorDetection" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1860417952" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.002146" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1266" name="InterruptedSight_ResetsConfirmation" fullname="TheLastShift.Tests.WatcherFoundationTests.InterruptedSight_ResetsConfirmation" methodname="InterruptedSight_ResetsConfirmation" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="616076869" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001365" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1269" name="InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop" fullname="TheLastShift.Tests.WatcherFoundationTests.InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop" methodname="InvalidNavigation_RetriesWithoutDestinationSpamOrInfiniteLoop" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1633456839" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.007453" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Watcher: Agent chưa nằm trên NavMesh.
+]]></output>
+            </test-case>
+            <test-case id="1267" name="MissingPlayer_IsSafe" fullname="TheLastShift.Tests.WatcherFoundationTests.MissingPlayer_IsSafe" methodname="MissingPlayer_IsSafe" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1613612363" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001891" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1259" name="Perception_InRangeForwardRequiresConfirmation" fullname="TheLastShift.Tests.WatcherFoundationTests.Perception_InRangeForwardRequiresConfirmation" methodname="Perception_InRangeForwardRequiresConfirmation" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1580071431" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001416" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1263" name="Perception_RejectsOutsideFovOrRange" fullname="TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.077715" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1260" name="Perception_RejectsOutsideFovOrRange(0,-4)" fullname="TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(0,-4)" methodname="Perception_RejectsOutsideFovOrRange" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1072833881" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.002485" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1261" name="Perception_RejectsOutsideFovOrRange(4,1)" fullname="TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(4,1)" methodname="Perception_RejectsOutsideFovOrRange" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1264008532" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001406" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1262" name="Perception_RejectsOutsideFovOrRange(0,12)" fullname="TheLastShift.Tests.WatcherFoundationTests.Perception_RejectsOutsideFovOrRange(0,12)" methodname="Perception_RejectsOutsideFovOrRange" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="2124576002" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001261" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1256" name="PowerAlone_DoesNotActivateWithoutRoomEntry" fullname="TheLastShift.Tests.WatcherFoundationTests.PowerAlone_DoesNotActivateWithoutRoomEntry" methodname="PowerAlone_DoesNotActivateWithoutRoomEntry" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="400213824" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.002153" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1258" name="Reveal_RejectsNonPlayerCollider" fullname="TheLastShift.Tests.WatcherFoundationTests.Reveal_RejectsNonPlayerCollider" methodname="Reveal_RejectsNonPlayerCollider" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="1304801946" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001775" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1255" name="Reveal_RequiresPowerWhileInside" fullname="TheLastShift.Tests.WatcherFoundationTests.Reveal_RequiresPowerWhileInside" methodname="Reveal_RequiresPowerWhileInside" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="904996113" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001708" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1271" name="SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData" fullname="TheLastShift.Tests.WatcherFoundationTests.SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData" methodname="SavedScene_HasOneHarmlessWatcherSixPointsAndBakedFloorTwoData" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="345257779" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.214028" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1270" name="SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder" fullname="TheLastShift.Tests.WatcherFoundationTests.SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder" methodname="SerializedPatrolList_AdvancesCyclicallyWithoutChildOrder" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="395293791" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.003192" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1264" name="SolidWallOrClosedDoor_BlocksSight" fullname="TheLastShift.Tests.WatcherFoundationTests.SolidWallOrClosedDoor_BlocksSight" methodname="SolidWallOrClosedDoor_BlocksSight" classname="TheLastShift.Tests.WatcherFoundationTests" runstate="Runnable" seed="2121945350" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.001874" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1272" name="WatcherPresentation07ATests" fullname="TheLastShift.Tests.WatcherPresentation07ATests" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:41:00Z" duration="5.073854" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1287" name="AlertReactionAndSearchScanAreDistinctWithoutWalking" fullname="TheLastShift.Tests.WatcherPresentation07ATests.AlertReactionAndSearchScanAreDistinctWithoutWalking" methodname="AlertReactionAndSearchScanAreDistinctWithoutWalking" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="907997517" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:55Z" duration="0.239686" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1288" name="CaughtReachesVisuallyWithoutMovingRootOrEmittingSteps" fullname="TheLastShift.Tests.WatcherPresentation07ATests.CaughtReachesVisuallyWithoutMovingRootOrEmittingSteps" methodname="CaughtReachesVisuallyWithoutMovingRootOrEmittingSteps" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="94011089" result="Passed" start-time="2026-10-21 20:40:55Z" end-time="2026-10-21 20:40:56Z" duration="0.183905" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1284" name="ChaseCadenceIsFasterThanPatrolAtActualSpeeds" fullname="TheLastShift.Tests.WatcherPresentation07ATests.ChaseCadenceIsFasterThanPatrolAtActualSpeeds" methodname="ChaseCadenceIsFasterThanPatrolAtActualSpeeds" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="539160741" result="Passed" start-time="2026-10-21 20:40:56Z" end-time="2026-10-21 20:40:56Z" duration="0.323461" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1285" name="ChaseToSearchDoesNotSnapTheLimbPose" fullname="TheLastShift.Tests.WatcherPresentation07ATests.ChaseToSearchDoesNotSnapTheLimbPose" methodname="ChaseToSearchDoesNotSnapTheLimbPose" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="17348361" result="Passed" start-time="2026-10-21 20:40:56Z" end-time="2026-10-21 20:40:56Z" duration="0.210949" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1282" name="DormantHasNoWalkCycleEvenWithAStaleVelocity" fullname="TheLastShift.Tests.WatcherPresentation07ATests.DormantHasNoWalkCycleEvenWithAStaleVelocity" methodname="DormantHasNoWalkCycleEvenWithAStaleVelocity" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="1805855561" result="Passed" start-time="2026-10-21 20:40:56Z" end-time="2026-10-21 20:40:56Z" duration="0.236166" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1289" name="FeetRemainAboveTheBindFloorThroughAllGaitPhases" fullname="TheLastShift.Tests.WatcherPresentation07ATests.FeetRemainAboveTheBindFloorThroughAllGaitPhases" methodname="FeetRemainAboveTheBindFloorThroughAllGaitPhases" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="535922906" result="Passed" start-time="2026-10-21 20:40:56Z" end-time="2026-10-21 20:40:57Z" duration="0.231938" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1273" name="InitializesOneCachedRuntimeMeshWithoutChangingTheAuthoredAsset" fullname="TheLastShift.Tests.WatcherPresentation07ATests.InitializesOneCachedRuntimeMeshWithoutChangingTheAuthoredAsset" methodname="InitializesOneCachedRuntimeMeshWithoutChangingTheAuthoredAsset" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="2118180836" result="Passed" start-time="2026-10-21 20:40:57Z" end-time="2026-10-21 20:40:58Z" duration="1.513657" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1291" name="OptionalMovementAudioIsNullSafeAndHasOneOwner" fullname="TheLastShift.Tests.WatcherPresentation07ATests.OptionalMovementAudioIsNullSafeAndHasOneOwner" methodname="OptionalMovementAudioIsNullSafeAndHasOneOwner" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="1566089643" result="Passed" start-time="2026-10-21 20:40:58Z" end-time="2026-10-21 20:40:58Z" duration="0.162337" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1283" name="PatrolActuallyChangesBothArmAndLegVertices" fullname="TheLastShift.Tests.WatcherPresentation07ATests.PatrolActuallyChangesBothArmAndLegVertices" methodname="PatrolActuallyChangesBothArmAndLegVertices" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="2002958749" result="Passed" start-time="2026-10-21 20:40:58Z" end-time="2026-10-21 20:40:59Z" duration="0.216352" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1290" name="ResetRestoresBindPoseAndSessionCounters" fullname="TheLastShift.Tests.WatcherPresentation07ATests.ResetRestoresBindPoseAndSessionCounters" methodname="ResetRestoresBindPoseAndSessionCounters" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="537648008" result="Passed" start-time="2026-10-21 20:40:59Z" end-time="2026-10-21 20:40:59Z" duration="0.267132" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1281" name="RootAgentAndDetectionOriginNeverFollowVisualDeformation" fullname="TheLastShift.Tests.WatcherPresentation07ATests.RootAgentAndDetectionOriginNeverFollowVisualDeformation" methodname="RootAgentAndDetectionOriginNeverFollowVisualDeformation" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="1935795216" result="Passed" start-time="2026-10-21 20:40:59Z" end-time="2026-10-21 20:40:59Z" duration="0.225697" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1280" name="StateMappingDoesNotMutateAuthoritativeAI" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-10-21 20:40:59Z" end-time="2026-10-21 20:41:00Z" duration="0.990139" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1274" name="StateMappingDoesNotMutateAuthoritativeAI(Dormant)" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI(Dormant)" methodname="StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="677792821" result="Passed" start-time="2026-10-21 20:40:59Z" end-time="2026-10-21 20:40:59Z" duration="0.168267" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1275" name="StateMappingDoesNotMutateAuthoritativeAI(Patrol)" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI(Patrol)" methodname="StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="1185533743" result="Passed" start-time="2026-10-21 20:40:59Z" end-time="2026-10-21 20:40:59Z" duration="0.160445" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1276" name="StateMappingDoesNotMutateAuthoritativeAI(Alert)" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI(Alert)" methodname="StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="1895302631" result="Passed" start-time="2026-10-21 20:40:59Z" end-time="2026-10-21 20:41:00Z" duration="0.166273" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1277" name="StateMappingDoesNotMutateAuthoritativeAI(Chase)" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI(Chase)" methodname="StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="193274446" result="Passed" start-time="2026-10-21 20:41:00Z" end-time="2026-10-21 20:41:00Z" duration="0.160748" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1278" name="StateMappingDoesNotMutateAuthoritativeAI(Search)" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI(Search)" methodname="StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="631450271" result="Passed" start-time="2026-10-21 20:41:00Z" end-time="2026-10-21 20:41:00Z" duration="0.162487" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1279" name="StateMappingDoesNotMutateAuthoritativeAI(Caught)" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StateMappingDoesNotMutateAuthoritativeAI(Caught)" methodname="StateMappingDoesNotMutateAuthoritativeAI" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="509645832" result="Passed" start-time="2026-10-21 20:41:00Z" end-time="2026-10-21 20:41:00Z" duration="0.167461" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1286" name="StationaryWatcherNeverEmitsFootsteps" fullname="TheLastShift.Tests.WatcherPresentation07ATests.StationaryWatcherNeverEmitsFootsteps" methodname="StationaryWatcherNeverEmitsFootsteps" classname="TheLastShift.Tests.WatcherPresentation07ATests" runstate="Runnable" seed="1850461203" result="Passed" start-time="2026-10-21 20:41:00Z" end-time="2026-10-21 20:41:00Z" duration="0.266331" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

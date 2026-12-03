@@ -1,0 +1,27 @@
+{
+    "result": "BLOCKED: native moving skin penetrates actual doorway collider",
+    "clip": "FastCrawl",
+    "movementAuthority": "Temporary kinematic clearance probe, NOT a NavMeshAgent or AI",
+    "collider": "Doorway302_Jamb-1",
+    "primaryBone": "Elbow.L_23",
+    "originalScale": "(1.00, 1.00, 1.00)",
+    "startPhase": 0.625,
+    "lateralBias": 0.09000000357627869,
+    "normalizedTime": 3.760817527770996,
+    "movedMetres": 2.248887777328491,
+    "penetrationMetres": 0.021113526076078416,
+    "frame": 1870,
+    "vertex": 6824,
+    "verticesInside": 15,
+    "root": [
+        2.5899999141693117,
+        8.010000228881836,
+        0.7488877177238464
+    ],
+    "point": [
+        1.3767520189285279,
+        8.822473526000977,
+        1.3811135292053223
+    ],
+    "navPass": false
+}

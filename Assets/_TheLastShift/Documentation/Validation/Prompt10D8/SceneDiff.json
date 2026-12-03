@@ -1,0 +1,26 @@
+{
+  "beforeSha256": "a984f453421ddb75ed91dbafd0ec95ae9edab49206cb09de177206c58855e7cb",
+  "currentSha256": "e7a13e4cbc9d971cd2f4dd61e0fab6aa2b12cc6c3e8f7e43a0bde0de577d0638",
+  "finalSha256": "e7a13e4cbc9d971cd2f4dd61e0fab6aa2b12cc6c3e8f7e43a0bde0de577d0638",
+  "yamlBlocks": 5241,
+  "changedSceneBlocks": {
+    "415941717": {
+      "classId": "1001",
+      "delta": "--- \n\n+++ \n\n@@ -27 +27 @@\n\n-      value: -5.5\n+      value: -6.12\n@@ -35 +35 @@\n\n-      value: 8.25\n+      value: 6.45"
+    },
+    "415941722": {
+      "classId": "108",
+      "delta": "--- \n\n+++ \n\n@@ -13 +13 @@\n\n-  m_Range: 7\n+  m_Range: 5.2"
+    },
+    "4759895370118423336": {
+      "classId": "1001",
+      "delta": "--- \n\n+++ \n\n@@ -88,0 +89,4 @@\n\n+    - target: {fileID: 9110193750585787201, guid: 669b5b3fddbeddb4ab0c9a0a45f6a6a8, type: 3}\n+      propertyPath: 'm_Materials.Array.data[0]'\n+      value: \n+      objectReference: {fileID: 2100000, guid: d619b965ab5048e4d932a12c9921c670, type: 2}"
+    },
+    "976620506": {
+      "classId": "1001",
+      "delta": "--- \n\n+++ \n\n@@ -27 +27 @@\n\n-      value: -5.5\n+      value: -6.12\n@@ -35 +35 @@\n\n-      value: 8.25\n+      value: 6.45"
+    }
+  },
+  "otherCheckpointFilesChanged": [],
+  "temporaryTestSettingsDiff": []
+}

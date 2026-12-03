@@ -1,0 +1,321 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "ed9e048550b2478eb1ab2faaba192832",
+      "name": "Animals & Pets",
+      "slug": "animals-pets",
+      "uri": "https://api.sketchfab.com/v3/categories/ed9e048550b2478eb1ab2faaba192832",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/926733e187aa5a479aedd2581bffb3ea-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "2d643ff5ed03405b9c34ecdffff9d8d8",
+      "name": "Characters & Creatures",
+      "slug": "characters-creatures",
+      "uri": "https://api.sketchfab.com/v3/categories/2d643ff5ed03405b9c34ecdffff9d8d8",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/f778c3dbe6efa00a06c257762c0e27ef-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/2d643ff5ed03405b9c34ecdffff9d8d8/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/2d643ff5ed03405b9c34ecdffff9d8d8/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 21,
+  "createdAt": "2022-02-11T03:29:17.082305",
+  "embedUrl": "https://sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/embed",
+  "faceCount": 18164,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 534,
+  "name": "Lesser Cyclops Variant Rig",
+  "publishedAt": "2022-02-11T04:01:32.626524",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "forest",
+      "slug": "forest",
+      "uri": "https://api.sketchfab.com/v3/tags/forest"
+    },
+    {
+      "name": "monsters",
+      "slug": "monsters",
+      "uri": "https://api.sketchfab.com/v3/tags/monsters"
+    },
+    {
+      "name": "creatures",
+      "slug": "creatures",
+      "uri": "https://api.sketchfab.com/v3/tags/creatures"
+    },
+    {
+      "name": "rig",
+      "slug": "rig",
+      "uri": "https://api.sketchfab.com/v3/tags/rig"
+    },
+    {
+      "name": "cyclops",
+      "slug": "cyclops",
+      "uri": "https://api.sketchfab.com/v3/tags/cyclops"
+    },
+    {
+      "name": "mutant",
+      "slug": "mutant",
+      "uri": "https://api.sketchfab.com/v3/tags/mutant"
+    },
+    {
+      "name": "giants",
+      "slug": "giants",
+      "uri": "https://api.sketchfab.com/v3/tags/giants"
+    },
+    {
+      "name": "giant",
+      "slug": "giant",
+      "uri": "https://api.sketchfab.com/v3/tags/giant"
+    },
+    {
+      "name": "mutants",
+      "slug": "mutants",
+      "uri": "https://api.sketchfab.com/v3/tags/mutants"
+    },
+    {
+      "name": "charactermodel",
+      "slug": "charactermodel",
+      "uri": "https://api.sketchfab.com/v3/tags/charactermodel"
+    },
+    {
+      "name": "creaturedesign",
+      "slug": "creaturedesign",
+      "uri": "https://api.sketchfab.com/v3/tags/creaturedesign"
+    },
+    {
+      "name": "horrorgame",
+      "slug": "horrorgame",
+      "uri": "https://api.sketchfab.com/v3/tags/horrorgame"
+    },
+    {
+      "name": "horrors",
+      "slug": "horrors",
+      "uri": "https://api.sketchfab.com/v3/tags/horrors"
+    },
+    {
+      "name": "fantasy-gameasset",
+      "slug": "fantasy-gameasset",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasy-gameasset"
+    },
+    {
+      "name": "fantasyart",
+      "slug": "fantasyart",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasyart"
+    },
+    {
+      "name": "fantasycreature",
+      "slug": "fantasycreature",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasycreature"
+    },
+    {
+      "name": "rigged_model",
+      "slug": "rigged_model",
+      "uri": "https://api.sketchfab.com/v3/tags/rigged_model"
+    },
+    {
+      "name": "fantasycharacter",
+      "slug": "fantasycharacter",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasycharacter"
+    },
+    {
+      "name": "rigged-character",
+      "slug": "rigged-character",
+      "uri": "https://api.sketchfab.com/v3/tags/rigged-character"
+    },
+    {
+      "name": "horrormovie",
+      "slug": "horrormovie",
+      "uri": "https://api.sketchfab.com/v3/tags/horrormovie"
+    },
+    {
+      "name": "creature-concept",
+      "slug": "creature-concept",
+      "uri": "https://api.sketchfab.com/v3/tags/creature-concept"
+    },
+    {
+      "name": "horrorgamecharacter",
+      "slug": "horrorgamecharacter",
+      "uri": "https://api.sketchfab.com/v3/tags/horrorgamecharacter"
+    },
+    {
+      "name": "monster-fantasy",
+      "slug": "monster-fantasy",
+      "uri": "https://api.sketchfab.com/v3/tags/monster-fantasy"
+    },
+    {
+      "name": "character",
+      "slug": "character",
+      "uri": "https://api.sketchfab.com/v3/tags/character"
+    },
+    {
+      "name": "characters",
+      "slug": "characters",
+      "uri": "https://api.sketchfab.com/v3/tags/characters"
+    },
+    {
+      "name": "creature",
+      "slug": "creature",
+      "uri": "https://api.sketchfab.com/v3/tags/creature"
+    },
+    {
+      "name": "monster",
+      "slug": "monster",
+      "uri": "https://api.sketchfab.com/v3/tags/monster"
+    },
+    {
+      "name": "characterdesign",
+      "slug": "characterdesign",
+      "uri": "https://api.sketchfab.com/v3/tags/characterdesign"
+    },
+    {
+      "name": "fantasy",
+      "slug": "fantasy",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasy"
+    },
+    {
+      "name": "rigged",
+      "slug": "rigged",
+      "uri": "https://api.sketchfab.com/v3/tags/rigged"
+    },
+    {
+      "name": "horror",
+      "slug": "horror",
+      "uri": "https://api.sketchfab.com/v3/tags/horror"
+    },
+    {
+      "name": "mutant_creatures",
+      "slug": "mutant_creatures",
+      "uri": "https://api.sketchfab.com/v3/tags/mutant_creatures"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "8b0eadf0be5045628d95808420a05c6b",
+        "width": 1920,
+        "height": 1080,
+        "size": 95628,
+        "url": "https://media.sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/thumbnails/92b7cf82a15147018444f8727db14a91/496931462da4440baf4e20315fdc7ca7.jpeg"
+      },
+      {
+        "uid": "d4bdc356b94442dd977237f16a179f32",
+        "width": 1024,
+        "height": 576,
+        "size": 26570,
+        "url": "https://media.sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/thumbnails/92b7cf82a15147018444f8727db14a91/a3cb0dff5e2944d586be8653a27c2b27.jpeg"
+      },
+      {
+        "uid": "3ffa8229990644ebafce396538166279",
+        "width": 720,
+        "height": 405,
+        "size": 14826,
+        "url": "https://media.sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/thumbnails/92b7cf82a15147018444f8727db14a91/d8e367ea74ac4d89a81c4fa195459829.jpeg"
+      },
+      {
+        "uid": "d86236282f6a44c0b67256e5784821e4",
+        "width": 256,
+        "height": 144,
+        "size": 3070,
+        "url": "https://media.sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/thumbnails/92b7cf82a15147018444f8727db14a91/068232f3c16c43e58830b7f83e66d6d0.jpeg"
+      },
+      {
+        "uid": "3e227adc036145c1a88ff779246ba4e6",
+        "width": 64,
+        "height": 36,
+        "size": 876,
+        "url": "https://media.sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/thumbnails/92b7cf82a15147018444f8727db14a91/c802a451906a40f8b92799673f7c6497.jpeg"
+      }
+    ]
+  },
+  "uid": "40d31731af1b46b59addd81ed5750db0",
+  "uri": "https://api.sketchfab.com/v3/models/40d31731af1b46b59addd81ed5750db0",
+  "user": {
+    "uid": "e4b08c304d9944f6b03239582494254b",
+    "username": "SuperKapoo913",
+    "displayName": "DM-913",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/SuperKapoo913",
+    "avatar": {
+      "uid": "bc09f2ecb9894c6687a29dd35f91ecab",
+      "uri": "https://api.sketchfab.com/v3/avatars/bc09f2ecb9894c6687a29dd35f91ecab",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1097,
+          "url": "https://media.sketchfab.com/avatars/bc09f2ecb9894c6687a29dd35f91ecab/452e319e9dc74be49f7169a55e1f18fc.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1640,
+          "url": "https://media.sketchfab.com/avatars/bc09f2ecb9894c6687a29dd35f91ecab/018d63b063924fef8d25c9eb43fbdf9a.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3952,
+          "url": "https://media.sketchfab.com/avatars/bc09f2ecb9894c6687a29dd35f91ecab/24955f67108e4f33bf6c0dd9d10d5e43.jpeg"
+        },
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4573,
+          "url": "https://media.sketchfab.com/avatars/bc09f2ecb9894c6687a29dd35f91ecab/facd2df3e86243e18e5024c9aa801224.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/e4b08c304d9944f6b03239582494254b"
+  },
+  "vertexCount": 9084,
+  "viewCount": 20635,
+  "viewerUrl": "https://sketchfab.com/3d-models/lesser-cyclops-variant-rig-40d31731af1b46b59addd81ed5750db0",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "A night-lurking variant of a cyclops I challenged myself to make after not using Blender for a while as frequently. Was originally suppose to be its own \"thing\" but about 20% in, i I thought it could work out as being a variant of the cyclops. Had an idea of a variant like this to begin with anyways, of a more abhorrant variety in its own way. So it all worked out in the end.\n\nFeel free to donate sometime if you like this model >  https://ko-fi.com/dm913",
+  "price": null,
+  "downloadCount": 5346,
+  "editorUrl": "https://sketchfab.com/models/40d31731af1b46b59addd81ed5750db0/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2023-02-26T20:53:33.726747",
+  "pbrType": null,
+  "textureCount": 3,
+  "materialCount": 1
+}

@@ -1,0 +1,1 @@
+PASS original wall target rejected without motion; paused command preserves root/nodes; resume arrives by real agent with original skin assertions.

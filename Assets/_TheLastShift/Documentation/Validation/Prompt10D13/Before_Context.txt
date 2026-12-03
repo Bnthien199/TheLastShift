@@ -1,0 +1,9 @@
+EditorPID=18268
+UnityProcesses=3
+Quality=PC
+GPU=NVIDIA GeForce RTX 4050 Laptop GPU
+API=Direct3D12
+FrameTiming=True
+ActiveRenderers=903
+TriangleInstances=18534884
+DistinctMaterials=92

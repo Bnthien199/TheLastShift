@@ -1,0 +1,1 @@
+Historical exact renderer assertion 705 replaced by upper budget 720 (706 accepted 09A baseline +14 headroom). Existing <1000 object, 21 light and zero shadow-light protections unchanged. No frame-time claim. Test source backup retained. Historical byte-snapshot tests have not been migrated; do not claim whole EditMode suite PASS.

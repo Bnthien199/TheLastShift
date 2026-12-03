@@ -1,0 +1,1 @@
+CONTROLLED COMBAT: player and actor initialized once, original native Attack 1.45s; CC radius=.3 height=1.8; root distance=2.4 aim correction=-9deg; contacts=60 first=0.5499999 last=0.8166667 weightedSkinMaxError=2.185142E-06. No catch/GameOver invoked; no enlarged hit volume.

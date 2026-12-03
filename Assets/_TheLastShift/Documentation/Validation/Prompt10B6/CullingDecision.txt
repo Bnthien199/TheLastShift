@@ -1,0 +1,1 @@
+REJECTED both split trials: draw calls increased in multiple views. Restore original two renderers; retain only safe micro/zero-area optimization. No budget raised. Original global mesh structure retained as known culling limitation.

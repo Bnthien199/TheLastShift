@@ -1,0 +1,258 @@
+{
+ "Before": {
+  "EditorFrameMs": [
+   5.997,
+   7.595,
+   15.098,
+   912
+  ],
+  "CpuFrameMs": [
+   5.979,
+   7.51,
+   13.744,
+   912
+  ],
+  "GpuFrameMs": [
+   1.875,
+   2.396,
+   2.888,
+   907
+  ],
+  "DrawCalls": [
+   635.579,
+   1644.0,
+   1644.0,
+   912
+  ],
+  "SetPass": [
+   69.737,
+   121.0,
+   121.0,
+   912
+  ],
+  "Triangles": [
+   748898.947,
+   1819996.0,
+   1819996.0,
+   912
+  ],
+  "EditorPID": "7220",
+  "UnityProcesses": "4",
+  "Quality": "PC",
+  "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "API": "Direct3D12",
+  "FrameTiming": "True",
+  "ActiveRenderers": "865",
+  "TriangleInstances": "18673866",
+  "DistinctMaterials": "87"
+ },
+ "Final": {
+  "EditorFrameMs": [
+   6.073,
+   7.52,
+   11.246,
+   912
+  ],
+  "CpuFrameMs": [
+   6.067,
+   7.493,
+   11.024,
+   912
+  ],
+  "GpuFrameMs": [
+   1.694,
+   2.026,
+   2.514,
+   911
+  ],
+  "DrawCalls": [
+   650.895,
+   1683.0,
+   1683.0,
+   912
+  ],
+  "SetPass": [
+   83.316,
+   151.0,
+   151.0,
+   912
+  ],
+  "Triangles": [
+   754835.368,
+   1835309.0,
+   1835309.0,
+   912
+  ],
+  "EditorPID": "7220",
+  "UnityProcesses": "4",
+  "Quality": "PC",
+  "GPU": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "API": "Direct3D12",
+  "FrameTiming": "True",
+  "ActiveRenderers": "903",
+  "TriangleInstances": "18534884",
+  "DistinctMaterials": "92"
+ },
+ "newGeometry": {
+  "triangles": 10721,
+  "renderers": 38,
+  "rendererMaterialsChanged": 135
+ },
+ "coverage": {
+  "101": {
+   "sheet": 12,
+   "folio": 1,
+   "cup": 1,
+   "trace8": 1,
+   "trace5": 1,
+   "wall1": 1,
+   "fitted Countertop_Long 2": 1
+  },
+  "102": {
+   "folio": 1,
+   "sheet": 8,
+   "cup": 1,
+   "trace7": 1,
+   "wall0": 1,
+   "fitted CCTVDesk_A 7": 1
+  },
+  "103": {
+   "open case": 1,
+   "folio": 1,
+   "sheet": 8,
+   "trace8": 1,
+   "wall1": 1
+  },
+  "104": {
+   "trace7": 1,
+   "lead": 1,
+   "instrument tray": 1,
+   "folio": 1,
+   "sheet": 2,
+   "wall3": 1,
+   "fitted MaintenanceBench 3": 1
+  },
+  "105": {
+   "quilt": 1,
+   "bandage": 1,
+   "sheet": 2,
+   "trace5": 1,
+   "wall1": 1
+  },
+  "C01": {
+   "sheet": 5,
+   "trace2": 1,
+   "wall0": 1,
+   "trace8": 1
+  },
+  "S12": {
+   "wall1": 1,
+   "wall0": 1,
+   "trace8": 1,
+   "sheet": 2,
+   "trace9": 1
+  },
+  "201": {
+   "quilt": 1,
+   "sheet": 3,
+   "bandage": 1,
+   "trace8": 1,
+   "wall0": 1
+  },
+  "202": {
+   "trace4": 1,
+   "trace5": 1,
+   "bandage": 1,
+   "instrument tray": 1,
+   "sample": 2,
+   "sheet": 2,
+   "wall1": 1,
+   "wall6": 1,
+   "fitted OperatingTable_Source_CC_BY 5": 1,
+   "fitted OperatingTable_Source_CC_BY 4": 1
+  },
+  "203": {
+   "sheet": 6,
+   "sample": 2,
+   "instrument tray": 1,
+   "trace8": 1,
+   "wall2": 1
+  },
+  "204": {
+   "lead": 1,
+   "folio": 1,
+   "sheet": 6,
+   "trace2": 1,
+   "wall1": 1
+  },
+  "205": {
+   "trace4": 1,
+   "trace5": 1,
+   "bandage": 1,
+   "quilt": 1,
+   "sheet": 3,
+   "wall9": 1,
+   "wall0": 1,
+   "fitted ECHO_IsolationBed 4": 1
+  },
+  "C02": {
+   "trace5": 1,
+   "sheet": 3,
+   "bandage": 1,
+   "wall9": 1,
+   "wall0": 1
+  },
+  "301": {
+   "trace8": 1,
+   "sheet": 4,
+   "sample": 2,
+   "folio": 1,
+   "wall1": 1,
+   "fitted ResearchDesk_PolyHaven_09B 8": 1
+  },
+  "302": {
+   "sheet": 5,
+   "cup": 1,
+   "folio": 1,
+   "lead": 1,
+   "trace7": 1,
+   "wall0": 1,
+   "fitted ObservationConsoleBench_PolyHaven 9": 1
+  },
+  "303": {
+   "trace4": 1,
+   "trace5": 2,
+   "bandage": 1,
+   "sample": 1,
+   "instrument tray": 1,
+   "sheet": 3,
+   "wall9": 1,
+   "wall6": 1,
+   "wall1": 1,
+   "fitted Experiment303 4": 1,
+   "fitted Experiment303 5": 1
+  },
+  "304": {
+   "open case": 2,
+   "sheet": 8,
+   "folio": 1,
+   "trace8": 1,
+   "wall2": 1
+  },
+  "C03": {
+   "trace5": 1,
+   "sheet": 3,
+   "wall2": 1,
+   "wall1": 1
+  },
+  "S23": {
+   "wall0": 1,
+   "wall1": 1,
+   "trace8": 1,
+   "trace5": 1,
+   "sheet": 2
+  }
+ },
+ "cameraPairs": 19,
+ "maxAngleDegreesAtLoggedPrecision": 0.0011203696518993752
+}

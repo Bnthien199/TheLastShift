@@ -1,0 +1,155 @@
+{
+  "result": {
+    "success": true,
+    "message": "Test job status retrieved.",
+    "error": null,
+    "data": {
+      "job_id": "af25016225b74c3ab950cbaab26992e0",
+      "status": "succeeded",
+      "mode": "EditMode",
+      "started_unix_ms": 1793195489064,
+      "finished_unix_ms": 1793195554238,
+      "last_update_unix_ms": 1793195554238,
+      "progress": {
+        "completed": 12,
+        "total": 12,
+        "current_test_full_name": null,
+        "current_test_started_unix_ms": 1793195553257,
+        "last_finished_test_full_name": "TheLastShift.Tests.Subject017SafeSteering10C2C1Tests.SweptProxyRejectsTheRecordedHeadWallCollisionPose",
+        "last_finished_unix_ms": 1793195554130,
+        "stuck_suspected": false,
+        "editor_is_focused": false,
+        "run_in_background": null,
+        "focus_nudge_attempts": null,
+        "focus_nudge_limit": null,
+        "focus_nudge_status": null,
+        "blocked_reason": null,
+        "failures_so_far": [],
+        "failures_capped": false
+      },
+      "error": null,
+      "result": {
+        "mode": "EditMode",
+        "summary": {
+          "total": 12,
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0,
+          "durationSeconds": 60.5064574,
+          "resultState": "Passed"
+        },
+        "results": [
+          {
+            "name": "CorrectedClipsPreservePlantedContactsSegmentLengthsAndLoopWithoutFreezing(\"Crawl\")",
+            "fullName": "TheLastShift.Tests.Subject017Doorway10C2ATests.CorrectedClipsPreservePlantedContactsSegmentLengthsAndLoopWithoutFreezing(\"Crawl\")",
+            "state": "Passed",
+            "durationSeconds": 1.0958459,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "CorrectedClipsPreservePlantedContactsSegmentLengthsAndLoopWithoutFreezing(\"FastCrawl\")",
+            "fullName": "TheLastShift.Tests.Subject017Doorway10C2ATests.CorrectedClipsPreservePlantedContactsSegmentLengthsAndLoopWithoutFreezing(\"FastCrawl\")",
+            "state": "Passed",
+            "durationSeconds": 0.4531712,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "DenseSkinnedEnvelopeHasPositiveClearanceAtFiveDegreeYawAndPlantedStance(\"Crawl\",0.48f)",
+            "fullName": "TheLastShift.Tests.Subject017Doorway10C2ATests.DenseSkinnedEnvelopeHasPositiveClearanceAtFiveDegreeYawAndPlantedStance(\"Crawl\",0.48f)",
+            "state": "Passed",
+            "durationSeconds": 27.1437123,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "DenseSkinnedEnvelopeHasPositiveClearanceAtFiveDegreeYawAndPlantedStance(\"FastCrawl\",0.72f)",
+            "fullName": "TheLastShift.Tests.Subject017Doorway10C2ATests.DenseSkinnedEnvelopeHasPositiveClearanceAtFiveDegreeYawAndPlantedStance(\"FastCrawl\",0.72f)",
+            "state": "Passed",
+            "durationSeconds": 26.8698145,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SelectorRejectsLateRegistrationAndNeverMovesTheRoot",
+            "fullName": "TheLastShift.Tests.Subject017Doorway10C2ATests.SelectorRejectsLateRegistrationAndNeverMovesTheRoot",
+            "state": "Passed",
+            "durationSeconds": 0.0076684,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "VariantSharesOriginalSkinMaterialsAvatarAndUnitScaleWithoutGameplayOwners",
+            "fullName": "TheLastShift.Tests.Subject017Doorway10C2ATests.VariantSharesOriginalSkinMaterialsAvatarAndUnitScaleWithoutGameplayOwners",
+            "state": "Passed",
+            "durationSeconds": 0.0169196,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SavedEncounterUsesExistingDormantActorAndOnlySixNonTerminalStates",
+            "fullName": "TheLastShift.Tests.Subject017Encounter10C2DEditTests.SavedEncounterUsesExistingDormantActorAndOnlySixNonTerminalStates",
+            "state": "Passed",
+            "durationSeconds": 1.4995779,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(\"Subject017_SpeedQA_1_5\",1.5f)",
+            "fullName": "TheLastShift.Tests.Subject017Encounter10C2DEditTests.SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(\"Subject017_SpeedQA_1_5\",1.5f)",
+            "state": "Passed",
+            "durationSeconds": 0.005916,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(\"Subject017_SpeedQA_2_0\",2.0f)",
+            "fullName": "TheLastShift.Tests.Subject017Encounter10C2DEditTests.SpeedExperimentIsSeparateVariantWithoutModelAgentOrSourceClipChanges(\"Subject017_SpeedQA_2_0\",2.0f)",
+            "state": "Passed",
+            "durationSeconds": 0.003185,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners",
+            "fullName": "TheLastShift.Tests.Subject017Navigation10C2BTests.SavedQAVariantIsInactiveAndKeepsOriginalCharacterAndGameplayOwners",
+            "state": "Passed",
+            "durationSeconds": 0.8959098,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths",
+            "fullName": "TheLastShift.Tests.Subject017Navigation10C2BTests.SeparateAgentAndDataHaveFloor3OnlyCompleteRoomAndCorridorPaths",
+            "state": "Passed",
+            "durationSeconds": 0.8090349,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SweptProxyRejectsTheRecordedHeadWallCollisionPose",
+            "fullName": "TheLastShift.Tests.Subject017SafeSteering10C2C1Tests.SweptProxyRejectsTheRecordedHeadWallCollisionPose",
+            "state": "Passed",
+            "durationSeconds": 0.8748818,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          }
+        ]
+      }
+    },
+    "hint": null
+  }
+}

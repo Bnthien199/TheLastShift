@@ -1,0 +1,1 @@
+PASS at 3 m/s: reached 48 route waypoints; room entrances 101-205, ascent/descent and return; feet range 0.03..4.03. No keyboard or mouse simulated.

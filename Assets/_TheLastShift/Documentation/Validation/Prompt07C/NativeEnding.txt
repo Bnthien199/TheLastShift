@@ -1,0 +1,15 @@
+Valid authority: ExitReady=True key=True
+PHASE Exit elapsed=0 real=0.0004692078
+CAPTURE 02_Cinematic_ExitFade Resolution=1920x1080 texts=5 buttons=1 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+PHASE Revelation elapsed=12.00191 real=11.98643
+CAPTURE 03_ECHO017_ClassifiedRecord Resolution=1920x1080 texts=5 buttons=1 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+CAPTURE 04_ECHO017_Revelation Resolution=1920x1080 texts=5 buttons=1 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+PHASE MemoryLoop elapsed=38.00018 real=37.98151
+CAPTURE 05_MemoryLoop_Cycle128 Resolution=1920x1080 texts=5 buttons=1 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+CAPTURE 06_ReceptionMemoryShot Resolution=1920x1080 texts=5 buttons=1 issues=0  camera=(-23.00, 1.70, -4.00) overridden=True
+PHASE FinalTitle elapsed=56.00362 real=55.98713
+CAPTURE 07_FinalTitle Resolution=1920x1080 texts=5 buttons=1 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+PHASE Credits elapsed=70 real=70.00883
+CAPTURE 08_Credits Resolution=1920x1080 texts=6 buttons=2 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+CAPTURE 09_Credits_MenuButtons Resolution=1920x1080 texts=6 buttons=2 issues=0  camera=(-23.60, 1.68, -0.80) overridden=False
+PASS native unscaled sequence, four phases plus credits; StartCount=1 AudioListeners=1 EventSystems=1 restoredCamera=True

@@ -1,0 +1,1 @@
+Native walk=True chase=True turn=True stop=True contact initialized=True PoseFrames=2917 footGround=0,0

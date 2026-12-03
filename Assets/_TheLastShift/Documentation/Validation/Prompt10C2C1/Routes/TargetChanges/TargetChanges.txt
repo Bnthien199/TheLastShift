@@ -1,0 +1,1 @@
+PASS actual agent; crossing completed before pending target; moving target changed before next portal; no extra Warp or translation; full live skin checks. replans=0

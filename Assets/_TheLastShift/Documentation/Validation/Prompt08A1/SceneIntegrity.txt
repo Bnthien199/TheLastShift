@@ -1,0 +1,7 @@
+PASS Scripts/Environment/EnvironmentAudioController.cs
+PASS Scripts/AI/WatcherAudioController.cs
+PASS Scripts/UI/EchoEndingSequence.cs
+PASS Scenes/HospitalLevel.unity
+PASS Scenes/MainMenu.unity
+PASS Resources/EndingCredits.json
+ActiveScene=Assets/_TheLastShift/Scenes/HospitalLevel.unity;dirty=False;play=False;compiling=False

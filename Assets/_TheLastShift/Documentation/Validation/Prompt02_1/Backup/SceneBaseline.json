@@ -1,0 +1,10262 @@
+[
+  {
+    "path": "EnvironmentRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1954461680-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-825764699-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Ownership_Prompt02_Generator",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-636662380-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2097137530-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-736548564-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1276884672",
+    "position": [
+      -9.45,
+      1.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      5.1,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Header1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1045136135",
+    "position": [
+      -6.0,
+      3.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.80000019,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-53017018",
+    "position": [
+      0.0,
+      1.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.2,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Header2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1274988737",
+    "position": [
+      6.0,
+      3.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.80000019,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1101422750",
+    "position": [
+      12.0,
+      1.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.2000008,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Header3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1937360124",
+    "position": [
+      18.0,
+      3.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.79999924,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallNorthCorridor_Segment3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-355186338",
+    "position": [
+      24.45,
+      1.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      11.1,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-461515273",
+    "position": [
+      -10.0,
+      1.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      4.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Header1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-249005914",
+    "position": [
+      -7.0,
+      3.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Segment1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1330986047",
+    "position": [
+      -3.25,
+      1.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      5.5,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Header2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-799289459",
+    "position": [
+      1.0,
+      3.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Segment2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-266556533",
+    "position": [
+      7.25,
+      1.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.5,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Header3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-21496190",
+    "position": [
+      13.0,
+      3.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Segment3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1146390704",
+    "position": [
+      20.05,
+      1.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      12.1,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Header4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-49562232",
+    "position": [
+      27.0,
+      3.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.79999924,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallSouthCorridor_Segment4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-900165698",
+    "position": [
+      28.95,
+      1.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.10000038,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Structure/WallEastEnd_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-135903260",
+    "position": [
+      29.875,
+      1.75,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Corridor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-876872538-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Corridor/Floor_Corridor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1493433530",
+    "position": [
+      9.0,
+      -0.125,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      42.0,
+      0.25,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Corridor/CorridorDirection",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1969591847-0",
+    "position": [
+      8.0,
+      0.02,
+      0.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-664668696-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_W",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1783545464-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_W/Floor_Alcove",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-40284238",
+    "position": [
+      -7.0,
+      -0.125,
+      -4.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      0.25,
+      3.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_W/WallAlcoveSouth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-110588567",
+    "position": [
+      -7.0,
+      1.75,
+      -5.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_W/WallAlcoveWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-703534210",
+    "position": [
+      -9.875,
+      1.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_W/WallAlcoveEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-975975002",
+    "position": [
+      -4.125,
+      1.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_W/UtilityCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1187534780",
+    "position": [
+      -9.0,
+      0.7,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      1.4,
+      0.6
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_E",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-146357050-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_E/Floor_Alcove",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-301454364",
+    "position": [
+      13.0,
+      -0.125,
+      -4.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      0.25,
+      3.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_E/WallAlcoveSouth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1868530172",
+    "position": [
+      13.0,
+      1.75,
+      -5.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_E/WallAlcoveWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1295398362",
+    "position": [
+      10.125,
+      1.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_E/WallAlcoveEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1231274343",
+    "position": [
+      15.875,
+      1.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/ServiceSpaces/ServiceAlcove_E/UtilityCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1332094469",
+    "position": [
+      11.0,
+      0.7,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      1.4,
+      0.6
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1088575869-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Floor_Reception",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1081890534",
+    "position": [
+      -19.0,
+      -0.125,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      14.0,
+      0.25,
+      22.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-586466493",
+    "position": [
+      -19.0,
+      1.75,
+      6.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      14.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbySouth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1638721011",
+    "position": [
+      -19.0,
+      1.75,
+      -14.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      14.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1623057665",
+    "position": [
+      -25.875,
+      1.75,
+      -8.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      13.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyWest_Header1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-793359481",
+    "position": [
+      -25.875,
+      3.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      1.0,
+      2.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyWest_Segment1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-703418077",
+    "position": [
+      -25.875,
+      1.75,
+      4.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      5.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-456348793",
+    "position": [
+      -12.125,
+      1.75,
+      -8.75
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      12.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyEast_Header1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1329602430",
+    "position": [
+      -12.125,
+      3.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      1.0,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WallLobbyEast_Segment1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1162374484",
+    "position": [
+      -12.125,
+      1.75,
+      4.75
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      4.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_MainWestEntrance",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-670911501-0",
+    "position": [
+      -25.875,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_MainWestEntrance/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1006751159",
+    "position": [
+      -25.875,
+      1.25,
+      -1.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.32,
+      2.5,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_MainWestEntrance/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-227227018",
+    "position": [
+      -25.875,
+      1.25,
+      1.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.32,
+      2.5,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_MainWestEntrance/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-117551211",
+    "position": [
+      -25.875,
+      2.55,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.32,
+      0.1,
+      2.60000014
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_MainWestEntrance/ClearOpening_2.4x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-991633876-0",
+    "position": [
+      -25.875,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_ReceptionToCorridor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-534444338-0",
+    "position": [
+      -12.125,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_ReceptionToCorridor/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-68134884",
+    "position": [
+      -12.125,
+      1.25,
+      -2.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.32,
+      2.5,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_ReceptionToCorridor/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-2091496014",
+    "position": [
+      -12.125,
+      1.25,
+      2.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.32,
+      2.5,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_ReceptionToCorridor/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1806448020",
+    "position": [
+      -12.125,
+      2.55,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.32,
+      0.1,
+      5.2
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Door_ReceptionToCorridor/ClearOpening_5.0x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1496828406-0",
+    "position": [
+      -12.125,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/ReceptionCounter_Long",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1247361684",
+    "position": [
+      -18.0,
+      0.6,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      7.0,
+      1.2,
+      1.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/ReceptionCounter_Return",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-272436331",
+    "position": [
+      -15.0,
+      0.6,
+      -6.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.1,
+      1.2,
+      4.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Countertop_Long",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-177451047",
+    "position": [
+      -18.0,
+      1.26,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      7.2,
+      0.12,
+      1.3
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/Countertop_Return",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-92576281",
+    "position": [
+      -15.0,
+      1.26,
+      -6.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.3,
+      0.12,
+      4.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/DeskMonitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-384408306",
+    "position": [
+      -18.0,
+      1.62000012,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.8,
+      0.6,
+      0.15
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WaitingBench",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1597546887",
+    "position": [
+      -23.0,
+      0.25,
+      4.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.8,
+      0.5,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/BenchBack",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1695367852",
+    "position": [
+      -23.0,
+      0.75,
+      4.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.8,
+      0.5,
+      0.15
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/WaitingBench",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1452846282",
+    "position": [
+      -19.0,
+      0.25,
+      4.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.8,
+      0.5,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/BenchBack",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-39417914",
+    "position": [
+      -19.0,
+      0.75,
+      4.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.8,
+      0.5,
+      0.15
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/QueuePost",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1603055722",
+    "position": [
+      -22.0,
+      0.45,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.9,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/QueuePost",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1014102775",
+    "position": [
+      -22.0,
+      0.45,
+      -7.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.9,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/HospitalSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1719615658-0",
+    "position": [
+      -19.0,
+      2.7,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room101_Reception/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-634402483-0",
+    "position": [
+      -19.0,
+      0.015,
+      0.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-36212834-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-538870122",
+    "position": [
+      -6.0,
+      -0.125,
+      7.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.0,
+      0.25,
+      9.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1104386922",
+    "position": [
+      -10.875,
+      1.75,
+      7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1157940048",
+    "position": [
+      -1.125,
+      1.75,
+      7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-68361234",
+    "position": [
+      -6.0,
+      1.75,
+      11.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Door_102",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1008761569-0",
+    "position": [
+      -6.0,
+      0.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Door_102/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-626564740",
+    "position": [
+      -6.95,
+      1.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Door_102/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-2123324297",
+    "position": [
+      -5.05,
+      1.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Door_102/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-64504265",
+    "position": [
+      -6.0,
+      2.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Door_102/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-677213757-0",
+    "position": [
+      -6.0,
+      0.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-659558893-0",
+    "position": [
+      -6.0,
+      0.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1609313100-0",
+    "position": [
+      -6.0,
+      2.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/SecurityDesk",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1648915521",
+    "position": [
+      -6.0,
+      0.425,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.85,
+      1.3
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Monitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-465045130",
+    "position": [
+      -6.7,
+      1.175,
+      8.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9,
+      0.65,
+      0.15
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Monitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-183429259",
+    "position": [
+      -5.4,
+      1.175,
+      8.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.9,
+      0.65,
+      0.15
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room102_Security/Cabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1307938969",
+    "position": [
+      -2.0,
+      0.9,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      1.8,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1982613671-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-600524884",
+    "position": [
+      6.0,
+      -0.125,
+      7.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.0,
+      0.25,
+      9.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-360749284",
+    "position": [
+      1.125,
+      1.75,
+      7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1660200193",
+    "position": [
+      10.875,
+      1.75,
+      7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1680952376",
+    "position": [
+      6.0,
+      1.75,
+      11.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Door_103",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1313352011-0",
+    "position": [
+      6.0,
+      0.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Door_103/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-817944495",
+    "position": [
+      5.05,
+      1.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Door_103/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1289190025",
+    "position": [
+      6.95,
+      1.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Door_103/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-431226377",
+    "position": [
+      6.0,
+      2.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Door_103/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-833170873-0",
+    "position": [
+      6.0,
+      0.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1808290858-0",
+    "position": [
+      6.0,
+      0.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1572650001-0",
+    "position": [
+      6.0,
+      2.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Shelf",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1948516407",
+    "position": [
+      2.3,
+      0.350000024,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.1,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1590970339",
+    "position": [
+      2.3,
+      0.6,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-2080716416",
+    "position": [
+      2.3,
+      0.6,
+      7.89999962
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-833329696",
+    "position": [
+      2.3,
+      0.6,
+      9.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Shelf",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-2095765016",
+    "position": [
+      2.3,
+      1.0,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.1,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1159523838",
+    "position": [
+      2.3,
+      1.25,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-606943692",
+    "position": [
+      2.3,
+      1.25,
+      7.89999962
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1366527994",
+    "position": [
+      2.3,
+      1.25,
+      9.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Shelf",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1290712121",
+    "position": [
+      2.3,
+      1.64999986,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.1,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1754347575",
+    "position": [
+      2.3,
+      1.9,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1783889695",
+    "position": [
+      2.3,
+      1.9,
+      7.89999962
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-664224508",
+    "position": [
+      2.3,
+      1.9,
+      9.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Shelf",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1334672086",
+    "position": [
+      9.7,
+      0.350000024,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.1,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1008192232",
+    "position": [
+      9.7,
+      0.6,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-743188657",
+    "position": [
+      9.7,
+      0.6,
+      7.89999962
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-954860312",
+    "position": [
+      9.7,
+      0.6,
+      9.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Shelf",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-27152098",
+    "position": [
+      9.7,
+      1.0,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.1,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1915509996",
+    "position": [
+      9.7,
+      1.25,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-239296058",
+    "position": [
+      9.7,
+      1.25,
+      7.89999962
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1737218265",
+    "position": [
+      9.7,
+      1.25,
+      9.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/Shelf",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-472776070",
+    "position": [
+      9.7,
+      1.64999986,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.1,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1134026894",
+    "position": [
+      9.7,
+      1.9,
+      6.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-783868729",
+    "position": [
+      9.7,
+      1.9,
+      7.89999962
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/ArchiveBox",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1548022561",
+    "position": [
+      9.7,
+      1.9,
+      9.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.75,
+      0.4,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room103_Archive/FuseCrate",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1390518410",
+    "position": [
+      6.0,
+      0.4,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      0.8,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-498877531-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1449620660",
+    "position": [
+      18.0,
+      -0.125,
+      7.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.0,
+      0.25,
+      9.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1675771269",
+    "position": [
+      13.125,
+      1.75,
+      7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1350294021",
+    "position": [
+      22.875,
+      1.75,
+      7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-501431358",
+    "position": [
+      18.0,
+      1.75,
+      11.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      10.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Door_104",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1224898357-0",
+    "position": [
+      18.0,
+      0.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Door_104/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1486726568",
+    "position": [
+      17.05,
+      1.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Door_104/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-387225560",
+    "position": [
+      18.95,
+      1.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Door_104/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1292900519",
+    "position": [
+      18.0,
+      2.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Door_104/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1821071677-0",
+    "position": [
+      18.0,
+      0.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-278534998-0",
+    "position": [
+      18.0,
+      0.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-560902286-0",
+    "position": [
+      18.0,
+      2.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/GeneratorProxy",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1475500348",
+    "position": [
+      19.0,
+      0.75,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.5,
+      2.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/GeneratorTop",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1710573172",
+    "position": [
+      19.0,
+      1.7,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.4,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/ElectricalPanel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-694050837",
+    "position": [
+      22.6,
+      1.3,
+      7.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.35,
+      1.4,
+      2.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/FuseBoxProxy",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-778474438",
+    "position": [
+      22.6,
+      1.4,
+      5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.3,
+      0.8,
+      0.9
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room104_Engineering/Fuse02Crate",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-730019520",
+    "position": [
+      15.0,
+      0.4,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      0.8,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-550551446-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Floor_OldWard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1438852254",
+    "position": [
+      27.0,
+      -0.125,
+      -7.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      0.25,
+      9.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/WallWardSouth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-678820182",
+    "position": [
+      27.0,
+      1.75,
+      -11.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/WallWardWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-174190646",
+    "position": [
+      24.125,
+      1.75,
+      -7.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/WallWardEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1057498816",
+    "position": [
+      29.875,
+      1.75,
+      -7.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      9.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Door_105",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1615041989-0",
+    "position": [
+      27.0,
+      0.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Door_105/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1343601621",
+    "position": [
+      26.05,
+      1.25,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Door_105/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-390508050",
+    "position": [
+      27.95,
+      1.25,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Door_105/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-934305178",
+    "position": [
+      27.0,
+      2.55,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Door_105/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-433394207-0",
+    "position": [
+      27.0,
+      0.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1369048246-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/MetalFrame",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-618227042",
+    "position": [
+      25.8,
+      0.425,
+      -8.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.45,
+      0.15,
+      2.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/Mattress",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-143254444",
+    "position": [
+      25.8,
+      0.6,
+      -8.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.35,
+      0.2,
+      2.65
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/Headboard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1720245197",
+    "position": [
+      25.8,
+      0.55,
+      -7.15
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1821372069",
+    "position": [
+      25.25,
+      0.2,
+      -9.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-581028788",
+    "position": [
+      25.25,
+      0.2,
+      -7.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1794151419",
+    "position": [
+      26.3499985,
+      0.2,
+      -9.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-337888732",
+    "position": [
+      26.3499985,
+      0.2,
+      -7.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-351966526-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/MetalFrame",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-166261012",
+    "position": [
+      28.7,
+      0.425,
+      -8.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.45,
+      0.15,
+      2.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/Mattress",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-297481293",
+    "position": [
+      28.7,
+      0.6,
+      -8.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.35,
+      0.2,
+      2.65
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/Headboard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1667475930",
+    "position": [
+      28.7,
+      0.55,
+      -7.15
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1867404054",
+    "position": [
+      28.1500015,
+      0.2,
+      -9.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1554549874",
+    "position": [
+      28.1500015,
+      0.2,
+      -7.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1475652560",
+    "position": [
+      29.25,
+      0.2,
+      -9.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-450023027",
+    "position": [
+      29.25,
+      0.2,
+      -7.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/BedsideCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1205768544",
+    "position": [
+      27.2,
+      0.4,
+      -10.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7,
+      0.8,
+      0.6
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/MedicalStand",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1032247862",
+    "position": [
+      28.9,
+      0.8,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.35,
+      1.6,
+      0.35
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor01/Room105_OldWard/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1157083915-0",
+    "position": [
+      27.0,
+      0.015,
+      -4.5
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-815727377-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1683242529-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1283468660",
+    "position": [
+      -18.2,
+      5.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.60000038,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Header1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1860597486",
+    "position": [
+      -15.5,
+      7.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.79999924,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1263939208",
+    "position": [
+      -10.5,
+      5.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      8.200001,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Header2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1006191051",
+    "position": [
+      -5.5,
+      7.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.80000019,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-861024980",
+    "position": [
+      0.0,
+      5.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.2,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Header3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-431461464",
+    "position": [
+      5.5,
+      7.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.80000019,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1260875531",
+    "position": [
+      10.5,
+      5.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      8.200001,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Header4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1054264995",
+    "position": [
+      15.5,
+      7.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.79999924,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1704585936",
+    "position": [
+      20.5,
+      5.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      8.200001,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Header5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1652955287",
+    "position": [
+      25.5,
+      7.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.79999924,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallNorthCorridor_Segment5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1142305344",
+    "position": [
+      28.2,
+      5.75,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.60000038,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1098075372",
+    "position": [
+      -14.0,
+      5.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      12.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Header1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-2028994273",
+    "position": [
+      -7.0,
+      7.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Segment1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-651168977",
+    "position": [
+      -1.25,
+      5.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.5,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Header2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-609494660",
+    "position": [
+      5.0,
+      7.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Segment2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-937547912",
+    "position": [
+      9.25,
+      5.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      5.5,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Header3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-765358061",
+    "position": [
+      13.0,
+      7.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      1.0,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallSouthCorridor_Segment3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-780501095",
+    "position": [
+      22.0,
+      5.75,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      16.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallEastEnd_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-240369342",
+    "position": [
+      29.875,
+      5.75,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Structure/WallWestEnd_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1343840129",
+    "position": [
+      -19.875,
+      5.75,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Corridor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1304671192-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Corridor/Floor_Corridor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1854780072",
+    "position": [
+      5.0,
+      3.875,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      50.0,
+      0.25,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Corridor/CorridorDirection",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-965325475-0",
+    "position": [
+      8.0,
+      4.02,
+      0.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-753864212-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_W",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1185800827-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_W/Floor_Alcove",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1077676362",
+    "position": [
+      -7.0,
+      3.875,
+      -4.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      0.25,
+      3.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_W/WallAlcoveSouth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-766404419",
+    "position": [
+      -7.0,
+      5.75,
+      -5.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_W/WallAlcoveWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1082120882",
+    "position": [
+      -9.875,
+      5.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_W/WallAlcoveEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1706648777",
+    "position": [
+      -4.125,
+      5.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_W/UtilityCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-995804344",
+    "position": [
+      -9.0,
+      4.7,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      1.4,
+      0.6
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_E",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-427665522-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_E/Floor_Alcove",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1957896679",
+    "position": [
+      13.0,
+      3.875,
+      -4.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      0.25,
+      3.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_E/WallAlcoveSouth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1554983309",
+    "position": [
+      13.0,
+      5.75,
+      -5.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_E/WallAlcoveWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-317299328",
+    "position": [
+      10.125,
+      5.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_E/WallAlcoveEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1020165396",
+    "position": [
+      15.875,
+      5.75,
+      -4.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      3.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/ServiceSpaces/ServiceAlcove_E/UtilityCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1594816328",
+    "position": [
+      11.0,
+      4.7,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      1.4,
+      0.6
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-858049248-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1367597433",
+    "position": [
+      -15.5,
+      3.875,
+      8.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      0.25,
+      11.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-482761204",
+    "position": [
+      -19.875,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1509378703",
+    "position": [
+      -11.125,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1904213902",
+    "position": [
+      -15.5,
+      5.75,
+      13.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Door_201",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-835419254-0",
+    "position": [
+      -15.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Door_201/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1167131430",
+    "position": [
+      -16.45,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Door_201/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1280390329",
+    "position": [
+      -14.55,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Door_201/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1639523109",
+    "position": [
+      -15.5,
+      6.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Door_201/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-968676976-0",
+    "position": [
+      -15.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1846058849-0",
+    "position": [
+      -15.5,
+      4.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-344116722-0",
+    "position": [
+      -15.5,
+      6.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1311296227-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/MetalFrame",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1278152372",
+    "position": [
+      -17.8,
+      4.42499971,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.45,
+      0.15,
+      2.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Mattress",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1056368610",
+    "position": [
+      -17.8,
+      4.6,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.35,
+      0.2,
+      2.65
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Headboard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1047684837",
+    "position": [
+      -17.8,
+      4.55,
+      11.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-386357147",
+    "position": [
+      -18.3499985,
+      4.2,
+      8.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1598406109",
+    "position": [
+      -18.3499985,
+      4.2,
+      11.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-920050251",
+    "position": [
+      -17.25,
+      4.2,
+      8.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_A/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-912517105",
+    "position": [
+      -17.25,
+      4.2,
+      11.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-924585959-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/MetalFrame",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1309721413",
+    "position": [
+      -13.2,
+      4.42499971,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.45,
+      0.15,
+      2.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Mattress",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1222910935",
+    "position": [
+      -13.2,
+      4.6,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.35,
+      0.2,
+      2.65
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Headboard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-314724088",
+    "position": [
+      -13.2,
+      4.55,
+      11.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-356366016",
+    "position": [
+      -13.75,
+      4.2,
+      8.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1474966293",
+    "position": [
+      -13.75,
+      4.2,
+      11.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1676096356",
+    "position": [
+      -12.65,
+      4.2,
+      8.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/Bed_B/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1621944989",
+    "position": [
+      -12.65,
+      4.2,
+      11.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/MedicalCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1187027618",
+    "position": [
+      -18.9,
+      4.8,
+      6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.6,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room201_PatientWard/RecordTable",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-387216824",
+    "position": [
+      -15.5,
+      4.45,
+      12.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      0.9,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1940994083-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-467866993",
+    "position": [
+      -5.5,
+      3.875,
+      8.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      0.25,
+      11.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1654164037",
+    "position": [
+      -9.875,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-2051368976",
+    "position": [
+      -1.125,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1534783533",
+    "position": [
+      -5.5,
+      5.75,
+      13.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/Door_202",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1468116522-0",
+    "position": [
+      -5.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/Door_202/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-269296118",
+    "position": [
+      -6.45,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/Door_202/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-482381989",
+    "position": [
+      -4.55,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/Door_202/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-640738767",
+    "position": [
+      -5.5,
+      6.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/Door_202/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-259966569-0",
+    "position": [
+      -5.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-317374562-0",
+    "position": [
+      -5.5,
+      4.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-471269489-0",
+    "position": [
+      -5.5,
+      6.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/OperatingTable",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1166133173",
+    "position": [
+      -5.5,
+      4.45,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.9,
+      3.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/SurgicalCart",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1230545704",
+    "position": [
+      -8.0,
+      4.425,
+      11.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      0.85,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room202_Operating/MedicalLightingProxy",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-777163527",
+    "position": [
+      -5.5,
+      6.7,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.2,
+      1.2
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1582354162-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-2081683490",
+    "position": [
+      5.5,
+      3.875,
+      8.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      0.25,
+      11.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-101795982",
+    "position": [
+      1.125,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-49061933",
+    "position": [
+      9.875,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-959276992",
+    "position": [
+      5.5,
+      5.75,
+      13.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/Door_203",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-61068635-0",
+    "position": [
+      5.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/Door_203/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-825849894",
+    "position": [
+      4.55,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/Door_203/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-397572479",
+    "position": [
+      6.45,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/Door_203/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1915300466",
+    "position": [
+      5.5,
+      6.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/Door_203/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-523380785-0",
+    "position": [
+      5.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1791297545-0",
+    "position": [
+      5.5,
+      4.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1375856120-0",
+    "position": [
+      5.5,
+      6.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LaboratoryBench_W",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-422716868",
+    "position": [
+      2.5,
+      4.475,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      0.95,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LaboratoryBench_E",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1268622849",
+    "position": [
+      8.5,
+      4.475,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      0.95,
+      5.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LabEquipment",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1243999099",
+    "position": [
+      2.5,
+      5.25,
+      7.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7,
+      0.6,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room203_Laboratory/LabEquipment",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1461161212",
+    "position": [
+      2.5,
+      5.25,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.7,
+      0.6,
+      0.7
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-743836543-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1300492241",
+    "position": [
+      15.5,
+      3.875,
+      8.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      0.25,
+      11.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-974616019",
+    "position": [
+      11.125,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1786702391",
+    "position": [
+      19.875,
+      5.75,
+      8.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      11.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1466543353",
+    "position": [
+      15.5,
+      5.75,
+      13.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Door_204",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-859359071-0",
+    "position": [
+      15.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Door_204/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1133944494",
+    "position": [
+      14.55,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Door_204/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1507932944",
+    "position": [
+      16.45,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Door_204/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-2077810261",
+    "position": [
+      15.5,
+      6.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Door_204/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-908188602-0",
+    "position": [
+      15.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-662387279-0",
+    "position": [
+      15.5,
+      4.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1840143356-0",
+    "position": [
+      15.5,
+      6.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/ControlConsole",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-333508980",
+    "position": [
+      15.5,
+      4.5,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      6.0,
+      1.0,
+      1.3
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-607636289",
+    "position": [
+      13.5,
+      5.4,
+      12.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.3,
+      0.8,
+      0.2
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-777099615",
+    "position": [
+      15.5,
+      5.4,
+      12.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.3,
+      0.8,
+      0.2
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/Monitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-658107696",
+    "position": [
+      17.5,
+      5.4,
+      12.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.3,
+      0.8,
+      0.2
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room204_Control/UnlockPanel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-785589885",
+    "position": [
+      19.5,
+      5.4,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.3,
+      0.8,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1827487271-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/Floor_Room",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-888652655",
+    "position": [
+      25.5,
+      3.875,
+      9.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      0.25,
+      13.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/WallRoomWest_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1202309385",
+    "position": [
+      21.125,
+      5.75,
+      9.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      13.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/WallRoomEast_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-2056154538",
+    "position": [
+      29.875,
+      5.75,
+      9.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      3.5,
+      13.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/WallRoomNorth_Segment0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-470865361",
+    "position": [
+      25.5,
+      5.75,
+      15.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      9.0,
+      3.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/Door_205",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1631456948-0",
+    "position": [
+      25.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/Door_205/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1431625516",
+    "position": [
+      24.55,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/Door_205/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-483666371",
+    "position": [
+      26.45,
+      5.25,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/Door_205/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1248170938",
+    "position": [
+      25.5,
+      6.55,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/Door_205/ClearOpening_1.8x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1212177397-0",
+    "position": [
+      25.5,
+      4.0,
+      2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/RoomFloorLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-185682540-0",
+    "position": [
+      25.5,
+      4.015,
+      5.0
+    ],
+    "rotation": [
+      90.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/RoomDoorSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1330135750-0",
+    "position": [
+      25.5,
+      6.95,
+      2.47
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1695128514-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/MetalFrame",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-2011684186",
+    "position": [
+      26.0,
+      4.42499971,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.45,
+      0.15,
+      2.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Mattress",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-309032009",
+    "position": [
+      26.0,
+      4.6,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.35,
+      0.2,
+      2.65
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Headboard",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1946442849",
+    "position": [
+      26.0,
+      4.55,
+      11.35
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.5,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-981526499",
+    "position": [
+      25.45,
+      4.2,
+      8.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-687448604",
+    "position": [
+      25.45,
+      4.2,
+      11.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1320490887",
+    "position": [
+      26.55,
+      4.2,
+      8.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MetalIsolationBed/Leg",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-880760484",
+    "position": [
+      26.55,
+      4.2,
+      11.1
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      0.4,
+      0.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/MedicalMonitor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-435250011",
+    "position": [
+      29.6,
+      5.7,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      1.0,
+      1.1
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/RestraintEquipment",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-14474955",
+    "position": [
+      27.2,
+      5.05,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.2,
+      0.5,
+      1.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/EscapeKeyCabinet",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-793427787",
+    "position": [
+      23.0,
+      4.4,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.2,
+      0.8,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/RedIsolationBand",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1083028948",
+    "position": [
+      25.5,
+      6.825,
+      15.65
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      8.5,
+      0.25,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/Floor02/Room205_Isolation/IsolationSign",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1296161385-0",
+    "position": [
+      25.5,
+      6.1,
+      15.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1069511759-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Floor_StairBase",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1576569234",
+    "position": [
+      3.0,
+      -0.125,
+      -8.75
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      8.0,
+      0.25,
+      12.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Floor_MidLanding",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-684784948",
+    "position": [
+      3.0,
+      1.875,
+      -13.375
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      7.5,
+      0.25,
+      2.75
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Floor_UpperLanding",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-66951860",
+    "position": [
+      5.0,
+      3.875,
+      -3.25
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.25,
+      1.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-311553830",
+    "position": [
+      1.0,
+      0.1,
+      -4.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.2,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-943303824",
+    "position": [
+      5.0,
+      2.1,
+      -11.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.200000048,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-2139787678",
+    "position": [
+      2.65,
+      0.65,
+      -4.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_0",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1269521098",
+    "position": [
+      3.35,
+      2.65,
+      -11.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-24473319",
+    "position": [
+      1.0,
+      0.2,
+      -5.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.4,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1258393273",
+    "position": [
+      5.0,
+      2.2,
+      -10.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.4000001,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1730832374",
+    "position": [
+      2.65,
+      0.85,
+      -5.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1196538019",
+    "position": [
+      3.35,
+      2.85000014,
+      -10.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1724223353",
+    "position": [
+      1.0,
+      0.3,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.6,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-630268616",
+    "position": [
+      5.0,
+      2.3,
+      -10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.5999999,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1358824611",
+    "position": [
+      2.65,
+      1.05,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-708935324",
+    "position": [
+      3.35,
+      3.05,
+      -10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1965479485",
+    "position": [
+      1.0,
+      0.4,
+      -6.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.8,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-875046466",
+    "position": [
+      5.0,
+      2.4,
+      -9.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      0.799999952,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1683215053",
+    "position": [
+      2.65,
+      1.25,
+      -6.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_3",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-487085579",
+    "position": [
+      3.35,
+      3.25,
+      -9.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1220616643",
+    "position": [
+      1.0,
+      0.5,
+      -7.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.0,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1529967430",
+    "position": [
+      5.0,
+      2.5,
+      -8.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.0,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-403449298",
+    "position": [
+      2.65,
+      1.45,
+      -7.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_4",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-982376994",
+    "position": [
+      3.35,
+      3.45,
+      -8.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1022751449",
+    "position": [
+      1.0,
+      0.6,
+      -8.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.2,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1571019710",
+    "position": [
+      5.0,
+      2.6,
+      -7.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.2,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1228764098",
+    "position": [
+      2.65,
+      1.6500001,
+      -8.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-909510924",
+    "position": [
+      3.35,
+      3.65,
+      -7.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_6",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-672736710",
+    "position": [
+      1.0,
+      0.7,
+      -9.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.4,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_6",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-970308576",
+    "position": [
+      5.0,
+      2.7,
+      -6.79999971
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.4000001,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_6",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1538562064",
+    "position": [
+      2.65,
+      1.8499999,
+      -9.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_6",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-641138881",
+    "position": [
+      3.35,
+      3.85000014,
+      -6.79999971
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_7",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1232798936",
+    "position": [
+      1.0,
+      0.8,
+      -10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.6,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_7",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-807031613",
+    "position": [
+      5.0,
+      2.8,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.5999999,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_7",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-388848229",
+    "position": [
+      2.65,
+      2.05,
+      -10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_7",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1423404696",
+    "position": [
+      3.35,
+      4.04999971,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_8",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1351954863",
+    "position": [
+      1.0,
+      0.900000036,
+      -10.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.80000007,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_8",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1313680294",
+    "position": [
+      5.0,
+      2.9,
+      -5.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      1.8,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_8",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-2005305312",
+    "position": [
+      2.65,
+      2.25,
+      -10.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_8",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1499181990",
+    "position": [
+      3.35,
+      4.25,
+      -5.2
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairWest_9",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1235942805",
+    "position": [
+      1.0,
+      1.0,
+      -11.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      2.0,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairEast_9",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-318071014",
+    "position": [
+      5.0,
+      3.0,
+      -4.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.0,
+      2.0,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailWest_9",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-416728225",
+    "position": [
+      2.65,
+      2.45,
+      -11.6
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/RailEast_9",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-365999664",
+    "position": [
+      3.35,
+      4.45,
+      -4.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      0.9,
+      0.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/WallStairWest",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-383368102",
+    "position": [
+      -0.875,
+      3.75,
+      -8.75
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      7.5,
+      12.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/WallStairEast",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1981777603",
+    "position": [
+      6.875,
+      3.75,
+      -8.75
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.25,
+      7.5,
+      12.5
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/WallStairSouth",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-643136464",
+    "position": [
+      3.0,
+      3.75,
+      -14.875
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      8.0,
+      7.5,
+      0.25
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/LandingGuardSouth",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-556029400",
+    "position": [
+      3.0,
+      2.475,
+      -14.55
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      7.0,
+      0.95,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor01",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1977349643-0",
+    "position": [
+      1.0,
+      0.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor01/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-474979619",
+    "position": [
+      -0.549999952,
+      1.25,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor01/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1829221306",
+    "position": [
+      2.55,
+      1.25,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor01/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-160550112",
+    "position": [
+      1.0,
+      2.55,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.2,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor01/ClearOpening_3.0x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-660725819-0",
+    "position": [
+      1.0,
+      0.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor02",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1780684260-0",
+    "position": [
+      5.0,
+      4.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor02/FramePost_-1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1459447151",
+    "position": [
+      3.45,
+      5.25,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor02/FramePost_1",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-288101043",
+    "position": [
+      6.55,
+      5.25,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.1,
+      2.5,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor02/FrameLintel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8477517190163320121-1829842020",
+    "position": [
+      5.0,
+      6.55,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      3.2,
+      0.1,
+      0.32
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/Door_StairFloor02/ClearOpening_3.0x2.5",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-754768461-0",
+    "position": [
+      5.0,
+      4.0,
+      -2.625
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/CentralStaircase/StairLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-943540902-0",
+    "position": [
+      3.0,
+      6.8,
+      -14.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1773442924-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1941278912",
+    "position": [
+      -19.5,
+      1.875,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-369763210",
+    "position": [
+      -19.5,
+      -0.125,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1385548423",
+    "position": [
+      -11.5,
+      1.875,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1484310602",
+    "position": [
+      -11.5,
+      -0.125,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1241906160",
+    "position": [
+      -9.5,
+      1.875,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-542933223",
+    "position": [
+      -9.5,
+      -0.125,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1050054188",
+    "position": [
+      9.5,
+      1.875,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-50474415",
+    "position": [
+      9.5,
+      -0.125,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1683082320",
+    "position": [
+      19.5,
+      1.875,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1765731668",
+    "position": [
+      19.5,
+      -0.125,
+      13.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1799012969",
+    "position": [
+      21.5,
+      1.875,
+      15.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-184396092",
+    "position": [
+      21.5,
+      -0.125,
+      15.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/StructuralPier",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-550872813",
+    "position": [
+      29.5,
+      1.875,
+      15.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.4,
+      3.75,
+      0.4
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_PierFooting",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-749065342",
+    "position": [
+      29.5,
+      -0.125,
+      15.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.799999237,
+      0.25,
+      0.799999237
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/Floor_WestEntrancePorch",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-68262192592925475-1715535046",
+    "position": [
+      -27.0,
+      -0.125,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      0.25,
+      4.0
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/PorchGuardWest",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1254889922",
+    "position": [
+      -27.9,
+      0.55,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.12,
+      1.1,
+      3.8
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/PorchGuardSide",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-790915852",
+    "position": [
+      -27.0,
+      0.55,
+      -1.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "EnvironmentRoot/Hospital/ExteriorStructure/PorchGuardSide",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1368396832330331137-1211126779",
+    "position": [
+      -27.0,
+      0.55,
+      1.9
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      2.0,
+      1.1,
+      0.12
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1314882585-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PlayerSpawn",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-698611826-0",
+    "position": [
+      -23.0,
+      0.05,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      120.000008,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PlayerSpawn/PlayerSpawn_101",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1256054846-0",
+    "position": [
+      -23.0,
+      0.05,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      120.000008,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1985176552-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1967549429-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/FlashlightPickup_101",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-834974254-0",
+    "position": [
+      -18.0,
+      1.55,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/FlashlightPickup_101/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-211531876-0",
+    "position": [
+      -18.0,
+      1.55,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/FlashlightPickup_101/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1674568765-0",
+    "position": [
+      -18.0,
+      1.8,
+      -9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/SecurityKeycard_102",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-235493866-0",
+    "position": [
+      -6.0,
+      1.05,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/SecurityKeycard_102/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1722509616-0",
+    "position": [
+      -6.0,
+      1.05,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/SecurityKeycard_102/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1721840459-0",
+    "position": [
+      -6.0,
+      1.3,
+      8.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/Fuse01_103",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1968381697-0",
+    "position": [
+      6.0,
+      1.0,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/Fuse01_103/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-557395561-0",
+    "position": [
+      6.0,
+      1.0,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/Fuse01_103/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1252607091-0",
+    "position": [
+      6.0,
+      1.25,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/Fuse02_104",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1966918579-0",
+    "position": [
+      15.0,
+      1.0,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/Fuse02_104/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1373678532-0",
+    "position": [
+      15.0,
+      1.0,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/Fuse02_104/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-586756167-0",
+    "position": [
+      15.0,
+      1.25,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/EscapeKey_205",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-427084748-0",
+    "position": [
+      23.0,
+      5.0,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/EscapeKey_205/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1982483017-0",
+    "position": [
+      23.0,
+      5.0,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/ItemMarkers/Prompt02Generated/EscapeKey_205/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1241988521-0",
+    "position": [
+      23.0,
+      5.25,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2092458315-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-855709419-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/Generator_104",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2101501550-0",
+    "position": [
+      19.0,
+      1.9,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/Generator_104/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1076856799-0",
+    "position": [
+      19.0,
+      1.9,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/Generator_104/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-996692720-0",
+    "position": [
+      19.0,
+      2.15,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FuseBox_104",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-496657143-0",
+    "position": [
+      22.3,
+      1.4,
+      5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FuseBox_104/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1352509877-0",
+    "position": [
+      22.3,
+      1.4,
+      5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FuseBox_104/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-390962748-0",
+    "position": [
+      22.3,
+      1.65,
+      5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/KeycardLock_104",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1907032019-0",
+    "position": [
+      19.2,
+      1.4,
+      2.42
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/KeycardLock_104/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1871993818-0",
+    "position": [
+      19.2,
+      1.4,
+      2.42
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/KeycardLock_104/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1778754130-0",
+    "position": [
+      19.2,
+      1.65,
+      2.42
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/Keypad_203",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1618009636-0",
+    "position": [
+      1.4,
+      5.4,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/Keypad_203/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1114343778-0",
+    "position": [
+      1.4,
+      5.4,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/Keypad_203/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-135377080-0",
+    "position": [
+      1.4,
+      5.65,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/ControlConsole_204",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-725886823-0",
+    "position": [
+      15.5,
+      5.3,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/ControlConsole_204/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1456377581-0",
+    "position": [
+      15.5,
+      5.3,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/ControlConsole_204/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1584568384-0",
+    "position": [
+      15.5,
+      5.55,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/IsolationUnlock_204",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-605093075-0",
+    "position": [
+      19.3,
+      5.4,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/IsolationUnlock_204/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1720941719-0",
+    "position": [
+      19.3,
+      5.4,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/IsolationUnlock_204/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2080274762-0",
+    "position": [
+      19.3,
+      5.65,
+      9.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FuturePuzzleLockedDoor_204",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-597373033-0",
+    "position": [
+      16.7,
+      5.4,
+      2.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FuturePuzzleLockedDoor_204/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1047500251-0",
+    "position": [
+      16.7,
+      5.4,
+      2.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FuturePuzzleLockedDoor_204/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-682015448-0",
+    "position": [
+      16.7,
+      5.65,
+      2.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FutureIsolationLockedDoor_205",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-465068208-0",
+    "position": [
+      26.7,
+      5.4,
+      2.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FutureIsolationLockedDoor_205/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1043622836-0",
+    "position": [
+      26.7,
+      5.4,
+      2.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/PuzzleMarkers/Prompt02Generated/FutureIsolationLockedDoor_205/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-301000162-0",
+    "position": [
+      26.7,
+      5.65,
+      2.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-33956557-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1716169963-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/IntroductoryNote_101",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-826449255-0",
+    "position": [
+      -16.0,
+      1.5,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/IntroductoryNote_101/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-387387295-0",
+    "position": [
+      -16.0,
+      1.5,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/IntroductoryNote_101/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-755714248-0",
+    "position": [
+      -16.0,
+      1.75,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/SecurityNotice_102",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-521734348-0",
+    "position": [
+      -3.0,
+      1.4,
+      11.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/SecurityNotice_102/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1194077177-0",
+    "position": [
+      -3.0,
+      1.4,
+      11.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/SecurityNotice_102/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-226944002-0",
+    "position": [
+      -3.0,
+      1.65,
+      11.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/MaintenanceNote_103",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1421661076-0",
+    "position": [
+      6.0,
+      1.15,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/MaintenanceNote_103/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-861763094-0",
+    "position": [
+      6.0,
+      1.15,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/MaintenanceNote_103/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1926698741-0",
+    "position": [
+      6.0,
+      1.4,
+      10.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/NarrativeNote_105",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1355888207-0",
+    "position": [
+      27.2,
+      1.0,
+      -10.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/NarrativeNote_105/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-19711308-0",
+    "position": [
+      27.2,
+      1.0,
+      -10.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/NarrativeNote_105/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1541621020-0",
+    "position": [
+      27.2,
+      1.25,
+      -10.7
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/PatientRecord_201",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-164982334-0",
+    "position": [
+      -15.5,
+      5.1,
+      12.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/PatientRecord_201/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1771505513-0",
+    "position": [
+      -15.5,
+      5.1,
+      12.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/PatientRecord_201/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1516244658-0",
+    "position": [
+      -15.5,
+      5.35,
+      12.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/KeypadClue_201",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1704394326-0",
+    "position": [
+      -12.0,
+      5.4,
+      12.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/KeypadClue_201/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1524059827-0",
+    "position": [
+      -12.0,
+      5.4,
+      12.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/KeypadClue_201/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-87481921-0",
+    "position": [
+      -12.0,
+      5.65,
+      12.8
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/ResearchNote_203",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-706919795-0",
+    "position": [
+      8.5,
+      5.15,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/ResearchNote_203/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-860984826-0",
+    "position": [
+      8.5,
+      5.15,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/ResearchNote_203/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-273280746-0",
+    "position": [
+      8.5,
+      5.4,
+      10.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/AudioLog_204",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-462849451-0",
+    "position": [
+      13.5,
+      5.25,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/AudioLog_204/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1653570727-0",
+    "position": [
+      13.5,
+      5.25,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/AudioLog_204/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1340967627-0",
+    "position": [
+      13.5,
+      5.5,
+      12.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/Photograph017_205",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-695485455-0",
+    "position": [
+      28.0,
+      5.4,
+      15.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/Photograph017_205/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-265213384-0",
+    "position": [
+      28.0,
+      5.4,
+      15.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/NarrativeMarkers/Prompt02Generated/Photograph017_205/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2022353073-0",
+    "position": [
+      28.0,
+      5.65,
+      15.4
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-256659841-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-207438942-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/MonsterReveal_202",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1249745970-0",
+    "position": [
+      -5.5,
+      4.15,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/MonsterReveal_202/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-125704633-0",
+    "position": [
+      -5.5,
+      4.15,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/MonsterReveal_202/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1087807146-0",
+    "position": [
+      -5.5,
+      4.4,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/HorrorEvent105",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-920520452-0",
+    "position": [
+      27.0,
+      0.15,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/HorrorEvent105/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1951871791-0",
+    "position": [
+      27.0,
+      0.15,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/HorrorEvent105/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-648816745-0",
+    "position": [
+      27.0,
+      0.4,
+      -5.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/FinalChaseTrigger_205",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1685209492-0",
+    "position": [
+      25.5,
+      4.15,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/FinalChaseTrigger_205/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1229025616-0",
+    "position": [
+      25.5,
+      4.15,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/FinalChaseTrigger_205/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-374906405-0",
+    "position": [
+      25.5,
+      4.4,
+      4.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_01",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1741994266-0",
+    "position": [
+      -16.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_01/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-174391115-0",
+    "position": [
+      -16.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_01/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-257561477-0",
+    "position": [
+      -16.0,
+      4.4,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_02",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1057607315-0",
+    "position": [
+      -4.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_02/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-13480471-0",
+    "position": [
+      -4.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_02/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1137233523-0",
+    "position": [
+      -4.0,
+      4.4,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_03",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1580063198-0",
+    "position": [
+      9.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_03/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-566478602-0",
+    "position": [
+      9.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_03/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2107103807-0",
+    "position": [
+      9.0,
+      4.4,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_04",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2103186588-0",
+    "position": [
+      24.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_04/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-244200423-0",
+    "position": [
+      24.0,
+      4.15,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/MonsterMarkers/Prompt02Generated/Patrol_04/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-463004173-0",
+    "position": [
+      24.0,
+      4.4,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2027458291-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1553697298-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/Checkpoint_Reception_101",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-811106109-0",
+    "position": [
+      -23.0,
+      0.15,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/Checkpoint_Reception_101/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2098008520-0",
+    "position": [
+      -23.0,
+      0.15,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/Checkpoint_Reception_101/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-750612283-0",
+    "position": [
+      -23.0,
+      0.4,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/Checkpoint_StairFloor2",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-214699112-0",
+    "position": [
+      5.0,
+      4.15,
+      -1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/Checkpoint_StairFloor2/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1091666237-0",
+    "position": [
+      5.0,
+      4.15,
+      -1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/Checkpoint_StairFloor2/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1177741950-0",
+    "position": [
+      5.0,
+      4.4,
+      -1.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/FinalExit_101",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1468988409-0",
+    "position": [
+      -25.55,
+      1.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/FinalExit_101/MarkerVisual",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-901715442-0",
+    "position": [
+      -25.55,
+      1.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.22,
+      0.22,
+      0.22
+    ],
+    "active": true
+  },
+  {
+    "path": "GameplayRoot/CheckpointMarkers/Prompt02Generated/FinalExit_101/MarkerLabel",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1897846594-0",
+    "position": [
+      -25.55,
+      1.25,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "PlayerRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1746152334-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "PlayerRoot/Player",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-3011409037088588414-233193855742720044",
+    "position": [
+      -23.0,
+      0.05,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      120.000008,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "PlayerRoot/Player/PlayerCamera",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-8320200762502733703-233193855742720044",
+    "position": [
+      -23.0,
+      1.69999993,
+      -4.0
+    ],
+    "rotation": [
+      0.0,
+      120.000008,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "LightingRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-803802718-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "LightingRoot/PrototypeDirectionalLight",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1691826924-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      50.00001,
+      335.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "AudioRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-974364634-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "UIRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2027848234-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1670716427-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1610606636-0",
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": false
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived/Floor",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1662349508-0",
+    "position": [
+      0.0,
+      -0.1,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      12.0,
+      0.2,
+      12.0
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived/WallNorth",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-2026774803-0",
+    "position": [
+      0.0,
+      1.5,
+      6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      12.4,
+      3.0,
+      0.2
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived/WallSouth",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-941909575-0",
+    "position": [
+      0.0,
+      1.5,
+      -6.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      12.4,
+      3.0,
+      0.2
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived/WallEast",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-962893740-0",
+    "position": [
+      6.0,
+      1.5,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.2,
+      3.0,
+      12.0
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived/WallWest",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-263360064-0",
+    "position": [
+      -6.0,
+      1.5,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.2,
+      3.0,
+      12.0
+    ],
+    "active": true
+  },
+  {
+    "path": "DebugRoot/Prompt01Prototype_Archived/CollisionTestBlock",
+    "id": "GlobalObjectId_V1-2-6d8d8cf3dd928c740b33245feecf4073-1040165546-0",
+    "position": [
+      1.5,
+      0.5,
+      1.5
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "active": true
+  }
+]

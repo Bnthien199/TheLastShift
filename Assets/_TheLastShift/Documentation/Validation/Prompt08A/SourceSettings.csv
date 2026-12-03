@@ -1,0 +1,17 @@
+name,spatialBlend,minDistance,maxDistance,doppler,loop,volume,hasClip,playing
+FixtureRoom_104_Diffuser,1,2,15,0,True,0,False,False
+MainExitDoor_101,1,1,12,0,False,0.5,False,False
+StairPowerGate_West,1,1,12,0,False,0.5,False,False
+Corridor1_1,1,2,15,0,True,0,False,False
+LightingRoot,0,2,15,0,True,0.16,False,False
+Generator_104_Interaction,1,1,12,0,False,0.5,False,False
+IsolationDoor_205,1,1,12,0,False,0.5,False,False
+TheWatcher,1,1,12,0,False,0.5,False,False
+Corridor2_1,1,2,15,0,True,0,False,False
+StairPowerGate_East,1,1,12,0,False,0.5,False,False
+ControlDoor_204,1,1,12,0,False,0.5,False,False
+Keypad_203_Interaction,1,1,12,0,False,0.5,False,False
+FuseBox_104_Interaction,1,1,12,0,False,0.5,False,False
+FixtureRoom_202_Diffuser,1,2,15,0,True,0,False,False
+VisualRoot,1,1.5,13,0,False,0.55,False,False
+EngineeringDoor_104,1,1,12,0,False,0.5,False,False

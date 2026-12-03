@@ -1,0 +1,1 @@
+PASS real target collider invalidated during Planning: root held with original skin assertions; removed probe and native agent recovered/reached target. checks=1246

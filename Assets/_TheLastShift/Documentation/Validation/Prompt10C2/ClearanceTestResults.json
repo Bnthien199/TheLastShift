@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "message": "Test job status retrieved.",
+  "error": null,
+  "data": {
+    "job_id": "7d9cd3f751154d1c95efe4f68ce45809",
+    "status": "succeeded",
+    "mode": "PlayMode",
+    "started_unix_ms": 1793142692855,
+    "finished_unix_ms": 1793142713152,
+    "last_update_unix_ms": 1793142713152,
+    "progress": {
+      "completed": 2,
+      "total": 2,
+      "current_test_full_name": null,
+      "current_test_started_unix_ms": 1793142703041,
+      "last_finished_test_full_name": "TheLastShift.Tests.Subject017Clearance10C2PlayTests.CenteredCrawlReproducesDoor302SkinCollision",
+      "last_finished_unix_ms": 1793142713114,
+      "stuck_suspected": false,
+      "editor_is_focused": false,
+      "blocked_reason": null,
+      "failures_so_far": [],
+      "failures_capped": false
+    },
+    "error": null,
+    "result": {
+      "mode": "PlayMode",
+      "summary": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "durationSeconds": 15.0117653,
+        "resultState": "Passed"
+      },
+      "results": [
+        {
+          "name": "BiasedFastCrawlStillCollidesAtDoor302",
+          "fullName": "TheLastShift.Tests.Subject017Clearance10C2PlayTests.BiasedFastCrawlStillCollidesAtDoor302",
+          "state": "Passed",
+          "durationSeconds": 4.8944537,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        },
+        {
+          "name": "CenteredCrawlReproducesDoor302SkinCollision",
+          "fullName": "TheLastShift.Tests.Subject017Clearance10C2PlayTests.CenteredCrawlReproducesDoor302SkinCollision",
+          "state": "Passed",
+          "durationSeconds": 10.0717296,
+          "message": null,
+          "stackTrace": null,
+          "output": ""
+        }
+      ]
+    }
+  },
+  "hint": null
+}

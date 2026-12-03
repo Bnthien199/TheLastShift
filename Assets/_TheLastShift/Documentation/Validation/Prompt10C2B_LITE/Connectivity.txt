@@ -1,0 +1,38 @@
+sample 0 True (-6.25, 8.01, 3.80)
+sample 1 True (2.50, 8.01, 5.50)
+sample 2 True (10.50, 8.01, 9.00)
+sample 3 True (-5.00, 8.01, -4.10)
+sample 4 True (0.00, 8.01, -0.50)
+sample 5 True (7.00, 8.01, -0.50)
+0 -> 1: PathComplete corners=7
+0 -> 2: PathComplete corners=7
+0 -> 3: PathComplete corners=5
+0 -> 4: PathComplete corners=4
+0 -> 5: PathComplete corners=4
+1 -> 0: PathComplete corners=7
+1 -> 2: PathComplete corners=8
+1 -> 3: PathComplete corners=8
+1 -> 4: PathComplete corners=4
+1 -> 5: PathComplete corners=5
+2 -> 0: PathComplete corners=7
+2 -> 1: PathComplete corners=8
+2 -> 3: PathComplete corners=9
+2 -> 4: PathComplete corners=5
+2 -> 5: PathComplete corners=6
+3 -> 0: PathComplete corners=5
+3 -> 1: PathComplete corners=8
+3 -> 2: PathComplete corners=8
+3 -> 4: PathComplete corners=5
+3 -> 5: PathComplete corners=5
+4 -> 0: PathComplete corners=4
+4 -> 1: PathComplete corners=4
+4 -> 2: PathComplete corners=5
+4 -> 3: PathComplete corners=5
+4 -> 5: PathComplete corners=2
+5 -> 0: PathComplete corners=4
+5 -> 1: PathComplete corners=5
+5 -> 2: PathComplete corners=6
+5 -> 3: PathComplete corners=5
+5 -> 4: PathComplete corners=2
+Floor2/descent sample forbidden=False
+agentTypeID=-334000983 radius=.65 height=1.55 climb=.05 slope=0 voxel=.03; core width=1.202m, not full limb reach

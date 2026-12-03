@@ -1,0 +1,1 @@
+{"success":true,"message":"Retrieved 1 log entries.","data":["Assets\\_TheLastShift\\Editor\\HospitalPolish06CR.cs(86,11): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'\n"]}

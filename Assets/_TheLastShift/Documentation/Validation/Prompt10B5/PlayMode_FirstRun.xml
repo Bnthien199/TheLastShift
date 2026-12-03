@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="11" result="Failed(Child)" total="11" passed="10" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:33Z" duration="27.4165268">
+  <test-suite type="TestSuite" id="1041" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="26" result="Failed" site="Child" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:33Z" duration="27.416527" total="11" passed="10" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1035" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="26" result="Failed" site="Child" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:33Z" duration="27.405164" total="11" passed="10" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="12312" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1036" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="26" result="Failed" site="Child" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:33Z" duration="27.401666" total="11" passed="10" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1037" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="26" result="Failed" site="Child" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:33Z" duration="27.398307" total="11" passed="10" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1016" name="Ending07CPlayTests" fullname="TheLastShift.Tests.Ending07CPlayTests" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:20Z" duration="14.538504" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1019" name="AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe" fullname="TheLastShift.Tests.Ending07CPlayTests.AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe" methodname="AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="492407628" result="Passed" start-time="2026-10-27 15:32:05Z" end-time="2026-10-27 15:32:08Z" duration="2.822382" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1022" name="CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld" fullname="TheLastShift.Tests.Ending07CPlayTests.CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld" methodname="CreditsMenuLoadsOnceAndActualStartCreatesFreshWorld" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="1507387105" result="Passed" start-time="2026-10-27 15:32:08Z" end-time="2026-10-27 15:32:12Z" duration="3.819723" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1021" name="EscapeInputSkipsToCreditsWithoutResumingGameplay" fullname="TheLastShift.Tests.Ending07CPlayTests.EscapeInputSkipsToCreditsWithoutResumingGameplay" methodname="EscapeInputSkipsToCreditsWithoutResumingGameplay" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="1819610837" result="Failed" start-time="2026-10-27 15:32:12Z" end-time="2026-10-27 15:32:14Z" duration="2.221967" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  Expected: Credits
+  But was:  Revelation
+]]></message>
+                <stack-trace><![CDATA[at TheLastShift.Tests.Ending07CPlayTests+<EscapeInputSkipsToCreditsWithoutResumingGameplay>d__9.MoveNext () [0x00110] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Ending07CPlayTests.cs:41
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1020" name="GameOverCannotStartCinematicAndCannotBeReplaced" fullname="TheLastShift.Tests.Ending07CPlayTests.GameOverCannotStartCinematicAndCannotBeReplaced" methodname="GameOverCannotStartCinematicAndCannotBeReplaced" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="1196883787" result="Passed" start-time="2026-10-27 15:32:14Z" end-time="2026-10-27 15:32:16Z" duration="1.650881" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1017" name="LockedExitCannotStartOrReplayEnding" fullname="TheLastShift.Tests.Ending07CPlayTests.LockedExitCannotStartOrReplayEnding" methodname="LockedExitCannotStartOrReplayEnding" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="1456309862" result="Passed" start-time="2026-10-27 15:32:16Z" end-time="2026-10-27 15:32:17Z" duration="1.600532" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1018" name="ValidExitOwnsOneSequenceAndUnscaledClockAdvances" fullname="TheLastShift.Tests.Ending07CPlayTests.ValidExitOwnsOneSequenceAndUnscaledClockAdvances" methodname="ValidExitOwnsOneSequenceAndUnscaledClockAdvances" classname="TheLastShift.Tests.Ending07CPlayTests" runstate="Runnable" seed="1196273605" result="Passed" start-time="2026-10-27 15:32:17Z" end-time="2026-10-27 15:32:20Z" duration="2.400366" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1029" name="PauseAudio08C1PlayTests" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-10-27 15:32:20Z" end-time="2026-10-27 15:32:33Z" duration="12.855854" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1034" name="CinematicAmbienceMuteDoesNotMuteSFXAndCreditsStopBoth" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.CinematicAmbienceMuteDoesNotMuteSFXAndCreditsStopBoth" methodname="CinematicAmbienceMuteDoesNotMuteSFXAndCreditsStopBoth" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="708997308" result="Passed" start-time="2026-10-27 15:32:20Z" end-time="2026-10-27 15:32:22Z" duration="2.567045" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1031" name="InventoryInspectPuzzleCloseFirstAndTerminalStatesKeepAuthority" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.InventoryInspectPuzzleCloseFirstAndTerminalStatesKeepAuthority" methodname="InventoryInspectPuzzleCloseFirstAndTerminalStatesKeepAuthority" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="930973459" result="Passed" start-time="2026-10-27 15:32:22Z" end-time="2026-10-27 15:32:24Z" duration="1.613519" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1030" name="PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset" methodname="PauseFreezesNativeWatcherAndHorrorThenResumesWithoutReset" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="1241282488" result="Passed" start-time="2026-10-27 15:32:24Z" end-time="2026-10-27 15:32:28Z" duration="3.604927" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1033" name="ReturnMenuRequiresConfirmationAndSettingsAreReachableThere" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.ReturnMenuRequiresConfirmationAndSettingsAreReachableThere" methodname="ReturnMenuRequiresConfirmationAndSettingsAreReachableThere" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="1523197659" result="Passed" start-time="2026-10-27 15:32:28Z" end-time="2026-10-27 15:32:30Z" duration="2.450988" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+]]></output>
+            </test-case>
+            <test-case id="1032" name="SlidersScaleRealSourcesPersistAndDoNotAccumulate" fullname="TheLastShift.Tests.PauseAudio08C1PlayTests.SlidersScaleRealSourcesPersistAndDoNotAccumulate" methodname="SlidersScaleRealSourcesPersistAndDoNotAccumulate" classname="TheLastShift.Tests.PauseAudio08C1PlayTests" runstate="Runnable" seed="749981211" result="Passed" start-time="2026-10-27 15:32:30Z" end-time="2026-10-27 15:32:33Z" duration="2.575586" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+Mesh 'Observation302_Refined' has more materials (7) than submeshes (6)
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

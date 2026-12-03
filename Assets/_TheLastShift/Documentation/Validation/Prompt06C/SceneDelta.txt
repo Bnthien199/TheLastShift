@@ -1,0 +1,12 @@
+Documents=2717->2717
+Changed=8
+!u!108 &48545350 Light
+!u!114 &803802722 LightingStateController
+!u!108 &1117947550 Light
+!u!108 &1130364159 Light
+!u!108 &1444872247 Light
+!u!108 &1585324947 Light
+!u!108 &1695748838 Light
+!u!108 &1821522007 Light
+Objects=998 Renderers=705 Lights=21
+Dirty=False Playing=False

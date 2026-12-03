@@ -1,0 +1,205 @@
+{
+  "audit": {
+    "path": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+    "isDirty": false,
+    "front": 3,
+    "rear": 2,
+    "ambient": 1,
+    "lights": 33,
+    "circuits": 30,
+    "shadowLights": 0,
+    "maxWest": 0.3264762,
+    "maxSouth": 0.335361063,
+    "coneMinDot": 0.342020154,
+    "missing": 0,
+    "listeners": 1
+  },
+  "lights": [
+    {
+      "name": "FixtureRoom_202_Diffuser",
+      "type": "Point",
+      "powered": [
+        3.15,
+        5
+      ],
+      "emergency": [
+        0.6,
+        0.6
+      ],
+      "range": [
+        7,
+        7
+      ],
+      "colorBefore": [
+        0.65,
+        0.8,
+        0.83
+      ],
+      "colorAfter": [
+        0.65,
+        0.8,
+        0.83
+      ],
+      "renderingLayerMask": [
+        1,
+        1
+      ],
+      "shadows": "None"
+    },
+    {
+      "name": "F3_Room303_Front_Light",
+      "type": "Spot",
+      "powered": [
+        12,
+        10.2
+      ],
+      "emergency": [
+        0,
+        0
+      ],
+      "range": [
+        4.5,
+        5.8
+      ],
+      "outer": [
+        150,
+        140
+      ],
+      "inner": [
+        115,
+        115
+      ],
+      "directionBefore": [
+        0,
+        -1,
+        0
+      ],
+      "directionAfter": [
+        0.343,
+        -0.7623,
+        0.5489
+      ],
+      "colorBefore": [
+        0.72,
+        0.84,
+        0.82
+      ],
+      "colorAfter": [
+        0.78,
+        0.9,
+        0.92
+      ],
+      "renderingLayerMask": [
+        2,
+        3
+      ],
+      "shadows": "None"
+    },
+    {
+      "name": "F3_Room303_Rear_Light",
+      "unchanged": true,
+      "renderingLayerMask": [
+        2,
+        2
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "source": "D6_AgedClinicalEnamel",
+      "name": "D7_ClinicalEnamel",
+      "oldColor": "RGBA(0.640, 0.730, 0.670, 1.000)",
+      "newColor": "RGBA(0.750, 0.760, 0.680, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 0.47,
+      "smooth": 0.34,
+      "oldBump": 1,
+      "bump": 0.8
+    },
+    {
+      "source": "RailAndFixtureMetal",
+      "name": "D7_BrushedHardware",
+      "oldColor": "RGBA(0.400, 0.440, 0.440, 1.000)",
+      "newColor": "RGBA(0.570, 0.600, 0.580, 1.000)",
+      "oldMetal": 0.7,
+      "metal": 0.86,
+      "oldSmooth": 0.36,
+      "smooth": 0.38,
+      "oldBump": 1,
+      "bump": 1
+    },
+    {
+      "source": "D6_OxideControlRed",
+      "name": "D7_OxideRestraint",
+      "oldColor": "RGBA(0.360, 0.120, 0.062, 1.000)",
+      "newColor": "RGBA(0.470, 0.135, 0.074, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 0.29,
+      "smooth": 0.24,
+      "oldBump": 1,
+      "bump": 1
+    },
+    {
+      "source": "WardLinen",
+      "name": "D7_ContainmentLinen",
+      "oldColor": "RGBA(0.640, 0.650, 0.530, 1.000)",
+      "newColor": "RGBA(0.690, 0.700, 0.620, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 0.08,
+      "smooth": 0.12,
+      "oldBump": 1,
+      "bump": 1
+    },
+    {
+      "source": "MedicalEnamel",
+      "name": "D7_MedicalPolymer",
+      "oldColor": "RGBA(0.660, 0.690, 0.590, 1.000)",
+      "newColor": "RGBA(0.720, 0.750, 0.690, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 0.3,
+      "smooth": 0.29,
+      "oldBump": 1,
+      "bump": 1
+    },
+    {
+      "source": "Operating_Table_Material01",
+      "name": "D7_SurgicalTable_01",
+      "oldColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "newColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 1,
+      "smooth": 0.82,
+      "oldBump": 1,
+      "bump": 1
+    },
+    {
+      "source": "Operating_Table_Material02",
+      "name": "D7_SurgicalTable_02",
+      "oldColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "newColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 1,
+      "smooth": 0.82,
+      "oldBump": 1,
+      "bump": 1
+    },
+    {
+      "source": "Operating_Table_Material03",
+      "name": "D7_SurgicalTable_03",
+      "oldColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "newColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "oldMetal": 0,
+      "metal": 0,
+      "oldSmooth": 1,
+      "smooth": 0.88,
+      "oldBump": 1,
+      "bump": 1
+    }
+  ]
+}

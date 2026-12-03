@@ -1,0 +1,6 @@
+{
+  "errors": 0,
+  "warnings": [{"source": "MCP-FOR-UNITY transport", "message": "WebSocket is not initialised", "file": "Library/PackageCache/com.coplaydev.unity-mcp@1f95b192d1eb/Editor/Helpers/McpLog.cs", "line": 45}],
+  "subsequentMcpQuerySucceeded": true,
+  "editorReady": true
+}

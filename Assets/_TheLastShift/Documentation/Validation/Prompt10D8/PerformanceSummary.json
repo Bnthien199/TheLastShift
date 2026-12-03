@@ -1,0 +1,997 @@
+{
+  "context": "EditorPID=28568\nInteractiveEditors=1\nQuality=PC\nGPU=NVIDIA GeForce RTX 4050 Laptop GPU\nAPI=Direct3D12\nFrameTiming=True\n",
+  "cameraComparisons": [
+    {
+      "width": 1920,
+      "shot": "PowerOff_TorchOff",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1920,
+      "shot": "PowerOff_TorchOn",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1920,
+      "shot": "PowerOn_TorchOn",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1920,
+      "shot": "PowerOn_TorchOff",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1920,
+      "shot": "Reveal",
+      "state": "Patrol",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1920,
+      "shot": "FirstMotion",
+      "state": "Patrol",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        6.8111
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        6.8111
+      ],
+      "speedBefore": 1.3333,
+      "speedAfter": 1.3333
+    },
+    {
+      "width": 1920,
+      "shot": "EarlyChase",
+      "state": "Chase",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        6.0433
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        6.0433
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1920,
+      "shot": "Approach",
+      "state": "Chase",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.1556,
+        4.01,
+        5.5969
+      ],
+      "actorAfter": [
+        -7.1556,
+        4.01,
+        5.5969
+      ],
+      "speedBefore": 2.3333,
+      "speedAfter": 2.3333
+    },
+    {
+      "width": 1366,
+      "shot": "PowerOff_TorchOff",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1366,
+      "shot": "PowerOff_TorchOn",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1366,
+      "shot": "PowerOn_TorchOn",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1366,
+      "shot": "PowerOn_TorchOff",
+      "state": "Dormant",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1366,
+      "shot": "Reveal",
+      "state": "Patrol",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        7.0
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1366,
+      "shot": "FirstMotion",
+      "state": "Patrol",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        6.8111
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        6.8111
+      ],
+      "speedBefore": 1.3333,
+      "speedAfter": 1.3333
+    },
+    {
+      "width": 1366,
+      "shot": "EarlyChase",
+      "state": "Chase",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.5,
+        4.01,
+        6.0433
+      ],
+      "actorAfter": [
+        -7.5,
+        4.01,
+        6.0433
+      ],
+      "speedBefore": 0.0,
+      "speedAfter": 0.0
+    },
+    {
+      "width": 1366,
+      "shot": "Approach",
+      "state": "Chase",
+      "actorDeltaMetres": 0.0,
+      "actorBefore": [
+        -7.1556,
+        4.01,
+        5.5969
+      ],
+      "actorAfter": [
+        -7.1556,
+        4.01,
+        5.5969
+      ],
+      "speedBefore": 2.3333,
+      "speedAfter": 2.3333
+    }
+  ],
+  "Before": {
+    "All": {
+      "FrameMs": {
+        "n": 256,
+        "mean": 5.32235234375,
+        "p95": 5.7736,
+        "max": 7.178
+      },
+      "CpuMs": {
+        "n": 256,
+        "mean": 5.31503359375,
+        "p95": 5.739,
+        "max": 7.1882
+      },
+      "CpuMainMs": {
+        "n": 256,
+        "mean": 3.822152734375,
+        "p95": 4.08,
+        "max": 5.6408
+      },
+      "GpuMs": {
+        "n": 256,
+        "mean": 1.421874609375,
+        "p95": 1.8258,
+        "max": 1.8391
+      },
+      "DrawCalls": {
+        "n": 256,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 256,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 256,
+        "mean": 485870.6640625,
+        "p95": 485870.0,
+        "max": 485904.0
+      },
+      "ShadowCasters": {
+        "n": 256,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1920": {
+      "FrameMs": {
+        "n": 128,
+        "mean": 5.34988046875,
+        "p95": 5.7471,
+        "max": 7.178
+      },
+      "CpuMs": {
+        "n": 128,
+        "mean": 5.3600765625,
+        "p95": 5.7299,
+        "max": 7.1882
+      },
+      "CpuMainMs": {
+        "n": 128,
+        "mean": 3.8439421875,
+        "p95": 4.08,
+        "max": 5.6408
+      },
+      "GpuMs": {
+        "n": 128,
+        "mean": 1.7748828125,
+        "p95": 1.833,
+        "max": 1.8391
+      },
+      "DrawCalls": {
+        "n": 128,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 128,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 128,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 128,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1920_PowerOff_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.47856875,
+        "p95": 5.8524,
+        "max": 7.178
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.47819375,
+        "p95": 5.8061,
+        "max": 7.1882
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.9063625,
+        "p95": 4.1383,
+        "max": 5.6408
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.7353921875,
+        "p95": 1.8125,
+        "max": 1.8166
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1920_PowerOn_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.2211921875,
+        "p95": 5.5278,
+        "max": 5.7369
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.241959375,
+        "p95": 5.6357,
+        "max": 5.7186
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.781521875,
+        "p95": 4.0114,
+        "max": 4.0812
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.8143734375,
+        "p95": 1.833,
+        "max": 1.8391
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1366": {
+      "FrameMs": {
+        "n": 128,
+        "mean": 5.29482421875,
+        "p95": 5.8036,
+        "max": 6.3968
+      },
+      "CpuMs": {
+        "n": 128,
+        "mean": 5.269990625,
+        "p95": 5.739,
+        "max": 6.4515
+      },
+      "CpuMainMs": {
+        "n": 128,
+        "mean": 3.80036328125,
+        "p95": 4.0692,
+        "max": 4.9152
+      },
+      "GpuMs": {
+        "n": 128,
+        "mean": 1.06886640625,
+        "p95": 1.1039,
+        "max": 1.1131
+      },
+      "DrawCalls": {
+        "n": 128,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 128,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 128,
+        "mean": 485871.328125,
+        "p95": 485870.0,
+        "max": 485904.0
+      },
+      "ShadowCasters": {
+        "n": 128,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1366_PowerOff_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.27854375,
+        "p95": 5.8187,
+        "max": 6.0682
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.248634375,
+        "p95": 5.7697,
+        "max": 6.1705
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.7766015625,
+        "p95": 4.0655,
+        "max": 4.1741
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.0522453125,
+        "p95": 1.1039,
+        "max": 1.1131
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485872.65625,
+        "p95": 485904.0,
+        "max": 485904.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1366_PowerOn_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.3111046875,
+        "p95": 5.7195,
+        "max": 6.3968
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.291346875,
+        "p95": 5.7131,
+        "max": 6.4515
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.824125,
+        "p95": 4.0692,
+        "max": 4.9152
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.0854875,
+        "p95": 1.1028,
+        "max": 1.108
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "After": {
+    "All": {
+      "FrameMs": {
+        "n": 256,
+        "mean": 5.351717578125,
+        "p95": 5.8883,
+        "max": 7.4011
+      },
+      "CpuMs": {
+        "n": 256,
+        "mean": 5.350937109375,
+        "p95": 5.9868,
+        "max": 7.4699
+      },
+      "CpuMainMs": {
+        "n": 256,
+        "mean": 3.84157265625,
+        "p95": 4.185,
+        "max": 5.746
+      },
+      "GpuMs": {
+        "n": 256,
+        "mean": 1.41334296875,
+        "p95": 1.8289,
+        "max": 1.8422
+      },
+      "DrawCalls": {
+        "n": 256,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 256,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 256,
+        "mean": 485870.265625,
+        "p95": 485870.0,
+        "max": 485904.0
+      },
+      "ShadowCasters": {
+        "n": 256,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1920": {
+      "FrameMs": {
+        "n": 128,
+        "mean": 5.2291203125,
+        "p95": 5.6102,
+        "max": 7.4011
+      },
+      "CpuMs": {
+        "n": 128,
+        "mean": 5.2304109375,
+        "p95": 5.5838,
+        "max": 7.4699
+      },
+      "CpuMainMs": {
+        "n": 128,
+        "mean": 3.77259609375,
+        "p95": 3.9967,
+        "max": 5.746
+      },
+      "GpuMs": {
+        "n": 128,
+        "mean": 1.76846015625,
+        "p95": 1.834,
+        "max": 1.8422
+      },
+      "DrawCalls": {
+        "n": 128,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 128,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 128,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 128,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1920_PowerOff_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.25385625,
+        "p95": 5.6788,
+        "max": 7.4011
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.2549953125,
+        "p95": 5.7313,
+        "max": 7.4699
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.7772890625,
+        "p95": 4.0124,
+        "max": 5.746
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.73398125,
+        "p95": 1.8094,
+        "max": 1.8156
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1920_PowerOn_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.204384375,
+        "p95": 5.4493,
+        "max": 5.8358
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.2058265625,
+        "p95": 5.4452,
+        "max": 6.0438
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.767903125,
+        "p95": 3.961,
+        "max": 4.2743
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.8029390625,
+        "p95": 1.8391,
+        "max": 1.8422
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1366": {
+      "FrameMs": {
+        "n": 128,
+        "mean": 5.47431484375,
+        "p95": 6.2219,
+        "max": 6.8698
+      },
+      "CpuMs": {
+        "n": 128,
+        "mean": 5.47146328125,
+        "p95": 6.1635,
+        "max": 6.8971
+      },
+      "CpuMainMs": {
+        "n": 128,
+        "mean": 3.91054921875,
+        "p95": 4.2257,
+        "max": 4.4767
+      },
+      "GpuMs": {
+        "n": 128,
+        "mean": 1.05822578125,
+        "p95": 1.0926,
+        "max": 1.1069
+      },
+      "DrawCalls": {
+        "n": 128,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 128,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 128,
+        "mean": 485870.53125,
+        "p95": 485870.0,
+        "max": 485904.0
+      },
+      "ShadowCasters": {
+        "n": 128,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1366_PowerOff_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.607965625,
+        "p95": 6.3525,
+        "max": 6.8698
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.61554375,
+        "p95": 6.3172,
+        "max": 6.8971
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.9871015625,
+        "p95": 4.3093,
+        "max": 4.4767
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.039359375,
+        "p95": 1.0834,
+        "max": 1.0998
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485871.0625,
+        "p95": 485870.0,
+        "max": 485904.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "1366_PowerOn_TorchOff": {
+      "FrameMs": {
+        "n": 64,
+        "mean": 5.3406640625,
+        "p95": 5.845,
+        "max": 6.2732
+      },
+      "CpuMs": {
+        "n": 64,
+        "mean": 5.3273828125,
+        "p95": 5.8029,
+        "max": 6.2862
+      },
+      "CpuMainMs": {
+        "n": 64,
+        "mean": 3.833996875,
+        "p95": 4.1832,
+        "max": 4.3684
+      },
+      "GpuMs": {
+        "n": 64,
+        "mean": 1.0770921875,
+        "p95": 1.0947,
+        "max": 1.1069
+      },
+      "DrawCalls": {
+        "n": 64,
+        "mean": 352.0,
+        "p95": 352.0,
+        "max": 352.0
+      },
+      "SetPass": {
+        "n": 64,
+        "mean": 50.0,
+        "p95": 50.0,
+        "max": 50.0
+      },
+      "Triangles": {
+        "n": 64,
+        "mean": 485870.0,
+        "p95": 485870.0,
+        "max": 485870.0
+      },
+      "ShadowCasters": {
+        "n": 64,
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "state": "Chase",
+    "samples": 817,
+    "actualRootXZMeanMetersPerSecond": 3.301283466516854,
+    "actualRootXZMaxMetersPerSecond": 3.8073365231256475
+  },
+  {
+    "state": "Patrol",
+    "samples": 341,
+    "actualRootXZMeanMetersPerSecond": 1.1194684822478425,
+    "actualRootXZMaxMetersPerSecond": 1.4025233448974217
+  },
+  {
+    "state": "Search",
+    "samples": 1111,
+    "actualRootXZMeanMetersPerSecond": 1.339896738120969,
+    "actualRootXZMaxMetersPerSecond": 3.7979423887404438
+  },
+  {
+    "state": "Alert",
+    "samples": 103,
+    "actualRootXZMeanMetersPerSecond": 0.7297901307519861,
+    "actualRootXZMaxMetersPerSecond": 1.3912710566619713
+  }
+]

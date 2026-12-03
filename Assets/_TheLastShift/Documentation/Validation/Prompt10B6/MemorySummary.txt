@@ -1,0 +1,6 @@
+Reception101: Unity allocated 944.00 → 947.63MiB; managed GC 722.36 → 713.54MiB
+Operating202: Unity allocated 943.92 → 947.56MiB; managed GC 722.45 → 713.65MiB
+Isolation205: Unity allocated 944.25 → 947.89MiB; managed GC 722.55 → 713.77MiB
+Experiment303: Unity allocated 944.20 → 947.82MiB; managed GC 722.78 → 713.95MiB
+Corridor02: Unity allocated 944.72 → 948.32MiB; managed GC 723.11 → 714.26MiB
+Corridor03: Unity allocated 944.58 → 948.18MiB; managed GC 723.41 → 714.57MiB

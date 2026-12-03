@@ -1,0 +1,20 @@
+[
+  {
+    "case": "ContinuousRoute",
+    "sampleHz": 60,
+    "planningSampleSeconds": 50.016666666666666,
+    "longestPlanningSecondsApprox": 11.75
+  },
+  {
+    "case": "Scale1_5_Forward",
+    "sampleHz": 10,
+    "planningSampleSeconds": 50.0,
+    "longestPlanningSecondsApprox": 11.7
+  },
+  {
+    "case": "Scale2_0_Reverse",
+    "sampleHz": 10,
+    "planningSampleSeconds": 43.8,
+    "longestPlanningSecondsApprox": 11.8
+  }
+]

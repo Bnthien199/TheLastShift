@@ -1,0 +1,112 @@
+PASS fresh live critical path session
+PASS initial emergency lighting
+PASS flashlight cannot turn on before pickup
+STEP PASS 0 06A emergency light and flashlight ownership
+STEP PASS 1 CC (-23.00, 0.00, -7.70)
+STEP PASS 2 CC (-18.00, 0.00, -7.70)
+PASS raycast interaction Pickup_FlashlightPickup_101
+STEP PASS 3 E Pickup_FlashlightPickup_101
+PASS picked-up flashlight illuminates
+PASS inventory suspends F input and preserves beam
+PASS closing overlay restores flashlight toggle
+PASS flashlight used during dark critical route
+STEP PASS 4 06A flashlight and inventory overlay gates
+STEP PASS 5 CC (-23.00, 0.00, -7.70)
+STEP PASS 6 CC (-23.00, 0.00, -4.00)
+STEP PASS 7 CC (-23.00, 0.00, 0.00)
+STEP PASS 8 CC (-20.00, 0.00, 0.00)
+STEP PASS 9 CC (-6.00, 0.00, 0.00)
+STEP PASS 10 CC (-6.00, 0.00, 6.50)
+PASS raycast interaction Pickup_SecurityKeycard_102
+STEP PASS 11 E Pickup_SecurityKeycard_102
+STEP PASS 12 CC (-6.00, 0.00, 0.00)
+STEP PASS 13 CC (6.00, 0.00, 0.00)
+STEP PASS 14 CC (6.00, 0.00, 6.80)
+PASS raycast interaction Pickup_Fuse01_103
+STEP PASS 15 E Pickup_Fuse01_103
+STEP PASS 16 CC (6.00, 0.00, 0.00)
+STEP PASS 17 CC (18.00, 0.00, 0.80)
+PASS raycast interaction EngineeringDoor_104
+STEP PASS 18 E EngineeringDoor_104
+STEP PASS 19 Motor EngineeringDoor_104
+STEP PASS 20 CC (18.00, 0.00, 5.00)
+STEP PASS 21 CC (15.00, 0.00, 5.00)
+STEP PASS 22 CC (15.00, 0.00, 6.80)
+PASS raycast interaction Pickup_Fuse02_104
+STEP PASS 23 E Pickup_Fuse02_104
+STEP PASS 24 CC (15.00, 0.00, 5.00)
+STEP PASS 25 CC (20.70, 0.00, 5.00)
+PASS raycast interaction FuseBox_104_Interaction
+STEP PASS 26 E FuseBox_104_Interaction
+STEP PASS 27 Button InstallFuse01
+STEP PASS 28 Button InstallFuse02
+STEP PASS 29 Escape overlay
+STEP PASS 30 CC (19.00, 0.00, 6.70)
+PASS raycast interaction Generator_104_Interaction
+STEP PASS 31 E Generator_104_Interaction
+PASS native generator event powers lighting controller
+PASS powered circuit Corridor1_0
+PASS powered circuit Corridor1_1
+PASS powered circuit Corridor1_2
+PASS powered circuit Corridor2_0
+PASS powered circuit Corridor2_1
+PASS powered circuit Corridor2_2
+PASS powered circuit Corridor2_3
+PASS powered circuit Reception
+PASS powered circuit Stairwell
+PASS powered circuit FixtureRoom_102_Diffuser
+PASS powered circuit FixtureRoom_103_Diffuser
+PASS powered circuit FixtureRoom_104_Diffuser
+PASS powered circuit FixtureRoom_105_Diffuser
+PASS powered circuit FixtureRoom_201_Diffuser
+PASS powered circuit FixtureRoom_202_Diffuser
+PASS powered circuit FixtureRoom_203_Diffuser
+PASS powered circuit FixtureRoom_204_Diffuser
+PASS powered circuit FixtureRoom_205_Diffuser
+PASS powered circuit F3_StairWest_Light
+PASS powered circuit F3_StairEast_Light
+PASS powered circuit F3_StairSoffitWash_Light
+PASS powered circuit F3_Corridor_-6.5_Light
+PASS powered circuit F3_Corridor_-0.5_Light
+PASS powered circuit F3_Corridor_5.5_Light
+PASS powered circuit F3_Corridor_11.5_Light
+PASS powered circuit F3_Room301_Light
+PASS powered circuit F3_Room302_Light
+PASS powered circuit F3_Room303_Front_Light
+PASS powered circuit F3_Room303_Rear_Light
+PASS powered circuit F3_Room304_Light
+STEP PASS 32 06A authoritative power lighting
+STEP PASS 33 CC (18.00, 0.00, 5.00)
+STEP PASS 34 CC (18.00, 0.00, 0.00)
+STEP PASS 35 CC (0.60, 0.00, -0.80)
+PASS raycast interaction StairPowerGate_West
+STEP PASS 36 E StairPowerGate_West
+STEP PASS 37 Motor StairPowerGate_West
+PASS raycast interaction StairPowerGate_East
+STEP PASS 38 E StairPowerGate_East
+STEP PASS 39 Motor StairPowerGate_East
+STEP PASS 40 CC (1.00, 0.00, -4.00)
+STEP PASS 41 CC (1.00, 2.00, -13.00)
+STEP PASS 42 CC (5.00, 2.00, -13.00)
+STEP PASS 43 CC (5.00, 4.00, -3.20)
+STEP PASS 44 CC (5.00, 4.00, 0.00)
+PASS Watcher dormant before optional wing
+STEP PASS 45 Start optional Floor03 round trip
+STEP PASS 46 CC (5.00, 4.00, -3.20)
+STEP PASS 47 CC (1.00, 4.00, -3.20)
+STEP PASS 48 CC (1.00, 4.00, -4.00)
+STEP PASS 49 CC (1.00, 6.00, -13.00)
+STEP PASS 50 CC (5.00, 6.00, -13.00)
+STEP PASS 51 CC (5.00, 8.00, -3.20)
+STEP PASS 52 CC (5.00, 8.00, -0.50)
+STEP PASS 53 CC (-4.50, 8.00, -0.50)
+STEP PASS 54 CC (-4.50, 8.00, 3.00)
+STEP PASS 55 CC (-6.70, 8.00, 3.00)
+PASS Room301 reached by physical traversal
+STEP PASS 56 Room301 reachable
+STEP PASS 57 CC (-4.50, 8.00, 3.00)
+STEP PASS 58 CC (-4.50, 8.00, -0.50)
+STEP PASS 59 CC (2.50, 8.00, -0.50)
+STEP PASS 60 CC (2.50, 8.00, 5.00)
+RESULT FAIL System.Exception: Timeout at CC (4.20, 8.00, 5.00) player=(3.38, 8.03, 5.00) AI=Dormant
+  at TheLastShift.Tests.Floor03TraversalTests+<>c__DisplayClass0_0.<OptionalWingRoundTripAndCurrentCriticalPath>b__31 () [0x0007e] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\Floor03TraversalTests.cs:29 

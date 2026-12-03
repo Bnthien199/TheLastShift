@@ -1,0 +1,15 @@
+{
+  "beforeSha256": "bd4833c9a3fd1ab1e0f0390324e41ec0a1e1f995b06cb3525d8d7873745a8e53",
+  "afterSha256": "a2efbf9dce20eb62120380ee929745980adf2a8da13684b13a1f0ab6b86cee75",
+  "oldBlocks": 5136,
+  "newBlocks": 5241,
+  "removed": [],
+  "changed": {
+    "1090366449": [],
+    "9223372036854775807": [],
+    "803802722": [
+      ""
+    ]
+  },
+  "checkpointOtherChanged": []
+}

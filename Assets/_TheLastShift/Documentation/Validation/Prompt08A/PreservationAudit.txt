@@ -1,0 +1,7 @@
+UNCHANGED Scripts/Environment/EnvironmentAudioController.cs
+UNCHANGED Scripts/AI/WatcherAudioController.cs
+UNCHANGED Scripts/AI/WatcherContactAnimator.cs
+UNCHANGED Scenes/HospitalLevel.unity
+UNCHANGED Scenes/MainMenu.unity
+UNCHANGED Prefabs/Enemies/TheWatcher.prefab
+GO=998 renderers=705 lights=21 sources=16 listeners=1 canvas=2 ES=1 dirty=False playing=False

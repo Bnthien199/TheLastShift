@@ -1,0 +1,71 @@
+{
+  "resolutions": [
+    "1366x768",
+    "1920x1080"
+  ],
+  "screens": [
+    "MainMenu",
+    "Guide",
+    "MenuSettings",
+    "HUD",
+    "Inventory",
+    "Inspect",
+    "Keypad",
+    "Pause",
+    "Settings",
+    "Chase",
+    "GameOver",
+    "Credits"
+  ],
+  "textSamples": {
+    "Before": 278,
+    "After": 304
+  },
+  "overflowAfter": [],
+  "credits": {
+    "Before": [
+      {
+        "Width": "1920",
+        "Screen": "Credits",
+        "Text": "EndingNarrative",
+        "RectW": "1028.0",
+        "RectH": "570.0",
+        "PreferredW": "1018.0",
+        "PreferredH": "502.0",
+        "FontSize": "23"
+      },
+      {
+        "Width": "1366",
+        "Screen": "Credits",
+        "Text": "EndingNarrative",
+        "RectW": "1028.0",
+        "RectH": "570.0",
+        "PreferredW": "979.9",
+        "PreferredH": "478.0",
+        "FontSize": "23"
+      }
+    ],
+    "After": [
+      {
+        "Width": "1920",
+        "Screen": "Credits",
+        "Text": "EndingNarrative",
+        "RectW": "1060.0",
+        "RectH": "606.0",
+        "PreferredW": "1018.0",
+        "PreferredH": "446.0",
+        "FontSize": "23"
+      },
+      {
+        "Width": "1366",
+        "Screen": "Credits",
+        "Text": "EndingNarrative",
+        "RectW": "1060.0",
+        "RectH": "606.0",
+        "PreferredW": "979.9",
+        "PreferredH": "430.2",
+        "FontSize": "23"
+      }
+    ]
+  }
+}

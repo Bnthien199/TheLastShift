@@ -1,0 +1,5 @@
+HospitalLevel saved/clean; Play=False
+186/186 tests PASS; focused lighting/power/events/keypad PASS
+Validator0issues; Console last query0errors/0warnings
+18circuits/21Lights/998objects/705renderers
+Scope06C PASS; final-art06B PARTIAL;14audio slots pending

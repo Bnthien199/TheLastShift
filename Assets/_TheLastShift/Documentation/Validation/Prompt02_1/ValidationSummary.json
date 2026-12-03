@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-16",
+  "status": "PASS",
+  "baseline": {
+    "objects": 513,
+    "colliders": 315,
+    "activeColliders": 308,
+    "materials": 15,
+    "lights": 1
+  },
+  "final": {
+    "objects": 778,
+    "colliders": 344,
+    "activeColliders": 337,
+    "materials": 22,
+    "lights": 10,
+    "idempotentMetadata": true,
+    "baselineIdsPreserved": 513,
+    "shaderErrors": [],
+    "forcedOff": 0,
+    "hidden": 0,
+    "sceneDirty": false,
+    "playing": false,
+    "compilationFailed": false
+  },
+  "tests": {
+    "total": 38,
+    "passed": 38,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 3.4227307,
+    "resultState": "Passed"
+  },
+  "testsJob": "e9827f394227490795083cbf2fa9453a",
+  "walk": "PASS at 3 m/s: reached 48 route waypoints; room entrances 101-205, ascent/descent and return; feet range 0.03..4.03. No keyboard or mouse simulated.",
+  "sprint": "PASS at 5 m/s: reached 48 route waypoints; room entrances 101-205, ascent/descent and return; feet range 0.03..4.03. No keyboard or mouse simulated.",
+  "navigation": "(-20.00, 0.00, 0.00): PathComplete corners=2\n(-6.00, 0.00, 4.30): PathComplete corners=4\n(6.00, 0.00, 4.30): PathComplete corners=5\n(18.00, 0.00, 4.30): PathComplete corners=6\n(27.00, 0.00, -5.00): PathComplete corners=6\n(-15.50, 4.00, 4.30): PathComplete corners=16\n(-5.50, 4.00, 4.30): PathComplete corners=16\n(5.50, 4.00, 4.30): PathComplete corners=11\n(15.50, 4.00, 4.30): PathComplete corners=15\n(25.50, 4.00, 4.30): PathComplete corners=16\n(23.00, 4.00, 10.50): PathComplete corners=17\nPatrol_1_to_2: PathComplete corners=2\nPatrol_2_to_3: PathComplete corners=2\nPatrol_3_to_4: PathComplete corners=2\nPatrol_4_to_1: PathComplete corners=2\nRoom205_to_Reception: PathComplete corners=17",
+  "runtime": {
+    "playing": true,
+    "playerEnabled": true,
+    "grounded": true,
+    "ceilingHit": "Ceiling_Room101",
+    "ceilingDistance": 1.82000029,
+    "markerGraphics": 0,
+    "activeListeners": 1
+  },
+  "cutaway": {
+    "hiddenFloor01": 255,
+    "hiddenFloor02": 302,
+    "activeFlagsPreserved": true,
+    "collidersPreserved": true,
+    "sceneDirty": false,
+    "remainingHidden": 0,
+    "markerToggleWorks": true,
+    "markerPreferenceRestored": true
+  },
+  "keyboardMouseSimulated": false,
+  "windowsBuildRun": false
+}

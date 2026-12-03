@@ -1,0 +1,1 @@
+PASS actual CC entry/reveal once, physical movement down original stairs to y=7.63; native patrol all four rooms, no terminal integration; skinChecks=18020

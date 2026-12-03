@@ -1,0 +1,1 @@
+41 corridor renderers; 4shared clones; local indirect occlusion, global ambient unchanged.

@@ -1,0 +1,47 @@
+{
+  "scene": "Assets/_TheLastShift/Scenes/HospitalLevel.unity",
+  "dirty": false,
+  "playing": false,
+  "timeScale": 1.0,
+  "rooms": [
+    {
+      "room": "Operating202",
+      "renderers": 7,
+      "newColliders": 5,
+      "triangles": 79924
+    },
+    {
+      "room": "Isolation205",
+      "renderers": 6,
+      "newColliders": 4,
+      "triangles": 37708
+    },
+    {
+      "room": "PatientWard201",
+      "renderers": 11,
+      "newColliders": 4,
+      "triangles": 28192
+    },
+    {
+      "room": "Laboratory203",
+      "renderers": 10,
+      "newColliders": 0,
+      "triangles": 33382
+    },
+    {
+      "room": "Control204",
+      "renderers": 11,
+      "newColliders": 2,
+      "triangles": 26026
+    },
+    {
+      "room": "Corridor02",
+      "renderers": 2,
+      "newColliders": 2,
+      "triangles": 2886
+    }
+  ],
+  "allNewRenderers": 47,
+  "newColliders": 17,
+  "navObstacles": 11
+}

@@ -1,0 +1,155 @@
+{
+  "result": {
+    "success": true,
+    "message": "Test job status retrieved.",
+    "error": null,
+    "data": {
+      "job_id": "d2d47720615a4e7e91cae96b1046e819",
+      "status": "succeeded",
+      "mode": "PlayMode",
+      "started_unix_ms": 1793195674934,
+      "finished_unix_ms": 1793196137611,
+      "last_update_unix_ms": 1793196137611,
+      "progress": {
+        "completed": 12,
+        "total": 12,
+        "current_test_full_name": null,
+        "current_test_started_unix_ms": 1793196131267,
+        "last_finished_test_full_name": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.RevealSpawnWithinRoomMovementPauseAndFloorRestriction",
+        "last_finished_unix_ms": 1793196137557,
+        "stuck_suspected": false,
+        "editor_is_focused": false,
+        "run_in_background": null,
+        "focus_nudge_attempts": null,
+        "focus_nudge_limit": null,
+        "focus_nudge_status": null,
+        "blocked_reason": null,
+        "failures_so_far": [],
+        "failures_capped": false
+      },
+      "error": null,
+      "result": {
+        "mode": "PlayMode",
+        "summary": {
+          "total": 12,
+          "passed": 12,
+          "failed": 0,
+          "skipped": 0,
+          "durationSeconds": 456.6890832,
+          "resultState": "Passed"
+        },
+        "results": [
+          {
+            "name": "NativePatrolContactsPlayFootstepsAndStationaryWatcherStopsSteps",
+            "fullName": "TheLastShift.Tests.AudioAcquisition08A1PlayTests.NativePatrolContactsPlayFootstepsAndStationaryWatcherStopsSteps",
+            "state": "Passed",
+            "durationSeconds": 9.6006145,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe",
+            "fullName": "TheLastShift.Tests.Ending07CPlayTests.AllPhasesCreditsSkipReplayAndCameraOwnershipAreSafe",
+            "state": "Passed",
+            "durationSeconds": 2.8014702,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "ExplicitEditorKeyboardRoutingSkipsEndingAndRetainsCompletionAuthority",
+            "fullName": "TheLastShift.Tests.EndingEsc10B6PlayTests.ExplicitEditorKeyboardRoutingSkipsEndingAndRetainsCompletionAuthority",
+            "state": "Passed",
+            "durationSeconds": 3.0162622,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "QueuedEscapePreservesPauseSettingsAndOverlayPriority",
+            "fullName": "TheLastShift.Tests.EndingEsc10B6PlayTests.QueuedEscapePreservesPauseSettingsAndOverlayPriority",
+            "state": "Passed",
+            "durationSeconds": 2.6970965,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "OptionalWingRoundTripAndCurrentCriticalPath",
+            "fullName": "TheLastShift.Tests.Floor03TraversalTests.OptionalWingRoundTripAndCurrentCriticalPath",
+            "state": "Passed",
+            "durationSeconds": 166.85495,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "SlidersScaleRealSourcesPersistAndDoNotAccumulate",
+            "fullName": "TheLastShift.Tests.PauseAudio08C1PlayTests.SlidersScaleRealSourcesPersistAndDoNotAccumulate",
+            "state": "Passed",
+            "durationSeconds": 3.8177251,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "Continuous303To302To301To304To303WithoutWarps",
+            "fullName": "TheLastShift.Tests.Subject017ContinuousRoute10C2CPlayTests.Continuous303To302To301To304To303WithoutWarps",
+            "state": "Passed",
+            "durationSeconds": 205.5126079,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "CreditsKeepTeamAudioAndCharacterAttributionWithinPanel",
+            "fullName": "TheLastShift.Tests.Subject017Encounter10C2DPlayTests.CreditsKeepTeamAudioAndCharacterAttributionWithinPanel",
+            "state": "Passed",
+            "durationSeconds": 1.5288621,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "CrawlUsesAgentThroughEveryDoorBothDirections",
+            "fullName": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.CrawlUsesAgentThroughEveryDoorBothDirections",
+            "state": "Passed",
+            "durationSeconds": 37.3621642,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "FastCrawlUsesAgentThroughEveryDoorBothDirections",
+            "fullName": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.FastCrawlUsesAgentThroughEveryDoorBothDirections",
+            "state": "Passed",
+            "durationSeconds": 15.2107529,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "PortalAlignmentHoldsAgentUntilPoseAndHeadingAreReady",
+            "fullName": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.PortalAlignmentHoldsAgentUntilPoseAndHeadingAreReady",
+            "state": "Passed",
+            "durationSeconds": 1.6715166,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          },
+          {
+            "name": "RevealSpawnWithinRoomMovementPauseAndFloorRestriction",
+            "fullName": "TheLastShift.Tests.Subject017Navigation10C2BPlayTests.RevealSpawnWithinRoomMovementPauseAndFloorRestriction",
+            "state": "Passed",
+            "durationSeconds": 6.2882399,
+            "message": null,
+            "stackTrace": null,
+            "output": ""
+          }
+        ]
+      }
+    },
+    "hint": null
+  }
+}

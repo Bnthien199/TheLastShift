@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Failed(Child)" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:04:15Z" duration="147.8906047">
+  <test-suite type="TestSuite" id="1177" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="131" result="Failed" site="Child" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:04:15Z" duration="147.890605" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1169" name="TheLastShift.PlayModeTests.dll" fullname="F:/Study/CongNgheMoi/CuoiKy/TheLastShift/Library/ScriptAssemblies/TheLastShift.PlayModeTests.dll" runstate="Runnable" testcasecount="131" result="Failed" site="Child" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:04:15Z" duration="147.888220" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="22956" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1170" name="TheLastShift" fullname="TheLastShift" runstate="Runnable" testcasecount="131" result="Failed" site="Child" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:04:15Z" duration="147.885787" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1171" name="Tests" fullname="TheLastShift.Tests" runstate="Runnable" testcasecount="131" result="Failed" site="Child" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:04:15Z" duration="147.883759" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1030" name="HeroInteriors10D4PlayTests" fullname="TheLastShift.Tests.HeroInteriors10D4PlayTests" classname="TheLastShift.Tests.HeroInteriors10D4PlayTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:01:55Z" duration="7.744728" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1031" name="LargeFurnitureBlocksNativePlayerAndObservationRemainsClear" fullname="TheLastShift.Tests.HeroInteriors10D4PlayTests.LargeFurnitureBlocksNativePlayerAndObservationRemainsClear" methodname="LargeFurnitureBlocksNativePlayerAndObservationRemainsClear" classname="TheLastShift.Tests.HeroInteriors10D4PlayTests" runstate="Runnable" seed="849265548" result="Failed" start-time="2026-11-06 15:01:47Z" end-time="2026-11-06 15:01:50Z" duration="2.482437" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="45000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[  SamplePreparationBench did not move and stop at furniture: 2.02
+  Expected: in range (0.12,1.45)
+  But was:  2.0199995f
+]]></message>
+                <stack-trace><![CDATA[at TheLastShift.Tests.HeroInteriors10D4PlayTests+<LargeFurnitureBlocksNativePlayerAndObservationRemainsClear>d__20.MoveNext () [0x0038f] in F:\Study\CongNgheMoi\CuoiKy\TheLastShift\Assets\_TheLastShift\Tests\PlayMode\HeroInteriors10D4PlayTests.cs:139
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@1405238725ab\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:44
+]]></stack-trace>
+              </failure>
+              <output><![CDATA[Mesh 'Existing302ChairOnly' has more materials (6) than submeshes (1)
+]]></output>
+            </test-case>
+            <test-case id="1032" name="MatchedHeroRoomsCapture" fullname="TheLastShift.Tests.HeroInteriors10D4PlayTests.MatchedHeroRoomsCapture" methodname="MatchedHeroRoomsCapture" classname="TheLastShift.Tests.HeroInteriors10D4PlayTests" runstate="Runnable" seed="1510159961" result="Passed" start-time="2026-11-06 15:01:50Z" end-time="2026-11-06 15:01:55Z" duration="5.257580" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="120000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Existing302ChairOnly' has more materials (6) than submeshes (1)
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1050" name="Subject017Attack10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-11-06 15:01:55Z" end-time="2026-11-06 15:03:37Z" duration="101.616328" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1054" name="Actual301AttackEligibilityAndEnvironmentClearance" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.Actual301AttackEligibilityAndEnvironmentClearance" methodname="Actual301AttackEligibilityAndEnvironmentClearance" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="533944088" result="Passed" start-time="2026-11-06 15:01:55Z" end-time="2026-11-06 15:03:16Z" duration="81.134693" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="1200000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Existing302ChairOnly' has more materials (6) than submeshes (1)
+]]></output>
+            </test-case>
+            <test-case id="1063" name="D1PauseRetainsSubjectCauseAfterResume" fullname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests.D1PauseRetainsSubjectCauseAfterResume" methodname="D1PauseRetainsSubjectCauseAfterResume" classname="TheLastShift.Tests.Subject017Attack10C2E2PlayTests" runstate="Runnable" seed="303727899" result="Passed" start-time="2026-11-06 15:03:16Z" end-time="2026-11-06 15:03:37Z" duration="20.471736" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="600000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Existing302ChairOnly' has more materials (6) than submeshes (1)
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1100" name="Subject017Doorways10C2E2PlayTests" fullname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" classname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-06 15:03:37Z" end-time="2026-11-06 15:04:15Z" duration="38.520171" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1101" name="CrawlUsesAgentThroughEveryDoorBothDirections" fullname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests.CrawlUsesAgentThroughEveryDoorBothDirections" methodname="CrawlUsesAgentThroughEveryDoorBothDirections" classname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" runstate="Runnable" seed="1788043703" result="Passed" start-time="2026-11-06 15:03:37Z" end-time="2026-11-06 15:04:05Z" duration="27.757332" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="180000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Existing302ChairOnly' has more materials (6) than submeshes (1)
+]]></output>
+            </test-case>
+            <test-case id="1102" name="FastCrawlUsesAgentThroughEveryDoorBothDirections" fullname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests.FastCrawlUsesAgentThroughEveryDoorBothDirections" methodname="FastCrawlUsesAgentThroughEveryDoorBothDirections" classname="TheLastShift.Tests.Subject017Doorways10C2E2PlayTests" runstate="Runnable" seed="988263127" result="Passed" start-time="2026-11-06 15:04:05Z" end-time="2026-11-06 15:04:15Z" duration="10.752515" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="Timeout" value="180000" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Mesh 'Existing302ChairOnly' has more materials (6) than submeshes (1)
+<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: C:/Users/Admin/AppData/LocalLow/DefaultCompany/TheLastShift\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

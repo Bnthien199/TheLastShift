@@ -1,0 +1,4 @@
+EnvironmentRoot/Hospital/Floor03/Room303_ExperimentChamber/Landmark303_EmptyContainmentPlinth reuses existing collider: Center: (12.5000, 8.5500, 6.5000), Extents: (0.5900, 0.5500, 1.1900)
+EnvironmentRoot/Hospital/Floor03/Room302_Observation/Landmark302_ControlLedge reuses existing collider: Center: (5.0000, 8.4920, 5.0000), Extents: (0.5925, 0.4925, 1.2500)
+EnvironmentRoot/Hospital/Floor03/Room304_RestrictedArchive/Landmark304_FileStorage_-7.25 reuses existing collider: Center: (-7.2500, 9.3500, -5.2500), Extents: (0.4700, 1.3500, 1.1250)
+EnvironmentRoot/Hospital/Floor03/Room304_RestrictedArchive/Landmark304_FileStorage_-2.75 reuses existing collider: Center: (-2.7500, 9.3500, -5.2500), Extents: (0.4700, 1.3500, 1.1250)

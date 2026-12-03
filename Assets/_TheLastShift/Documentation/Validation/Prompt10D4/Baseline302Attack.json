@@ -1,0 +1,45 @@
+{
+  "test": "Actual302AttackEligibilityAndEnvironmentClearance",
+  "state": "Caught",
+  "issue": "",
+  "starts": 1,
+  "hits": 1,
+  "misses": 0,
+  "cancels": 0,
+  "hitTests": 1,
+  "blocked": 0,
+  "vertex": 3280,
+  "skinChecks": 5161,
+  "uiPresentations": 1,
+  "clipTime": 0.5333332419395447,
+  "peakSpeed": 1.066667914390564,
+  "playerPosition": {
+    "x": 2.1666901111602783,
+    "y": 8.029999732971191,
+    "z": 4.749736785888672
+  },
+  "creaturePosition": {
+    "x": 0.699999988079071,
+    "y": 8.005000114440918,
+    "z": 2.9000000953674316
+  },
+  "playerRoom": 302,
+  "creatureRoom": 302,
+  "initiationMeanMs": 0.0507,
+  "initiationMaxMs": 0.0507,
+  "hitMeanMs": 3.9308,
+  "hitMaxMs": 3.9308,
+  "envelopeMeanMs": 0.01885,
+  "envelopeMaxMs": 0.0347,
+  "motorMaxMs": 4.4725,
+  "aiMaxMs": 2.8356,
+  "terminalMs": 2.4684,
+  "events": [
+    "42.140 Reveal root=(10.50, 8.01, 9.00)",
+    "45.657 Patrol root=(10.50, 8.01, 9.00)",
+    "97.924 Investigate root=(4.18, 8.01, -1.30)",
+    "104.007 Chase root=(2.50, 8.01, -1.30)",
+    "127.590 Attack root=(0.70, 8.01, 2.90)",
+    "128.124 Caught root=(0.70, 8.01, 2.90)"
+  ]
+}

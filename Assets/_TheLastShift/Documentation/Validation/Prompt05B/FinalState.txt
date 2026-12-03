@@ -1,0 +1,2 @@
+Scene=Assets/_TheLastShift/Scenes/HospitalLevel.unity dirty=False Play=False compiling=False objects=997
+RESULT PASS 101 live steps; seconds=118.2782

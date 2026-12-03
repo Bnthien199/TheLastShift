@@ -1,0 +1,4 @@
+PASS patient_echo_017 actual player raycast Inspect; position=(-15.50, 4.03, 10.50)
+PASS photograph_017 actual player raycast Inspect; position=(28.00, 4.03, 13.50)
+PASS echo_research_105 actual player raycast Inspect; position=(27.20, 0.03, -8.80)
+PASS security_shift_101 actual player raycast Inspect; position=(-17.90, 0.03, -6.00)
