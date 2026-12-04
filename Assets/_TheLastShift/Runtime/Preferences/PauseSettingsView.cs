@@ -65,7 +65,7 @@ namespace TheLastShift.UI
    EchoModernUI.Action(MenuButton,484,76,253,-83);
    EchoModernUI.Action(ConfirmMenuButton,680,68,0,-45,true);
    EchoModernUI.Action(confirmation.transform.Find("CancelReturnMenu").GetComponent<Button>(),680,68,0,-145);
-   EchoModernUI.Action(Settings.Back,380,68,-304,-321);
+   Settings.ApplyFooterAppearance();
    foreach(var label in PauseRoot.GetComponentsInChildren<Text>(true))
     label.color=label.name=="Warning"?EchoModernUI.Focus:label.name=="D9_PauseLabel"||label.name=="D9_PauseHint"||label.name=="D9_PauseFooter"||label.name=="D9_AudioNote"?EchoModernUI.Muted:EchoModernUI.Text;
   }

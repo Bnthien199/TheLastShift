@@ -30,6 +30,9 @@ namespace TheLastShift.UI
             if(!Application.isEditor && (PlayerPrefs.HasKey(Prefix+"Resolution") || PlayerPrefs.HasKey(Prefix+"Mode"))) ApplyWindow();
             var go=new GameObject("FrameRateDisplay");
             UnityEngine.Object.DontDestroyOnLoad(go);
+#if UNITY_STANDALONE_WIN && !UNITY_EDITOR
+            go.AddComponent<WindowsVSyncPacing>();
+#endif
             counterView=go.AddComponent<FrameRateDisplay>();
             counterView.enabled=Counter;
         }
@@ -128,6 +131,64 @@ namespace TheLastShift.UI
             SetSensitivity(1);ApplyWindow();PlayerPrefs.DeleteKey(Prefix+"Mode");PlayerPrefs.DeleteKey(Prefix+"Width");PlayerPrefs.DeleteKey(Prefix+"Height");Apply(true);
         }
     }
+#if UNITY_STANDALONE_WIN && !UNITY_EDITOR
+    // Some Windows presentation paths acknowledge vSyncCount but never throttle the player.
+    // Leave hardware sync requested and pace the CPU only after measuring sustained overshoot.
+    internal sealed class WindowsVSyncPacing : MonoBehaviour
+    {
+        double windowStart, deadline, interval;
+        int observedFrames;
+        bool fallback;
+
+        void ResetMeasurement()
+        {
+            windowStart = 0;
+            observedFrames = 0;
+            fallback = false;
+        }
+
+        void OnApplicationFocus(bool focused) => ResetMeasurement();
+
+        void LateUpdate()
+        {
+            int sync = QualitySettings.vSyncCount;
+            if (sync == 0 || !Application.isFocused)
+            {
+                if (windowStart != 0) ResetMeasurement();
+                return;
+            }
+
+            double now = Time.realtimeSinceStartupAsDouble;
+            // Read display properties once per measurement window instead of once per frame.
+            if (windowStart == 0 || now - windowStart >= 1)
+            {
+                double hz = Screen.currentResolution.refreshRateRatio.value;
+                if (!(hz >= 20 && hz <= 1000)) { ResetMeasurement(); return; }
+                double period = sync / hz;
+                if (windowStart == 0 || Math.Abs(interval - period) > 0.000001)
+                {
+                    fallback = false;
+                    interval = period;
+                }
+                else if (!fallback && observedFrames / (now - windowStart) > 1.2 / interval)
+                {
+                    fallback = true;
+                    deadline = now;
+                }
+                windowStart = now;
+                observedFrames = 0;
+            }
+            observedFrames++;
+            if (!fallback) return;
+
+            // Drop missed deadlines after a hitch. Never try to recover by emitting a burst.
+            if (now - deadline >= interval) deadline = now;
+            int waitMs = (int)((deadline - now) * 1000);
+            if (waitMs > 0) System.Threading.Thread.Sleep(waitMs);
+            deadline += interval;
+        }
+    }
+#endif
     public sealed class FrameRateDisplay : MonoBehaviour
     {
         int frames;float elapsed;string label="";

@@ -49,15 +49,21 @@ namespace TheLastShift.UI
    }
    for(int i=start;i<dossier.childCount;i++)displayRows.Add(dossier.GetChild(i).gameObject);
    page=Button(dossier,font,"SettingsPage","CHUỘT / HÌNH ẢNH",Vector2.zero,()=>SetPage(!display));
-   EchoModernUI.Action(page,330,64,0,-321);
+
    reset=Button(dossier,font,"SettingsReset","MẶC ĐỊNH",Vector2.zero,()=>{
     if(display){DisplayPreferences.Reset();RefreshDisplay();}else{AudioPreferences.Set(1,1,1);Show();}
    });
-   EchoModernUI.Action(reset,270,64,346,-321);
-   Back=Button(Root.transform,font,"BackAudioSettings","QUAY LẠI",new Vector2(-304,-321),back);
-   EchoModernUI.Action(Back,275,64,-346,-321);
+
+   Back=Button(Root.transform,font,"BackAudioSettings","QUAY LẠI",Vector2.zero,()=>{if(display){SetPage(false);if(EventSystem.current!=null)EventSystem.current.SetSelectedGameObject(page.gameObject);}else back();});
+   ApplyFooterAppearance();
    EchoDossierLayout.LinkVertical(Master,Ambience,SFX,Back);
    Root.SetActive(false);
+  }
+  internal void ApplyFooterAppearance()
+  {
+   EchoModernUI.Action(Back,275,64,-346,-321);
+   EchoModernUI.Action(page,330,64,0,-321);
+   EchoModernUI.Action(reset,270,64,346,-321);
   }
   Slider Row(Font font,string name,string title,float y)
   {

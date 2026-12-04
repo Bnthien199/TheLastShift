@@ -131,4 +131,4 @@ Dữ liệu thô và các bảng từng khung lưu trong thư mục QA cạnh d�
 
 <!-- recovery-queue-results -->
 
-Đo bổ sung đã lưu enemyCapped 6 lượt, enemyUnlimited 6 lượt, receptionLow 3 lượt, receptionOriginal 3 lượt. PlayMode theo lớp đã ghi 0 đạt, 0 lỗi trong 0 bài đã có XML. Chỉ đếm lượt đo đã ghi và bài có kết quả. Trạng thái toàn phase vẫn FAIL.
+Đo bổ sung đã lưu enemyCapped 6 lượt, enemyUnlimited 6 lượt, receptionLow 3 lượt, receptionOriginal 3 lượt. PlayMode theo lớp đã ghi 40 đạt, 1 lỗi trong 41 bài đã có XML. Chỉ đếm lượt đo đã ghi và bài có kết quả. Trạng thái toàn phase vẫn FAIL.
