@@ -121,6 +121,12 @@ namespace TheLastShift.Environment
             if(source==null || clip==null || !source.isActiveAndEnabled || !Application.isPlaying)return false;
             source.PlayOneShot(clip,Mathf.Clamp01(volume));PlayedOneShots++;return true;
         }
+        internal void PlayDistantWardSound(bool relay)
+        {
+            // Both emitters are already spatialized and governed by SFX preferences.
+            PlayOptional(relay ? generatorSource : fuseSource,relay ? fuseInstall : doorClose,relay ? .25f : .18f);
+        }
+        internal void PlayBenchResult(bool success) => PlayOptional(keypadSource,success ? keypadSuccess : keypadFailure,.4f);
         private void OnFlag(string flag)
         {
             if(flag==GameProgressionManager.PowerRestored)PlayOptional(generatorSource,generatorStart,.65f);

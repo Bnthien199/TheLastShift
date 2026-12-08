@@ -32,6 +32,7 @@ namespace TheLastShift.AI
         private Vector3 lastProgressPosition;
         private Vector3 lastKnownPosition,lastReachablePosition,lastPursuitDestination,searchCenter;
         private bool hasLastKnownPosition,hasReachablePosition;
+        [SerializeField, Min(0)] private float searchReacquireDelay=1.25f;
         private float alertElapsed,repathElapsed,searchElapsed,searchStepElapsed,blockedElapsed;
         private int searchPointIndex;
         private static readonly Vector3[] searchOffsets={Vector3.zero,Vector3.left*1.4f,Vector3.forward*1.4f,Vector3.right*1.4f,Vector3.back*1.4f};
@@ -79,7 +80,7 @@ namespace TheLastShift.AI
                 sightElapsed=0;
                 if(currentState==WatcherState.Patrol&&confirmed)
                 {ChangeState(WatcherState.Alert);alertElapsed=0;legActive=false;StopAgent();return;}
-                if(currentState==WatcherState.Search&&confirmed&&CanReachObservedPosition()){EnterChase();return;}
+                if(currentState==WatcherState.Search&&searchElapsed>=searchReacquireDelay&&confirmed&&CanReachObservedPosition()){EnterChase();return;}
             }
             if(currentState==WatcherState.Alert)
             {
@@ -137,7 +138,7 @@ namespace TheLastShift.AI
         }
         public bool TryCatch()
         {
-            if(currentState!=WatcherState.Chase||perception==null||!perception.CanCatch(caughtDistance))return false;
+            if(Time.timeScale<=0||currentState!=WatcherState.Chase||perception==null||!perception.CanCatch(caughtDistance))return false;
             StopAgent();if(AgentReady){agent.ResetPath();agent.velocity=Vector3.zero;agent.isStopped=true;}ChangeState(WatcherState.Caught);return true;
         }
         private bool CanReachObservedPosition()
