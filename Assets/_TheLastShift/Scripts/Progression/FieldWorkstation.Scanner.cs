@@ -1,0 +1,194 @@
+using System;
+using System.IO;
+using System.Net.NetworkInformation;
+using System.Net.Sockets;
+using Net.Codecrete.QrCodeGenerator;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace TheLastShift.Progression
+{
+    public sealed partial class FieldWorkstation
+    {
+        ScannerSession scanner;
+        ScannerLan scannerLan;
+        RawImage scannerQr;
+        Texture2D scannerQrTexture;
+        internal string ScannerStartError { get; private set; }
+        public string ScannerHint => scanner?.Phase switch
+        {
+            ScannerPhase.Pairing => "Quét QR phiên bằng ECHO Scanner trên cùng mạng LAN.",
+            ScannerPhase.RecognizeAA => "Đưa vật thể cần kiểm tra vào vùng nhận diện trên Scanner.",
+            ScannerPhase.VerifyFunction => "Chọn chức năng của vật thể dựa trên hiểu biết của bạn.",
+            ScannerPhase.ScanMarker => "Quét ảnh marker kỹ thuật bằng ECHO Scanner.",
+            ScannerPhase.CircuitReady => "Lắp mạch trên bảng AR của ECHO Scanner. Nếu Scanner gặp sự cố, lắp trên bàn PC.",
+            ScannerPhase.CircuitSolved => "Scanner đã gửi kết quả mạch. Đang ghi nhận.",
+            ScannerPhase.Expired or ScannerPhase.Cancelled => "Rời trạm và mở phiên mới.",
+            _ => "Mở thiết bị ECHO ở phòng 204 để ghép cặp Scanner."
+        };
+        public bool ScannerCircuitAvailable => scanner?.Phase == ScannerPhase.CircuitReady;
+
+        public void OpenScanner(RecoveryRequest recovery)
+        {
+            if (recovery.Mode != RecoveryMode.PCScanner || !Open("204   /   ECHO SCANNER"))
+            {
+                Run.Cancel();
+                return;
+            }
+            request = recovery;
+            ScannerStartError = null;
+            string opening = "cấu hình";
+            TechnicalSheetSeen = false;
+            try
+            {
+                var config = ScannerConfiguration.Load();
+                scanner = new ScannerSession(recovery.RunId, recovery.RequestId, () => Time.realtimeSinceStartupAsDouble, config.Threshold);
+                opening = "listener LAN";
+                scannerLan = new ScannerLan(scanner, config.Address);
+                opening = "mã QR";
+                CreatePairingImage(scanner.PairingQr(scannerLan.Endpoint.Address.ToString(), scannerLan.Endpoint.Port));
+                scanner.Changed += DrawScanner;
+                DrawScanner();
+            }
+            catch (Exception e) when (e is InvalidOperationException or IOException or UnauthorizedAccessException or
+                                      SocketException or NetworkInformationException or Newtonsoft.Json.JsonException or ArgumentException)
+            {
+                ScannerStartError = opening + " (" + e.GetType().Name + ")";
+                if (opening == "cấu hình" && e is InvalidOperationException) ScannerStartError += " — " + e.Message;
+                CloseScanner();
+                request = null;
+                Run.Cancel();
+                Page("Không mở được phiên Scanner ở bước " + ScannerStartError + ". Rời trạm để thử lại.");
+            }
+        }
+
+        void CreatePairingImage(string payload)
+        {
+            var qr = QrCode.EncodeText(payload, QrCode.Ecc.Medium);
+            const int quiet = 4;
+            int size = qr.Size + 2 * quiet;
+            var pixels = new Color32[size * size];
+            for (int y = 0; y < size; y++)
+                for (int x = 0; x < size; x++)
+                {
+                    bool within = x >= quiet && x < size - quiet && y >= quiet && y < size - quiet;
+                    pixels[(size - 1 - y) * size + x] = within && qr.GetModule(x - quiet, y - quiet)
+                        ? new Color32(0, 0, 0, 255) : new Color32(255, 255, 255, 255);
+                }
+            if (scannerQr == null)
+            {
+                scannerQr = UI.EchoDossierLayout.Rect(panel.transform, "ScannerPairingQr", 290, 290, 235, 68)
+                    .gameObject.AddComponent<RawImage>();
+                scannerQr.raycastTarget = false;
+            }
+            scannerQrTexture = new Texture2D(size, size, TextureFormat.RGBA32, false)
+            {
+                filterMode = FilterMode.Point,
+                wrapMode = TextureWrapMode.Clamp
+            };
+            scannerQrTexture.SetPixels32(pixels);
+            scannerQrTexture.Apply(false, true);
+            scannerQr.texture = scannerQrTexture;
+        }
+
+        void DrawScanner()
+        {
+            if (scannerQr != null) scannerQr.gameObject.SetActive(scanner.Phase == ScannerPhase.Pairing);
+            switch (scanner.Phase)
+            {
+                case ScannerPhase.Pairing:
+                    Page(ScannerHint + " QR dùng một lần và hết hạn sau 120 giây.");
+                    break;
+                case ScannerPhase.RecognizeAA:
+                case ScannerPhase.ScanMarker:
+                    Page(!scanner.Connected ? "Mất kết nối. Mở lại Scanner trong 60 giây." :
+                        scanner.CameraStatus switch
+                        {
+                            "PermissionDenied" => "Scanner chưa có quyền camera. Cấp quyền trên Android rồi mở lại bước quét.",
+                            "Unsupported" => "Thiết bị không hỗ trợ bước quét cần thiết.",
+                            "Paused" or "Closed" => "Camera Scanner đã dừng. Mở lại Scanner để tiếp tục.",
+                            _ => ScannerHint
+                        });
+                    break;
+                case ScannerPhase.VerifyFunction:
+                    Page("Vật thể vừa nhận diện có chức năng gì trong thiết bị?");
+                    Choice("Lưu và truyền dữ liệu", () => VerifyScannerFunction(false));
+                    Choice("Cấp điện cho tải", () => VerifyScannerFunction(true));
+                    Choice("Giữ chặt cơ cấu khóa", () => VerifyScannerFunction(false));
+                    break;
+                case ScannerPhase.CircuitReady:
+                    if (circuit == null)
+                    {
+                        TechnicalSheetSeen = true;
+                        circuit = new RepairCircuit();
+                        circuit.Select(scanner.RecognizedClassId);
+                        if (model == null) model = new BenchModel(panel.transform);
+                        model.Show(circuit);
+                        ScannerFit();
+                    }
+                    break;
+                case ScannerPhase.CircuitSolved:
+                    ScannerCircuitFromPhone();
+                    break;
+                case ScannerPhase.Cancelled:
+                case ScannerPhase.Expired:
+                    TechnicalSheetSeen = false;
+                    model?.Hide();
+                    circuit = null;
+                    request = null;
+                    Run.Cancel();
+                    Page("Phiên Scanner đã kết thúc. Rời trạm và mở lại để bắt đầu phiên mới.");
+                    break;
+            }
+        }
+
+        void VerifyScannerFunction(bool suppliesPower)
+        {
+            if (scanner.VerifyFunction(suppliesPower)) { feedback.text = ""; return; }
+            if (scanner.Phase != ScannerPhase.VerifyFunction) return;
+            Run.Incorrect(MissionStage.Recovery, "AI-02", "prediction_cross_checked_incorrect");
+            feedback.text = "Xem lại chức năng của vật thể rồi thử lại.";
+        }
+
+        // Điện thoại đã giải câu đố mạch AR và gửi circuit.completed hợp lệ.
+        void ScannerCircuitFromPhone()
+        {
+            if (request == null) return;
+            if (!Run.SubmitScanner(request, scanner, null))
+            {
+                feedback.text = "Yêu cầu đã hết hiệu lực. Rời trạm để thử lại.";
+                return;
+            }
+            request = null;
+            if (model == null) model = new BenchModel(panel.transform);
+            if (circuit != null) model.Show(circuit);
+            model.IndicateSuccess();
+            audioFeedback?.PlayBenchResult(true);
+            Page("Scanner xác nhận mạch AR hoạt động sau " + scanner.CircuitAttempts + " lần thử. Trạm nghiên cứu 301 đã được cấp quyền.");
+            feedback.text = "Đèn kiểm tra sáng ổn định.";
+        }
+
+        void ScannerFit()
+        {
+            Page("Đã có " + ScannerLabels.DisplayName(scanner.RecognizedClassId) +
+                 " và sơ đồ từ Scanner. Lắp mạch trên bảng AR của Scanner, hoặc chọn đúng khoang trên bàn PC.");
+            Choice("Lắp vào cổng dữ liệu", () => { circuit.Fit(false); feedback.text = "Sai khoang."; });
+            Choice("Lắp vào khoang nguồn", () => { circuit.Fit(true); feedback.text = ""; Wiring(); });
+        }
+
+        void CloseScanner()
+        {
+            if (scanner != null)
+            {
+                scanner.Changed -= DrawScanner;
+                scanner.Cancel();
+                scannerLan?.End(scanner.Snapshot("session.ended"));
+                scanner = null;
+            }
+            else scannerLan?.Dispose();
+            scannerLan = null;
+            if (scannerQr != null) { scannerQr.texture = null; scannerQr.gameObject.SetActive(false); }
+            if (scannerQrTexture != null) { Destroy(scannerQrTexture); scannerQrTexture = null; }
+        }
+    }
+}

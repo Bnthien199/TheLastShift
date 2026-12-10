@@ -14,6 +14,7 @@ namespace TheLastShift.UI
   [SerializeField] private string hospitalPath="Assets/_TheLastShift/Scenes/HospitalLevel.unity";
   private GameObject menuContent;private GameObject helpRoot;private Text status;private InputAction cancel;private bool loading;
   private Texture2D shadeTexture;
+  private LearningDashboard reportDashboard;
   public Button StartButton {get;private set;}
   public Button HelpButton {get;private set;}
   public Button QuitButton {get;private set;}
@@ -70,6 +71,21 @@ namespace TheLastShift.UI
    status=Label("MenuStatus",content,"Bắt đầu một ca trực mới tại bệnh viện An Bình.",21,new Vector2(600,70),new Vector2(-540,-405),EchoModernUI.Muted);
    Label("M15_Footer",content,"CHUỘT / PHÍM MŨI TÊN ĐỂ CHỌN    •    ENTER ĐỂ XÁC NHẬN",17,new Vector2(700,40),new Vector2(-490,-485),EchoModernUI.Muted);
    Label("M15_HospitalCaption",content,"BỆNH VIỆN AN BÌNH",20,new Vector2(600,42),new Vector2(540,-465),EchoModernUI.Muted).alignment=TextAnchor.MiddleRight;
+   var store=TheLastShift.Progression.LearningReportStore.ForPlayer();
+   var latest=store.Latest(out var warning);
+   if(warning!=null)status.text=warning;
+   if(latest!=null)
+   {
+    var last=Button("LatestLearningReport",content,"BÁO CÁO GẦN NHẤT",new Vector2(505,-340));
+    last.onClick.AddListener(()=>{
+     menuContent.SetActive(false);
+     if(reportDashboard!=null){reportDashboard.Open();return;}
+     reportDashboard=new LearningDashboard(g.transform,font,latest,null,()=>{
+      reportDashboard.Hide();menuContent.SetActive(true);
+      if(EventSystem.current)EventSystem.current.SetSelectedGameObject(last.gameObject);
+     },StartNewGame);
+    });
+   }
    StartButton.onClick.AddListener(StartNewGame);HelpButton.onClick.AddListener(()=>ShowHelp(true));QuitButton.onClick.AddListener(RequestQuit);
    var help=Rect("HelpRoot",g.transform,new Vector2(1100,860),Vector2.zero);
    help.gameObject.AddComponent<Image>().color=EchoModernUI.Panel;helpRoot=help.gameObject;

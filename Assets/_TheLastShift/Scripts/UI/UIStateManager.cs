@@ -23,6 +23,9 @@ namespace TheLastShift.UI
         [SerializeField] private UnityEngine.EventSystems.EventSystem eventSystem;
         private GameObject activePuzzleRoot;
         private GameObject pauseRoot;
+        internal Func<bool> DeferPuzzleClose {get;set;}
+        internal bool ModuleInteraction {get;set;}
+        internal Func<bool> CloseHint {get;set;}
         public Func<bool> DismissPauseDialog {get;set;}
         public bool IsPaused => State==UIState.Paused || State==UIState.AudioSettings;
         public void ConfigurePause(GameObject root){pauseRoot=root;}
@@ -64,7 +67,7 @@ namespace TheLastShift.UI
             if (State != UIState.Gameplay && State != UIState.Inventory) return false;
             return State == UIState.Inventory ? CloseOverlay() : TryOpenInventory();
         }
-        public bool HandleCancel(){if(IsTerminal)return false;if(State==UIState.AudioSettings)return ClosePauseSettings();if(State==UIState.Paused){if(DismissPauseDialog!=null&&DismissPauseDialog())return true;return Resume();}return State==UIState.Gameplay?TryPause():CloseOverlay();}
+        public bool HandleCancel(){if(CloseHint?.Invoke()==true)return true;if(IsTerminal)return false;if(State==UIState.AudioSettings)return ClosePauseSettings();if(State==UIState.Paused){if(DismissPauseDialog!=null&&DismissPauseDialog())return true;return Resume();}return State==UIState.Gameplay?TryPause():CloseOverlay();}
         public bool TryOpenInventory()
         {
             if (!isActiveAndEnabled || State != UIState.Gameplay || inventoryPanel == null) return false;
@@ -93,6 +96,7 @@ namespace TheLastShift.UI
         public bool TryOpenCompletion(GameObject root, GameObject firstSelection=null)
         {
             if(!isActiveAndEnabled || IsTerminal || root==null || root==gameObject || !root.transform.IsChildOf(transform)) return false;
+            if(ModuleInteraction)return false;
             if(State!=UIState.Gameplay) CloseOverlay();
             activePuzzleRoot=root; BeginOverlay(UIState.Completion); root.SetActive(true);
             if(eventSystem!=null) eventSystem.SetSelectedGameObject(firstSelection);
@@ -101,6 +105,7 @@ namespace TheLastShift.UI
         public bool TryOpenGameOver(GameObject root,GameObject firstSelection=null,Action accepted=null)
         {
             if(!isActiveAndEnabled||IsTerminal||root==null||root==gameObject||!root.transform.IsChildOf(transform))return false;
+            if(IsPaused || (State==UIState.Puzzle && Time.timeScale==0)) return false;
             if(State!=UIState.Gameplay)CloseOverlay();
             activePuzzleRoot=root;BeginOverlay(UIState.GameOver,accepted);root.SetActive(true);
             if(eventSystem!=null)eventSystem.SetSelectedGameObject(firstSelection);
@@ -122,6 +127,7 @@ namespace TheLastShift.UI
         public bool CloseOverlay()
         {
             if (State == UIState.Gameplay || IsTerminal) return false;
+            if(State==UIState.Puzzle && DeferPuzzleClose?.Invoke()==true)return false;
             if(IsPaused){Time.timeScale=1;if(pauseRoot!=null)pauseRoot.SetActive(false);}
             if (inventoryPanel != null) inventoryPanel.Hide();
             if (inspectPanel != null) inspectPanel.Hide();

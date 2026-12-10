@@ -19173,6 +19173,7 @@ GameObject:
   m_Component:
   - component: {fileID: 320252802}
   - component: {fileID: 320252803}
+  - component: {fileID: 7100110311}
   m_Layer: 0
   m_Name: Solid_ContainmentSideRail
   m_TagString: Untagged
@@ -68806,6 +68807,7 @@ GameObject:
   - component: {fileID: 1025933992}
   - component: {fileID: 1025933991}
   - component: {fileID: 1025933990}
+  - component: {fileID: 7100120302}
   m_Layer: 0
   m_Name: Landmark302_ControlLedge
   m_TagString: Untagged
@@ -118032,6 +118034,7 @@ GameObject:
   - component: {fileID: 1760935021}
   - component: {fileID: 1760935020}
   - component: {fileID: 1760935019}
+  - component: {fileID: 7100110310}
   m_Layer: 0
   m_Name: Landmark301_ResearchIsland
   m_TagString: Untagged
@@ -145575,3 +145578,46 @@ SceneRoots:
   - {fileID: 2048010001}
   - {fileID: 2048020001}
   - {fileID: 2048030001}
+--- !u!114 &7100110310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1760935017}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaa51648eaca40ada1587899e675b93c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  progression: {fileID: 421131594}
+  station: 1
+--- !u!114 &7100110311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320252801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaa51648eaca40ada1587899e675b93c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  progression: {fileID: 421131594}
+  station: 0
+--- !u!114 &7100120302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1025933988}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaa51648eaca40ada1587899e675b93c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  progression: {fileID: 421131594}
+  station: 0
+  observation: 1

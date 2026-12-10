@@ -11,6 +11,27 @@ namespace TheLastShift.UI
         [SerializeField] private GameObject notificationPanel;
         [SerializeField] private Text notificationText;
         private float notificationUntil;
+        private Text objective;
+        public void ShowObjective(string message)
+        {
+            if (!gameplayGraphics || !notificationText) return;
+            if (!objective)
+            {
+                var label = new GameObject("MissionObjective", typeof(RectTransform), typeof(Text));
+                label.transform.SetParent(gameplayGraphics.transform, false);
+                objective = label.GetComponent<Text>();
+                objective.font = notificationText.font;
+                objective.fontSize = 19;
+                objective.color = notificationText.color;
+                objective.raycastTarget = false;
+                objective.alignment = TextAnchor.UpperLeft;
+                var rect = objective.rectTransform;
+                rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0, 1);
+                rect.anchoredPosition = new Vector2(24, -68);
+                rect.sizeDelta = new Vector2(490, 82);
+            }
+            objective.text = message;
+        }
         private void OnEnable() { if (inventory != null) inventory.ItemAdded += OnItemAdded; }
         private void OnDisable() { if (inventory != null) inventory.ItemAdded -= OnItemAdded; }
         private void OnItemAdded(ItemDefinition item)

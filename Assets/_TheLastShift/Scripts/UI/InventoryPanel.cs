@@ -38,7 +38,11 @@ namespace TheLastShift.UI
 
         private void OnEnable() { if (inventory != null) inventory.Changed += Refresh; Refresh(); }
         private void OnDisable() { if (inventory != null) inventory.Changed -= Refresh; }
-        public void Show() { Refresh(); if (root != null) root.SetActive(true); }
+        public void Show()
+        {
+            if (root != null) root.SetActive(true);
+            Refresh();
+        }
         public void Hide() { if (root != null) root.SetActive(false); }
         public void Refresh()
         {
@@ -53,7 +57,8 @@ namespace TheLastShift.UI
             {
                 var navigation = new List<Selectable>(DisplayedCount + 1) { closeButton };
                 for (int i = 0; i < DisplayedCount; i++)
-                    if (slots[i] != null && slots[i].Button != null) navigation.Add(slots[i].Button);
+                    if (slots[i] != null && slots[i].Button != null && slots[i].Button.isActiveAndEnabled && slots[i].Button.IsInteractable())
+                        navigation.Add(slots[i].Button);
                 EchoDossierLayout.LinkVertical(navigation.ToArray());
             }
             if (emptyState != null) emptyState.SetActive(DisplayedCount == 0);
