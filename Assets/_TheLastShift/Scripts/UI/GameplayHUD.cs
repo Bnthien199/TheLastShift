@@ -11,7 +11,7 @@ namespace TheLastShift.UI
         [SerializeField] private GameObject notificationPanel;
         [SerializeField] private Text notificationText;
         private float notificationUntil;
-        private Text objective;
+        private Text objective, stance;
         // Lớp chỉ hiện khi đang chơi; UIStateManager ẩn nó khi mở overlay. Bản đồ mini gắn vào đây.
         public Transform GameplayLayer => gameplayGraphics != null ? gameplayGraphics.transform : null;
         public Font Font => notificationText != null ? notificationText.font : null;
@@ -34,6 +34,30 @@ namespace TheLastShift.UI
                 rect.sizeDelta = new Vector2(490, 82);
             }
             objective.text = message;
+        }
+        // Gợi ý phím ngồi trốn, nằm trên dòng trạng thái đèn pin ở góc phải dưới.
+        public string StanceText => stance != null ? stance.text : string.Empty;
+        public void ShowStance(bool crouching)
+        {
+            if (!gameplayGraphics || !notificationText) return;
+            if (!stance)
+            {
+                var label = new GameObject("StanceStatus", typeof(RectTransform), typeof(Text));
+                label.transform.SetParent(gameplayGraphics.transform, false);
+                stance = label.GetComponent<Text>();
+                stance.font = notificationText.font;
+                stance.fontSize = 22;
+                stance.raycastTarget = false;
+                stance.alignment = TextAnchor.MiddleRight;
+                var rect = stance.rectTransform;
+                rect.anchorMin = rect.anchorMax = new Vector2(1, 0);
+                rect.pivot = new Vector2(1, .5f);
+                rect.anchoredPosition = new Vector2(-50, 86);
+                rect.sizeDelta = new Vector2(420, 40);
+                EchoHospitalDossier.AddHudTextShadow(stance);
+            }
+            stance.color = crouching ? EchoUIStyle.Accent : EchoUIStyle.Ink;
+            stance.text = crouching ? "C  /  ĐANG NGỒI TRỐN" : "C  /  NGỒI TRỐN";
         }
         private void OnEnable() { if (inventory != null) inventory.ItemAdded += OnItemAdded; }
         private void OnDisable() { if (inventory != null) inventory.ItemAdded -= OnItemAdded; }

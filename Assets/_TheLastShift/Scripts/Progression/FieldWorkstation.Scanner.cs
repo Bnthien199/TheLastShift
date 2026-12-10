@@ -47,6 +47,7 @@ namespace TheLastShift.Progression
             TechnicalSheetSeen = false;
             try
             {
+                ScannerConfiguration.DefaultModelsPath = Path.Combine(Application.streamingAssetsPath, "EchoScanner", "models.json");
                 var config = ScannerConfiguration.Load();
                 ScannerRecognition = null;
                 scanner = new ScannerSession(recovery.RunId, recovery.RequestId, () => Time.realtimeSinceStartupAsDouble, config.Threshold);
@@ -66,8 +67,26 @@ namespace TheLastShift.Progression
                 CloseScanner();
                 request = null;
                 Run.Cancel();
-                Page("Không mở được phiên Scanner ở bước " + ScannerStartError + ". Rời trạm để thử lại.");
+                // Lỗi cấu hình đã có câu giải thích tiếng Việt; lỗi mạng/IO thì nói bước nào hỏng.
+                string reason = e is InvalidOperationException && !string.IsNullOrWhiteSpace(e.Message)
+                    ? e.Message.TrimEnd('.') : "Không mở được " + opening + " (" + e.GetType().Name + ")";
+                Page("Chưa mở được ECHO Scanner (AR).\n" + reason + ".\nKhi có điện thoại và model, rời trạm rồi mở lại, hoặc sửa thiết bị ngay trên bàn PC.");
+                BenchFallbackChoice();
             }
+        }
+
+        // Dự phòng khi chưa có điện thoại hoặc model: chuyển hẳn sang bàn sửa PC cho lượt chơi này.
+        void BenchFallbackChoice() => Choice("Không có điện thoại: sửa trên bàn PC", UseBench);
+
+        void UseBench()
+        {
+            CloseScanner();
+            request = null;
+            if (!Run.FallBackToBench()) { feedback.text = "Không chuyển được sang bàn PC lúc này."; return; }
+            var bench = Run.BeginRecovery();
+            if (bench == null) { feedback.text = "Thiết bị chưa sẵn sàng. Rời trạm rồi mở lại."; return; }
+            feedback.text = "";
+            StartBench(bench);
         }
 
         void CreatePairingImage(string payload)
@@ -106,7 +125,8 @@ namespace TheLastShift.Progression
             switch (scanner.Phase)
             {
                 case ScannerPhase.Pairing:
-                    Page(ScannerHint + " QR dùng một lần và hết hạn sau 120 giây.");
+                    Page("ECHO Scanner (AR)\n" + ScannerHint + " QR dùng một lần và hết hạn sau 120 giây.\nSau khi ghép: quét pin bằng camera, chọn chức năng, quét marker rồi lắp mạch trên bảng AR.");
+                    BenchFallbackChoice();
                     break;
                 case ScannerPhase.RecognizeAA:
                 case ScannerPhase.ScanMarker:

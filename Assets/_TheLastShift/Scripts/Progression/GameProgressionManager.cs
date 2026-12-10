@@ -21,6 +21,8 @@ namespace TheLastShift.Progression
         public CloudReporter Cloud { get; private set; }
         public MinimapView Minimap { get; private set; }
         public ExplanationCardView Explanations { get; private set; }
+        public TheLastShift.AI.HospitalNoiseDirector Noise { get; private set; }
+        public PuzzleFixtures Fixtures { get; private set; }
         private DocumentInteractable[] documents;
         internal bool ReadJournalSource(JournalRecord entry,out string title,out string body)
         {
@@ -34,6 +36,16 @@ namespace TheLastShift.Progression
             return false;
         }
         private GameplayHUD hud;
+        // Test tự động đặt chế độ cố định (ví dụ bàn PC) để kịch bản cũ chạy như trước.
+        public static RecoveryMode? ModeOverride { get; set; }
+        // PC (Windows) mặc định dùng tuyến AR với ECHO Scanner; "-echo-bench" để chạy thẳng bàn sửa PC.
+        public static RecoveryMode DefaultMode(RuntimePlatform platform, string[] args)
+        {
+            if (platform == RuntimePlatform.Android) return RecoveryMode.AndroidTechnology;
+            bool windows = platform == RuntimePlatform.WindowsPlayer || platform == RuntimePlatform.WindowsEditor;
+            bool bench = args != null && System.Array.IndexOf(args, "-echo-bench") >= 0;
+            return windows && !bench ? RecoveryMode.PCScanner : RecoveryMode.WindowsBench;
+        }
         public SmartHintView Hints {get; private set;}
         public FieldWorkstation Workstation {get; private set;}
         private IsolationConsole console;
@@ -44,10 +56,7 @@ namespace TheLastShift.Progression
         private void InitializeRun()
         {
             if (Missions != null) return;
-            bool scanner = System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-echo-scanner") >= 0;
-            Missions = new MissionRun(scanner && (Application.platform == RuntimePlatform.WindowsPlayer ||
-                Application.platform == RuntimePlatform.WindowsEditor) ? RecoveryMode.PCScanner :
-                Application.platform == RuntimePlatform.Android ? RecoveryMode.AndroidTechnology : RecoveryMode.WindowsBench);
+            Missions = new MissionRun(ModeOverride ?? DefaultMode(Application.platform, System.Environment.GetCommandLineArgs()));
             Reports=new RunReportSession(Missions,LearningReportStore.ForPlayer());
         }
         private void OnItem(ItemDefinition item)
@@ -72,7 +81,7 @@ namespace TheLastShift.Progression
         private void OnDestroy()
         {
             Reports?.Dispose();
-            if(console && Workstation){console.RecoveryRequested-=Workstation.OpenRepair;console.RecoveryRequested-=Workstation.OpenModules;console.RecoveryRequested-=Workstation.OpenScanner;}
+            if(console && Workstation){console.RecoveryRequested-=Workstation.OpenRecovery;console.RecoveryRequested-=Workstation.OpenModules;}
             Modules?.Dispose();
             if (ui != null) ui.StateChanged -= OnUIState;
             if (inventory != null) inventory.ItemAdded -= OnItem;
@@ -125,8 +134,8 @@ namespace TheLastShift.Progression
                 var panel=FindFirstObjectByType<PuzzlePanel>(FindObjectsInactive.Include);
                 Workstation.Initialize(this,ui,panel.OverlayParent);
                 console=FindFirstObjectByType<IsolationConsole>();
-                if(console && Missions.Mode==RecoveryMode.WindowsBench) console.RecoveryRequested+=Workstation.OpenRepair;
-                if(console && Missions.Mode==RecoveryMode.PCScanner) console.RecoveryRequested+=Workstation.OpenScanner;
+                // Chế độ có thể đổi từ AR sang bàn PC giữa chừng, nên chọn tuyến theo yêu cầu lúc mở.
+                if(console && Missions.Mode!=RecoveryMode.AndroidTechnology) console.RecoveryRequested+=Workstation.OpenRecovery;
                 if(Missions.Mode==RecoveryMode.AndroidTechnology)
                 {
                     Modules=new RecoveryModuleFlow(Missions,RecoveryCameraGate.Device,()=>ui && ui.State==UIState.Puzzle && Time.timeScale==0,()=>Time.realtimeSinceStartupAsDouble);
@@ -144,6 +153,10 @@ namespace TheLastShift.Progression
                 Minimap = gameObject.AddComponent<MinimapView>();
                 Minimap.Initialize(hud, ui, Missions, player != null ? player.transform : null);
             }
+            Fixtures = gameObject.AddComponent<PuzzleFixtures>();
+            Fixtures.Initialize(Missions);
+            Noise = gameObject.AddComponent<TheLastShift.AI.HospitalNoiseDirector>();
+            Noise.Initialize(this, ui, hud, inventory);
             Cloud = gameObject.AddComponent<CloudReporter>();
             Cloud.Initialize(Missions, Reports, ui);
             Missions.Changed += UpdateObjective;

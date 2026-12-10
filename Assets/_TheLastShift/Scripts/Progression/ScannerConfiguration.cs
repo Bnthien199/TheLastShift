@@ -21,6 +21,54 @@ namespace TheLastShift.Progression
             return index >= 0 && index + 1 < args.Length && !args[index + 1].StartsWith("-") ? args[index + 1] : null;
         }
 
+        // Một địa chỉ IPv4 của card mạng, kèm thông tin để phân biệt card thật với card ảo (Docker, WSL, Hyper-V...).
+        internal readonly struct LanCandidate
+        {
+            public readonly string Name, Description;
+            public readonly NetworkInterfaceType Type;
+            public readonly bool HasGateway;
+            public readonly IPAddress Address;
+            public LanCandidate(string name, string description, NetworkInterfaceType type, bool hasGateway, IPAddress address)
+            { Name = name ?? ""; Description = description ?? ""; Type = type; HasGateway = hasGateway; Address = address; }
+        }
+        static readonly string[] virtualAdapterHints = { "vethernet", "wsl", "hyper-v", "virtualbox", "vmware", "docker", "vpn", "tap-", "tailscale", "zerotier", "bluetooth", "loopback", "npcap" };
+        internal static bool LooksVirtual(LanCandidate c)
+        {
+            string text = (c.Name + " " + c.Description).ToLowerInvariant();
+            return virtualAdapterHints.Any(text.Contains);
+        }
+        // Chọn IPv4 LAN mà điện thoại cùng Wi-Fi có thể kết nối: ưu tiên card thật có gateway, Wi-Fi/Ethernet.
+        internal static IPAddress PickLan(IEnumerable<LanCandidate> candidates)
+        {
+            var real = candidates.Where(c => c.Address != null && IsPrivateLan(c.Address) && !LooksVirtual(c)).ToArray();
+            if (real.Length == 0) return null;
+            var ranked = real.OrderByDescending(c => c.HasGateway)
+                .ThenByDescending(c => c.Type == NetworkInterfaceType.Wireless80211 || c.Type == NetworkInterfaceType.Ethernet)
+                .ToArray();
+            var best = ranked[0];
+            // Hai card thật cùng hạng (ví dụ cắm dây và Wi-Fi cùng lúc) thì không tự đoán.
+            if (ranked.Length > 1 && ranked[1].HasGateway == best.HasGateway &&
+                (ranked[1].Type == NetworkInterfaceType.Wireless80211 || ranked[1].Type == NetworkInterfaceType.Ethernet) ==
+                (best.Type == NetworkInterfaceType.Wireless80211 || best.Type == NetworkInterfaceType.Ethernet) &&
+                !ranked[1].Address.Equals(best.Address)) return null;
+            return best.Address;
+        }
+        static IEnumerable<LanCandidate> SystemCandidates()
+        {
+            foreach (var adapter in NetworkInterface.GetAllNetworkInterfaces())
+            {
+                if (adapter.OperationalStatus != OperationalStatus.Up || adapter.NetworkInterfaceType == NetworkInterfaceType.Loopback) continue;
+                var props = adapter.GetIPProperties();
+                bool gateway = props.GatewayAddresses.Any(g => g.Address.AddressFamily == System.Net.Sockets.AddressFamily.InterNetwork && !g.Address.Equals(IPAddress.Any));
+                foreach (var unicast in props.UnicastAddresses)
+                    if (unicast.Address.AddressFamily == System.Net.Sockets.AddressFamily.InterNetwork)
+                        yield return new LanCandidate(adapter.Name, adapter.Description, adapter.NetworkInterfaceType, gateway, unicast.Address);
+            }
+        }
+
+        // Tệp model mặc định khi không truyền -echo-scanner-models (StreamingAssets/EchoScanner/models.json).
+        internal static string DefaultModelsPath { get; set; }
+
         internal static ScannerConfiguration Load()
         {
             var config = new ScannerConfiguration();
@@ -34,17 +82,12 @@ namespace TheLastShift.Progression
             }
             else
             {
-                var candidates = NetworkInterface.GetAllNetworkInterfaces()
-                    .Where(adapter => adapter.OperationalStatus == OperationalStatus.Up && adapter.NetworkInterfaceType != NetworkInterfaceType.Loopback)
-                    .SelectMany(adapter => adapter.GetIPProperties().UnicastAddresses)
-                    .Select(value => value.Address).Where(IsPrivateLan).Distinct().ToArray();
-                if (candidates.Length != 1)
-                    throw new InvalidOperationException("Chọn đúng IPv4 LAN của máy bằng -echo-scanner-bind.");
-                config.Address = candidates[0];
+                config.Address = PickLan(SystemCandidates()) ??
+                    throw new InvalidOperationException("Không tự chọn được mạng LAN (Wi-Fi) của máy. Chạy game với -echo-scanner-bind <IPv4 LAN>.");
             }
-            string path = Argument("-echo-scanner-models");
+            string path = Argument("-echo-scanner-models") ?? DefaultModelsPath;
             if (path == null || !File.Exists(path) || new FileInfo(path).Length > 65536)
-                throw new InvalidOperationException("Cần tệp model manifest đã duyệt qua -echo-scanner-models.");
+                throw new InvalidOperationException("Chưa có model nhận diện đã duyệt (StreamingAssets/EchoScanner/models.json hoặc -echo-scanner-models).");
             var root = JObject.Parse(File.ReadAllText(path));
             if (root["models"] is not JArray models || models.Count == 0)
                 throw new InvalidOperationException("Model manifest phải có ít nhất một model được duyệt.");

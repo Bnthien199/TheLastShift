@@ -14,7 +14,10 @@ namespace TheLastShift.AI
         public float Speed{get;private set;}
         public Vector3 Position{get;private set;}
         public bool ValidPhysicalSample{get;private set;}
-        public Subject017NoiseLevel Level=>Speed<.08f?Subject017NoiseLevel.Stationary:Speed>=3.4f?Subject017NoiseLevel.Sprinting:Subject017NoiseLevel.Walking;
+        // Ngồi trốn di chuyển gần như không có tiếng bước chân.
+        public Subject017NoiseLevel Level=>Speed<.08f||Crouching?Subject017NoiseLevel.Stationary:Speed>=3.4f?Subject017NoiseLevel.Sprinting:Subject017NoiseLevel.Walking;
+        TheLastShift.Player.FirstPersonController stance;
+        bool Crouching{get{if(player==null)return false;if(stance==null||stance.gameObject!=player.gameObject)stance=player.GetComponent<TheLastShift.Player.FirstPersonController>();return stance!=null&&stance.IsCrouching;}}
         public CharacterController Player=>player;
         public void Configure(CharacterController value,UIStateManager manager){player=value;ui=manager;initialized=false;}
         void LateUpdate()

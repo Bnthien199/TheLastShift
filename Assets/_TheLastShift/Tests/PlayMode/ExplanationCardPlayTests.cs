@@ -3,16 +3,28 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
+using TheLastShift.AI;
 using TheLastShift.Progression;
 using TheLastShift.UI;
 
-// Không namespace: áp dụng cho mọi test PlayMode trong assembly. Kịch bản test chơi rất nhanh
-// (giải câu đố rồi thao tác ngay), nên tắt việc thẻ giải thích tự bật và tạm dừng game.
+// Không namespace: áp dụng cho mọi test PlayMode trong assembly. Kịch bản test cũ chơi rất nhanh
+// (giải câu đố rồi thao tác ngay) theo luồng bàn PC, nên giữ hành vi cũ: tắt thẻ giải thích tự bật,
+// chạy bàn PC thay vì AR và không cho tiếng động đánh thức quái vật. Test của từng tính năng tự bật lại.
 [SetUpFixture]
 public sealed class PlayModeExplanationCardsOff
 {
-    [OneTimeSetUp] public void Off() => ExplanationCardView.AutoShow = false;
-    [OneTimeTearDown] public void Restore() => ExplanationCardView.AutoShow = true;
+    [OneTimeSetUp] public void Off()
+    {
+        ExplanationCardView.AutoShow = false;
+        GameProgressionManager.ModeOverride = RecoveryMode.WindowsBench;
+        HospitalNoiseDirector.Enabled = false;
+    }
+    [OneTimeTearDown] public void Restore()
+    {
+        ExplanationCardView.AutoShow = true;
+        GameProgressionManager.ModeOverride = null;
+        HospitalNoiseDirector.Enabled = true;
+    }
 }
 
 namespace TheLastShift.Tests

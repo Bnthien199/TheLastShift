@@ -204,9 +204,20 @@ namespace TheLastShift.Progression
             ui.CloseOverlay();
             keypad.OpenCodeEntry(inventory,verified);
         }
+        // Console 204 gọi hàm này; chọn tuyến theo chế độ hiện tại (AR có thể đã chuyển sang bàn PC).
+        public void OpenRecovery(RecoveryRequest r)
+        {
+            if(r==null)return;
+            if(r.Mode==RecoveryMode.PCScanner)OpenScanner(r); else OpenRepair(r);
+        }
         public void OpenRepair(RecoveryRequest r)
         {
             if(r.Mode!=RecoveryMode.WindowsBench || !Open("204   /   THIẾT BỊ NGHIÊN CỨU ECHO")){Run.Cancel();return;}
+            StartBench(r);
+        }
+        private void StartBench(RecoveryRequest r)
+        {
+            title.text="204   /   THIẾT BỊ NGHIÊN CỨU ECHO";
             request=r; circuit=new RepairCircuit(); benchTests=0; benchStarted=Time.realtimeSinceStartup;
             if(model==null) model=new BenchModel(panel.transform);
             model.Show(circuit); RepairTray(); TechnicalSheetSeen=true;
