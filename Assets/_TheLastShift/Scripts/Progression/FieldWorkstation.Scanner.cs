@@ -48,6 +48,7 @@ namespace TheLastShift.Progression
                 opening = "mã QR";
                 CreatePairingImage(scanner.PairingQr(scannerLan.Endpoint.Address.ToString(), scannerLan.Endpoint.Port));
                 scanner.Changed += DrawScanner;
+                scanner.RecognitionObserved += ReportRecognition;
                 DrawScanner();
             }
             catch (Exception e) when (e is InvalidOperationException or IOException or UnauthorizedAccessException or
@@ -121,6 +122,7 @@ namespace TheLastShift.Progression
                     {
                         TechnicalSheetSeen = true;
                         circuit = new RepairCircuit();
+                        benchTests = 0; benchStarted = Time.realtimeSinceStartup;
                         circuit.Select(scanner.RecognizedClassId);
                         if (model == null) model = new BenchModel(panel.transform);
                         model.Show(circuit);
@@ -150,6 +152,9 @@ namespace TheLastShift.Progression
             feedback.text = "Xem lại chức năng của vật thể rồi thử lại.";
         }
 
+        void ReportRecognition(string label, double confidence, bool accepted, string modelVersion) =>
+            core.Cloud?.ReportRecognition(label, confidence, accepted, modelVersion);
+
         // Điện thoại đã giải câu đố mạch AR và gửi circuit.completed hợp lệ.
         void ScannerCircuitFromPhone()
         {
@@ -160,6 +165,7 @@ namespace TheLastShift.Progression
                 return;
             }
             request = null;
+            core.Cloud?.ReportCircuit(scanner.CircuitAttempts, scanner.CircuitDurationMs, true);
             if (model == null) model = new BenchModel(panel.transform);
             if (circuit != null) model.Show(circuit);
             model.IndicateSuccess();
@@ -181,6 +187,7 @@ namespace TheLastShift.Progression
             if (scanner != null)
             {
                 scanner.Changed -= DrawScanner;
+                scanner.RecognitionObserved -= ReportRecognition;
                 scanner.Cancel();
                 scannerLan?.End(scanner.Snapshot("session.ended"));
                 scanner = null;

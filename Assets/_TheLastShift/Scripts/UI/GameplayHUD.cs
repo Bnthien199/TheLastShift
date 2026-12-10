@@ -12,6 +12,9 @@ namespace TheLastShift.UI
         [SerializeField] private Text notificationText;
         private float notificationUntil;
         private Text objective;
+        // Lớp chỉ hiện khi đang chơi; UIStateManager ẩn nó khi mở overlay. Bản đồ mini gắn vào đây.
+        public Transform GameplayLayer => gameplayGraphics != null ? gameplayGraphics.transform : null;
+        public Font Font => notificationText != null ? notificationText.font : null;
         public void ShowObjective(string message)
         {
             if (!gameplayGraphics || !notificationText) return;
