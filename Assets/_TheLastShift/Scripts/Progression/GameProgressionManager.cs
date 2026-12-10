@@ -20,6 +20,7 @@ namespace TheLastShift.Progression
         public MissionRun Missions { get; private set; }
         public CloudReporter Cloud { get; private set; }
         public MinimapView Minimap { get; private set; }
+        public ExplanationCardView Explanations { get; private set; }
         private DocumentInteractable[] documents;
         internal bool ReadJournalSource(JournalRecord entry,out string title,out string body)
         {
@@ -134,6 +135,8 @@ namespace TheLastShift.Progression
                 panel.Workstation=Workstation;
                 Hints=gameObject.AddComponent<SmartHintView>();
                 Hints.Initialize(this,ui,panel,FindFirstObjectByType<FuseBoxController>());
+                Explanations=gameObject.AddComponent<ExplanationCardView>();
+                Explanations.Initialize(this,ui,panel.OverlayParent,Hints);
             }
             if (hud != null)
             {
