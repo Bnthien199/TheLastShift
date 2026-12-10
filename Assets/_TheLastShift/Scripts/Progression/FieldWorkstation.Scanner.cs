@@ -14,6 +14,12 @@ namespace TheLastShift.Progression
         ScannerLan scannerLan;
         RawImage scannerQr;
         Texture2D scannerQrTexture;
+        RectTransform recognitionBox, recognitionFill, recognitionTick;
+        Image recognitionFillImage;
+        Text recognitionLine, recognitionDetail;
+        const float RecognitionBarWidth = 420;
+        // Kết quả nhận diện gần nhất của phiên Scanner (kể cả lần bị từ chối), để người chơi thấy AI chắc chắn đến đâu.
+        public RecognitionReadout? ScannerRecognition { get; private set; }
         internal string ScannerStartError { get; private set; }
         public string ScannerHint => scanner?.Phase switch
         {
@@ -42,6 +48,7 @@ namespace TheLastShift.Progression
             try
             {
                 var config = ScannerConfiguration.Load();
+                ScannerRecognition = null;
                 scanner = new ScannerSession(recovery.RunId, recovery.RequestId, () => Time.realtimeSinceStartupAsDouble, config.Threshold);
                 opening = "listener LAN";
                 scannerLan = new ScannerLan(scanner, config.Address);
@@ -94,6 +101,7 @@ namespace TheLastShift.Progression
 
         void DrawScanner()
         {
+            DrawRecognition();
             if (scannerQr != null) scannerQr.gameObject.SetActive(scanner.Phase == ScannerPhase.Pairing);
             switch (scanner.Phase)
             {
@@ -152,8 +160,60 @@ namespace TheLastShift.Progression
             feedback.text = "Xem lại chức năng của vật thể rồi thử lại.";
         }
 
-        void ReportRecognition(string label, double confidence, bool accepted, string modelVersion) =>
+        void ReportRecognition(string label, double confidence, bool accepted, string modelVersion)
+        {
             core.Cloud?.ReportRecognition(label, confidence, accepted, modelVersion);
+            if (scanner == null) return;
+            ScannerRecognition = new RecognitionReadout(label, confidence, scanner.ThresholdFor(modelVersion), accepted, modelVersion);
+            DrawRecognition();
+        }
+
+        void BuildRecognition()
+        {
+            const float W = 470, H = 160;
+            recognitionBox = UI.EchoDossierLayout.Block(panel.transform, "ScannerRecognition", UI.EchoDossierLayout.Deep, W, H, 245, 132).rectTransform;
+            UI.EchoDossierLayout.Block(recognitionBox, "Tab", UI.EchoUIStyle.Accent, 4, H - 24, -W * .5f + 14, 0);
+            UI.EchoDossierLayout.Label(recognitionBox, font, "Header", "NHẬN DIỆN AI  ·  ECHO SCANNER", 16, W - 50, 24, 8, 56, UI.EchoDossierLayout.Muted);
+            recognitionLine = UI.EchoDossierLayout.Label(recognitionBox, font, "Line", "", 28, W - 50, 40, 8, 24, UI.EchoUIStyle.Ink);
+            recognitionLine.fontStyle = FontStyle.Bold;
+            UI.EchoDossierLayout.Block(recognitionBox, "Bar", UI.EchoDossierLayout.Field, RecognitionBarWidth, 12, 8, -10);
+            recognitionFill = UI.EchoDossierLayout.Block(recognitionBox, "BarFill", UI.EchoUIStyle.Accent, 0, 12, 0, -10).rectTransform;
+            recognitionFillImage = recognitionFill.GetComponent<Image>();
+            recognitionFill.pivot = new Vector2(0, .5f);
+            recognitionTick = UI.EchoDossierLayout.Block(recognitionBox, "Threshold", UI.EchoUIStyle.Ink, 2, 24, 0, -10).rectTransform;
+            recognitionDetail = UI.EchoDossierLayout.Label(recognitionBox, font, "Detail", "", 17, W - 50, 46, 8, -48, UI.EchoUIStyle.Ink, TextAnchor.UpperLeft);
+            recognitionDetail.horizontalOverflow = HorizontalWrapMode.Wrap;
+        }
+
+        void DrawRecognition()
+        {
+            bool show = scanner != null && scanner.Phase != ScannerPhase.Pairing && scanner.Phase != ScannerPhase.Cancelled &&
+                        scanner.Phase != ScannerPhase.Expired && (ScannerRecognition != null || scanner.Phase == ScannerPhase.RecognizeAA);
+            if (!show) { if (recognitionBox != null) recognitionBox.gameObject.SetActive(false); return; }
+            if (recognitionBox == null) BuildRecognition();
+            recognitionBox.gameObject.SetActive(true);
+            float left = 8 - RecognitionBarWidth * .5f;
+            if (ScannerRecognition is not RecognitionReadout r)
+            {
+                recognitionLine.text = "Nhận diện: đang chờ Scanner…";
+                recognitionDetail.text = "Đưa vật thể vào khung camera của ECHO Scanner.";
+                recognitionFill.sizeDelta = new Vector2(0, 12);
+                recognitionTick.gameObject.SetActive(false);
+                return;
+            }
+            recognitionLine.text = r.Line;
+            recognitionDetail.text = r.Detail;
+            recognitionFillImage.color = r.Verdict switch
+            {
+                RecognitionVerdict.Accepted => UI.EchoUIStyle.Accent,
+                RecognitionVerdict.BelowThreshold => UI.EchoUIStyle.Warning,
+                _ => UI.EchoDossierLayout.Rust
+            };
+            recognitionFill.anchoredPosition = new Vector2(left, -10);
+            recognitionFill.sizeDelta = new Vector2(RecognitionBarWidth * (float)r.Confidence, 12);
+            recognitionTick.gameObject.SetActive(r.Threshold.HasValue);
+            if (r.Threshold.HasValue) recognitionTick.anchoredPosition = new Vector2(left + RecognitionBarWidth * (float)r.Threshold.Value, -10);
+        }
 
         // Điện thoại đã giải câu đố mạch AR và gửi circuit.completed hợp lệ.
         void ScannerCircuitFromPhone()
@@ -195,6 +255,7 @@ namespace TheLastShift.Progression
             else scannerLan?.Dispose();
             scannerLan = null;
             if (scannerQr != null) { scannerQr.texture = null; scannerQr.gameObject.SetActive(false); }
+            if (recognitionBox != null) recognitionBox.gameObject.SetActive(false);
             if (scannerQrTexture != null) { Destroy(scannerQrTexture); scannerQrTexture = null; }
         }
     }

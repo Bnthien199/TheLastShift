@@ -19,6 +19,7 @@ namespace TheLastShift.Progression
         private CircuitObservation circuitEvidence;
         public RecoveryPhase Phase {get;private set;}
         public string Status {get;private set;}="Chưa bắt đầu.";
+        public RecognitionReadout? LastRecognition {get;private set;}
         public string ErrorCode {get;private set;}
         public bool Holding=>lease!=null;
         public event Action Changed;
@@ -37,7 +38,7 @@ namespace TheLastShift.Progression
         public bool Begin(RecoveryRequest r)
         {
             if(disposed || Holding || request!=null || !run.IsActiveRequest(r) || r.Mode!=RecoveryMode.AndroidTechnology || !suspended())return false;
-            request=r;aborted=false;functionVerified=false;circuitEvidence=default;model=null;ErrorCode=null;
+            request=r;aborted=false;functionVerified=false;circuitEvidence=default;model=null;ErrorCode=null;LastRecognition=null;
             State(RecoveryPhase.Reading,"Đọc phiếu thiết bị 204 trước khi yêu cầu camera.");return true;
         }
         public void ConfirmSheet()
@@ -85,7 +86,8 @@ namespace TheLastShift.Progression
                 case ScannerLabels.Cable:case ScannerLabels.Key:case ScannerLabels.Flashlight:case ScannerLabels.PlasticCard:Cancel("WrongObject");return false;
                 default:Cancel("UnknownObject");return false;
             }
-            model=r.ModelVersion;State(RecoveryPhase.VerifyFunction,"Đã nhận diện "+ScannerLabels.DisplayName(r.ClassId)+". Hãy đối chiếu chức năng với phiếu kỹ thuật.");return true;
+            model=r.ModelVersion;LastRecognition=new RecognitionReadout(r.ClassId,r.Confidence,null,true,r.ModelVersion);
+            State(RecoveryPhase.VerifyFunction,"Đã nhận diện "+ScannerLabels.DisplayName(r.ClassId)+" (AI tin cậy "+LastRecognition.Value.Percent+"%). Hãy đối chiếu chức năng với phiếu kỹ thuật.");return true;
         }
         private bool Completed(ModuleEnvelope message)
         {
