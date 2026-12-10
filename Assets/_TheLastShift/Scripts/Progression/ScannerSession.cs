@@ -7,7 +7,9 @@ using Newtonsoft.Json.Linq;
 
 namespace TheLastShift.Progression
 {
-    public enum ScannerPhase { Pairing, RecognizeAA, VerifyFunction, ScanMarker, CircuitReady, Completed, Cancelled, Expired }
+    // CircuitSolved: điện thoại đã gửi circuit.completed hợp lệ, PC chờ MissionRun ghi kết quả.
+    // Giữ thứ tự enum: Terminal dựa vào Phase >= Completed.
+    public enum ScannerPhase { Pairing, RecognizeAA, VerifyFunction, ScanMarker, CircuitReady, CircuitSolved, Completed, Cancelled, Expired }
 
     public sealed class ScannerSession
     {
@@ -36,6 +38,15 @@ namespace TheLastShift.Progression
         public string ModelVersion { get; private set; }
         public string MarkerEventId { get; private set; }
         internal bool FunctionVerified { get; private set; }
+        // Nhãn pin model đã nhận diện (battery_aa hoặc battery_aaa) và độ tin cậy, để UI giải thích cho người chơi.
+        public string RecognizedClassId { get; private set; }
+        public double RecognitionConfidence { get; private set; }
+        // Bằng chứng mạch do điện thoại gửi qua circuit.completed.
+        public string CircuitEventId { get; private set; }
+        public int CircuitAttempts { get; private set; }
+        public long CircuitDurationMs { get; private set; }
+        public const int MaxCircuitAttempts = 999;
+        public const long MaxCircuitDurationMs = 600000;
 
         public ScannerSession(string runId, string requestId, Func<double> clock, Func<string, double?> approvedThreshold)
         {
@@ -78,7 +89,8 @@ namespace TheLastShift.Progression
             double current = now();
             if (Connected && current - lastMessage >= 15) Disconnect();
             if (current - started >= 600 || Phase == ScannerPhase.Pairing && current - started >= 120 ||
-                deviceId != null && !Connected && Phase != ScannerPhase.CircuitReady && current - disconnectedAt >= 60)
+                deviceId != null && !Connected && Phase is not (ScannerPhase.CircuitReady or ScannerPhase.CircuitSolved) &&
+                current - disconnectedAt >= 60)
                 Advance(ScannerPhase.Expired);
         }
 
@@ -192,7 +204,7 @@ namespace TheLastShift.Progression
                 if (string.IsNullOrWhiteSpace(model) || model.Length > 80) return "BAD_PAYLOAD";
                 double? minimum = threshold(model);
                 if (minimum == null) return "MODEL_UNAPPROVED";
-                if (String(payload, "predictedClassId") != "battery_aa") return "WRONG_OBJECT";
+                if (!ScannerLabels.IsPowerCell(String(payload, "predictedClassId"))) return "WRONG_OBJECT";
                 if (payload["confidence"]?.Type is not (JTokenType.Float or JTokenType.Integer) ||
                     payload["acceptedByModel"]?.Type != JTokenType.Boolean) return "BAD_PAYLOAD";
                 double confidence = (double)payload["confidence"];
@@ -201,6 +213,8 @@ namespace TheLastShift.Progression
                 if (!(bool)payload["acceptedByModel"] || confidence < minimum.Value) return "CONFIDENCE_LOW";
                 RecognitionEventId = eventId;
                 ModelVersion = model;
+                RecognizedClassId = String(payload, "predictedClassId");
+                RecognitionConfidence = confidence;
                 Advance(ScannerPhase.VerifyFunction);
                 return null;
             }
@@ -212,6 +226,25 @@ namespace TheLastShift.Progression
                     payload["cluePresented"]?.Type != JTokenType.Boolean || !(bool)payload["cluePresented"]) return "BAD_PAYLOAD";
                 MarkerEventId = eventId;
                 Advance(ScannerPhase.CircuitReady);
+                return null;
+            }
+            if (type == "circuit.completed")
+            {
+                // Điện thoại tự kiểm tra luật mạch trong câu đố AR; PC chỉ nhận kết quả cuối của đúng lượt.
+                if (Phase != ScannerPhase.CircuitReady || MarkerEventId == null) return "PHASE_STALE";
+                if (String(payload, "markerId") != Marker) return "WRONG_MARKER";
+                if (String(payload, "componentClassId") != RecognizedClassId) return "WRONG_OBJECT";
+                foreach (string flag in new[] { "polarityCorrect", "supplyLead", "returnLead", "switchClosed" })
+                    if (payload[flag]?.Type != JTokenType.Boolean) return "BAD_PAYLOAD";
+                long attempts = Integer(payload, "attempts"), duration = Integer(payload, "durationMs");
+                if (attempts < 1 || attempts > MaxCircuitAttempts || duration < 0 || duration > MaxCircuitDurationMs)
+                    return "BAD_PAYLOAD";
+                if (!(bool)payload["polarityCorrect"] || !(bool)payload["supplyLead"] || !(bool)payload["returnLead"] ||
+                    !(bool)payload["switchClosed"]) return "CIRCUIT_INCOMPLETE";
+                CircuitEventId = eventId;
+                CircuitAttempts = (int)attempts;
+                CircuitDurationMs = duration;
+                Advance(ScannerPhase.CircuitSolved);
                 return null;
             }
             return "BAD_PAYLOAD";
@@ -226,7 +259,7 @@ namespace TheLastShift.Progression
             return true;
         }
 
-        internal void Complete() { if (Phase == ScannerPhase.CircuitReady) Advance(ScannerPhase.Completed); }
+        internal void Complete() { if (Phase is ScannerPhase.CircuitReady or ScannerPhase.CircuitSolved) Advance(ScannerPhase.Completed); }
         public void Cancel() { if (!Terminal) Advance(ScannerPhase.Cancelled); }
 
         JObject Ack(string id, string status, string reason)

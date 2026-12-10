@@ -207,13 +207,16 @@ namespace TheLastShift.Progression
             if(correct==true)actions.Add(new LearningAction(this,MissionStage.Recovery,name,criterion));
             else if(correct==false)Incorrect(MissionStage.Recovery,criterion,name+"_incorrect");
         }
+        // circuit: mạch giải trên bàn PC (dự phòng). Truyền null khi điện thoại đã gửi circuit.completed.
         internal bool SubmitScanner(RecoveryRequest request, ScannerSession session, RepairCircuit circuit)
         {
             if (Mode != RecoveryMode.PCScanner || request == null || active != request || session == null ||
-                session.RunId != RunId || session.RequestId != request.RequestId || circuit == null) return false;
+                session.RunId != RunId || session.RequestId != request.RequestId) return false;
             session.Tick();
-            if (session.Phase != ScannerPhase.CircuitReady || session.RecognitionEventId == null ||
-                session.MarkerEventId == null || !session.FunctionVerified || circuit.Fault() != null) return false;
+            if (session.RecognitionEventId == null || session.MarkerEventId == null || !session.FunctionVerified) return false;
+            bool solvedOnPhone = session.Phase == ScannerPhase.CircuitSolved && session.CircuitEventId != null;
+            bool solvedOnPc = session.Phase == ScannerPhase.CircuitReady && circuit != null && circuit.Fault() == null;
+            if (!solvedOnPhone && !solvedOnPc) return false;
             var result = new RecoveryResult
             {
                 Version = RecoveryRequest.Version, MissionId = RecoveryRequest.MissionId,
@@ -260,6 +263,7 @@ namespace TheLastShift.Progression
                     Record("recognition_accepted");
                     Record("scanner_function_verified");
                     Record("ar_clue_discovered");
+                    if (scanner.Phase == ScannerPhase.CircuitSolved) Record("ar_circuit_verified");
                     PublishDecision(true, "AI-02", "prediction_cross_checked");
                 }
                 if (Mode == RecoveryMode.AndroidTechnology) Record("ar_circuit_verified");

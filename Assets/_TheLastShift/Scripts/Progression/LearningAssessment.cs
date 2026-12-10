@@ -49,7 +49,7 @@ namespace TheLastShift.Progression
             new Rule("STEM-01","STEM",25,"Lắp đúng hai nhánh cầu chì và khởi động máy phát.","power_restored","fuse_slot_rejected"),
             new Rule("STEM-02","STEM",25,"Xác minh chức năng nguồn và lắp pin đúng cực.","object_function_verified","source_rejected"),
             new Rule("STEM-03","STEM",30,"Nối hai dây, đóng công tắc và kiểm tra mạch.","circuit_recovery","circuit_test_failed"),
-            new Rule("STEM-04","STEM",20,"Hoàn tất kiểm tra mạch trên marker thật.","ar_circuit_verified"),
+            new Rule("STEM-04","STEM",20,"Hoàn tất câu đố mạch AR trên marker thật.","ar_circuit_verified"),
             new Rule("LOG-01","Logic",40,"Chọn ngày và tháng sự cố, áp dụng DDMM.","date_rule_verified","date_field_rejected"),
             new Rule("LOG-02","Logic",60,"Ghép lời kể 301 với nhãn chu kỳ 303 và xác minh.","analysis_verified","pair_rejected"),
             new Rule("AI-01","AI Literacy",50,"Đối chiếu và đánh giá dự đoán từ inference thật.","prediction_reviewed","prediction_reviewed_incorrect"),
@@ -69,7 +69,8 @@ namespace TheLastShift.Progression
                     bool Has(string id)=>events.Any(e=>e.eventId==id && e.result=="verified");
                     bool passed=events.Any(e=>e.criterionId==r.id && e.eventId==success && e.result=="verified");
                     if(r.id=="STEM-02")passed&=Has("battery_polarity_correct");
-                    if(r.id=="STEM-04")passed&=mode==RecoveryMode.AndroidTechnology;
+                    // PCScanner chỉ ghi ar_circuit_verified khi điện thoại gửi circuit.completed hợp lệ.
+                    if(r.id=="STEM-04")passed&=mode is RecoveryMode.AndroidTechnology or RecoveryMode.PCScanner;
                     if(r.group=="AI Literacy")passed&=Has("recognition_accepted");
                     bool attempted=r.failure!=null && events.Any(e=>e.criterionId==r.id && e.eventId==r.failure && e.result=="incorrect");
                     if(r.group=="AI Literacy")attempted&=Has("recognition_accepted");

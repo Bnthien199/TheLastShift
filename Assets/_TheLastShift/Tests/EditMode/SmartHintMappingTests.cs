@@ -36,7 +36,7 @@ namespace TheLastShift.Tests
             Record(r,"keypad_solved");
             if(mode==RecoveryMode.AndroidTechnology){Check(r,"android");return;}
             Check(r,"bench");
-            var c=new RepairCircuit(); c.Select("usb_cable");Check(r,"component",c);
+            var c=new RepairCircuit(); c.Select("cable");Check(r,"component",c);
             c.Select("battery_aa");Check(r,"fit",c);
             c.Fit(true);Check(r,"polarity",c);c.ToggleSwitch();Check(r,"open",c);
             c.ToggleSwitch();c.Rotate();Check(r,"supply",c);c.Connect(true,true);Check(r,"returnlead",c);

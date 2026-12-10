@@ -32,7 +32,7 @@ namespace TheLastShift.Progression
             { "date", new HintEntry(MissionStage.Investigation, "date", "Kiểm tra thời điểm sự cố trong hồ sơ.", "Bộ đọc yêu cầu ngày rồi tháng, mỗi trường hai chữ số.", "Ở 203, chọn trích ngày và tháng sự cố. 14/08 cho mã 1408.") },
             { "code", new HintEntry(MissionStage.Investigation, "code", "Kiểm tra thứ tự chữ số trên màn hình.", "Giữ số 0 đứng trước tháng có một chữ số.", "Nhập 1408 rồi xác nhận trên bàn phím.") },
             { "bench", new HintEntry(MissionStage.Recovery, "bench", "Kiểm tra thiết bị ECHO.", "Cần khôi phục mạch thiết bị để trạm 301 nhận quyền.", "Mở bàn sửa chữa tại 204.") },
-            { "component", new HintEntry(MissionStage.Recovery, "component", "Tìm vật có thể cấp điện.", "Khoang có hai tiếp điểm cho linh kiện lưu trữ năng lượng.", "Chọn pin AA (battery_aa).") },
+            { "component", new HintEntry(MissionStage.Recovery, "component", "Tìm vật có thể cấp điện.", "Khoang có hai tiếp điểm cho linh kiện lưu trữ năng lượng.", "Chọn pin AA hoặc AAA.") },
             { "fit", new HintEntry(MissionStage.Recovery, "fit", "So chức năng linh kiện với khoang.", "Cổng dữ liệu không cấp năng lượng cho thiết bị.", "Lắp pin vào khoang nguồn.") },
             { "open", new HintEntry(MissionStage.Recovery, "open", "Kiểm tra công tắc trước khi sửa dây hoặc pin.", "Công tắc đóng sẽ khóa việc chỉnh mạch.", "Mở công tắc rồi chỉnh phần còn thiếu.") },
             { "polarity", new HintEntry(MissionStage.Recovery, "polarity", "Nhìn hai đầu pin.", "Đầu có dấu cộng phải tiếp xúc đúng miếng kim loại.", "Đảo pin để cực dương hướng về tiếp điểm đồng.") },
@@ -81,7 +81,7 @@ namespace TheLastShift.Progression
                 if (r.Mode == RecoveryMode.AndroidTechnology) return "android";
                 if (r.Mode == RecoveryMode.PCScanner && c == null) return "scanner";
                 if (c == null) return "bench";
-                if (c.Component != "battery_aa") return "component";
+                if (!ScannerLabels.IsPowerCell(c.Component)) return "component";
                 if (!c.InSupplyBay) return "fit";
                 if (c.Closed && (!c.PositiveAligned || !c.SupplyLead || !c.ReturnLead)) return "open";
                 if (!c.PositiveAligned) return "polarity";

@@ -81,11 +81,11 @@ namespace TheLastShift.Progression
             {Cancel("RecognitionRejected");return false;}
             switch(r.ClassId)
             {
-                case "battery_aa": break;
-                case "usb_cable":case "key":case "flashlight":case "plastic_card":Cancel("WrongObject");return false;
+                case ScannerLabels.BatteryAA: case ScannerLabels.BatteryAAA: break;
+                case ScannerLabels.Cable:case ScannerLabels.Key:case ScannerLabels.Flashlight:case ScannerLabels.PlasticCard:Cancel("WrongObject");return false;
                 default:Cancel("UnknownObject");return false;
             }
-            model=r.ModelVersion;State(RecoveryPhase.VerifyFunction,"Đã nhận diện pin AA. Hãy đối chiếu chức năng với phiếu kỹ thuật.");return true;
+            model=r.ModelVersion;State(RecoveryPhase.VerifyFunction,"Đã nhận diện "+ScannerLabels.DisplayName(r.ClassId)+". Hãy đối chiếu chức năng với phiếu kỹ thuật.");return true;
         }
         private bool Completed(ModuleEnvelope message)
         {

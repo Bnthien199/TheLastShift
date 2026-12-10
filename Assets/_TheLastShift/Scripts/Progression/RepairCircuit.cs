@@ -13,12 +13,12 @@ namespace TheLastShift.Progression
         {
             if (Closed) return false;
             Component = id; InSupplyBay = false; PositiveAligned = false;
-            return id == "battery_aa";
+            return ScannerLabels.IsPowerCell(id);
         }
         public bool Fit(bool supplyBay)
         {
             if (Closed) return false;
-            InSupplyBay = supplyBay && Component == "battery_aa";
+            InSupplyBay = supplyBay && ScannerLabels.IsPowerCell(Component);
             return InSupplyBay;
         }
         public bool Rotate() { if (Closed || !InSupplyBay) return false; PositiveAligned = !PositiveAligned; return true; }
@@ -31,7 +31,7 @@ namespace TheLastShift.Progression
         public void ToggleSwitch() => Closed = !Closed;
         public string Fault()
         {
-            if (Component != "battery_aa") return "Chưa có nguồn phù hợp.";
+            if (!ScannerLabels.IsPowerCell(Component)) return "Chưa có nguồn phù hợp.";
             if (!InSupplyBay) return "Linh kiện chưa nằm trong khoang cấp nguồn.";
             if (!PositiveAligned) return "Đầu + chưa khớp. Tải báo phân cực chưa hoạt động.";
             if (!SupplyLead || !ReturnLead) return "Mạch hở. Kiểm tra dây cấp và dây hồi.";
@@ -43,7 +43,7 @@ namespace TheLastShift.Progression
             if (r == null || r.Mode != RecoveryMode.WindowsBench || Fault() != null) return null;
             return new RecoveryResult { Version=RecoveryRequest.Version, MissionId=RecoveryRequest.MissionId,
                 RunId=r.RunId, RequestId=r.RequestId, Mode=r.Mode, Status=RecoveryStatus.Completed,
-                BatteryAA=Component=="battery_aa", FunctionVerified=InSupplyBay, Polarity=PositiveAligned,
+                BatteryAA=ScannerLabels.IsPowerCell(Component), FunctionVerified=InSupplyBay, Polarity=PositiveAligned,
                 Wired=SupplyLead && ReturnLead, SwitchClosed=Closed, CircuitPassed=true };
         }
     }

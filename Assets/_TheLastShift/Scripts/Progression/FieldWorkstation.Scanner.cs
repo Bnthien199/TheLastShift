@@ -21,6 +21,8 @@ namespace TheLastShift.Progression
             ScannerPhase.RecognizeAA => "Đưa vật thể cần kiểm tra vào vùng nhận diện trên Scanner.",
             ScannerPhase.VerifyFunction => "Chọn chức năng của vật thể dựa trên hiểu biết của bạn.",
             ScannerPhase.ScanMarker => "Quét ảnh marker kỹ thuật bằng ECHO Scanner.",
+            ScannerPhase.CircuitReady => "Lắp mạch trên bảng AR của ECHO Scanner. Nếu Scanner gặp sự cố, lắp trên bàn PC.",
+            ScannerPhase.CircuitSolved => "Scanner đã gửi kết quả mạch. Đang ghi nhận.",
             ScannerPhase.Expired or ScannerPhase.Cancelled => "Rời trạm và mở phiên mới.",
             _ => "Mở thiết bị ECHO ở phòng 204 để ghép cặp Scanner."
         };
@@ -119,11 +121,14 @@ namespace TheLastShift.Progression
                     {
                         TechnicalSheetSeen = true;
                         circuit = new RepairCircuit();
-                        circuit.Select("battery_aa");
+                        circuit.Select(scanner.RecognizedClassId);
                         if (model == null) model = new BenchModel(panel.transform);
                         model.Show(circuit);
                         ScannerFit();
                     }
+                    break;
+                case ScannerPhase.CircuitSolved:
+                    ScannerCircuitFromPhone();
                     break;
                 case ScannerPhase.Cancelled:
                 case ScannerPhase.Expired:
@@ -145,9 +150,28 @@ namespace TheLastShift.Progression
             feedback.text = "Xem lại chức năng của vật thể rồi thử lại.";
         }
 
+        // Điện thoại đã giải câu đố mạch AR và gửi circuit.completed hợp lệ.
+        void ScannerCircuitFromPhone()
+        {
+            if (request == null) return;
+            if (!Run.SubmitScanner(request, scanner, null))
+            {
+                feedback.text = "Yêu cầu đã hết hiệu lực. Rời trạm để thử lại.";
+                return;
+            }
+            request = null;
+            if (model == null) model = new BenchModel(panel.transform);
+            if (circuit != null) model.Show(circuit);
+            model.IndicateSuccess();
+            audioFeedback?.PlayBenchResult(true);
+            Page("Scanner xác nhận mạch AR hoạt động sau " + scanner.CircuitAttempts + " lần thử. Trạm nghiên cứu 301 đã được cấp quyền.");
+            feedback.text = "Đèn kiểm tra sáng ổn định.";
+        }
+
         void ScannerFit()
         {
-            Page("Đã có pin AA và sơ đồ từ Scanner. Chọn đúng khoang của thiết bị.");
+            Page("Đã có " + ScannerLabels.DisplayName(scanner.RecognizedClassId) +
+                 " và sơ đồ từ Scanner. Lắp mạch trên bảng AR của Scanner, hoặc chọn đúng khoang trên bàn PC.");
             Choice("Lắp vào cổng dữ liệu", () => { circuit.Fit(false); feedback.text = "Sai khoang."; });
             Choice("Lắp vào khoang nguồn", () => { circuit.Fit(true); feedback.text = ""; Wiring(); });
         }

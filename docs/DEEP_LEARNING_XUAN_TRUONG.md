@@ -17,7 +17,7 @@ Battery, Flashlight, Key, USB Cable và Other là lớp đề xuất. Chốt đ�
 
 1. Dùng môi trường Python riêng, lưu file dependencies với phiên bản đã chạy. Chuẩn hóa input, ghi augmentation chỉ dùng ở tập train. Huấn luyện baseline, fine-tune rồi chọn cấu hình trên validation.
 2. Đo Accuracy, Precision, Recall, F1 macro và theo lớp, số mẫu mỗi lớp và confusion matrix trên test. Thử vật thể ngoài lớp, thiếu sáng, nhầm cặp và ngưỡng từ chối. Chọn ngưỡng bằng validation trước khi chốt kết quả test.
-3. Export ONNX. Ghi kích thước, tên và kiểu tensor, opset, chiều kênh, chuẩn hóa, danh sách nhãn, ngưỡng và SHA-256 của model. Dùng cùng ảnh để đối chiếu kết quả Python và Unity.
+3. Export ONNX với 7 lớp đầu ra theo đúng thứ tự trong mục "Bộ nhãn model" của `INTEGRATION_CONTRACT.md` (`battery_aa`, `battery_aaa`, `cable`, `key`, `plastic_card`, `flashlight`, `other`). Gói `com.unity.ai.inference` 2.6.1 (Sentis) hỗ trợ ONNX opset tới 25. Ghi kích thước, tên và kiểu tensor, opset, chiều kênh, chuẩn hóa, danh sách nhãn, ngưỡng và SHA-256 của model. Dùng cùng ảnh để đối chiếu kết quả Python và Unity.
 4. Xác minh opset và operator với gói Unity inference phù hợp dự án trước khi chốt dependency. Tạo demo riêng trong `Assets/_TheLastShift/DeepLearning/`, mã huấn luyện trong `ml/`. Đo thời gian tiền xử lý và inference, p50/p95 và bộ nhớ nếu đo được trên thiết bị phù hợp.
 5. Chuẩn bị dữ liệu dự đoán cho AR, ghi hạn chế và cách tích hợp. Camera do mô-đun AR sở hữu trong nhiệm vụ. Demo riêng có thể nhận ảnh mẫu để chạy độc lập.
 

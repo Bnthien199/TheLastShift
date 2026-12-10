@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using System.Net;
 using System.Net.Sockets;
 using System.Text;
@@ -71,7 +72,7 @@ namespace TheLastShift.Tests
             Assert.That(run.Submit(request, new RecoveryResult { CircuitPassed = true }), Is.False);
             Status(Apply(session, Event(start,"marker.clue_discovered",Marker())), "stale", "PHASE_STALE");
             Status(Apply(session, Event(start,"recognition.result",Recognition(.2))), "rejected","CONFIDENCE_LOW");
-            Status(Apply(session, Event(start,"recognition.result",Recognition(label:"usb_cable"))), "rejected","WRONG_OBJECT");
+            Status(Apply(session, Event(start,"recognition.result",Recognition(label:"cable"))), "rejected","WRONG_OBJECT");
             Status(Apply(session, Event(start,"recognition.result",Recognition(model:"unknown"))), "rejected","MODEL_UNAPPROVED");
             var invalid = Event(start, "recognition.result", Recognition());
             invalid["requestId"] = "different";
@@ -100,6 +101,68 @@ namespace TheLastShift.Tests
             Assert.That(run.Authorized301, Is.True);
             Assert.That(run.Has("ar_clue_discovered"), Is.True);
             Assert.That(run.Has("ar_circuit_verified"), Is.False);
+        }
+
+        static JObject Circuit(string component = "battery_aaa", string marker = ScannerSession.Marker,
+            bool polarity = true, long attempts = 2) => new()
+        {
+            ["markerId"] = marker, ["componentClassId"] = component, ["polarityCorrect"] = polarity,
+            ["supplyLead"] = true, ["returnLead"] = true, ["switchClosed"] = true,
+            ["attempts"] = attempts, ["durationMs"] = 41250
+        };
+
+        [Test]
+        public void PhoneCircuitCompletedSubmitsWithoutPcBench()
+        {
+            var run = AtRecovery();
+            var request = run.BeginRecovery();
+            double now = 0;
+            var session = new ScannerSession(run.RunId, request.RequestId, () => now, id => id == "fixture" ? .8 : null);
+            var start = session.Establish("pair", null, null);
+            Status(Apply(session, Event(start, "recognition.result", Recognition(.87, "battery_aaa"))), "accepted");
+            Assert.That(session.RecognizedClassId, Is.EqualTo("battery_aaa"));
+            Assert.That(session.RecognitionConfidence, Is.EqualTo(.87).Within(1e-9));
+            Assert.That(session.VerifyFunction(true), Is.True);
+            var scan = session.Snapshot("snapshot");
+            Status(Apply(session, Event(scan, "circuit.completed", Circuit())), "stale", "PHASE_STALE");
+            Status(Apply(session, Event(scan, "marker.clue_discovered", Marker())), "accepted");
+            var ready = session.Snapshot("snapshot");
+            Assert.That(run.SubmitScanner(request, session, null), Is.False);
+            Status(Apply(session, Event(ready, "circuit.completed", Circuit(component: "battery_aa"))), "rejected", "WRONG_OBJECT");
+            Status(Apply(session, Event(ready, "circuit.completed", Circuit(marker: "qr_wrong"))), "rejected", "WRONG_MARKER");
+            Status(Apply(session, Event(ready, "circuit.completed", Circuit(polarity: false))), "rejected", "CIRCUIT_INCOMPLETE");
+            Status(Apply(session, Event(ready, "circuit.completed", Circuit(attempts: 0))), "rejected", "BAD_PAYLOAD");
+            var missing = Circuit();
+            missing.Remove("switchClosed");
+            Status(Apply(session, Event(ready, "circuit.completed", missing)), "rejected", "BAD_PAYLOAD");
+            Assert.That(session.Phase, Is.EqualTo(ScannerPhase.CircuitReady));
+            var done = Event(ready, "circuit.completed", Circuit());
+            Status(Apply(session, done), "accepted");
+            Status(Apply(session, done), "duplicate");
+            Assert.That(session.Phase, Is.EqualTo(ScannerPhase.CircuitSolved));
+            Assert.That(session.CircuitAttempts, Is.EqualTo(2));
+            Status(Apply(session, Event(session.Snapshot("snapshot"), "circuit.completed", Circuit())), "stale", "PHASE_STALE");
+            session.Disconnect();
+            now += 61;
+            session.Tick();
+            Assert.That(session.Phase, Is.EqualTo(ScannerPhase.CircuitSolved));
+            Assert.That(run.SubmitScanner(request, session, null), Is.True);
+            Assert.That(session.Phase, Is.EqualTo(ScannerPhase.Completed));
+            Assert.That(run.SubmitScanner(request, session, null), Is.False);
+            Assert.That(run.Authorized301, Is.True);
+            Assert.That(run.Has("ar_circuit_verified"), Is.True);
+            var events = run.LearningActions.Select(a => new EvidenceRecord { runId = a.RunId,
+                executionMode = a.ExecutionMode.ToString(), eventId = a.EventId, criterionId = a.CriterionId, result = a.ActionResult });
+            var stem = LearningAssessment.Score(run.RunId, run.Mode, events)[0];
+            Assert.That(stem.criteria.Single(c => c.id == "STEM-04").earnedPoints, Is.EqualTo(20));
+        }
+
+        [Test]
+        public void LabelSetMatchesContract()
+        {
+            Assert.That(ScannerLabels.All, Is.EqualTo(new[]
+                { "battery_aa", "battery_aaa", "cable", "key", "plastic_card", "flashlight", "other" }));
+            Assert.That(ScannerLabels.All.Where(ScannerLabels.IsPowerCell), Is.EqualTo(new[] { "battery_aa", "battery_aaa" }));
         }
 
         [Test]

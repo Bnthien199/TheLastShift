@@ -4,11 +4,19 @@ namespace TheLastShift.Tests
 {
     public class RepairCircuitTests
     {
-        [TestCase("usb_cable")][TestCase("key")][TestCase("flashlight")][TestCase("plastic_card")]
+        [TestCase("cable")][TestCase("other")][TestCase("key")][TestCase("flashlight")][TestCase("plastic_card")]
         public void DistractorsCannotPowerLoad(string id)
         {
             var c=new RepairCircuit();
             Assert.That(c.Select(id),Is.False);Assert.That(c.Fit(true),Is.False);Assert.That(c.Fault(),Is.Not.Null);
+        }
+        [TestCase("battery_aa")][TestCase("battery_aaa")]
+        public void BothPowerCellsFitSupplyBay(string id)
+        {
+            var c=new RepairCircuit();
+            Assert.That(c.Select(id),Is.True);Assert.That(c.Fit(true),Is.True);
+            c.Rotate();c.Connect(true,true);c.Connect(false,true);c.ToggleSwitch();
+            Assert.That(c.Fault(),Is.Null);
         }
         [Test] public void PolarizedLoadNeedsBothLeadsAndClosedSwitch()
         {

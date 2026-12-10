@@ -213,13 +213,13 @@ namespace TheLastShift.Progression
         }
         private void RepairTray()
         {
-            Page("Phiếu kỹ thuật · Khoang nguồn dùng một pin AA. Cực + hướng về tiếp điểm đồng. Dây cấp nối P→IN, dây hồi nối OUT→R. Đóng công tắc rồi kiểm tra đèn báo phân cực.");
-            ObjectChoice("Pin AA","battery_aa"); ObjectChoice("Cáp USB","usb_cable");ObjectChoice("Chìa khóa","key");
+            Page("Phiếu kỹ thuật · Khoang nguồn dùng một pin 1,5 V (AA hoặc AAA). Cực + hướng về tiếp điểm đồng. Dây cấp nối P→IN, dây hồi nối OUT→R. Đóng công tắc rồi kiểm tra đèn báo phân cực.");
+            ObjectChoice("Pin AA",ScannerLabels.BatteryAA); ObjectChoice("Pin AAA",ScannerLabels.BatteryAAA); ObjectChoice("Cáp USB",ScannerLabels.Cable);ObjectChoice("Chìa khóa",ScannerLabels.Key);
             ObjectChoice("Đèn pin","flashlight");ObjectChoice("Thẻ nhựa","plastic_card");
         }
         private void ObjectChoice(string label,string id) => Choice(label,()=>{
-            if(!circuit.Select(id)){Run.Incorrect(MissionStage.Recovery,"STEM-02","source_rejected");feedback.text="Linh kiện này không cấp nguồn cho khoang AA.";return;}
-            Page("Đã cầm pin AA. Đối chiếu chức năng linh kiện với hai khoang trên thiết bị.");
+            if(!circuit.Select(id)){Run.Incorrect(MissionStage.Recovery,"STEM-02","source_rejected");feedback.text="Linh kiện này không cấp nguồn cho khoang pin.";return;}
+            Page("Đã cầm "+ScannerLabels.DisplayName(id)+". Đối chiếu chức năng linh kiện với hai khoang trên thiết bị.");
             Choice("Lắp vào cổng dữ liệu",()=>{circuit.Fit(false);feedback.text="Cổng dữ liệu không có cặp tiếp điểm nguồn.";});
             Choice("Lắp vào khoang nguồn",()=>{circuit.Fit(true);feedback.text="Đối chiếu dấu + trên pin và tiếp điểm đồng."; Wiring();});
         });
@@ -235,7 +235,7 @@ namespace TheLastShift.Progression
             Choice("Tháo mạch và làm lại", () =>
             {
                 circuit = new RepairCircuit();
-                if (scanner != null) circuit.Select("battery_aa");
+                if (scanner != null) circuit.Select(scanner.RecognizedClassId);
                 model.Show(circuit);
                 feedback.text = "Đã ngắt và tháo mạch.";
                 if (scanner != null) ScannerFit(); else RepairTray();
