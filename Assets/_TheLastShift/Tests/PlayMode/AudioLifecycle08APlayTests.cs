@@ -24,7 +24,7 @@ namespace TheLastShift.Tests
    Assert.That(GameObject.Find("Pickup_EscapeKey_205").GetComponent<PickupItem>().TryInteract(inv),Is.True);Assert.That(GameObject.Find("MainExitDoor_101").GetComponent<DoorController>().TryInteract(inv),Is.True);
    float end=Time.realtimeSinceStartup+5;while(!view.IsCompleted&&Time.realtimeSinceStartup<end)yield return null;Assert.That(view.IsCompleted,Is.True);
    Assert.That(env.enabled||movement.enabled,Is.False);Assert.That(Object.FindObjectsByType<AudioSource>().All(a=>!a.isPlaying),Is.True);int requests=movement.RequestedFootsteps;yield return new WaitForSecondsRealtime(.2f);Assert.That(movement.RequestedFootsteps,Is.EqualTo(requests));
-   view.Sequence.SkipToCredits();view.Sequence.Replay();view.Sequence.Advance(50);view.Sequence.SkipToCredits();Assert.That(env.enabled||movement.enabled,Is.False);Assert.That(Time.timeScale,Is.Zero);Assert.That(Object.FindObjectsByType<AudioSource>().Length,Is.EqualTo(16));Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));Assert.That(Object.FindObjectsByType<EnvironmentAudioController>().Length,Is.EqualTo(1));
+   view.Sequence.SkipToCredits();view.Sequence.Replay();view.Sequence.Advance(50);view.Sequence.SkipToCredits();Assert.That(env.enabled||movement.enabled,Is.False);Assert.That(Time.timeScale,Is.Zero);Assert.That(Object.FindObjectsByType<AudioSource>().Length,Is.EqualTo(17));Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));Assert.That(Object.FindObjectsByType<EnvironmentAudioController>().Length,Is.EqualTo(1));
   }
   [UnityTest]public IEnumerator GameOverKeepsOriginalOwnerAndActualRetryResetsAudio()
   {

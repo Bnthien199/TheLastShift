@@ -898,8 +898,8 @@ NavMeshAgent:
   m_Enabled: 0
   m_AgentTypeID: -1372625422
   m_Radius: 0.32
-  m_Speed: 1.4
-  m_Acceleration: 5
+  m_Speed: 1.9
+  m_Acceleration: 12
   avoidancePriority: 50
   m_AngularSpeed: 240
   m_StoppingDistance: 0.16
@@ -951,9 +951,9 @@ MonoBehaviour:
   perceptionInterval: 0.1
   navigationRetry: 1.5
   stuckSeconds: 8
-  patrolSpeed: 1.4
-  chaseSpeed: 3.8
-  searchSpeed: 1.6
+  patrolSpeed: 1.9
+  chaseSpeed: 4.3
+  searchSpeed: 2.3
   alertReactionSeconds: 0.8
   chaseRepathInterval: 0.4
   destinationMovementThreshold: 0.5

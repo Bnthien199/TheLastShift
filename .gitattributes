@@ -11,3 +11,8 @@
 *.psd filter=lfs diff=lfs merge=lfs -text
 *.wav filter=lfs diff=lfs merge=lfs -text
 *.ogg filter=lfs diff=lfs merge=lfs -text
+
+# Hiệu ứng tổng hợp nhỏ (tools/audio/synth_sfx.py, tổng ~250 KB) lưu trực tiếp trong git,
+# để máy không có quyền LFS vẫn đẩy được. Có thể chuyển sang LFS sau bằng git lfs migrate.
+Assets/_TheLastShift/Audio/Player/*.wav -filter -diff -merge -text
+Assets/_TheLastShift/Audio/Watcher/WatcherHeavyStep*.wav -filter -diff -merge -text

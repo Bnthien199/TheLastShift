@@ -29,7 +29,7 @@ namespace TheLastShift.Tests
   [UnityTest]public IEnumerator RealInteractionsEmitAuthorizedCuesAndKeepSpatialOwners()
   {
    var env=Find<EnvironmentAudioController>();var inv=Find<PlayerInventory>();var sources=Object.FindObjectsByType<AudioSource>();
-   Assert.That(sources.Length,Is.EqualTo(16));Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));Assert.That(sources.Any(s=>s.isPlaying&&s.clip!=null&&s.spatialBlend==0),Is.True);
+   Assert.That(sources.Length,Is.EqualTo(17));Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));Assert.That(sources.Any(s=>s.isPlaying&&s.clip!=null&&s.spatialBlend==0),Is.True);
    Pickup("Pickup_SecurityKeycard_102",inv);Pickup("Pickup_Fuse01_103",inv);Pickup("Pickup_Fuse02_104",inv);
    var fuse=Find<FuseBoxController>();int count=env.PlayedOneShots;Assert.That(fuse.TryInstall("fuse_01",inv),Is.True);Assert.That(fuse.TryInstall("fuse_02",inv),Is.True);Assert.That(env.PlayedOneShots,Is.EqualTo(count+2));
    count=env.PlayedOneShots;Assert.That(Find<GeneratorController>().TryInteract(inv),Is.True);Assert.That(env.PlayedOneShots,Is.EqualTo(count+1));
@@ -48,7 +48,7 @@ namespace TheLastShift.Tests
    view.Sequence.Advance(40);yield return null;Assert.That(view.Sequence.Phase,Is.EqualTo(EndingPhase.MemoryLoop));
    view.Sequence.SkipToCredits();yield return null;Assert.That(Object.FindObjectsByType<AudioSource>().All(s=>!s.isPlaying),Is.True);
    Assert.That(view.Sequence.DisplayedBody,Does.Contain("CC0"));Assert.That(view.Sequence.DisplayedBody,Does.Not.Contain("Chưa tích hợp"));
-   view.Sequence.Replay();yield return new WaitForSecondsRealtime(.5f);Assert.That(Object.FindObjectsByType<AudioSource>().Count(s=>s.isPlaying),Is.EqualTo(1));Assert.That(Object.FindObjectsByType<AudioSource>().Length,Is.EqualTo(16));
+   view.Sequence.Replay();yield return new WaitForSecondsRealtime(.5f);Assert.That(Object.FindObjectsByType<AudioSource>().Count(s=>s.isPlaying),Is.EqualTo(1));Assert.That(Object.FindObjectsByType<AudioSource>().Length,Is.EqualTo(17));
    view.Sequence.SkipToCredits();yield return null;view.ReturnToMenu();deadline=Time.realtimeSinceStartup+8;while(SceneManager.GetActiveScene().name!="MainMenu"&&Time.realtimeSinceStartup<deadline)yield return null;yield return null;
    Assert.That(SceneManager.GetActiveScene().name,Is.EqualTo("MainMenu"));Assert.That(Object.FindObjectsByType<AudioSource>().All(s=>!s.isPlaying),Is.True);Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));
   }

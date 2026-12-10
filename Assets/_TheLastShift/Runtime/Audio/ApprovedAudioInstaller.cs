@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using TheLastShift.AI;
 using TheLastShift.Environment;
+using TheLastShift.Player;
 using TheLastShift.UI;
 namespace TheLastShift.Audio
 {
@@ -33,13 +34,17 @@ namespace TheLastShift.Audio
                 if(env.gameObject.scene!=scene)continue;
                 string[] slots={"hospitalAmbience","generatorStart","doorOpen","doorClose","fuseInstall","keypadSuccess","keypadFailure","watcherAlert","watcherChase","gameOver"};
                 foreach(var slot in slots)Set(env,slot,typeof(HospitalAudioLibrary).GetField(slot).GetValue(library));
+                // Tiếng máy phát chạy: chỉ vang tại máy sau khi khởi động (EnvironmentAudioController.OnFlag).
+                Set(env,"generatorRunning",library.generatorLoop);
                 Set(env,"ambienceVolume",library.AmbienceVolume(.10f));
                 Set(env,"fadePerSecond",Mathf.Max(.01f,.25f*library.ambienceGain));
                 var zones=Get<EnvironmentAudioController.Zone[]>(env,"zones");
                 for(int i=0;i<zones.Length;i++)if(zones[i]!=null)
                 {
                     // Existing zone order: corridors, Engineering 104, Operating Theater 202.
-                    zones[i].clip=i==2?library.generatorLoop:i==3?library.electrical:library.hospitalAmbience;
+                    // Phòng 104 không còn phát tiếng máy phát theo vùng: máy chưa bật thì phải im,
+                    // khi bật thì tiếng chạy phát định vị tại máy (generatorRunning ở trên).
+                    zones[i].clip=i==3?library.electrical:library.hospitalAmbience;
                     zones[i].volume=library.AmbienceVolume(i<2?.075f:.20f);
                 }
                 env.InitializeAudio();
@@ -51,12 +56,18 @@ namespace TheLastShift.Audio
             foreach(var movement in UnityEngine.Object.FindObjectsByType<WatcherAudioController>())
             {
                 if(movement.gameObject.scene!=scene)continue;
-                Set(movement,"footsteps",library.footsteps);
+                // Bước chân nặng riêng của quái; bộ bê tông nhẹ để dành cho người chơi.
+                Set(movement,"footsteps",library.watcherFootsteps!=null&&library.watcherFootsteps.Length>0?library.watcherFootsteps:library.footsteps);
                 Set(movement,"patrolTexture",library.breath);
                 // Chase-start belongs solely to EnvironmentAudioController; no duplicate tension loop.
                 Set(movement,"chaseTexture",library.breath);
                 Set(movement,"searchTexture",library.breath);
                 movement.ConfigureSource();
+            }
+            foreach(var player in UnityEngine.Object.FindObjectsByType<FirstPersonController>())
+            {
+                if(player.gameObject.scene!=scene || player.GetComponent<PlayerAudioFeedback>()!=null)continue;
+                player.gameObject.AddComponent<PlayerAudioFeedback>().Initialize(library);
             }
             foreach(var view in UnityEngine.Object.FindObjectsByType<LevelCompletionView>())
                 if(view.gameObject.scene==scene && view.Sequence!=null)

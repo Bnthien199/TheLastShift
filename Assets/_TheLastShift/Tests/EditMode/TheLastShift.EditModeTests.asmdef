@@ -3,6 +3,7 @@
   "rootNamespace": "TheLastShift.Tests",
   "references": [
     "TheLastShift.Runtime",
+    "TheLastShift.Audio",
     "Unity.InputSystem",
     "Unity.ugui"
   ],
