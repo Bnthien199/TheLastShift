@@ -48,7 +48,7 @@ namespace TheLastShift.Tests
    AudioPreferences.Set(.6f,.4f,.3f);AudioPreferences.Set(.6f,.4f,.3f);Assert.That(global.volume,Is.EqualTo(.058f).Within(.0001f));
    yield return SceneManager.LoadSceneAsync(Hospital);yield return null;env=Find<EnvironmentAudioController>();Assert.That(AudioPreferences.Ambience,Is.EqualTo(.4f).Within(.0001f));Assert.That(Get<AudioSource>(env,"ambienceSource").volume,Is.EqualTo(.058f).Within(.0001f));
    AudioPreferences.Set(0,0,0);yield return null;Assert.That(AudioListener.volume,Is.Zero);Assert.That(Get<AudioSource>(env,"ambienceSource").volume,Is.Zero);AudioPreferences.Set(1,1,1);
-   Assert.That(Object.FindObjectsByType<AudioSource>().Length,Is.EqualTo(16));Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));Assert.That(Object.FindObjectsByType<Canvas>().Length,Is.EqualTo(2));Assert.That(Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>().Length,Is.EqualTo(1));
+   Assert.That(Object.FindObjectsByType<AudioSource>().Length,Is.EqualTo(17));Assert.That(Object.FindObjectsByType<AudioListener>().Length,Is.EqualTo(1));Assert.That(Object.FindObjectsByType<Canvas>().Length,Is.EqualTo(2));Assert.That(Object.FindObjectsByType<UnityEngine.EventSystems.EventSystem>().Length,Is.EqualTo(1));
   }
   [UnityTest]public IEnumerator ReturnMenuRequiresConfirmationAndSettingsAreReachableThere()
   {

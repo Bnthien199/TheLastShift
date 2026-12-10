@@ -12,17 +12,17 @@ namespace TheLastShift.Tests
   [Test] public void ManifestMatchesEveryImportedFileAndVerifiedChecksum()
   {
    var rows=File.ReadAllLines(Root+"Documentation/AudioAssetManifest.csv").Skip(1).Where(s=>!string.IsNullOrWhiteSpace(s)).ToArray();
-   Assert.That(rows.Length,Is.EqualTo(20));
+   Assert.That(rows.Length,Is.EqualTo(27));
    var paths=AssetDatabase.FindAssets("t:AudioClip",new[]{Root+"Audio"}).Select(AssetDatabase.GUIDToAssetPath).ToArray();
-   Assert.That(paths.Length,Is.EqualTo(20));
+   Assert.That(paths.Length,Is.EqualTo(27));
    foreach(var row in rows){var parts=row.Split(',');string path=parts[0];Assert.That(paths,Does.Contain(path));Assert.That(row,Does.Contain("CC0 1.0 Universal"));Assert.That(row,Does.Contain("VERIFIED"));using(var sha=SHA256.Create()){var hash=System.BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes(path))).Replace("-","").ToLowerInvariant();Assert.That(hash,Is.EqualTo(parts.Last()));}}
   }
-  [Test] public void LibraryReferencesAllTwentyAuthorizedClipsWithoutMissingSlots()
+  [Test] public void LibraryReferencesAllAuthorizedClipsWithoutMissingSlots()
   {
    var asset=AssetDatabase.LoadMainAssetAtPath(Root+"Resources/HospitalAudioLibrary.asset");Assert.That(asset,Is.Not.Null);
    var so=new SerializedObject(asset);var iterator=so.GetIterator();var clips=new System.Collections.Generic.HashSet<AudioClip>();
    while(iterator.NextVisible(true))if(iterator.propertyType==SerializedPropertyType.ObjectReference && iterator.type.Contains("AudioClip")){Assert.That(iterator.objectReferenceValue,Is.Not.Null,iterator.propertyPath);clips.Add((AudioClip)iterator.objectReferenceValue);}
-   Assert.That(clips.Count,Is.EqualTo(20));
+   Assert.That(clips.Count,Is.EqualTo(27));
   }
   [Test] public void ImportedAudioHasUsableMetadataAndShortContactFootfalls()
   {

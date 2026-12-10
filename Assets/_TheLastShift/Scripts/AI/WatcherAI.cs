@@ -16,9 +16,9 @@ namespace TheLastShift.AI
         [SerializeField,Min(.02f)] private float perceptionInterval=.1f;
         [SerializeField,Min(.2f)] private float navigationRetry=1.5f;
         [SerializeField,Min(1)] private float stuckSeconds=8f;
-        [SerializeField,Min(.1f)] private float patrolSpeed=1.4f;
-        [SerializeField,Min(.1f)] private float chaseSpeed=3.8f;
-        [SerializeField,Min(.1f)] private float searchSpeed=1.6f;
+        [SerializeField,Min(.1f)] private float patrolSpeed=1.9f;
+        [SerializeField,Min(.1f)] private float chaseSpeed=4.3f;
+        [SerializeField,Min(.1f)] private float searchSpeed=2.3f;
         [SerializeField,Min(.1f)] private float alertReactionSeconds=.8f;
         [SerializeField,Min(.1f)] private float chaseRepathInterval=.4f;
         [SerializeField,Min(.05f)] private float destinationMovementThreshold=.5f;
