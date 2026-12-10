@@ -57,6 +57,13 @@ detail.text = r.Detail;  // "Đạt ngưỡng 80%. Hãy tự kiểm chứng ch�
 - `Verdict` cho biết tô màu: `Accepted` xanh, `BelowThreshold` cam, `NotPowerCell` đỏ. Thanh tin cậy có vạch ngưỡng.
 - Lớp phủ AR nên cập nhật dòng này với mỗi `recognition.result` gửi đi, kể cả lần bị từ chối, để người chơi thấy AI đang chắc chắn đến đâu.
 
+## Chạy ECHO Scanner trên PC (AR là luồng chính)
+
+- Bản Windows (cả Editor) mặc định vào chế độ ECHO Scanner. Thêm `-echo-bench` để chạy thẳng bàn sửa PC.
+- Model đã duyệt đặt tại `Assets/StreamingAssets/EchoScanner/models.json` (bản build: `<Game>_Data/StreamingAssets/EchoScanner/models.json`), hoặc truyền `-echo-scanner-models <đường dẫn>`. Định dạng: `{"models":[{"modelVersion":"...","sha256":"<64 hex>","batteryAaMinConfidence":0.8}]}`.
+- PC tự chọn card Wi-Fi/Ethernet có gateway và bỏ qua card ảo (Docker, WSL, Hyper-V, VPN…). Nếu máy có hai mạng thật cùng lúc, chạy với `-echo-scanner-bind <IPv4 LAN>`.
+- Chưa có điện thoại hoặc model: trạm 204 có nút "Không có điện thoại: sửa trên bàn PC". Lượt chơi chuyển hẳn sang chế độ bàn PC, các điểm học tập đã ghi được giữ lại.
+
 ## Giao thức ECHO Scanner (điện thoại → PC)
 
 Kết nối TCP trong LAN tới địa chỉ trong mã QR ghép cặp. Khung tin: 4 byte độ dài big-endian, 32 byte HMAC-SHA256, rồi JSON UTF-8. Bắt tay và khóa truyền tin xem `ScannerWire` trong `ScannerLan.cs`; client mẫu là hàm `Connect` trong `ScannerIntegrationTests.cs`, có thể chép sang app điện thoại.

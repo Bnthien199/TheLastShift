@@ -67,7 +67,10 @@ namespace TheLastShift.Progression
                 CloseScanner();
                 request = null;
                 Run.Cancel();
-                Page("Chưa mở được ECHO Scanner (AR) ở bước " + ScannerStartError + ".\nKhi có điện thoại và model, rời trạm rồi mở lại. Hoặc sửa thiết bị ngay trên bàn PC.");
+                // Lỗi cấu hình đã có câu giải thích tiếng Việt; lỗi mạng/IO thì nói bước nào hỏng.
+                string reason = e is InvalidOperationException && !string.IsNullOrWhiteSpace(e.Message)
+                    ? e.Message.TrimEnd('.') : "Không mở được " + opening + " (" + e.GetType().Name + ")";
+                Page("Chưa mở được ECHO Scanner (AR).\n" + reason + ".\nKhi có điện thoại và model, rời trạm rồi mở lại, hoặc sửa thiết bị ngay trên bàn PC.");
                 BenchFallbackChoice();
             }
         }
