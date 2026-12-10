@@ -33,7 +33,7 @@ namespace TheLastShift.Progression
         public int Failed { get; private set; }
 
         internal static string Setting(string argument, string environment) =>
-            ScannerConfiguration.Argument(argument) ?? Environment.GetEnvironmentVariable(environment);
+            ScannerConfiguration.Argument(argument) ?? System.Environment.GetEnvironmentVariable(environment);
 
         public void Initialize(MissionRun missions, RunReportSession reportSession, UIStateManager uiState)
         {
@@ -42,7 +42,7 @@ namespace TheLastShift.Progression
             ui = uiState;
             startedAt = Time.realtimeSinceStartupAsDouble;
             string url = Setting("-tls-cloud-url", "TLS_CLOUD_URL");
-            bool off = Array.IndexOf(Environment.GetCommandLineArgs(), "-tls-cloud-off") >= 0;
+            bool off = Array.IndexOf(System.Environment.GetCommandLineArgs(), "-tls-cloud-off") >= 0;
             // Test tự động (batch mode) không gọi mạng trừ khi chỉ định URL rõ ràng.
             Enabled = !off && (url != null || !Application.isBatchMode);
             if (!Enabled) return;
