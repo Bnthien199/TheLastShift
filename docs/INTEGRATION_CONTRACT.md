@@ -43,6 +43,20 @@ Thứ tự dưới đây là thứ tự đầu ra (index logit) của model ONNX
 - Lớp `other` cộng với ngưỡng tin cậy là hai lớp chặn: model phải trả nhãn pin, `acceptedByModel = true` và `confidence` không dưới ngưỡng của đúng phiên bản model.
 - `usb_cable` cũ đã đổi thành `cable`.
 
+## Hiển thị độ tin cậy cho người chơi
+
+Mọi màn hình (trạm 204 trên PC, luồng Android, lớp phủ AR trên Scanner) hiển thị kết quả nhận diện qua `RecognitionReadout` (`Scripts/Progression/RecognitionReadout.cs`) để cùng một con số và cùng một lời giải thích:
+
+```csharp
+var r = new RecognitionReadout(classId, confidence, threshold, accepted, modelVersion);
+label.text  = r.Line;    // "Nhận diện: Pin AA – 87%"
+detail.text = r.Detail;  // "Đạt ngưỡng 80%. Hãy tự kiểm chứng chức năng trước khi dùng."
+```
+
+- Phần trăm làm tròn xuống, ngưỡng làm tròn lên: 79,6% bị từ chối với ngưỡng 80% hiện là "79%", không bao giờ "80%".
+- `Verdict` cho biết tô màu: `Accepted` xanh, `BelowThreshold` cam, `NotPowerCell` đỏ. Thanh tin cậy có vạch ngưỡng.
+- Lớp phủ AR nên cập nhật dòng này với mỗi `recognition.result` gửi đi, kể cả lần bị từ chối, để người chơi thấy AI đang chắc chắn đến đâu.
+
 ## Giao thức ECHO Scanner (điện thoại → PC)
 
 Kết nối TCP trong LAN tới địa chỉ trong mã QR ghép cặp. Khung tin: 4 byte độ dài big-endian, 32 byte HMAC-SHA256, rồi JSON UTF-8. Bắt tay và khóa truyền tin xem `ScannerWire` trong `ScannerLan.cs`; client mẫu là hàm `Connect` trong `ScannerIntegrationTests.cs`, có thể chép sang app điện thoại.

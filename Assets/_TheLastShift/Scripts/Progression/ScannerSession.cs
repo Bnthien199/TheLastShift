@@ -43,6 +43,8 @@ namespace TheLastShift.Progression
         // Nhãn pin model đã nhận diện (battery_aa hoặc battery_aaa) và độ tin cậy, để UI giải thích cho người chơi.
         public string RecognizedClassId { get; private set; }
         public double RecognitionConfidence { get; private set; }
+        // Ngưỡng tin cậy đã duyệt cho một phiên bản model (null nếu model chưa được duyệt).
+        public double? ThresholdFor(string modelVersion) => string.IsNullOrEmpty(modelVersion) ? null : threshold(modelVersion);
         // Bằng chứng mạch do điện thoại gửi qua circuit.completed.
         public string CircuitEventId { get; private set; }
         public int CircuitAttempts { get; private set; }
