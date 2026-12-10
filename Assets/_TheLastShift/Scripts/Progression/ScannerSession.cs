@@ -30,6 +30,8 @@ namespace TheLastShift.Progression
         double lastMessage, disconnectedAt;
         int revision;
         public event Action Changed;
+        // Mỗi dự đoán hợp lệ về định dạng (kể cả bị từ chối vì sai vật thể hoặc độ tin cậy thấp): nhãn, độ tin cậy, chấp nhận, model.
+        public event Action<string, double, bool, string> RecognitionObserved;
         public ScannerPhase Phase { get; private set; }
         public bool Connected { get; private set; }
         public string CameraStatus { get; private set; }
@@ -204,12 +206,16 @@ namespace TheLastShift.Progression
                 if (string.IsNullOrWhiteSpace(model) || model.Length > 80) return "BAD_PAYLOAD";
                 double? minimum = threshold(model);
                 if (minimum == null) return "MODEL_UNAPPROVED";
-                if (!ScannerLabels.IsPowerCell(String(payload, "predictedClassId"))) return "WRONG_OBJECT";
+                string label = String(payload, "predictedClassId");
+                if (!ScannerLabels.IsPowerCell(label) && !ScannerLabels.IsKnown(label)) return "WRONG_OBJECT";
                 if (payload["confidence"]?.Type is not (JTokenType.Float or JTokenType.Integer) ||
                     payload["acceptedByModel"]?.Type != JTokenType.Boolean) return "BAD_PAYLOAD";
                 double confidence = (double)payload["confidence"];
                 if (double.IsNaN(confidence) || double.IsInfinity(confidence) || confidence < 0 || confidence > 1)
                     return "BAD_PAYLOAD";
+                bool accepted = ScannerLabels.IsPowerCell(label) && (bool)payload["acceptedByModel"] && confidence >= minimum.Value;
+                RecognitionObserved?.Invoke(label, confidence, accepted, model);
+                if (!ScannerLabels.IsPowerCell(label)) return "WRONG_OBJECT";
                 if (!(bool)payload["acceptedByModel"] || confidence < minimum.Value) return "CONFIDENCE_LOW";
                 RecognitionEventId = eventId;
                 ModelVersion = model;

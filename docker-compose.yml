@@ -1,0 +1,18 @@
+# THE LAST SHIFT: dịch vụ chạy kèm game trên PC.
+#   cp .env.example .env    # điền AIO_USERNAME, AIO_KEY, GAME_TOKEN
+#   docker compose up -d api
+#   docker compose run --rm api python -m app.setup_feeds   # tạo feeds + dashboard (một lần)
+#   docker compose run --rm api pytest -q                    # chạy test trong container
+services:
+  api:
+    build: ./services/api
+    image: thelastshift/api:1.0
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      AIO_POINTS_PER_MINUTE: ${AIO_POINTS_PER_MINUTE:-25}
+    # Chỉ nghe trên máy PC chạy game. Đổi thành "8080:8080" nếu điện thoại cần gọi trực tiếp.
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
