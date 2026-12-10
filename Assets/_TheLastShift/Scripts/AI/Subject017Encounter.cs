@@ -136,22 +136,38 @@ namespace TheLastShift.AI
         void Hear()
         {
             if(noise.Level==Subject017NoiseLevel.Stationary||!noise.ValidPhysicalSample||Mathf.Abs(noise.Position.y-8)>.35f||retargetAge<evidenceRetargetSeconds)return;
-            if(blockedEvidence){if(Vector3.Distance(noise.Position,rejectedPosition)<1.5f)return;blockedEvidence=false;}
-            float radius=noise.Level==Subject017NoiseLevel.Sprinting?sprintingRadius:walkingRadius;var ear=motor.transform.position+Vector3.up*.7f;var source=noise.Position+Vector3.up*.8f;var delta=source-ear;
-            foreach(var hit in Physics.RaycastAll(ear,delta.normalized,delta.magnitude,Physics.AllLayers,QueryTriggerInteraction.Ignore))if(!hit.transform.IsChildOf(noise.Player.transform)&&!hit.transform.IsChildOf(motor.transform)){radius*=occludedGain;break;}
-            var p=noise.Position;p.y=8;NavMeshHit sampled;var filter=new NavMeshQueryFilter{agentTypeID=motor.Agent.agentTypeID,areaMask=NavMesh.AllAreas};if(!NavMesh.SamplePosition(p,out sampled,.45f,filter)||Mathf.Abs(sampled.position.y-8)>.12f)return;
-            var path=new NavMeshPath();if(!NavMesh.CalculatePath(motor.transform.position,sampled.position,filter,path)||path.status!=NavMeshPathStatus.PathComplete)return;float length=0;for(int i=1;i<path.corners.Length;i++)length+=Vector3.Distance(path.corners[i-1],path.corners[i]);if(length>radius)return;
-            if(HeardEvents>0&&(LastHeardPosition-noise.Position).sqrMagnitude<1.5625f&&(State==Subject017State.Investigate||State==Subject017State.Search))return;
-            LastHeardPosition=noise.Position;retargetAge=0;HeardEvents++;
-            if(State==Subject017State.Chase){LastDetectedPosition=noise.Position;evidenceAge=0;QueueChaseTarget();return;}
-            Vector3 goal;bool safeGoal=ChaseStarts>0?route.TryChaseGoal(sampled.position,out goal):route.TrySoundGoal(sampled.position,out goal);if(!safeGoal){LastNavigationIssue="Sound heard but no safe investigation stance";return;}
-            InvestigationGoal=goal;route.SetGoal(goal,ChaseStarts>0);Change(Subject017State.Investigate);
+            HearAt(noise.Position,noise.Level==Subject017NoiseLevel.Sprinting?sprintingRadius:walkingRadius);
         }
+        // Tiếng thao tác của người chơi (mở cửa, lật hồ sơ, nhặt đồ...) trên tầng 3.
+        public bool HearNoise(Vector3 position,float radius)
+        {
+            if(!spawned||NavigationFault||attackPreparing||Mathf.Abs(position.y-8)>.35f||retargetAge<evidenceRetargetSeconds)return false;
+            if(State==Subject017State.Dormant||State==Subject017State.Reveal||State==Subject017State.Caught||State==Subject017State.Attack||State==Subject017State.Recovery)return false;
+            if(ui==null||ui.IsPaused||ui.IsTerminal||Time.timeScale<=0)return false;
+            return HearAt(position,radius);
+        }
+        bool HearAt(Vector3 position,float radius)
+        {
+            if(blockedEvidence){if(Vector3.Distance(position,rejectedPosition)<1.5f)return false;blockedEvidence=false;}
+            var ear=motor.transform.position+Vector3.up*.7f;var source=position+Vector3.up*.8f;var delta=source-ear;
+            foreach(var hit in Physics.RaycastAll(ear,delta.normalized,delta.magnitude,Physics.AllLayers,QueryTriggerInteraction.Ignore))if(!hit.transform.IsChildOf(noise.Player.transform)&&!hit.transform.IsChildOf(motor.transform)){radius*=occludedGain;break;}
+            var p=position;p.y=8;NavMeshHit sampled;var filter=new NavMeshQueryFilter{agentTypeID=motor.Agent.agentTypeID,areaMask=NavMesh.AllAreas};if(!NavMesh.SamplePosition(p,out sampled,.45f,filter)||Mathf.Abs(sampled.position.y-8)>.12f)return false;
+            var path=new NavMeshPath();if(!NavMesh.CalculatePath(motor.transform.position,sampled.position,filter,path)||path.status!=NavMeshPathStatus.PathComplete)return false;float length=0;for(int i=1;i<path.corners.Length;i++)length+=Vector3.Distance(path.corners[i-1],path.corners[i]);if(length>radius)return false;
+            if(HeardEvents>0&&(LastHeardPosition-position).sqrMagnitude<1.5625f&&(State==Subject017State.Investigate||State==Subject017State.Search))return false;
+            LastHeardPosition=position;retargetAge=0;HeardEvents++;
+            if(State==Subject017State.Chase){LastDetectedPosition=position;evidenceAge=0;QueueChaseTarget();return true;}
+            Vector3 goal;bool safeGoal=ChaseStarts>0?route.TryChaseGoal(sampled.position,out goal):route.TrySoundGoal(sampled.position,out goal);if(!safeGoal){LastNavigationIssue="Sound heard but no safe investigation stance";return false;}
+            InvestigationGoal=goal;route.SetGoal(goal,ChaseStarts>0);Change(Subject017State.Investigate);return true;
+        }
+        // Người chơi ngồi: Subject 017 chỉ thấy trong 60% tầm nhìn bình thường.
+        public const float CrouchVisualScale=.6f;
+        TheLastShift.Player.FirstPersonController stance;
+        bool Crouching{get{if(noise==null||noise.Player==null)return false;if(stance==null||stance.gameObject!=noise.Player.gameObject)stance=noise.Player.GetComponent<TheLastShift.Player.FirstPersonController>();return stance!=null&&stance.IsCrouching;}}
         public bool CanSeePlayerNow()
         {
             VisionOccluded=false;if(!spawned||noise.Player==null||Mathf.Abs(noise.Player.transform.position.y-8)>.35f||Subject017PosePlanner.Zone(noise.Player.transform.position)<0)return false;
             var eye=head!=null?head.position+Vector3.up*.05f:motor.transform.position+Vector3.up*.9f;var target=noise.Player.transform.TransformPoint(noise.Player.center);var delta=target-eye;
-            if(delta.magnitude>visualRange)return false;var horizontal=Vector3.ProjectOnPlane(noise.Player.transform.position-motor.transform.position,Vector3.up);
+            if(delta.magnitude>visualRange*(Crouching?CrouchVisualScale:1f))return false;var horizontal=Vector3.ProjectOnPlane(noise.Player.transform.position-motor.transform.position,Vector3.up);
             if(horizontal.sqrMagnitude>.001f&&Vector3.Angle(motor.transform.forward,horizontal)>visualFieldOfView*.5f)return false;
             foreach(var hit in Physics.RaycastAll(eye,delta.normalized,delta.magnitude,Physics.AllLayers,QueryTriggerInteraction.Ignore))if(!hit.transform.IsChildOf(noise.Player.transform)&&!hit.transform.IsChildOf(motor.transform)){VisionOccluded=true;return false;}return true;
         }

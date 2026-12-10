@@ -27,8 +27,19 @@ namespace TheLastShift.Progression
         private RecoveryRequest camera;
         private bool closed;
         public string RunId { get; } = Guid.NewGuid().ToString("N");
-        public readonly RecoveryMode Mode;
+        public RecoveryMode Mode { get; private set; }
         public MissionRun(RecoveryMode mode) { Mode = mode; }
+        // PC chạy tuyến AR (ECHO Scanner) mặc định. Khi chưa có điện thoại hoặc model, người chơi chuyển sang
+        // bàn sửa PC trước khi khôi phục xong; các hành động học tập đã ghi được chuyển sang chế độ mới để báo cáo đủ.
+        public bool FallBackToBench()
+        {
+            if (closed || Mode != RecoveryMode.PCScanner || Done(MissionStage.Recovery) || camera != null) return false;
+            Cancel();
+            Mode = RecoveryMode.WindowsBench;
+            for (int i = 0; i < actions.Count; i++) actions[i] = actions[i].WithMode(Mode);
+            Changed?.Invoke();
+            return true;
+        }
         public string Objective
         {
             get
@@ -50,7 +61,8 @@ namespace TheLastShift.Progression
                 if (completed == (int)MissionStage.Escape && Has("isolation_unlocked"))
                     return Has("escape_key") ? "101 · Trở về cửa chính để thoát." : "205 · Lấy chìa khóa thoát hiểm.";
                 if (completed == (int)MissionStage.Recovery && active == null)
-                    return Mode == RecoveryMode.WindowsBench ? "204 · Kiểm tra bàn sửa chữa ECHO." : "204 · Đang chờ mô-đun nhận diện và AR.";
+                    return Mode == RecoveryMode.WindowsBench ? "204 · Kiểm tra bàn sửa chữa ECHO." :
+                        Mode == RecoveryMode.PCScanner ? "204 · Ghép ECHO Scanner để quét AR thiết bị ECHO." : "204 · Đang chờ mô-đun nhận diện và AR.";
                 if (completed == (int)MissionStage.Subject017)
                 {
                     if (!Has("station_used")) return "301 · Tra cứu tại trạm nghiên cứu.";
@@ -77,6 +89,9 @@ namespace TheLastShift.Progression
             public readonly RecoveryMode ExecutionMode;
             internal LearningAction(MissionRun run,MissionStage stage,string id,string criterion,string result="verified")
             { RunId=run.RunId; MissionId=stage.ToString(); EventId=id; CriterionId=criterion; ExecutionMode=run.Mode; ActionResult=result; }
+            private LearningAction(LearningAction a,RecoveryMode mode)
+            { RunId=a.RunId; MissionId=a.MissionId; EventId=a.EventId; CriterionId=a.CriterionId; ExecutionMode=mode; ActionResult=a.ActionResult; }
+            internal LearningAction WithMode(RecoveryMode mode)=>new LearningAction(this,mode);
         }
         private readonly List<LearningAction> actions=new List<LearningAction>();
         public IReadOnlyList<LearningAction> LearningActions=>actions.AsReadOnly();
