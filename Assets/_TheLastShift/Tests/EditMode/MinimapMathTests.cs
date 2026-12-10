@@ -46,6 +46,32 @@ namespace TheLastShift.Tests
             Assert.That(MinimapMath.FloorIndex(name), Is.EqualTo(expected));
 
         [Test]
+        public void DominantHeightPicksLargestFloorArea()
+        {
+            // Tầng 3: sàn chính ở 8 m, cầu thang nối từ tầng 2 (4 m) và bục máy nhỏ.
+            var flats = new[] { (4.0f, 3f), (8.0f, 60f), (8.02f, 40f), (9.6f, 6f), (6.4f, 2f) };
+            Assert.That(MinimapMath.DominantHeight(flats, -1), Is.EqualTo(8f).Within(.001f));
+            Assert.That(MinimapMath.DominantHeight(new (float, float)[0], 3.5f), Is.EqualTo(3.5f));
+        }
+
+        [TestCase(-0.2f, 0)]
+        [TestCase(2.5f, 0)]
+        [TestCase(3.7f, 1)]
+        [TestCase(7.7f, 2)]
+        [TestCase(11f, 2)]
+        [TestCase(-1f, -1)]
+        public void ObjectsAreAssignedByTheirBottom(float minY, int expected) =>
+            Assert.That(MinimapMath.FloorForObject(minY, Bases), Is.EqualTo(expected));
+
+        [TestCase("Room204_Control", "Điều khiển")]
+        [TestCase("Room301_EchoResearchLab", "Lab ECHO")]
+        [TestCase("Room306_ColdStorage", "Cold Storage")]
+        [TestCase("Room101", "")]
+        [TestCase("Floor02", "")]
+        public void RoomTitleIsVietnameseOrSplitWords(string name, string expected) =>
+            Assert.That(MinimapMath.RoomTitle(name), Is.EqualTo(expected));
+
+        [Test]
         public void FillRectClipsAndKeepsThinWallsVisible()
         {
             var pixels = new uint[10 * 10];

@@ -59,6 +59,57 @@ namespace TheLastShift.UI
             return objectName.Length == 7 || objectName[7] == '_' ? digits : null;
         }
 
+        // Cao độ mặt sàn của một tầng: mặt phẳng mỏng có tổng diện tích lớn nhất (làm tròn 0,1 m).
+        // Không dựa vào nhãn phòng vì tầng 3 không có RoomFloorLabel.
+        public static float DominantHeight(IEnumerable<(float top, float area)> flats, float fallback)
+        {
+            var buckets = new Dictionary<int, float>();
+            foreach (var (top, area) in flats)
+            {
+                int key = (int)Math.Round(top * 10);
+                buckets.TryGetValue(key, out float sum);
+                buckets[key] = sum + area;
+            }
+            int best = int.MinValue; float bestArea = 0;
+            foreach (var kv in buckets)
+                if (kv.Value > bestArea || kv.Value == bestArea && kv.Key < best) { best = kv.Key; bestArea = kv.Value; }
+            return best == int.MinValue ? fallback : best / 10f;
+        }
+
+        // Vật thể thuộc tầng nào, theo đáy của nó: tầng cao nhất có sàn không cao hơn đáy vật quá 0,4 m.
+        public static int FloorForObject(float minY, IReadOnlyList<float> floorBaseY)
+        {
+            int result = -1;
+            if (floorBaseY == null) return result;
+            for (int i = 0; i < floorBaseY.Count; i++)
+                if (minY >= floorBaseY[i] - 0.4f && (result < 0 || floorBaseY[i] > floorBaseY[result])) result = i;
+            return result;
+        }
+
+        static readonly Dictionary<string, string> RoomNames = new Dictionary<string, string>
+        {
+            ["Reception"] = "Lễ tân", ["Security"] = "An ninh", ["Archive"] = "Lưu trữ",
+            ["Engineering"] = "Kỹ thuật", ["OldWard"] = "Khu cũ", ["PatientWard"] = "Phòng bệnh",
+            ["Operating"] = "Phòng mổ", ["Laboratory"] = "Thí nghiệm", ["Control"] = "Điều khiển",
+            ["Isolation"] = "Cách ly", ["EchoResearchLab"] = "Lab ECHO", ["Observation"] = "Quan sát",
+            ["ExperimentChamber"] = "Thực nghiệm", ["RestrictedArchive"] = "Lưu trữ mật"
+        };
+
+        // "Room204_Control" -> "Điều khiển"; tên chưa có trong bảng thì tách chữ hoa: "Room306_ColdStorage" -> "Cold Storage".
+        public static string RoomTitle(string objectName)
+        {
+            if (RoomNumber(objectName) == null || objectName.Length <= 8) return "";
+            string key = objectName.Substring(8);
+            if (RoomNames.TryGetValue(key, out string vi)) return vi;
+            var sb = new System.Text.StringBuilder();
+            for (int i = 0; i < key.Length; i++)
+            {
+                if (i > 0 && char.IsUpper(key[i]) && !char.IsUpper(key[i - 1])) sb.Append(' ');
+                sb.Append(key[i] == '_' ? ' ' : key[i]);
+            }
+            return sb.ToString();
+        }
+
         // "Floor02" -> 1 (chỉ số tầng từ 0); tên khác -> -1.
         public static int FloorIndex(string objectName)
         {
