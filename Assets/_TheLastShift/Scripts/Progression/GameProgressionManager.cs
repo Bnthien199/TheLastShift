@@ -18,6 +18,8 @@ namespace TheLastShift.Progression
         public RunReportSession Reports {get;private set;}
         public RecoveryModuleFlow Modules {get;private set;}
         public MissionRun Missions { get; private set; }
+        public CloudReporter Cloud { get; private set; }
+        public MinimapView Minimap { get; private set; }
         private DocumentInteractable[] documents;
         internal bool ReadJournalSource(JournalRecord entry,out string title,out string body)
         {
@@ -133,6 +135,14 @@ namespace TheLastShift.Progression
                 Hints=gameObject.AddComponent<SmartHintView>();
                 Hints.Initialize(this,ui,panel,FindFirstObjectByType<FuseBoxController>());
             }
+            if (hud != null)
+            {
+                var player = FindFirstObjectByType<TheLastShift.Player.FirstPersonController>();
+                Minimap = gameObject.AddComponent<MinimapView>();
+                Minimap.Initialize(hud, ui, Missions, player != null ? player.transform : null);
+            }
+            Cloud = gameObject.AddComponent<CloudReporter>();
+            Cloud.Initialize(Missions, Reports, ui);
             Missions.Changed += UpdateObjective;
             UpdateObjective();
             // All DoorController.Awake calls have completed before dependency injection.

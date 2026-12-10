@@ -207,7 +207,7 @@ namespace TheLastShift.Progression
         public void OpenRepair(RecoveryRequest r)
         {
             if(r.Mode!=RecoveryMode.WindowsBench || !Open("204   /   THIẾT BỊ NGHIÊN CỨU ECHO")){Run.Cancel();return;}
-            request=r; circuit=new RepairCircuit();
+            request=r; circuit=new RepairCircuit(); benchTests=0; benchStarted=Time.realtimeSinceStartup;
             if(model==null) model=new BenchModel(panel.transform);
             model.Show(circuit); RepairTray(); TechnicalSheetSeen=true;
         }
@@ -252,12 +252,18 @@ namespace TheLastShift.Progression
             feedback.text=circuit.Connect(supplyLead,supplyLead==input)?"Đã nối dây.":"Đấu nối chưa hợp lệ. Kiểm tra sơ đồ và mở công tắc.";
             Wiring();
         }
+        private int benchTests;
+        private float benchStarted = -1;
         private void TestDevice()
         {
+            benchTests++;
+            if (benchStarted < 0) benchStarted = Time.realtimeSinceStartup;
             var result = scanner == null ? circuit.Test(request) : null;
             if (scanner == null ? result == null : circuit.Fault() != null) {Run.Incorrect(MissionStage.Recovery,"STEM-03","circuit_test_failed");feedback.text=circuit.Fault();audioFeedback?.PlayBenchResult(false);return;}
             if (!(scanner == null ? Run.Submit(request,result) : Run.SubmitScanner(request, scanner, circuit))) {feedback.text="Yêu cầu đã hết hiệu lực. Rời trạm để thử lại.";return;}
             request=null; model.IndicateSuccess(); audioFeedback?.PlayBenchResult(true);
+            core.Cloud?.ReportCircuit(benchTests, (long)((Time.realtimeSinceStartup - benchStarted) * 1000), false);
+            benchTests = 0; benchStarted = -1;
             Page("Thiết bị hoạt động. Trạm nghiên cứu 301 đã được cấp quyền.");
             feedback.text="Đèn kiểm tra sáng ổn định.";
         }
