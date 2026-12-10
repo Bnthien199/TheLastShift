@@ -20,8 +20,10 @@ def settings(**overrides) -> Settings:
 
 def test_labels_match_unity_contract():
     from pathlib import Path
-    cs = Path(__file__).resolve().parents[3] / "Assets/_TheLastShift/Scripts/Progression/ScannerLabels.cs"
-    if not cs.exists():  # trong image Docker không có thư mục Assets
+    rel = "Assets/_TheLastShift/Scripts/Progression/ScannerLabels.cs"
+    # Dò ngược lên các thư mục cha; trong image Docker (/srv/tests) không có thư mục Assets.
+    cs = next((d / rel for d in Path(__file__).resolve().parents if (d / rel).exists()), None)
+    if cs is None:
         pytest.skip("ScannerLabels.cs không có trong image")
     text = cs.read_text(encoding="utf-8")
     for label in LABELS:
