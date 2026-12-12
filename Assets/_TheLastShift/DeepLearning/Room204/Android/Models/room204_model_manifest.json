@@ -1,0 +1,51 @@
+{
+  "modelVersion": "echo-room204-mnv2-1.1.0",
+  "sha256": "ffa372b17d60313295c41fa92a464d8bb4ceac6cdfd2e503495c41e2c2b25c56",
+  "runtimeSha256": "9038211e4954dba07cc0077557f335b3f8440b9fb7988e69910ae1d2bc9a5099",
+  "classIndexOrder": [
+    "battery_aa",
+    "battery_aaa",
+    "cable",
+    "key",
+    "plastic_card",
+    "flashlight",
+    "other"
+  ],
+  "batteryAaMinConfidence": 0.47,
+  "minPowerMargin": 0.08,
+  "minMeanLuma": 18.0,
+  "minLumaContrast": 4.0,
+  "datasetManifestSha256": "aa7acf15ce9068929d4f61cfe9db74204bbd5c7f404722abcca2821b433e908b",
+  "opset": 15,
+  "confidenceMeaning": "Top-label softmax score, blended with the centered crop when enabled. Acceptance checks the top label plus the combined AA and AAA score. Quality rejection emits other with score 0.",
+  "input": {
+    "name": "rgb",
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "layout": "NHWC",
+    "channelOrder": "RGB",
+    "range": [
+      0,
+      255
+    ],
+    "normalization": "pixels / 127.5 - 1 inside ONNX"
+  },
+  "output": {
+    "name": "scores",
+    "shape": [
+      1,
+      7
+    ],
+    "dtype": "float32"
+  },
+  "minPowerMass": 0.5,
+  "centerCropSize": 192,
+  "centerCropBlend": 0.25,
+  "centerCropSampling": "Nearest, integer pixel centers",
+  "sharedBackboneBaselineWeight": 0.45
+}

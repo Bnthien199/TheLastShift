@@ -1,0 +1,11 @@
+{
+  "name": "TheLastShift.Room204.Android",
+  "rootNamespace": "TheLastShift.Room204.Android",
+  "references": [
+    "TheLastShift.Runtime",
+    "Unity.InferenceEngine",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems"
+  ],
+  "allowUnsafeCode": true
+}
