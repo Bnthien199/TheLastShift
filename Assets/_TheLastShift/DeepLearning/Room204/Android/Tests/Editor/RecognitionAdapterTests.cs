@@ -2,12 +2,24 @@ using System;
 using System.Linq;
 using System.Threading.Tasks;
 using NUnit.Framework;
+using UnityEditor;
 using UnityEngine;
 
 namespace TheLastShift.Room204.Android
 {
     public sealed class RecognitionAdapterTests
     {
+        [Test]
+        public void LoadsReviewedRuntimeModelAndManifest()
+        {
+            var model = AssetDatabase.LoadAssetAtPath<TextAsset>(
+                "Assets/_TheLastShift/DeepLearning/Room204/Android/Models/room204_scanner.bytes");
+            var manifest = AssetDatabase.LoadAssetAtPath<TextAsset>(
+                "Assets/_TheLastShift/DeepLearning/Room204/Android/Models/room204_model_manifest.json");
+
+            using var adapter = new Room204RecognitionAdapter(model, manifest);
+        }
+
         [Test]
         public void CropRotationAndMirroringFollowTheFrameContract()
         {

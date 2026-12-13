@@ -91,3 +91,13 @@ __pycache__/
 /Assets/_TheLastShift/Documentation/Validation/Prompt10C2A/DoorwaySkinSamples.bin
 /Assets/_TheLastShift/Documentation/Validation/Prompt10C2A/DoorwaySkinSamples.bin.meta
 /PHASE00_G_FINAL_HANDOVER_REPORT.md
+
+# Vuforia Engine: the package tarball (~138 MB, over GitHub's 100 MB limit) is downloaded
+# per developer from the Vuforia developer portal; runtime/device-test output stays local.
+/Packages/com.ptc.vuforia.engine-*.tgz
+/QCAR/
+/Vuforia/
+/.utmp/
+# Vuforia license key lives only in each developer's local configuration.
+/Assets/Resources/VuforiaConfiguration.asset
+/Assets/Resources/VuforiaConfiguration.asset.meta

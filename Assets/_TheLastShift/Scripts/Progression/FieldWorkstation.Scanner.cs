@@ -91,7 +91,8 @@ namespace TheLastShift.Progression
 
         void CreatePairingImage(string payload)
         {
-            var qr = QrCode.EncodeText(payload, QrCode.Ecc.Medium);
+            // Low ECC keeps the 224-character pairing payload at 53 modules instead of 61, so the phone camera can resolve it off a monitor.
+            var qr = QrCode.EncodeText(payload, QrCode.Ecc.Low);
             const int quiet = 4;
             int size = qr.Size + 2 * quiet;
             var pixels = new Color32[size * size];
@@ -104,7 +105,7 @@ namespace TheLastShift.Progression
                 }
             if (scannerQr == null)
             {
-                scannerQr = UI.EchoDossierLayout.Rect(panel.transform, "ScannerPairingQr", 290, 290, 235, 68)
+                scannerQr = UI.EchoDossierLayout.Rect(panel.transform, "ScannerPairingQr", 380, 380, 265, 40)
                     .gameObject.AddComponent<RawImage>();
                 scannerQr.raycastTarget = false;
             }

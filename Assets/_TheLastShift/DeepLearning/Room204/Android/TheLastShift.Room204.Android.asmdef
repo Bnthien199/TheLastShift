@@ -4,6 +4,7 @@
   "references": [
     "TheLastShift.Runtime",
     "Unity.InferenceEngine",
+    "Unity.Collections",
     "Unity.XR.ARFoundation",
     "Unity.XR.ARSubsystems"
   ],
