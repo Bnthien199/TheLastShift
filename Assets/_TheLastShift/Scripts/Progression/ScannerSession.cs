@@ -36,6 +36,8 @@ namespace TheLastShift.Progression
         public bool Connected { get; private set; }
         public string CameraStatus { get; private set; }
         internal bool Terminal => Phase >= ScannerPhase.Completed;
+        // Đã có điện thoại ghép bằng mã QR của phiên này.
+        public bool Paired => deviceId != null;
         public string RecognitionEventId { get; private set; }
         public string ModelVersion { get; private set; }
         public string MarkerEventId { get; private set; }

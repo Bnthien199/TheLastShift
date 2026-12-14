@@ -43,8 +43,8 @@ namespace TheLastShift.AR
                 (int?)pairing["port"] is not int port || port < 1 || port > 65535 ||
                 string.IsNullOrEmpty((string)pairing["sessionId"]) || string.IsNullOrEmpty((string)pairing["pairKey"]))
                 throw new InvalidDataException("QR ghép cặp không đúng ECHO Scanner v1.");
-            var expiry = DateTimeOffset.Parse((string)pairing["expiresAtUtc"], System.Globalization.CultureInfo.InvariantCulture);
-            if (expiry <= DateTimeOffset.UtcNow) throw new InvalidDataException("QR ghép cặp đã hết hạn.");
+            // Không so expiresAtUtc với đồng hồ điện thoại: đồng hồ lệch làm mã còn hạn bị báo hết hạn.
+            // PC tự đóng phiên hết hạn và đổi mã QR mới, nên PC là nơi quyết định mã còn dùng được hay không.
         }
 
         public void Start()

@@ -42,14 +42,21 @@ namespace TheLastShift.Progression
                 return;
             }
             request = recovery;
+            TechnicalSheetSeen = false;
+            ScannerRecognition = null;
+            StartPairing(recovery);
+        }
+
+        // Mở một phiên ghép mới (phiên, listener LAN, mã QR) cho cùng yêu cầu khôi phục.
+        // Dùng khi mở trạm và khi mã QR cũ hết hạn mà chưa có điện thoại nào ghép.
+        void StartPairing(RecoveryRequest recovery)
+        {
             ScannerStartError = null;
             string opening = "cấu hình";
-            TechnicalSheetSeen = false;
             try
             {
                 ScannerConfiguration.DefaultModelsPath = Path.Combine(Application.streamingAssetsPath, "EchoScanner", "models.json");
                 var config = ScannerConfiguration.Load();
-                ScannerRecognition = null;
                 scanner = new ScannerSession(recovery.RunId, recovery.RequestId, () => Time.realtimeSinceStartupAsDouble, config.Threshold);
                 opening = "listener LAN";
                 scannerLan = new ScannerLan(scanner, config.Address);
@@ -73,6 +80,15 @@ namespace TheLastShift.Progression
                 Page("Chưa mở được ECHO Scanner (AR).\n" + reason + ".\nKhi có điện thoại và model, rời trạm rồi mở lại, hoặc sửa thiết bị ngay trên bàn PC.");
                 BenchFallbackChoice();
             }
+        }
+
+        // Thay mã QR hiện tại bằng mã mới; phiên cũ bị hủy nên điện thoại không thể dùng lại mã cũ.
+        void RenewPairing()
+        {
+            if (request == null || !Run.IsActiveRequest(request)) return;
+            CloseScanner();
+            StartPairing(request);
+            if (scanner != null) feedback.text = "Đã tạo mã QR mới. Quét lại bằng ECHO Scanner.";
         }
 
         // Dự phòng khi chưa có điện thoại hoặc model: chuyển hẳn sang bàn sửa PC cho lượt chơi này.
@@ -126,8 +142,11 @@ namespace TheLastShift.Progression
             switch (scanner.Phase)
             {
                 case ScannerPhase.Pairing:
-                    Page("ECHO Scanner (AR)\n" + ScannerHint + " QR dùng một lần và hết hạn sau 120 giây.\nSau khi ghép: quét pin bằng camera, chọn chức năng, quét marker rồi lắp mạch trên bảng AR.");
+                    Page("ECHO Scanner (AR)\n" + ScannerHint + " QR dùng một lần, hết hạn sau 120 giây và tự đổi mã mới.\nSau khi ghép: quét pin bằng camera, chọn chức năng, quét marker rồi lắp mạch trên bảng AR.");
                     BenchFallbackChoice();
+                    // Cột phải nằm dưới ảnh QR: bỏ qua ô bên phải để nút mới xuống hàng ở cột trái.
+                    if (count % 2 == 1) count++;
+                    Choice("Tạo mã QR mới", RenewPairing);
                     break;
                 case ScannerPhase.RecognizeAA:
                 case ScannerPhase.ScanMarker:
@@ -163,6 +182,12 @@ namespace TheLastShift.Progression
                     break;
                 case ScannerPhase.Cancelled:
                 case ScannerPhase.Expired:
+                    // Mã QR hết hạn khi chưa có điện thoại ghép: đổi mã mới ngay, không bắt người chơi rời trạm.
+                    if (scanner.Phase == ScannerPhase.Expired && !scanner.Paired && request != null && Run.IsActiveRequest(request))
+                    {
+                        RenewPairing();
+                        break;
+                    }
                     TechnicalSheetSeen = false;
                     model?.Hide();
                     circuit = null;
