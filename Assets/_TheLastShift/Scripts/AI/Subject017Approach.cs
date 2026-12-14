@@ -42,7 +42,7 @@ namespace TheLastShift.AI
             var d=target-origin;foreach(var h in Physics.RaycastAll(origin,d.normalized,d.magnitude,Physics.AllLayers,QueryTriggerInteraction.Ignore))
                 if(!h.transform.IsChildOf(actor)&&!h.transform.IsChildOf(player))return false;return true;
         }
-        public static bool Select(Subject017Floor3Motor motor,CharacterController player,Vector3 source,out Vector3 point,out int heading,bool preferStrikeDistance=false)
+        public static bool Select(Subject017Floor3Motor motor,CharacterController player,Vector3 source,out Vector3 point,out int heading,bool preferStrikeDistance=false, Vector3? rejectedStance=null)
         {
             point=source;heading=-1;int zone=Subject017PosePlanner.Zone(source);
             if(zone<=0||zone!=Subject017PosePlanner.Zone(motor.transform.position)||Mathf.Abs(source.y-8)>.35f||Vector3.Distance(source,motor.transform.position)>5.5f)return false;
@@ -52,6 +52,7 @@ namespace TheLastShift.AI
             {
                 float angle=(i/2)*45;var candidate=source+Quaternion.Euler(0,angle,0)*toward*(i%2==0?2.4f:2.6f);candidate.x=Mathf.Round(candidate.x*10)*.1f;candidate.z=Mathf.Round(candidate.z*10)*.1f;candidate.y=8;
                 if(!TryPose(motor,source,zone,filter,ref candidate,out int h,out _))continue;
+                if(rejectedStance.HasValue && (candidate-rejectedStance.Value).sqrMagnitude<.25f)continue;
                 float yaw=Subject017PosePlanner.Yaw(h);
                 var path=new NavMeshPath();if(!NavMesh.CalculatePath(motor.transform.position,candidate,filter,path)||path.status!=NavMeshPathStatus.PathComplete)continue;
                 bool visible=Sight(candidate+Vector3.up*.9f+Quaternion.Euler(0,yaw,0)*Vector3.forward*.8f,player.transform.TransformPoint(player.center),motor.transform,player.transform);
@@ -62,7 +63,7 @@ namespace TheLastShift.AI
             // A clear 2.6 m stance can still put the player beyond the claw's tested reach.
             // Keep it as a fallback when no nearer, equally safe Archive stance is available.
             if(zone==304&&preferStrikeDistance&&(heading<0||Vector3.Distance(point,source)>ArchivePreferredStrikeReach))
-                SelectArchiveApproach(motor,player,source,filter,ref point,ref heading);
+                SelectArchiveApproach(motor,player,source,filter,ref point,ref heading,rejectedStance);
             return heading>=0;
         }
 
@@ -91,7 +92,7 @@ namespace TheLastShift.AI
 
         const float ArchivePreferredStrikeReach=2.45f;
 
-        static void SelectArchiveApproach(Subject017Floor3Motor motor,CharacterController player,Vector3 source,NavMeshQueryFilter filter,ref Vector3 point,ref int heading)
+        static void SelectArchiveApproach(Subject017Floor3Motor motor,CharacterController player,Vector3 source,NavMeshQueryFilter filter,ref Vector3 point,ref int heading,Vector3? rejectedStance)
         {
             if(!LoadStrikeProfile())return;
             var actor=motor.transform;
@@ -110,6 +111,7 @@ namespace TheLastShift.AI
                     var candidate=source+offset*(range*.1f);
                     candidate=new Vector3(Mathf.Round(candidate.x*10)*.1f,8,Mathf.Round(candidate.z*10)*.1f);
                     if(!TryPose(motor,source,304,filter,ref candidate,out int h,out float bearing))continue;
+                    if(rejectedStance.HasValue && (candidate-rejectedStance.Value).sqrMagnitude<.25f)continue;
                     float distance=Vector3.Distance(candidate,source);
                     if(distance<2.2f||distance>ArchivePreferredStrikeReach)continue;
                     float cost=Vector3.Distance(candidate,actor.position)+4*Mathf.Abs(distance-2.38f);

@@ -13,3 +13,7 @@ Các package Unity và glTFast được Unity Package Manager cài theo manifest
 - Hồ sơ âm thanh liệt kê 20 clip CC0 và nguồn tải tương ứng. [Giấy phép âm thanh](../Assets/_TheLastShift/Documentation/AudioLicenses.md)
 
 Đối với tài sản mới từ Asset Store hoặc một nguồn có điều khoản theo tài khoản, xác minh quyền dự án, điều khoản nhóm và số ghế trước khi thêm. Với tài sản yêu cầu tài khoản hay giấy phép riêng, từng người tải qua tài khoản được cấp quyền trong Unity Package Manager hoặc theo hướng dẫn chính thức của nhà cung cấp. Quyền truy cập repo Private không cấp quyền cho tài sản của bên thứ ba. [Điều khoản Unity Asset Store](https://unity.com/legal/as-terms)
+
+## Thư viện đọc mã QR
+
+App ECHO Scanner trên Android dùng ZXing.Net 0.16.11 (`Assets/_TheLastShift/Plugins/ZXing/zxing.dll`, bản netstandard2.0 lấy từ gói NuGet chính thức) để đọc mã QR ghép cặp của phòng 204 từ khung hình camera Vuforia. ZXing.Net thuộc giấy phép Apache 2.0, bản quyền Michael Jahn và các tác giả ZXing. Giữ `LICENSE.txt` đi cùng thư viện. [ZXing.Net](https://github.com/micjahn/ZXing.Net) · [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)

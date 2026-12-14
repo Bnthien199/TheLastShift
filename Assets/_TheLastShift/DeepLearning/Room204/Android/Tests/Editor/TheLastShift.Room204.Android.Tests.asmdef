@@ -1,0 +1,12 @@
+{
+  "name": "TheLastShift.Room204.Android.Tests",
+  "references": [
+    "TheLastShift.Room204.Android"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

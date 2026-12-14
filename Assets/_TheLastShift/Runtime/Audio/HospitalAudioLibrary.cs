@@ -12,6 +12,9 @@ namespace TheLastShift.Audio
         public AudioClip generatorStart, doorOpen, doorClose, fuseInstall, keypadSuccess, keypadFailure;
         public AudioClip watcherAlert, watcherChase, gameOver, breath, memoryTransition, endingTransition;
         public AudioClip[] footsteps;
-        public string Credits => "Âm thanh CC0: Kenney · qubodup · Ogrebane · congusbongus · YCbCr · TokyoGeisha";
+        [Tooltip("Bước chân nặng của The Watcher. Bộ footsteps ở trên (bê tông, nhẹ) dùng cho người chơi.")]
+        public AudioClip[] watcherFootsteps;
+        public AudioClip flashlightOn, flashlightOff, itemPickup;
+        public string Credits => "Âm thanh CC0: Kenney · qubodup · Ogrebane · congusbongus · YCbCr · TokyoGeisha · hiệu ứng tổng hợp bởi nhóm THE LAST SHIFT";
     }
 }

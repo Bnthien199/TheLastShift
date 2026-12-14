@@ -29,12 +29,88 @@ namespace TheLastShift.Tests
         static Button ButtonNamed(Component view, string name) =>
             view.GetComponentsInChildren<Button>(true).Single(button => button.name == name);
 
+        private static IEnumerator ApplyInput<TState>(InputDevice device, TState state) where TState : struct
+        {
+            bool applied = false;
+            void Apply()
+            {
+                if (applied || InputState.currentUpdateType != InputUpdateType.Dynamic) return;
+                InputState.Change(device, state, InputUpdateType.Dynamic);
+                applied = true;
+            }
+
+            InputSystem.onAfterUpdate += Apply;
+            try
+            {
+                float deadline = Time.realtimeSinceStartup + 2f;
+                while (!applied && Time.realtimeSinceStartup < deadline) yield return null;
+                Assert.That(applied, Is.True, "Expected a dynamic input update");
+                yield return null;
+            }
+            finally
+            {
+                InputSystem.onAfterUpdate -= Apply;
+            }
+        }
+
         static IEnumerator Press(Keyboard keyboard, Key key)
         {
-            InputSystem.QueueStateEvent(keyboard, new KeyboardState(key));
-            for (int frame = 0; frame < 3; frame++) yield return null;
-            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
-            for (int frame = 0; frame < 2; frame++) yield return null;
+            yield return ApplyInput(keyboard, new KeyboardState(key));
+            yield return ApplyInput(keyboard, new KeyboardState());
+        }
+
+        [UnityTest]
+        public IEnumerator InventoryAndKeypadHandleUiNavigationEvents()
+        {
+            yield return SceneManager.LoadSceneAsync("HospitalLevel");
+            yield return null;
+            var ui = Find<UIStateManager>();
+            var inventory = Find<PlayerInventory>();
+            var panel = Find<InventoryPanel>();
+            var itemGuid = AssetDatabase.FindAssets("t:ItemDefinition", new[] { "Assets/_TheLastShift/Settings/Items" }).First();
+            Assert.That(inventory.TryAdd(AssetDatabase.LoadAssetAtPath<ItemDefinition>(AssetDatabase.GUIDToAssetPath(itemGuid))), Is.True);
+            Assert.That(ui.TryOpenInventory(), Is.True);
+            var events = EventSystem.current;
+            var slot = panel.GetComponentsInChildren<InventorySlotView>(false).Single();
+            Assert.That(events.currentSelectedGameObject, Is.SameAs(panel.CloseButton.gameObject));
+            SendMove(MoveDirection.Down);
+            Assert.That(events.currentSelectedGameObject, Is.SameAs(slot.gameObject));
+            ExecuteEvents.Execute(slot.gameObject, new BaseEventData(events), ExecuteEvents.submitHandler);
+            Assert.That(slot.IsSelected, Is.True);
+            SendMove(MoveDirection.Up);
+            Assert.That(events.currentSelectedGameObject, Is.SameAs(panel.CloseButton.gameObject));
+            Assert.That(ui.HandleCancel(), Is.True);
+            Assert.That(events.currentSelectedGameObject, Is.Null);
+            Assert.That(ui.TryOpenInventory(), Is.True);
+            Assert.That(events.currentSelectedGameObject, Is.SameAs(panel.CloseButton.gameObject));
+            Assert.That(ui.HandleCancel(), Is.True);
+
+            var puzzle = Find<PuzzlePanel>();
+            Assert.That(puzzle.OpenKeypad(inventory), Is.True);
+            ui.GetComponentsInChildren<Button>(false).Single(button =>
+                button.GetComponentInChildren<Text>()?.text == "Dùng bàn phím").onClick.Invoke();
+            var digit1 = ButtonNamed(ui, "Digit1");
+            var digit4 = ButtonNamed(ui, "Digit4");
+            events.SetSelectedGameObject(digit1.gameObject);
+            ExecuteEvents.Execute(digit1.gameObject, new BaseEventData(events), ExecuteEvents.submitHandler);
+            SendMove(MoveDirection.Down);
+            Assert.That(events.currentSelectedGameObject, Is.SameAs(digit4.gameObject));
+            ExecuteEvents.Execute(digit4.gameObject, new BaseEventData(events), ExecuteEvents.submitHandler);
+            Assert.That(puzzle.Digits, Is.EqualTo("14"));
+            Assert.That(ui.HandleCancel(), Is.True);
+            Assert.That(ui.State, Is.EqualTo(UIState.Gameplay));
+            Assert.That(events.currentSelectedGameObject, Is.Null);
+        }
+
+        private static void SendMove(MoveDirection direction)
+        {
+            var events = EventSystem.current;
+            var data = new AxisEventData(events)
+            {
+                moveDir = direction,
+                moveVector = direction == MoveDirection.Up ? Vector2.up : Vector2.down
+            };
+            ExecuteEvents.Execute(events.currentSelectedGameObject, data, ExecuteEvents.moveHandler);
         }
 
         [UnityTest, Timeout(45000)]
@@ -64,6 +140,9 @@ namespace TheLastShift.Tests
             var slots = panel.GetComponentsInChildren<InventorySlotView>(false);
             var first = slots.Single(slot => slot.Item == shortItem);
             var second = slots.Single(slot => slot.Item == longItem);
+            Assert.That(panel.CloseButton.FindSelectableOnDown(), Is.SameAs(first.GetComponent<Button>()));
+            Assert.That(first.GetComponent<Button>().FindSelectableOnUp(), Is.SameAs(panel.CloseButton));
+            Assert.That(second.GetComponent<Button>().FindSelectableOnDown(), Is.SameAs(panel.CloseButton));
             var settings = InputSystem.settings;
             var previousBehavior = settings.backgroundBehavior;
             var routing = typeof(InputSettings).GetProperty("editorInputBehaviorInPlayMode");
@@ -91,8 +170,19 @@ namespace TheLastShift.Tests
                 yield return Press(keyboard, Key.Escape);
                 Assert.That(ui.State, Is.EqualTo(UIState.Gameplay));
 
+                Assert.That(ui.TryOpenInventory(), Is.True);
+                Assert.That(EventSystem.current.currentSelectedGameObject, Is.SameAs(panel.CloseButton.gameObject));
+                yield return Press(keyboard, Key.DownArrow);
+                Assert.That(EventSystem.current.currentSelectedGameObject, Is.SameAs(first.gameObject));
+                yield return Press(keyboard, Key.Escape);
+                Assert.That(ui.State, Is.EqualTo(UIState.Gameplay));
+
                 var puzzle = Find<PuzzlePanel>();
                 Assert.That(puzzle.OpenKeypad(inventory), Is.True);
+                var manualEntry = ui.GetComponentsInChildren<Button>(false).Single(button =>
+                    button.GetComponentInChildren<Text>()?.text == "Dùng bàn phím");
+                manualEntry.onClick.Invoke();
+                yield return null;
                 var digit1 = ButtonNamed(ui, "Digit1");
                 var digit4 = ButtonNamed(ui, "Digit4");
                 var digit0 = ButtonNamed(ui, "Digit0");
@@ -105,14 +195,14 @@ namespace TheLastShift.Tests
                 Canvas.ForceUpdateCanvases();
                 var point = RectTransformUtility.WorldToScreenPoint(null, digit0.transform.position);
                 var normal = digit0.targetGraphic.canvasRenderer.GetColor();
-                InputSystem.QueueStateEvent(mouse, new MouseState { position = point });
+                yield return ApplyInput(mouse, new MouseState { position = point });
                 yield return new WaitForSecondsRealtime(.2f);
                 var hover = digit0.targetGraphic.canvasRenderer.GetColor();
                 Assert.That(hover, Is.Not.EqualTo(normal));
-                InputSystem.QueueStateEvent(mouse, new MouseState { position = point }.WithButton(MouseButton.Left));
+                yield return ApplyInput(mouse, new MouseState { position = point }.WithButton(MouseButton.Left));
                 yield return new WaitForSecondsRealtime(.2f);
                 Assert.That(digit0.targetGraphic.canvasRenderer.GetColor(), Is.Not.EqualTo(hover));
-                InputSystem.QueueStateEvent(mouse, new MouseState { position = point });
+                yield return ApplyInput(mouse, new MouseState { position = point });
                 yield return null;
                 yield return null;
                 Assert.That(puzzle.Digits, Is.EqualTo("140"));

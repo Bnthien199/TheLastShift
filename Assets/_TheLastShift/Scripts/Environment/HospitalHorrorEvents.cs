@@ -21,7 +21,23 @@ namespace TheLastShift.Environment
   private readonly int[] counts=new int[3];
   private readonly float[] elapsed={-1,-1,-1}, baseline=new float[3];
   private readonly Color[] colors=new Color[3];
-  private bool revealed;
+  private bool revealed, heardIntake, heardRelay;
+  private float intakeAge;
+  private EnvironmentAudioController audioEnvironment;
+  private void Start(){audioEnvironment=FindFirstObjectByType<EnvironmentAudioController>();}
+  private void TickMissionAtmosphere(float dt)
+  {
+   var run=progression!=null?progression.Missions:null;
+   if(run==null)return;
+   if(!heardIntake && !run.Done(MissionStage.NightShift))
+   {
+    intakeAge+=dt;
+    if(intakeAge>=7){heardIntake=true;audioEnvironment?.PlayDistantWardSound(false);}
+   }
+   if(!heardRelay && run.Done(MissionStage.NightShift) && !run.Done(MissionStage.PowerFailure)
+      && (run.Has("fuse_01") || run.Has("fuse_02")))
+   {heardRelay=true;audioEnvironment?.PlayDistantWardSound(true);}
+  }
   private float poll;
   private string pending="";
   public event Action<int> CueStarted;
@@ -60,7 +76,7 @@ namespace TheLastShift.Environment
   public void EvaluatePosition(Vector3 position)
   {
    if(progression==null)return;
-   if(revealed&&laboratoryArea.Contains(position))StartCue(1);
+   if(revealed && progression.Missions!=null && !progression.Missions.Done(MissionStage.Investigation) && laboratoryArea.Contains(position))StartCue(1);
    if(progression.IsFlagSet(GameProgressionManager.IsolationUnlocked)&&isolationArea.Contains(position))StartCue(2);
   }
   private void StartCue(int index)
@@ -94,10 +110,11 @@ namespace TheLastShift.Environment
   }
   private void Update()
   {
-   if(ui!=null && ui.IsPaused)return;
-   poll-=Time.unscaledDeltaTime;
+   if(Time.deltaTime<=0 || (ui!=null && (ui.IsPaused || ui.IsTerminal)))return;
+   if(ui==null || ui.State==UIState.Gameplay) TickMissionAtmosphere(Time.deltaTime);
+   poll-=Time.deltaTime;
    if(poll<=0){poll=.1f;if(player!=null)EvaluatePosition(player.position);}
-   TickPresentation(Time.unscaledDeltaTime);
+   TickPresentation(Time.deltaTime);
   }
  }
 }

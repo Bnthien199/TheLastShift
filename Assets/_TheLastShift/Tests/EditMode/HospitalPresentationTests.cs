@@ -65,9 +65,14 @@ namespace TheLastShift.Tests
   [Test]public void RevealRequiresPowerAndRemainsOneShot()
   {Reveal(Events);Assert.That(Events.HasFired(0),Is.False);Find<GameProgressionManager>().Single().SetFlag(GameProgressionManager.PowerRestored);Reveal(Events);Reveal(Events);Assert.That(Events.FireCount(0),Is.EqualTo(1));}
   [Test]public void LabRequiresRevealAndFiresExactlyOnce()
-  {Events.EvaluatePosition(new Vector3(4,5.1f,5));Assert.That(Events.HasFired(1),Is.False);Reveal(Events);Events.EvaluatePosition(new Vector3(4,5.1f,5));Events.EvaluatePosition(new Vector3(4,5.1f,5));Assert.That(Events.FireCount(1),Is.EqualTo(1));}
+  {Events.EvaluatePosition(new Vector3(4,5.1f,5));Assert.That(Events.HasFired(1),Is.False);Assert.That(Find<GameProgressionManager>().Single().SetFlag(GameProgressionManager.PowerRestored),Is.True);Reveal(Events);Events.EvaluatePosition(new Vector3(4,5.1f,5));Events.EvaluatePosition(new Vector3(4,5.1f,5));Assert.That(Events.FireCount(1),Is.EqualTo(1));}
   [Test]public void IsolationRequiresFlagAndFiresExactlyOnce()
-  {var p=new Vector3(25.5f,5.1f,5);Events.EvaluatePosition(p);Assert.That(Events.HasFired(2),Is.False);Find<GameProgressionManager>().Single().SetFlag(GameProgressionManager.IsolationUnlocked);Events.EvaluatePosition(p);Events.EvaluatePosition(p);Assert.That(Events.FireCount(2),Is.EqualTo(1));}
+  {var p=new Vector3(25.5f,5.1f,5);Events.EvaluatePosition(p);Assert.That(Events.HasFired(2),Is.False);var manager=Find<GameProgressionManager>().Single();
+   ProgressionPuzzleTests.PrepareInvestigation(manager);
+   Assert.That(Find<KeypadController>().Single().TrySubmit("1408"),Is.True);
+   ProgressionPuzzleTests.PrepareIsolation(manager);
+   Assert.That(manager.SetFlag(GameProgressionManager.IsolationUnlocked),Is.True);
+   Events.EvaluatePosition(p);Events.EvaluatePosition(p);Assert.That(Events.FireCount(2),Is.EqualTo(1));}
   [Test]public void EventsNeverSetProgressionFlagsOrOpenOverlays()
   {var manager=Find<GameProgressionManager>().Single();Reveal(Events);Events.EvaluatePosition(new Vector3(4,5.1f,5));Assert.That(manager.IsFlagSet(GameProgressionManager.PowerRestored),Is.False);Assert.That(manager.IsFlagSet(GameProgressionManager.KeypadSolved),Is.False);Assert.That(manager.IsFlagSet(GameProgressionManager.IsolationUnlocked),Is.False);Assert.That(Find<TheLastShift.UI.UIStateManager>().Single().State,Is.EqualTo(TheLastShift.UI.UIState.Gameplay));}
   [Test]public void SceneReloadHasNoFiredEvents()

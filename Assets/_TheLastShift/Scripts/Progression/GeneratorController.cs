@@ -21,6 +21,7 @@ namespace TheLastShift.Progression
         {
             if(!CanInteract(inventory)||progression==null||fuseBox==null)return false;
             if(!fuseBox.BothInstalled){hud?.ShowNotification("Cần lắp đủ hai cầu chì trước khi khởi động.");return false;}
+            if(!fuseBox.Sealed){hud?.ShowNotification("Kiểm tra và đóng nắp tủ trước khi khởi động.");return false;}
             if(!progression.SetFlag(GameProgressionManager.PowerRestored)){hud?.ShowNotification("Máy phát đang hoạt động.");return false;}
             RefreshIndicator();hud?.ShowNotification("ĐÃ KHÔI PHỤC ĐIỆN. Lối cầu thang đã được cấp nguồn.");return true;
         }

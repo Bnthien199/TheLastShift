@@ -1,0 +1,32 @@
+# THE LAST SHIFT: dịch vụ chạy kèm game trên PC.
+#   cp .env.example .env    # điền AIO_USERNAME, AIO_KEY, GAME_TOKEN
+#   docker compose up -d api
+#   docker compose run --rm api python -m app.setup_feeds   # tạo feeds + dashboard (một lần)
+#   docker compose run --rm api pytest -q                    # chạy test trong container
+#
+# Image ml (chỉ chạy khi gọi, không khởi động cùng api): tái tạo huấn luyện, xuất ONNX, báo cáo đánh giá.
+#   docker compose --profile ml build ml
+#   docker compose run --rm ml train_export.py --manifest /data/dataset_manifest.csv --output /output/Grouped ...
+#   docker compose run --rm ml evaluation_report.py --evaluation /output/release/evaluation.json --output /output/report
+services:
+  api:
+    build: ./services/api
+    image: thelastshift/api:1.0
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      AIO_POINTS_PER_MINUTE: ${AIO_POINTS_PER_MINUTE:-25}
+    # Chỉ nghe trên máy PC chạy game. Cổng đổi bằng API_PORT trong .env (mặc định 8080; Unity MCP cũng dùng 8080).
+    ports:
+      - "127.0.0.1:${API_PORT:-8080}:8080"
+    restart: unless-stopped
+
+  ml:
+    build: ./ml/room204
+    image: thelastshift/ml:1.1
+    profiles: ["ml"]
+    # Ảnh và manifest đặt trong ./data (không commit); kết quả ra ./ml-output.
+    volumes:
+      - ./data:/data
+      - ./ml-output:/output

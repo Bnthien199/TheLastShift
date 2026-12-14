@@ -12,6 +12,19 @@ namespace TheLastShift.AI
         [SerializeField] private LayerMask sightMask=~0;
         private readonly RaycastHit[] hits=new RaycastHit[16];
         private float visibleSeconds;
+        // Người chơi đang ngồi: tầm nhìn còn 55% và cần nhìn lâu gấp đôi mới chắc chắn.
+        [SerializeField,Range(.1f,1f)] private float crouchRangeScale=.55f;
+        [SerializeField,Min(1f)] private float crouchConfirmationScale=2f;
+        private TheLastShift.Player.FirstPersonController stance;
+        private bool PlayerCrouching
+        {
+            get
+            {
+                if(player==null)return false;
+                if(stance==null||stance.gameObject!=player.gameObject)stance=player.GetComponent<TheLastShift.Player.FirstPersonController>();
+                return stance!=null&&stance.IsCrouching;
+            }
+        }
         public bool HasLineOfSight {get;private set;}
         public Vector3 LastSeenPoint {get;private set;}
         public Vector3 LastSeenGroundPosition {get;private set;}
@@ -24,7 +37,8 @@ namespace TheLastShift.AI
             if(detectionOrigin==null||player==null||!player.enabled||!player.gameObject.activeInHierarchy)return false;
             point=player.bounds.center+Vector3.up*player.bounds.extents.y*.35f;
             var delta=point-detectionOrigin.position;
-            if(delta.sqrMagnitude>range*range||delta.sqrMagnitude<.0001f)return false;
+            float reach=range*(PlayerCrouching?crouchRangeScale:1f);
+            if(delta.sqrMagnitude>reach*reach||delta.sqrMagnitude<.0001f)return false;
             var flat=Vector3.ProjectOnPlane(delta,Vector3.up);
             var forward=Vector3.ProjectOnPlane(detectionOrigin.forward,Vector3.up);
             if(requireFov&&flat.sqrMagnitude>.0001f&&Vector3.Angle(forward,flat)>horizontalFov*.5f)return false;
@@ -45,7 +59,7 @@ namespace TheLastShift.AI
             Vector3 point;HasLineOfSight=CanSeePlayer(out point);
             if(!HasLineOfSight){visibleSeconds=0;return false;}
             LastSeenPoint=point;LastSeenGroundPosition=player.transform.position;visibleSeconds+=Mathf.Min(deltaTime,1f);
-            return visibleSeconds>=confirmationSeconds;
+            return visibleSeconds>=confirmationSeconds*(PlayerCrouching?crouchConfirmationScale:1f);
         }
         public bool CanCatch(float radius)
         {

@@ -16,14 +16,16 @@ namespace TheLastShift.AI
         [SerializeField,Min(.02f)] private float perceptionInterval=.1f;
         [SerializeField,Min(.2f)] private float navigationRetry=1.5f;
         [SerializeField,Min(1)] private float stuckSeconds=8f;
-        [SerializeField,Min(.1f)] private float patrolSpeed=1.4f;
-        [SerializeField,Min(.1f)] private float chaseSpeed=3.8f;
-        [SerializeField,Min(.1f)] private float searchSpeed=1.6f;
+        [SerializeField,Min(.1f)] private float patrolSpeed=1.9f;
+        [SerializeField,Min(.1f)] private float chaseSpeed=4.3f;
+        [SerializeField,Min(.1f)] private float searchSpeed=2.3f;
         [SerializeField,Min(.1f)] private float alertReactionSeconds=.8f;
         [SerializeField,Min(.1f)] private float chaseRepathInterval=.4f;
         [SerializeField,Min(.05f)] private float destinationMovementThreshold=.5f;
         [SerializeField,Min(.1f)] private float searchDuration=6f;
         [SerializeField,Min(.1f)] private float caughtDistance=1.3f;
+        [SerializeField,Min(1f)] private float investigateLingerSeconds=10f;
+        [SerializeField,Min(1f)] private float investigateSearchScale=1.8f;
         [SerializeField] private WatcherState currentState=WatcherState.Dormant;
         [SerializeField] private string lastNavigationIssue="";
         private NavMeshPath path;
@@ -32,8 +34,14 @@ namespace TheLastShift.AI
         private Vector3 lastProgressPosition;
         private Vector3 lastKnownPosition,lastReachablePosition,lastPursuitDestination,searchCenter;
         private bool hasLastKnownPosition,hasReachablePosition;
+        [SerializeField, Min(0)] private float searchReacquireDelay=1.25f;
         private float alertElapsed,repathElapsed,searchElapsed,searchStepElapsed,blockedElapsed;
         private int searchPointIndex;
+        private bool investigating,investigatedSearch;
+        private float investigateStuck;
+        public int HeardNoises {get;private set;}
+        public bool Investigating=>investigating;
+        public Vector3 InvestigationPoint=>searchCenter;
         private static readonly Vector3[] searchOffsets={Vector3.zero,Vector3.left*1.4f,Vector3.forward*1.4f,Vector3.right*1.4f,Vector3.back*1.4f};
         public Vector3 LastKnownPosition=>lastKnownPosition;
         public Vector3 PursuitDestination=>lastPursuitDestination;
@@ -79,7 +87,7 @@ namespace TheLastShift.AI
                 sightElapsed=0;
                 if(currentState==WatcherState.Patrol&&confirmed)
                 {ChangeState(WatcherState.Alert);alertElapsed=0;legActive=false;StopAgent();return;}
-                if(currentState==WatcherState.Search&&confirmed&&CanReachObservedPosition()){EnterChase();return;}
+                if(currentState==WatcherState.Search&&searchElapsed>=searchReacquireDelay&&confirmed&&CanReachObservedPosition()){EnterChase();return;}
             }
             if(currentState==WatcherState.Alert)
             {
@@ -124,20 +132,40 @@ namespace TheLastShift.AI
             if(!hasLastKnownPosition){ReturnToPatrol();return;}
             ChangeState(WatcherState.Chase);legActive=false;repathElapsed=chaseRepathInterval;blockedElapsed=0;
         }
+        // Nghe thấy tiếng động: đang tuần tra hoặc đang tìm thì đi thẳng tới nguồn tiếng rồi lùng sục quanh đó.
+        // Đang đuổi thì cập nhật vị trí mục tiêu.
+        public bool HearNoise(Vector3 point)
+        {
+            if(!isActiveAndEnabled||currentState==WatcherState.Caught||currentState==WatcherState.Dormant)return false;
+            if(currentState==WatcherState.Chase||currentState==WatcherState.Alert){lastKnownPosition=point;hasLastKnownPosition=true;lostElapsed=0;HeardNoises++;return true;}
+            if(!AgentReady)return false;
+            NavMeshHit hit;var filter=new NavMeshQueryFilter{agentTypeID=agent.agentTypeID,areaMask=agent.areaMask};
+            if(!NavMesh.SamplePosition(point,out hit,2.5f,filter))return false;
+            if(path==null)path=new NavMeshPath();
+            if(!agent.CalculatePath(hit.position,path)||path.status!=NavMeshPathStatus.PathComplete)return false;
+            HeardNoises++;
+            ChangeState(WatcherState.Search);legActive=false;
+            searchCenter=hit.position;lastReachablePosition=hit.position;hasReachablePosition=true;
+            investigating=true;investigatedSearch=true;investigateStuck=0;
+            searchElapsed=0;searchStepElapsed=1.2f;searchPointIndex=0;blockedElapsed=0;
+            return true;
+        }
         private void EnterSearch()
         {
+            investigating=false;investigatedSearch=false;
             ChangeState(WatcherState.Search);StopAgent();legActive=false;
             searchCenter=hasReachablePosition?lastReachablePosition:transform.position;
             searchElapsed=0;searchStepElapsed=1.2f;searchPointIndex=0;blockedElapsed=0;
         }
         private void ReturnToPatrol()
         {
+            investigating=false;investigatedSearch=false;
             ChangeState(WatcherState.Patrol);StopAgent();legActive=false;waitRemaining=.5f;
             perception?.ResetConfirmation();lostElapsed=0;
         }
         public bool TryCatch()
         {
-            if(currentState!=WatcherState.Chase||perception==null||!perception.CanCatch(caughtDistance))return false;
+            if(Time.timeScale<=0||currentState!=WatcherState.Chase||perception==null||!perception.CanCatch(caughtDistance))return false;
             StopAgent();if(AgentReady){agent.ResetPath();agent.velocity=Vector3.zero;agent.isStopped=true;}ChangeState(WatcherState.Caught);return true;
         }
         private bool CanReachObservedPosition()
@@ -189,13 +217,26 @@ namespace TheLastShift.AI
         }
         private void TickSearch(float dt)
         {
+            if(investigating)
+            {
+                // Đi tới nguồn tiếng trước; thời gian lùng sục chỉ bắt đầu khi đã tới nơi.
+                if(Vector3.Distance(transform.position,searchCenter)<=1.6f){investigating=false;searchElapsed=0;searchStepElapsed=1.2f;}
+                else
+                {
+                    searchStepElapsed+=dt;
+                    if(searchStepElapsed>=1.2f||!legActive){searchStepElapsed=0;if(!SetPursuitPath(searchCenter)){investigating=false;}}
+                    if(AgentReady&&legActive){bool stuck=PhysicalPathBlocked(dt);agent.isStopped=stuck;investigateStuck=stuck?investigateStuck+dt:0;}
+                    if(investigateStuck>=3f)investigating=false;
+                    return;
+                }
+            }
             searchElapsed+=dt;
-            if(searchElapsed>=searchDuration){ReturnToPatrol();return;}
+            if(searchElapsed>=(investigatedSearch?Mathf.Max(searchDuration,investigateLingerSeconds):searchDuration)){ReturnToPatrol();return;}
             searchStepElapsed+=dt;
             if(searchStepElapsed>=1.2f)
             {
                 searchStepElapsed=0;
-                Vector3 point=searchCenter+searchOffsets[searchPointIndex++%searchOffsets.Length];
+                Vector3 point=searchCenter+searchOffsets[searchPointIndex++%searchOffsets.Length]*(investigatedSearch?investigateSearchScale:1f);
                 if(!SetPursuitPath(point)){legActive=false;StopAgent();}
             }
             if(AgentReady&&legActive)

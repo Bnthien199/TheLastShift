@@ -34,3 +34,11 @@ MonoBehaviour:
   - {fileID: 8300000, guid: b88f0ba9dd0e2f644a4c6f208739ef9e, type: 3}
   - {fileID: 8300000, guid: c04f09e21ee10124c955f1bb233fc439, type: 3}
   - {fileID: 8300000, guid: 9c6ecc437d26c3c46a00b91248e5e91c, type: 3}
+  watcherFootsteps:
+  - {fileID: 8300000, guid: c54b30fbbb8541c6a51fb2456f90d1c8, type: 3}
+  - {fileID: 8300000, guid: c861daa0521e4aa6aa2c6c5fe0c7aae0, type: 3}
+  - {fileID: 8300000, guid: e526a232350141e280174e43681f96fd, type: 3}
+  - {fileID: 8300000, guid: 71c86e78f2324b3db3b86653697100b3, type: 3}
+  flashlightOn: {fileID: 8300000, guid: 42591ce55e9b417baa05a6c14d28d2d4, type: 3}
+  flashlightOff: {fileID: 8300000, guid: 1aa9efe573a742afab174132ee5e20da, type: 3}
+  itemPickup: {fileID: 8300000, guid: 2c49eda1150f433589adf4a4938b972f, type: 3}

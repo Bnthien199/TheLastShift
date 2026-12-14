@@ -1,0 +1,9 @@
+{
+  "models": [
+    {
+      "modelVersion": "echo-room204-mnv2-1.1.0",
+      "sha256": "ffa372b17d60313295c41fa92a464d8bb4ceac6cdfd2e503495c41e2c2b25c56",
+      "batteryAaMinConfidence": 0.47
+    }
+  ]
+}

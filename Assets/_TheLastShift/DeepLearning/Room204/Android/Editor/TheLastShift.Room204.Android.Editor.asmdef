@@ -1,0 +1,11 @@
+{
+  "name": "TheLastShift.Room204.Android.Editor",
+  "references": [
+    "TheLastShift.Room204.Android",
+    "TheLastShift.Runtime",
+    "Unity.InferenceEngine"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

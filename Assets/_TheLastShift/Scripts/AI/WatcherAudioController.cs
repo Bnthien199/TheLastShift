@@ -11,19 +11,22 @@ namespace TheLastShift.AI
   [SerializeField] private AudioSource movementSource;
   [SerializeField] private AudioClip[] footsteps=System.Array.Empty<AudioClip>();
   [SerializeField] private AudioClip patrolTexture,chaseTexture,searchTexture;
+  // Bước chân nặng + tiếng thở phải nghe rõ từ xa để người chơi kịp phản ứng (trước đây 0.55 / 13 m gần như không nghe thấy).
+  public const float SourceVolume=.9f, MinDistance=3f, MaxDistance=22f, StepGain=1f;
   private float nextStep;private int variant;private bool subscribed;
   private WatcherState current=(WatcherState)(-1);
   public int PlayedFootsteps {get;private set;}
   public int RequestedFootsteps {get;private set;}
   private void OnEnable(){AudioPreferences.Changed+=ConfigureSource;nextStep=0;variant=0;PlayedFootsteps=RequestedFootsteps=0;current=(WatcherState)(-1);if(!subscribed){if(contact!=null){contact.Footfall+=OnFootfall;subscribed=true;}else if(visual!=null){visual.Footfall+=OnFootfall;subscribed=true;}}ConfigureSource();}
   public void ConfigureSource()
-  {if(movementSource==null)return;movementSource.playOnAwake=false;movementSource.spatialBlend=1;movementSource.dopplerLevel=0;movementSource.rolloffMode=AudioRolloffMode.Logarithmic;movementSource.minDistance=1.5f;movementSource.maxDistance=13;movementSource.volume=.55f*AudioPreferences.SFX;}
+  {if(movementSource==null)return;movementSource.playOnAwake=false;movementSource.spatialBlend=1;movementSource.dopplerLevel=0;movementSource.rolloffMode=AudioRolloffMode.Logarithmic;movementSource.minDistance=MinDistance;movementSource.maxDistance=MaxDistance;movementSource.volume=SourceVolume*AudioPreferences.SFX;}
   public bool TryPlayFootstep(float time)
   {
    RequestedFootsteps++;
    if(!Application.isPlaying||movementSource==null||!movementSource.isActiveAndEnabled||time<nextStep||footsteps.Length==0)return false;
    var clip=footsteps[variant%footsteps.Length];variant++;if(clip==null)return false;
-   movementSource.PlayOneShot(clip,.72f);nextStep=time+Mathf.Max(.16f,clip.length);PlayedFootsteps++;return true;
+   // Clip bước chân nặng dài ~0,4 s; cho phép chồng tiếng để khi rượt đuổi không bị mất nhịp.
+   movementSource.PlayOneShot(clip,StepGain);nextStep=time+Mathf.Clamp(clip.length*.5f,.16f,.3f);PlayedFootsteps++;return true;
   }
   private void OnFootfall(int foot,float speed){if(speed>.05f)TryPlayFootstep(Time.unscaledTime);}
   public void ApplyVisualState(WatcherState state)

@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Vuforia owns the camera; ARCore / Google Play Services for AR are not required. -->
+    <uses-feature android:name="android.hardware.camera" android:required="true" />
+</manifest>

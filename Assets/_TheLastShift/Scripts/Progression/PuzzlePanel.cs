@@ -15,8 +15,12 @@ namespace TheLastShift.Progression
         [SerializeField] private Button slot01,slot02,clear,delete,confirm,close;
         [SerializeField] private Button[] digitButtons;
         private PlayerInventory activeInventory;
+        internal Transform OverlayParent => root.transform.parent;
+        internal FieldWorkstation Workstation {get;set;}
+        private bool dateVerified;
         private bool fuseMode;
         private string digits="";
+        internal bool EnteringCode => IsOpen && !fuseMode;
         public string Digits=>digits;
         private bool IsOpen=>uiState!=null&&uiState.State==UIState.Puzzle&&root!=null&&root.activeSelf;
         private void Awake()
@@ -65,8 +69,9 @@ namespace TheLastShift.Progression
             EchoDossierLayout.Block(button.transform,"D9_KeyShoulder",EchoDossierLayout.Rule,width-22,2,0,-26);
         }
         private void OnDestroy(){if(fuseBox!=null)fuseBox.OpenRequested-=OpenFuse;if(keypad!=null)keypad.OpenRequested-=OpenKeypad;}
-        public bool OpenFuse(PlayerInventory inventory)=>Open(inventory,true);
-        public bool OpenKeypad(PlayerInventory inventory)=>Open(inventory,false);
+        public bool OpenFuse(PlayerInventory inventory)=>Workstation && Workstation.OpenPower(inventory,fuseBox);
+        public bool OpenKeypad(PlayerInventory inventory)=>Workstation && Workstation.OpenCode(inventory,this);
+        internal bool OpenCodeEntry(PlayerInventory inv,bool sourceVerified){dateVerified=sourceVerified;return Open(inv,false);}
         private bool Open(PlayerInventory inventory,bool isFuse)
         {
             if(!uiState.TryOpenPuzzle(root,close.gameObject))return false;
@@ -80,7 +85,7 @@ namespace TheLastShift.Progression
         public void AppendDigit(int digit){if(!IsOpen||fuseMode||digit<0||digit>9||digits.Length>=4)return;digits+=digit.ToString();Refresh();}
         public void Clear(){if(!IsOpen||fuseMode)return;digits="";feedback.text="";Refresh();}
         public void Delete(){if(!IsOpen||fuseMode)return;if(digits.Length>0)digits=digits.Substring(0,digits.Length-1);Refresh();}
-        public void Confirm(){if(!IsOpen||fuseMode)return;bool ok=keypad.TrySubmit(digits);feedback.text=keypad.LastFeedback;feedback.color=ok?new Color(.47f,.77f,.85f):new Color(.85f,.38f,.38f);}
+        public void Confirm(){if(!IsOpen||fuseMode)return;bool ok=keypad.TrySubmit(digits);if(ok && dateVerified) keypad.RecordDateRule();feedback.text=keypad.LastFeedback;feedback.color=ok?new Color(.47f,.77f,.85f):new Color(.85f,.38f,.38f);}
         private void Refresh()
         {
             enteredDigits.text=string.Join("  ",digits.PadRight(4,'–').ToCharArray());

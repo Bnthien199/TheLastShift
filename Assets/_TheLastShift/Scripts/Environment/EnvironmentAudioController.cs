@@ -28,6 +28,8 @@ namespace TheLastShift.Environment
         [SerializeField] private Zone[] zones=Array.Empty<Zone>();
         [SerializeField] private AudioSource generatorSource, fuseSource, keypadSource, watcherSource;
         [SerializeField] private AudioClip generatorStart, doorOpen, doorClose, fuseInstall, keypadSuccess, keypadFailure, watcherAlert, watcherChase, gameOver;
+        // Tiếng máy phát chạy liên tục tại máy (phòng 104) sau khi khởi động. ApprovedAudioInstaller gán clip.
+        [SerializeField] private AudioClip generatorRunning;
         [SerializeField] private GameProgressionManager progression;
         [SerializeField] private FuseBoxController fuseBox;
         [SerializeField] private KeypadController keypad;
@@ -40,6 +42,8 @@ namespace TheLastShift.Environment
         public int SelectedZone {get;private set;}=-1;
         public int PlayedOneShots {get;private set;}
         public int ZoneCount => zones.Length;
+        public bool GeneratorRunning => generatorSource!=null && generatorSource.isPlaying && generatorSource.clip==generatorRunning && generatorRunning!=null;
+        private float generatorLoopAt=-1;
         private void OnEnable(){InitializeAudio();AudioPreferences.Changed+=ApplyPreferences;if(started)Subscribe();}
         private void Start(){started=true;Subscribe();}
         // Subscribe after all puzzle Awake handlers, so Confirm reads the completed submission.
@@ -71,6 +75,7 @@ namespace TheLastShift.Environment
                 doorHandlers.Clear();subscribed=false;
             }
             if(ambienceSource!=null)ambienceSource.Stop();
+            StopGenerator();
             foreach(var zone in zones)if(zone!=null && zone.source!=null)zone.source.Stop();
         }
         public void InitializeAudio()
@@ -99,7 +104,31 @@ namespace TheLastShift.Environment
             if(clip==null){source.Stop();return;}
             if(Application.isPlaying && !source.isPlaying)source.Play();
         }
-        private void Update(){if(listener!=null)TickAudio(listener.position,Time.unscaledDeltaTime);}
+        private void Update()
+        {
+            if(listener!=null)TickAudio(listener.position,Time.unscaledDeltaTime);
+            if(generatorLoopAt>=0 && Time.time>=generatorLoopAt){generatorLoopAt=-1;StartGeneratorLoop();}
+        }
+        // Tiếng khởi động phát trước, vòng lặp vào khi tiếng khởi động gần hết để nối liền.
+        private void ScheduleGeneratorLoop()
+        {
+            if(generatorRunning==null || generatorSource==null)return;
+            generatorLoopAt=Time.time+(generatorStart!=null?generatorStart.length*.8f:0);
+        }
+        public void StartGeneratorLoop()
+        {
+            if(generatorSource==null || generatorRunning==null || !Application.isPlaying || !isActiveAndEnabled)return;
+            generatorSource.clip=generatorRunning;generatorSource.loop=true;
+            generatorSource.spatialBlend=1;generatorSource.rolloffMode=AudioRolloffMode.Logarithmic;
+            generatorSource.minDistance=2.5f;generatorSource.maxDistance=20;generatorSource.dopplerLevel=0;
+            // Âm lượng giữ theo AudioPreferences.ApplySFX (mức gốc của nguồn × SFX), không đặt riêng.
+            if(!generatorSource.isPlaying)generatorSource.Play();
+        }
+        private void StopGenerator()
+        {
+            generatorLoopAt=-1;
+            if(generatorSource!=null && generatorSource.clip!=null && generatorSource.clip==generatorRunning){generatorSource.Stop();generatorSource.clip=null;generatorSource.loop=false;}
+        }
         public void TickAudio(Vector3 observer,float deltaTime)
         {
             int selected=-1;int priority=int.MinValue;
@@ -121,9 +150,15 @@ namespace TheLastShift.Environment
             if(source==null || clip==null || !source.isActiveAndEnabled || !Application.isPlaying)return false;
             source.PlayOneShot(clip,Mathf.Clamp01(volume));PlayedOneShots++;return true;
         }
+        internal void PlayDistantWardSound(bool relay)
+        {
+            // Both emitters are already spatialized and governed by SFX preferences.
+            PlayOptional(relay ? generatorSource : fuseSource,relay ? fuseInstall : doorClose,relay ? .25f : .18f);
+        }
+        internal void PlayBenchResult(bool success) => PlayOptional(keypadSource,success ? keypadSuccess : keypadFailure,.4f);
         private void OnFlag(string flag)
         {
-            if(flag==GameProgressionManager.PowerRestored)PlayOptional(generatorSource,generatorStart,.65f);
+            if(flag==GameProgressionManager.PowerRestored){PlayOptional(generatorSource,generatorStart,.65f);ScheduleGeneratorLoop();}
             if(flag==GameProgressionManager.KeypadSolved)PlayOptional(keypadSource,keypadSuccess,.5f);
         }
         private void OnFuse(){PlayOptional(fuseSource,fuseInstall,.45f);}
@@ -140,7 +175,7 @@ namespace TheLastShift.Environment
         }
         public void PresentSharedCaughtCue()
         {
-            if(sharedCaughtCue||watcherSource==null)return;sharedCaughtCue=true;watcherSource.Stop();watcherSource.spatialBlend=0;ApplyPreferences();watcherSource.volume=.10f*AudioPreferences.SFX;PlayOptional(watcherSource,gameOver,.5f);
+            if(sharedCaughtCue||watcherSource==null)return;StopGenerator();sharedCaughtCue=true;watcherSource.Stop();watcherSource.spatialBlend=0;ApplyPreferences();watcherSource.volume=.10f*AudioPreferences.SFX;PlayOptional(watcherSource,gameOver,.5f);
         }
         private void OnWatcher(WatcherState state)
         {
