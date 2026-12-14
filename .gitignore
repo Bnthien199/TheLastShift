@@ -101,3 +101,7 @@ __pycache__/
 # Vuforia license key lives only in each developer's local configuration.
 /Assets/Resources/VuforiaConfiguration.asset
 /Assets/Resources/VuforiaConfiguration.asset.meta
+
+# Dữ liệu và kết quả huấn luyện của image ml (docker-compose)
+/data/
+/ml-output/

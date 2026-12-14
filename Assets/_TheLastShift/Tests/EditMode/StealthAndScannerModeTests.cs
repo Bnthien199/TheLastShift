@@ -156,6 +156,24 @@ namespace TheLastShift.Tests
         }
 
         [Test]
+        public void PrefersWifiOverPhoneUsbTethering()
+        {
+            var picked = ScannerConfiguration.PickLan(new[]
+            {
+                Nic("Ethernet 3", "10.250.151.197", true, NetworkInterfaceType.Ethernet, "SAMSUNG Mobile USB Remote NDIS Network Device"),
+                Nic("Wi-Fi", "192.168.1.4", true),
+            });
+            Assert.That(picked, Is.EqualTo(IPAddress.Parse("192.168.1.4")));
+        }
+
+        [Test]
+        public void UsesUsbTetheringWhenItIsTheOnlyLan() =>
+            Assert.That(ScannerConfiguration.PickLan(new[]
+            {
+                Nic("Ethernet 3", "10.250.151.197", true, NetworkInterfaceType.Ethernet, "SAMSUNG Mobile USB Remote NDIS Network Device"),
+            }), Is.EqualTo(IPAddress.Parse("10.250.151.197")));
+
+        [Test]
         public void AmbiguousOrPublicAddressesAreNotGuessed()
         {
             Assert.That(ScannerConfiguration.PickLan(new[] { Nic("Wi-Fi", "192.168.0.8", true), Nic("Ethernet", "192.168.1.9", true, NetworkInterfaceType.Ethernet) }), Is.Null);

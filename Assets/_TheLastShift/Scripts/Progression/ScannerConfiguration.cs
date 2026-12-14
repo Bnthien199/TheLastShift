@@ -37,11 +37,21 @@ namespace TheLastShift.Progression
             string text = (c.Name + " " + c.Description).ToLowerInvariant();
             return virtualAdapterHints.Any(text.Contains);
         }
+        static readonly string[] usbTetheringHints = { "remote ndis", "rndis", "usb ethernet/rndis", "android usb ethernet", "iphone usb" };
+        internal static bool LooksUsbTethering(LanCandidate c)
+        {
+            string text = (c.Name + " " + c.Description).ToLowerInvariant();
+            return usbTetheringHints.Any(text.Contains);
+        }
         // Chọn IPv4 LAN mà điện thoại cùng Wi-Fi có thể kết nối: ưu tiên card thật có gateway, Wi-Fi/Ethernet.
         internal static IPAddress PickLan(IEnumerable<LanCandidate> candidates)
         {
             var real = candidates.Where(c => c.Address != null && IsPrivateLan(c.Address) && !LooksVirtual(c)).ToArray();
             if (real.Length == 0) return null;
+            // Điện thoại cắm cáp bật "chia sẻ kết nối qua USB" tạo thêm một card Ethernet có gateway;
+            // nếu còn card khác (thường là Wi-Fi) thì bỏ card đó, vì Scanner chạy qua Wi-Fi.
+            var notTethered = real.Where(c => !LooksUsbTethering(c)).ToArray();
+            if (notTethered.Length > 0) real = notTethered;
             var ranked = real.OrderByDescending(c => c.HasGateway)
                 .ThenByDescending(c => c.Type == NetworkInterfaceType.Wireless80211 || c.Type == NetworkInterfaceType.Ethernet)
                 .ToArray();

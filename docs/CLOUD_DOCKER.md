@@ -48,6 +48,15 @@ Mọi sự kiện có `runId` và `occurredAtUtc`. Trường lạ hoặc giá tr
 - Test tự động chạy batch mode không gọi mạng, trừ khi truyền `-tls-cloud-url`.
 - api tắt hoặc lỗi: game chỉ ghi một cảnh báo trong log, gameplay không bị ảnh hưởng.
 
-## Còn lại (thứ Bảy)
+## Đổi cổng api
 
-Image `ml` để tái tạo huấn luyện và xuất ONNX sẽ được thêm vào cùng `docker-compose.yml`.
+Unity MCP cũng nghe ở 8080. Máy nào có cả hai thì đặt `API_PORT=8081` trong `.env`, rồi chạy game với `-tls-cloud-url http://127.0.0.1:8081` (hoặc biến môi trường `TLS_CLOUD_URL`). Trong Unity Editor, đặt `TLS_CLOUD_URL` và `TLS_CLOUD_TOKEN` cho tài khoản Windows rồi mở lại Unity Hub.
+
+## Image `ml`
+
+Service `ml` nằm trong profile `ml`, không khởi động cùng `docker compose up`. Image chứa đúng phiên bản trong `ml/room204/requirements.txt` (TensorFlow, Keras, tf2onnx, ONNX Runtime, Pillow) và ffmpeg, chạy trên CPU.
+
+1. Đặt ảnh và manifest vào `./data`. Kết quả ra `./ml-output`. Cả hai thư mục đã có trong `.gitignore`.
+2. `docker compose --profile ml build ml`
+3. Huấn luyện theo các lệnh ở [ROOM204_DL.md](ROOM204_DL.md), thay `python ml/room204/` bằng `docker compose run --rm ml`, đường dẫn `data/` thành `/data/` và thư mục output thành `/output/...`.
+4. `docker compose run --rm ml evaluation_report.py --evaluation /output/release/evaluation.json --output /output/report` tạo `EVALUATION.md` và ảnh confusion matrix.

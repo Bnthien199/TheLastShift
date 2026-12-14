@@ -64,4 +64,6 @@ Lượt train Windows có thể thêm `--directml` khi môi trường dùng ONNX
 
 Script chọn checkpoint, trọng số phối hợp, vùng cắt và ngưỡng trên validation. Bản 1.1.0 kết hợp hai bộ phân loại của MobileNetV2 với phần đầu của mạng dùng chung. Cặp nhãn AA/AAA vẫn dùng cùng điều kiện qua bước. `evaluation.json` có số liệu cho bộ 71 ảnh gốc, ảnh bổ sung, bộ kiểm tra độc lập và biến thể mô phỏng camera. `test_predictions.csv` có nhãn, điểm và trạng thái qua bước của hai bản trên mỗi lượt. Phép thử camera thật trên Android dùng quy trình ở mục trên.
 
+Báo cáo đánh giá để nộp: `python ml/room204/evaluation_report.py --evaluation release/evaluation.json --output release/report`. Script đọc mọi bộ trong `evaluation.json` có `confusionMatrix`, ghi `EVALUATION.md` gồm accuracy, macro F1, precision, recall và F1 từng lớp, số pin qua bước 204, vật bị nhận nhầm, cùng một ảnh confusion matrix cho mỗi bộ. Không tính lại số liệu nào. Chạy được trong Docker qua service `ml` (xem [CLOUD_DOCKER.md](CLOUD_DOCKER.md)).
+
 Đặt `ROOM204_DL_MODEL_DIR` trỏ tới release và chạy Unity Editor batch với executeMethod TheLastShift.Room204.Android.Editor.Room204ModelVerification.Run. Bước này đối chiếu điểm trên ảnh mẫu, kiểm ảnh xoay và tạo Sentis .bytes cùng manifest dùng trong app.
